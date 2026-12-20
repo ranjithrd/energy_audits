@@ -1,0 +1,722 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-bhimavaram-ice-making-cluster-energy-efficient-pump-for-condenser-water-3-hp-bhimavrm-imc",
+  "cluster": "bhimavaram-ice-making-cluster",
+  "technology": "pump",
+  "calculator_name": "pump_fan_affinity",
+  "baseline_fields": {
+   "existing_installed_capacity_kw": 3.73,
+   "head_m": 19.0,
+   "flow_lps": 7.0,
+   "discharge_m3_hr": 25.0,
+   "motor_efficiency_pct": 87.0,
+   "water_power_kw": 1.3,
+   "existing_measured_power_kw": 3.5,
+   "existing_pumping_efficiency_pct": 37.2,
+   "existing_motor_hp": 5.0,
+   "present_power_consumption_kw": 3.5,
+   "existing_efficiency_low_pct": 30.0,
+   "ice_plant_capacity_tons_per_day": 12.0,
+   "reference_unit_electricity_kwh_per_year": 29400.0,
+   "rated_capacity_hp": 3.0
+  },
+  "formula": "power_savings_kw = existing_measured_power_kw - proposed_measured_power_kw\nannual_energy_savings_kwh = power_savings_kw * operating_hours_per_day * operating_days_per_year\nannual_savings = annual_energy_savings_kwh * tariff_per_kwh / 100000",
+  "annual_savings_value": 42000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 30000.0,
+  "payback_years": 0.72,
+  "irr": 1.0719,
+  "npv": 99000.0,
+  "co2_savings_tonnes_per_year": 9.0,
+  "source_document": "Bhimavaram_ice_making_cluster/Energy_efficient_pump_for_condenser_water_3_hp_Bhimavrm_IMC.pdf",
+  "source_page": 11,
+  "measure_title": "Energy Efficient Pump for Condenser Water (3 HP)",
+  "energy_source": "electricity",
+  "roi": 0.3738,
+  "dscr": 4.21,
+  "annual_energy_savings_value": 11170.0,
+  "annual_energy_savings_unit": "kWh/year",
+  "inputs": [
+   {
+    "name": "existing_installed_capacity_kw",
+    "value": 3.73,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Installed Capacity kW 3.73 2.2",
+    "value_max": null
+   },
+   {
+    "name": "proposed_installed_capacity_kw",
+    "value": 2.2,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Installed Capacity kW 3.73 2.2",
+    "value_max": null
+   },
+   {
+    "name": "head_m",
+    "value": 19.0,
+    "unit": "m",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Head m 19 19",
+    "value_max": null
+   },
+   {
+    "name": "flow_lps",
+    "value": 7.0,
+    "unit": "lps",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Flow lps 7 7",
+    "value_max": null
+   },
+   {
+    "name": "discharge_m3_hr",
+    "value": 25.0,
+    "unit": "m3/hr",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Flow m3/hr 25 25",
+    "value_max": null
+   },
+   {
+    "name": "motor_efficiency_pct",
+    "value": 87.0,
+    "unit": "%age",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Efficiency of motor %age 87 87",
+    "value_max": null
+   },
+   {
+    "name": "density_kg_m3",
+    "value": 998.0,
+    "unit": "Kg/m3",
+    "role": "other",
+    "page": 26,
+    "quote": "Density of water Kg/m3 998 998",
+    "value_max": null
+   },
+   {
+    "name": "water_power_kw",
+    "value": 1.3,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Water power required kW 1.30 1.30",
+    "value_max": null
+   },
+   {
+    "name": "existing_measured_power_kw",
+    "value": 3.5,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Measured Power consumption kW 3.50 2.17",
+    "value_max": null
+   },
+   {
+    "name": "proposed_measured_power_kw",
+    "value": 2.17,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Measured Power consumption kW 3.50 2.17",
+    "value_max": null
+   },
+   {
+    "name": "existing_pumping_efficiency_pct",
+    "value": 37.2,
+    "unit": "%age",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Efficiency of pumping system %age 37.20% 60.00%",
+    "value_max": null
+   },
+   {
+    "name": "proposed_pumping_efficiency_pct",
+    "value": 60.0,
+    "unit": "%age",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Efficiency of pumping system %age 37.20% 60.00%",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 24.0,
+    "unit": "Hrs/day",
+    "role": "operating",
+    "page": 26,
+    "quote": "No of Hours operation Hrs/day 24 24",
+    "value_max": null
+   },
+   {
+    "name": "operating_days_per_year",
+    "value": 350.0,
+    "unit": "Days/Year",
+    "role": "operating",
+    "page": 26,
+    "quote": "No of Days operation Days/Year 350 350",
+    "value_max": null
+   },
+   {
+    "name": "power_savings_kw",
+    "value": 1.33,
+    "unit": "kW",
+    "role": "other",
+    "page": 26,
+    "quote": "Power Savings kW 1.33",
+    "value_max": null
+   },
+   {
+    "name": "tariff_per_kwh",
+    "value": 3.75,
+    "unit": "/kWh",
+    "role": "price",
+    "page": 26,
+    "quote": "Power Tariff /kWh 3.75",
+    "value_max": null
+   },
+   {
+    "name": "existing_motor_hp",
+    "value": 5.0,
+    "unit": "HP",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Motor capacity HP 5",
+    "value_max": null
+   },
+   {
+    "name": "present_power_consumption_kw",
+    "value": 3.5,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 16,
+    "quote": "The present power consumption of a condenser water pump is 3.5 kW.",
+    "value_max": null
+   },
+   {
+    "name": "existing_efficiency_low_pct",
+    "value": 30.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 16,
+    "quote": "The operating efficiency of the present condenser water pumps is found to be in the range of 30% to 40% only.",
+    "value_max": 40.0
+   },
+   {
+    "name": "ice_plant_capacity_tons_per_day",
+    "value": 12.0,
+    "unit": "tons/day",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Devi Ice factory 12 29400",
+    "value_max": null
+   },
+   {
+    "name": "reference_unit_electricity_kwh_per_year",
+    "value": 29400.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Devi Ice factory 12 29400",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day_design",
+    "value": 24.0,
+    "unit": "hours/day",
+    "role": "operating",
+    "page": 16,
+    "quote": "The condenser water circulation pump is operated for 24 hours in a day and for 350 days in a year.",
+    "value_max": null
+   },
+   {
+    "name": "proposed_pump_speed_rpm",
+    "value": 1400.0,
+    "unit": "rpm",
+    "role": "proposed",
+    "page": 18,
+    "quote": "Speed rpm 1400",
+    "value_max": null
+   },
+   {
+    "name": "rated_capacity_hp",
+    "value": 3.0,
+    "unit": "HP",
+    "role": "baseline",
+    "page": 28,
+    "quote": "Installed Capacity HP 3",
+    "value_max": null
+   },
+   {
+    "name": "New energy efficient pump",
+    "value": 0.29,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 23,
+    "quote": "New Energy Efficient pump in lakh 0.29",
+    "value_max": null
+   },
+   {
+    "name": "Erection and commissioning",
+    "value": 0.01,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 23,
+    "quote": "Erection & Commissioning in lakh 0.01",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 23,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 23,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Interest Rate %age 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 3.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 28,
+    "quote": "Loan Tenure Years 3.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 3.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 28,
+    "quote": "Moratorium Period Months 3.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 2.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "O & M Costs % on Plant & Equip 2.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Annual Escalation %age 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "The Net present value of the investment at 10.0% interest rate",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "power_savings_kw",
+    "expression": "existing_measured_power_kw - proposed_measured_power_kw",
+    "stated_result": 1.33,
+    "unit": "kW",
+    "page": 26
+   },
+   {
+    "output": "annual_energy_savings_kwh",
+    "expression": "power_savings_kw * operating_hours_per_day * operating_days_per_year",
+    "stated_result": 11170.0,
+    "unit": "kWh/year",
+    "page": 26
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_energy_savings_kwh * tariff_per_kwh / 100000",
+    "stated_result": 0.42,
+    "unit": "lakh",
+    "page": 26
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 29400.0,
+   "s1_annual_after": 18228.0,
+   "s1_price_per_unit": 3.75
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-bhimavaram-ice-making-cluster-energy-efficient-pump-for-condenser-water-3-hp-bhimavrm-imc",
+  "sector": "bhimavaram ice making",
+  "cluster": "bhimavaram-ice-making-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "pump, 3.5 kW",
+    "type": "pump",
+    "nameplate_kw": 3.5,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 8400.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "existing_installed_capacity_kw",
+    "value": 3.73,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "head_m",
+    "value": 19.0,
+    "unit": "m",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "flow_lps",
+    "value": 7.0,
+    "unit": "lps",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "discharge_m3_hr",
+    "value": 25.0,
+    "unit": "m3/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "motor_efficiency_pct",
+    "value": 87.0,
+    "unit": "%age",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "water_power_kw",
+    "value": 1.3,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_measured_power_kw",
+    "value": 3.5,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_pumping_efficiency_pct",
+    "value": 37.2,
+    "unit": "%age",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 24.0,
+    "unit": "Hrs/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days_per_year",
+    "value": 350.0,
+    "unit": "Days/Year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "tariff_per_kwh",
+    "value": 3.75,
+    "unit": "/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_motor_hp",
+    "value": 5.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "present_power_consumption_kw",
+    "value": 3.5,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_efficiency_low_pct",
+    "value": 30.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "ice_plant_capacity_tons_per_day",
+    "value": 12.0,
+    "unit": "tons/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "reference_unit_electricity_kwh_per_year",
+    "value": 29400.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day_design",
+    "value": 24.0,
+    "unit": "hours/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_installed_capacity_kw",
+    "value": 2.2,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: density_kg_m3",
+    "value": 998.0,
+    "unit": "Kg/m3",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_measured_power_kw",
+    "value": 2.17,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_pumping_efficiency_pct",
+    "value": 60.0,
+    "unit": "%age",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_pump_speed_rpm",
+    "value": 1400.0,
+    "unit": "rpm",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: rated_capacity_hp",
+    "value": 3.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 3.75,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-bhimavaram-ice-making-cluster-energy-efficient-pump-for-condenser-water-3-hp-bhimavrm-imc",
+  "measures": [
+   {
+    "title": "Replace condenser-water pump with high-efficiency unit (3 HP proposed spec)",
+    "technology": "pump",
+    "calculator_name": "consumption_change",
+    "description": "Replace the existing 3.5 kW condenser-water pump (measured 37.2% pumping efficiency, 30% low-end, 19 m head, 7 l/s) with a 3 HP unit of 2.2 kW installed capacity, measured at 2.17 kW and 60% pumping efficiency, running 24 h/day for 350 days (8,400 h/yr). Savings are the measured kW difference times annual hours at the discom tariff of Rs 3.75/kWh. Investment not supplied; payback not computed.",
+    "annual_savings_value": 41895.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": 7.93212,
+    "cited_cases": [],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "grid_electricity",
+      "s1_unit": "kWh",
+      "s1_annual_before": 29400.0,
+      "s1_annual_after": 18228.0,
+      "s1_price_per_unit": 3.75,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 41895.0,
+      "annual_energy_savings_kwh": 0.0
+     },
+     "trace": [
+      "grid_electricity: (29400.0 - 18228.0) kWh/yr x 3.75 per kWh = 41895.0 per year",
+      "annual_cost_savings = sum of streams = 41895.0 (negative streams are added costs)"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "s1_carrier": "constant:grid_electricity",
+     "s1_unit": "constant:kWh",
+     "s1_annual_before": "derived:{unit:spot_readings[6].value} * {unit:equipment[0].operating_hours_per_year}",
+     "s1_annual_after": "derived:{unit:spot_readings[19].value} * {unit:equipment[0].operating_hours_per_year}",
+     "s1_price_per_unit": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Installed cost of the replacement pump and installation (needed for payback, NPV and IRR)",
+     "Confirmation of the proposed spec (2.17 kW measured, 60% efficiency) by vendor test or pump curve at 7 l/s and 19 m head"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Variable-speed drive on condenser-water pump matched to actual flow",
+    "technology": "vfd",
+    "calculator_name": null,
+    "description": "The pump runs 24 h/day at a fixed speed. If condenser-water demand varies with ice-plant load, a VFD could match pump speed to required flow via affinity laws. No required-flow profile or measured flow variation is available, so no saving is quantified. Confirm whether the condenser loop can be throttled and at what flow turndown before sizing a VFD; the new pump's 1400 rpm spec also needs checking against drive limits.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Required flow profile over the day (condenser-water demand vs time, or % of design flow)",
+     "Current throttling or bypass arrangement on the discharge line",
+     "Motor and pump nameplate data for the new unit to confirm VFD compatibility"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Check pump sizing and system head against the condenser loop",
+    "technology": "pump",
+    "calculator_name": null,
+    "description": "The existing pump's 3.73 kW installed capacity and 19 m head at 7 l/s give a water power of about 1.3 kW, against 3.5 kW measured input. Before buying, confirm the actual head and flow the loop needs. Oversizing or throttling losses in the discharge line would add to the saving from a correctly sized pump, and piping or strainer losses may limit the saving available from the pump alone.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured discharge pressure and suction head at the pump outlet and inlet",
+     "Throttle valve position or bypass usage on the condenser line",
+     "Pipe length, diameter and strainer details of the condenser loop"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "The unit gives no energy bills, only a tariff of Rs 3.75/kWh and spot readings. The existing measured input (3.5 kW) is close to nameplate (3.5 kW) and the 3.73 kW installed capacity, so the baseline is consistent. The reference consumption of 29,400 kWh/yr matches 3.5 kW x 8,400 h. The proposed-spec measured power of 2.17 kW gives 18,228 kWh/yr, a 38% cut. Savings are set against the stated 8,400 h/yr operation (24 h x 350 days)."
+  ]
+ },
+ "seconds": 38.84911658288911,
+ "cost_usd": 0.006132625
+}

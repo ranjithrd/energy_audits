@@ -1,0 +1,813 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-jorhat-tea-cluster-14-vfd-fitment-in-hot-air-blowing-system-in-drier-having-25-hp-motor-jorhat",
+  "cluster": "jorhat-tea-cluster",
+  "technology": "vfd",
+  "calculator_name": "pump_fan_affinity",
+  "baseline_fields": {
+   "hot_air_blower_motor_rating": 25.0,
+   "unit_1_measured_power": 14.0,
+   "unit_2_measured_power": 15.2,
+   "unit_3_measured_power": 12.0,
+   "unit_4_measured_power": 12.0,
+   "unit_5_measured_power": 18.24,
+   "unit_6_measured_power": 9.9,
+   "unit_7_measured_power": 7.5,
+   "existing_power_kw": 12.69,
+   "baseline_annual_consumption": 45684.0,
+   "damper_closed_position_min": 20.0
+  },
+  "formula": "power_saving_kw = existing_power_kw - proposed_power_kw\nelectricity_saving_kwh = power_saving_kw * operating_hours_per_year\nunit_cost = 5.5*0.7 + 12*0.3\nannual_savings = electricity_saving_kwh * unit_cost",
+  "annual_savings_value": 115000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 198000.0,
+  "payback_years": 1.72,
+  "irr": 0.4247,
+  "npv": 243000.0,
+  "co2_savings_tonnes_per_year": 15.86,
+  "source_document": "Jorhat_tea_cluster/14_Vfd_fitment_in_hot_air_blowing_system_in_drier_having_25_HP_motor_Jorhat.pdf",
+  "source_page": 10,
+  "measure_title": "VFD fitment in Hot Air Blowing System of Drier having 25 HP motor (Jorhat Tea Cluster)",
+  "energy_source": "electricity",
+  "roi": 0.2711,
+  "dscr": 2.41,
+  "annual_energy_savings_value": 15408.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "hot_air_blower_motor_rating",
+    "value": 25.0,
+    "unit": "HP",
+    "role": "baseline",
+    "page": 17,
+    "quote": "25 HP TEFC, 3\u00d8, induction motor",
+    "value_max": null
+   },
+   {
+    "name": "unit_1_measured_power",
+    "value": 14.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Unit 1 14.00",
+    "value_max": null
+   },
+   {
+    "name": "unit_2_measured_power",
+    "value": 15.2,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Unit 2 15.20",
+    "value_max": null
+   },
+   {
+    "name": "unit_3_measured_power",
+    "value": 12.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Unit 3 12.00",
+    "value_max": null
+   },
+   {
+    "name": "unit_4_measured_power",
+    "value": 12.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Unit 4 12.00",
+    "value_max": null
+   },
+   {
+    "name": "unit_5_measured_power",
+    "value": 18.24,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Unit 5 18.24",
+    "value_max": null
+   },
+   {
+    "name": "unit_6_measured_power",
+    "value": 9.9,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Unit 6 9.90",
+    "value_max": null
+   },
+   {
+    "name": "unit_7_measured_power",
+    "value": 7.5,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Unit 7 7.50",
+    "value_max": null
+   },
+   {
+    "name": "existing_power_kw",
+    "value": 12.69,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Average 12.69",
+    "value_max": null
+   },
+   {
+    "name": "baseline_annual_consumption",
+    "value": 45684.0,
+    "unit": "kWh",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Annual consumption in kWh 45684",
+    "value_max": null
+   },
+   {
+    "name": "damper_closed_position_min",
+    "value": 20.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 17,
+    "quote": "dampers being, at least, 20% close to a maximum of 40% closed position",
+    "value_max": null
+   },
+   {
+    "name": "blower_speed_reduction",
+    "value": 15.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 17,
+    "quote": "the speed of the blower can be reduced by a safe margin of 15% of the present speed",
+    "value_max": null
+   },
+   {
+    "name": "proposed_power_kw",
+    "value": 8.41,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 24,
+    "quote": "Estimated input power after VFD fitment, kW 8.41",
+    "value_max": null
+   },
+   {
+    "name": "power_saving_kw_per_hour",
+    "value": 4.28,
+    "unit": "kW/Hr",
+    "role": "other",
+    "page": 24,
+    "quote": "Savings in power per hour, kW/ Hr 4.28",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_year",
+    "value": 3600.0,
+    "unit": "Hrs",
+    "role": "operating",
+    "page": 24,
+    "quote": "Hours of operation per year, Hrs 3600",
+    "value_max": null
+   },
+   {
+    "name": "working_hours_per_day",
+    "value": 12.0,
+    "unit": "Hrs/Day",
+    "role": "operating",
+    "page": 31,
+    "quote": "Working Hours for Dryer/ Day Hrs/Day 12",
+    "value_max": null
+   },
+   {
+    "name": "working_days_per_year",
+    "value": 300.0,
+    "unit": "Days/ Year",
+    "role": "operating",
+    "page": 31,
+    "quote": "Working Days/ Year Days/ Year 300",
+    "value_max": null
+   },
+   {
+    "name": "grid_tariff",
+    "value": 5.5,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 17,
+    "quote": "Average cost of grid power ` 5.5 per unit",
+    "value_max": null
+   },
+   {
+    "name": "grid_share",
+    "value": 70.0,
+    "unit": "%",
+    "role": "price",
+    "page": 17,
+    "quote": "Grid Availability 70%",
+    "value_max": null
+   },
+   {
+    "name": "dg_tariff",
+    "value": 12.0,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 17,
+    "quote": "Average cost of DG ` 12 per unit",
+    "value_max": null
+   },
+   {
+    "name": "dg_share",
+    "value": 30.0,
+    "unit": "%",
+    "role": "price",
+    "page": 17,
+    "quote": "DG Power 30%",
+    "value_max": null
+   },
+   {
+    "name": "cost_of_electricity",
+    "value": 7.45,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 24,
+    "quote": "Cost of electricity ` / kWh 7.45",
+    "value_max": null
+   },
+   {
+    "name": "Cost of proposed equipment (VFD with panel and accessories)",
+    "value": 1.71,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Cost of proposed equipment `(in Lacs) 1.71",
+    "value_max": null
+   },
+   {
+    "name": "Erection & Commissioning cost",
+    "value": 0.1,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Erection & Commissioning cost `(in Lacs) 0.10",
+    "value_max": null
+   },
+   {
+    "name": "Other charges (including Contingency @ 10%)",
+    "value": 0.17,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Other charges (Including Contingency @ 10%) `(in Lacs) 0.17",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 1.98,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Total cost `(in Lacs) 1.98",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "financial institutes can extend loan of 75%",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Interest Rate %age 10.00 %",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 7.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 33,
+    "quote": "Loan Tenure Years 7.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 33,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 2.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "O & M Costs % on Plant & Equip 2.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Annual Escalation %age 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "St. line Depn. %age 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "IT Depreciation %age 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Income Tax %age 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The Net present value of the investment at 10% works out to be",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "power_saving_kw",
+    "expression": "existing_power_kw - proposed_power_kw",
+    "stated_result": 4.28,
+    "unit": "kW",
+    "page": 24
+   },
+   {
+    "output": "electricity_saving_kwh",
+    "expression": "power_saving_kw * operating_hours_per_year",
+    "stated_result": 15408.0,
+    "unit": "kWh/yr",
+    "page": 24
+   },
+   {
+    "output": "unit_cost",
+    "expression": "5.5*0.7 + 12*0.3",
+    "stated_result": 7.45,
+    "unit": "rs/kWh",
+    "page": 17
+   },
+   {
+    "output": "annual_savings",
+    "expression": "electricity_saving_kwh * unit_cost",
+    "stated_result": 114790.0,
+    "unit": "rs",
+    "page": 24
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 45684.0,
+   "s1_annual_after": 30276.0,
+   "s1_price_per_unit": 7.45
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-jorhat-tea-cluster-14-vfd-fitment-in-hot-air-blowing-system-in-drier-having-25-hp-motor-jorhat",
+  "sector": "tea_processing",
+  "cluster": "jorhat-tea-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "motor, 14 kW",
+    "type": "motor",
+    "nameplate_kw": 14.0,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 3600.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "hot_air_blower_motor_rating",
+    "value": 25.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "unit_1_measured_power",
+    "value": 14.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "unit_2_measured_power",
+    "value": 15.2,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "unit_3_measured_power",
+    "value": 12.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "unit_4_measured_power",
+    "value": 12.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "unit_5_measured_power",
+    "value": 18.24,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "unit_6_measured_power",
+    "value": 9.9,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "unit_7_measured_power",
+    "value": 7.5,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_power_kw",
+    "value": 12.69,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "baseline_annual_consumption",
+    "value": 45684.0,
+    "unit": "kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "damper_closed_position_min",
+    "value": 20.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_year",
+    "value": 3600.0,
+    "unit": "Hrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_hours_per_day",
+    "value": 12.0,
+    "unit": "Hrs/Day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_days_per_year",
+    "value": 300.0,
+    "unit": "Days/ Year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "grid_tariff",
+    "value": 5.5,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dg_tariff",
+    "value": 12.0,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "cost_of_electricity",
+    "value": 7.45,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_power_kw",
+    "value": 8.41,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: grid_share",
+    "value": 70.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: dg_share",
+    "value": 30.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.5,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-jorhat-tea-cluster-14-vfd-fitment-in-hot-air-blowing-system-in-drier-having-25-hp-motor-jorhat",
+  "measures": [
+   {
+    "title": "VFD on hot air blower motor of tea drier (replace damper throttling)",
+    "technology": "vfd",
+    "calculator_name": "consumption_change",
+    "description": "Fit a VFD to the hot-air blower motor (measured ~12.7 kW average, 14 kW nameplate-class motor, 3,600 h/yr) so airflow is set by speed instead of damper throttling (damper closed position minimum 20%). Proposed-spec draw of 8.41 kW from the unit's vendor/design figures gives 30,276 kWh/yr against a 45,684 kWh/yr baseline, a 15,408 kWh/yr saving. Costed at the unit's blended electricity rate (70% grid at Rs 5.5, 30% DG at Rs 12 = Rs 7.45/kWh). Investment is not stated in the unit data; the precedent investments are for different equipment and sizes, so no payback is calculated.",
+    "annual_savings_value": 114789.6,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": 10.939680000000001,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-surat-textile-cluster-surat-vfdblower",
+      "text": "Installation of Variable Frequency Drives on stenter machine blower motors\nCluster: surat-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 1.88 lakh, energy saved 33600 kWh/yr, investment Rs 2.03 lakh, payback 1.08 years.\nInputs: chambers 4 Nos.; blowers per stenter 8 Nos.; operating hours 24 hours; blower rated power 5.5 kW; damper control opening 40 %age; power consumption per blower sec 1 4 1 3.5 kWh; power consumption per blower 3.3 kWh; daily electricity consumption 633 kWh",
+      "source_id": "dpr-surat-textile-cluster-surat-vfdblower",
+      "source_type": "dpr",
+      "cluster": "surat-textile-cluster",
+      "technology": "vfd",
+      "score": 0.02955,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Surat_Textile_Cluster/surat_VFDblower.pdf",
+      "source_pages": [
+       10,
+       16,
+       17,
+       22,
+       25,
+       26,
+       27,
+       29,
+       34
+      ]
+     },
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pal-txt2",
+      "text": "Blower Speed Optimization in Stenters (VFD on stenter fans)\nCluster: pali-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 3.31 lakh, energy saved 72000 kWh/yr, investment Rs 2.60 lakh, payback 0.83 years.\nInputs: fan power high speed 4.2 kW; fan power slow speed 1.7 kW; fans slowed 4 fans; total operating hours per day 24 days; working days 300 days; electricity tariff 4.6 rs/kWh; fan motor rating 7.5 HP; fans per stenter 10 fans",
+      "source_id": "dpr-pali-textile-cluster-pal-txt2",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03041,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Pali_Textile_Cluster/PAL_TXT2.pdf",
+      "source_pages": [
+       11,
+       22,
+       37,
+       38,
+       44,
+       49
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "electricity",
+      "s1_unit": "kWh",
+      "s1_annual_before": 45684.0,
+      "s1_annual_after": 30276.0,
+      "s1_price_per_unit": 7.45,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 114789.6,
+      "annual_energy_savings_kwh": 15408.0
+     },
+     "trace": [
+      "electricity: (45684.0 - 30276.0) kWh/yr x 7.45 per kWh = 114789.6 per year",
+      "annual_cost_savings = sum of streams = 114789.6 (negative streams are added costs)"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "s1_carrier": "constant:none",
+     "s1_unit": "constant:none",
+     "s1_annual_before": "unit:spot_readings[9].value",
+     "s1_annual_after": "derived:{unit:spot_readings[17].value} * {unit:spot_readings[11].value}",
+     "s1_price_per_unit": "unit:spot_readings[16].value"
+    },
+    "missing_inputs": [
+     "Investment cost of VFD and installation for the 14 kW hot-air blower motor (needed for payback, NPV, IRR)",
+     "Confirmation of the proposed-spec 8.41 kW VFD operating draw and the 70/30 grid/DG share",
+     "Utility energy bills for the drier (energy_bills is empty; the tariff and bill were not verified)",
+     "Reconcile motor nameplate: 25 HP (about 18.6 kW) rating versus 14 kW motor in equipment list"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Waste heat recovery from tea drier exhaust air for combustion or drying air preheat",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The hot-air drier exhausts heated air to atmosphere. A heat recovery exchanger on the exhaust could preheat fresh or process air entering the drier or its furnace, reducing fuel use. Precedent stenter exhaust recovery (120-140 C) shows this is feasible in textile dryers. Quantification needs the exhaust flow, temperatures and the fuel used by the heater.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-23-stenter-waste-heat-recovery-from-exhaust",
+      "text": "Stenter waste heat recovery from exhaust (air to air and air to water)\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Stenter exhaust at 120 to 140 C discharged. Proposed: Heat recovery exchanger for fresh air or process water.\nFigures are for one unit: annual savings Rs 5.64 lakh, investment Rs 10.00 lakh, payback 1.77 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-23-stenter-waste-heat-recovery-from-exhaust",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03252,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       128,
+       129,
+       165
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Drier exhaust air flow (m3/hr) and inlet and outlet temperatures",
+     "Heater fuel type, consumption per year and efficiency",
+     "Fresh-air or process-air flow entering the drier",
+     "Operating hours of the drier (12 h/day, 300 days stated)",
+     "Investment quote for the air-to-air heat exchanger"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Higher-efficiency drier blower and heat exchanger tubes",
+    "technology": "fan_blower",
+    "calculator_name": null,
+    "description": "Precedents for rice-mill hot-air dryers show that replacing a local blower (about 45% efficient) with a double-impeller blower (about 70%) and upgrading the heat exchanger tubes (copper instead of MS) cut energy use and fuel consumption. Applicable to the tea drier blower after the VFD is fitted, since the blower's own efficiency sets the fan power at any airflow. Needs the blower's measured efficiency and the drier's airflow and pressure data.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-vellore-rice-mills-cluster-07-energy-efficient-hot-air-dryer-blowers",
+      "text": "Energy efficient hot air dryer blowers\nCluster manual: vellore-rice-mills-cluster. Family: boiler_thermal (calculator boiler_combustion). Existing: Local make blowers with efficiency 44.9% (blower and motor). Proposed: Heat Flow Engineers double impeller blower with 70% efficiency.\nFigures are cluster-wide or unstated: annual savings Rs 57.50 lakh, investment Rs 60.00 lakh, payback 1.10 years.\nInputs: number of units 340 units; units below 15 tpd 125 units; units above 15 tpd 215 units; energy cost share of processing cost 4 %; typical unit paddy processing 4950 tons; wood price 2500 rs; gn husk price 3500 rs; rice husk price 2500 rs",
+      "source_id": "manual-vellore-rice-mills-cluster-07-energy-efficient-hot-air-dryer-blowers",
+      "source_type": "manual",
+      "cluster": "vellore-rice-mills-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03934,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Vellore_rice_mills_cluster/Vellore_Rice_Millling.pdf",
+      "source_pages": [
+       37,
+       38,
+       39,
+       44,
+       45,
+       47,
+       68,
+       69,
+       70,
+       72
+      ]
+     },
+     {
+      "chunk_id": "manual-vellore-rice-mills-cluster-02-copper-tubes-for-heat-exchanger-of-hot-a",
+      "text": "Copper tubes for heat exchanger of hot air dryer\nCluster manual: vellore-rice-mills-cluster. Family: boiler_thermal (calculator boiler_combustion). Existing: MS tubes for heat exchanger in hot air dryer. Proposed: Copper tubes for heat exchanger.\nFigures are cluster-wide or unstated: annual savings Rs 56.00 lakh, investment Rs 45.00 lakh, payback 1.00 years.\nInputs: number of units 340 units; units below 15 tpd 125 units; units above 15 tpd 215 units; energy cost share of processing cost 4 %; typical unit paddy processing 4950 tons; wood price 2500 rs; gn husk price 3500 rs; rice husk price 2500 rs",
+      "source_id": "manual-vellore-rice-mills-cluster-02-copper-tubes-for-heat-exchanger-of-hot-a",
+      "source_type": "manual",
+      "cluster": "vellore-rice-mills-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.037,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Vellore_rice_mills_cluster/Vellore_Rice_Millling.pdf",
+      "source_pages": [
+       34,
+       35,
+       44,
+       45,
+       47,
+       68,
+       69
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Blower make, model, and measured static pressure and airflow (m3/hr) at the drier",
+     "Blower shaft-to-air efficiency or fan curve",
+     "Heat exchanger tube material and surface condition, and measured fuel use of the drier heater",
+     "Investment quotes for a new blower and tubes"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflicts: the blower is described as a 25 HP motor (about 18.6 kW) in spot readings but as a 14 kW nameplate motor in equipment. Measured unit readings (7.5 to 18.24 kW, existing 12.69 kW) do not map to one machine. The baseline 45,684 kWh/yr is used as stated. energy_bills is empty, so the Rs 7.45/kWh blended rate (70% grid at Rs 5.5, 30% DG at Rs 12) is unverified and drives the savings value. Confirm the DG share, since DG power is the costliest source."
+  ]
+ },
+ "seconds": 68.14005045802332,
+ "cost_usd": 0.011755075
+}

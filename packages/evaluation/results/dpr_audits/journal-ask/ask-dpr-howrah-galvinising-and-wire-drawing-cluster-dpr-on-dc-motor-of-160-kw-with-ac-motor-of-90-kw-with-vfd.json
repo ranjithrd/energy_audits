@@ -1,0 +1,704 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-dc-motor-of-160-kw-with-ac-motor-of-90-kw-with-vfd",
+  "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+  "technology": "vfd",
+  "calculator_name": "pump_fan_affinity",
+  "baseline_fields": {
+   "existing_motor_rating_kw": 160.0,
+   "existing_motor_rated_efficiency": 89.9,
+   "existing_motor_present_efficiency": 85.7,
+   "existing_motor_measured_power_kw": 47.7,
+   "existing_motor_loading_pct": 27.0,
+   "existing_motor_power_factor": 0.3,
+   "existing_motor_voltage": 238.0,
+   "conversion_losses_dc_pct": 6.0,
+   "specific_energy_consumption_extrusion": 95.0,
+   "unit_electricity_consumption": 295310.0
+  },
+  "formula": "reduction_efficiency_kw = power_drawn_27pct_kw - suggested_power_kw\nreduction_losses_kw = reduction_losses_pct * power_drawn_27pct_kw / 100\ntotal_reduction_kw = reduction_efficiency_kw + reduction_losses_kw\nenergy_savings_kwh = total_reduction_kw * operating_hours_per_day * operating_days_per_year\nannual_savings = energy_savings_kwh * electricity_tariff",
+  "annual_savings_value": 209000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 534000.0,
+  "payback_years": 2.56,
+  "irr": 0.2185,
+  "npv": 222000.0,
+  "co2_savings_tonnes_per_year": 27.0,
+  "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_DC_motor_of_160_kW_with_AC_Motor_of_90_kW_with_VFD.pdf",
+  "source_page": 10,
+  "measure_title": "Replacing 160 kW DC motor by 90 kW energy efficient (EFF1) AC motor with VFD",
+  "energy_source": "electricity",
+  "roi": 0.2491,
+  "dscr": 1.59,
+  "annual_energy_savings_value": 25622.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "existing_motor_rating_kw",
+    "value": 160.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 40,
+    "quote": "Rated power kW 160",
+    "value_max": null
+   },
+   {
+    "name": "existing_motor_rated_efficiency",
+    "value": 89.9,
+    "unit": "%",
+    "role": "baseline",
+    "page": 24,
+    "quote": "Rated Efficiency 89.9%",
+    "value_max": null
+   },
+   {
+    "name": "existing_motor_present_efficiency",
+    "value": 85.7,
+    "unit": "%",
+    "role": "baseline",
+    "page": 40,
+    "quote": "Present Efficiency % 85.7",
+    "value_max": null
+   },
+   {
+    "name": "existing_motor_measured_power_kw",
+    "value": 47.7,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 38,
+    "quote": "MEASURED KW 47.7",
+    "value_max": null
+   },
+   {
+    "name": "existing_motor_loading_pct",
+    "value": 27.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 38,
+    "quote": "% Loading 27",
+    "value_max": null
+   },
+   {
+    "name": "existing_motor_power_factor",
+    "value": 0.3,
+    "unit": "ratio",
+    "role": "baseline",
+    "page": 25,
+    "quote": "Apart from loading, power factor is also very low (0.3)",
+    "value_max": null
+   },
+   {
+    "name": "existing_motor_voltage",
+    "value": 238.0,
+    "unit": "V",
+    "role": "baseline",
+    "page": 38,
+    "quote": "Voltage 238",
+    "value_max": null
+   },
+   {
+    "name": "existing_operating_hours_per_day",
+    "value": 12.0,
+    "unit": "hr/day",
+    "role": "operating",
+    "page": 40,
+    "quote": "Hours per day hr/day 12",
+    "value_max": null
+   },
+   {
+    "name": "operating_days_per_year",
+    "value": 350.0,
+    "unit": "Days/Year",
+    "role": "operating",
+    "page": 40,
+    "quote": "Operational Days Days/ Year 350",
+    "value_max": null
+   },
+   {
+    "name": "proposed_motor_rating_kw",
+    "value": 90.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 40,
+    "quote": "Recommended size of DC to AC (EFF1) motor kW 90",
+    "value_max": null
+   },
+   {
+    "name": "proposed_motor_efficiency_pct",
+    "value": 95.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 40,
+    "quote": "Rated efficiency of DC to AC (EFF1) motor with VFD % 95",
+    "value_max": null
+   },
+   {
+    "name": "proposed_motor_speed_rpm",
+    "value": 1440.0,
+    "unit": "rpm",
+    "role": "proposed",
+    "page": 30,
+    "quote": "Speed 1440 rpm",
+    "value_max": null
+   },
+   {
+    "name": "proposed_motor_poles",
+    "value": 4.0,
+    "unit": "other",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Number of poles 4",
+    "value_max": null
+   },
+   {
+    "name": "suggested_power_kw",
+    "value": 43.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 40,
+    "quote": "Suggested power required at an improved loading of 45.4% kW 43.0",
+    "value_max": null
+   },
+   {
+    "name": "conversion_losses_dc_pct",
+    "value": 6.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 40,
+    "quote": "Conversion Losses in DC Motor Circuit % 6.0",
+    "value_max": null
+   },
+   {
+    "name": "vfd_losses_pct",
+    "value": 3.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 40,
+    "quote": "Losses in VFD % 3.0",
+    "value_max": null
+   },
+   {
+    "name": "reduction_losses_pct",
+    "value": 3.0,
+    "unit": "%",
+    "role": "other",
+    "page": 40,
+    "quote": "Reduction in Losses % 3.0",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff",
+    "value": 8.17,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 40,
+    "quote": "Cost of electricity ` /kWh 8.17",
+    "value_max": null
+   },
+   {
+    "name": "specific_energy_consumption_extrusion",
+    "value": 95.0,
+    "unit": "kWh/Ton",
+    "role": "baseline",
+    "page": 26,
+    "quote": "specific energy consumption for the extrusion machine has been found to be 95 kWh/Ton",
+    "value_max": null
+   },
+   {
+    "name": "unit_electricity_consumption",
+    "value": 295310.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Electricity kWh/year 295310",
+    "value_max": null
+   },
+   {
+    "name": "equipment_life_years",
+    "value": 15.0,
+    "unit": "years",
+    "role": "other",
+    "page": 31,
+    "quote": "Life of the equipment is about 15 years",
+    "value_max": null
+   },
+   {
+    "name": "Cost of system (equipment cost, 90 kW EFF1 AC motor with VFD)",
+    "value": 5.66,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "Cost of system ` (in lakh) 5.66",
+    "value_max": null
+   },
+   {
+    "name": "Taxes and installation cost",
+    "value": 1.38,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "(+) Taxes & Installation cost ` (in lakh) 1.38",
+    "value_max": null
+   },
+   {
+    "name": "Resale value of old DC motor",
+    "value": -1.7,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "(-) Resale value of old DC motor ` (in lakh) 1.70",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 5.34,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "Total cost ` (in lakh) 5.34",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "The loan amount will be 75% of the project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "The entrepreneur's contribution ... is 25% of the project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 43,
+    "quote": "Interest Rate %/yr 10 SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 43,
+    "quote": "Loan Tenure yr 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 43,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 43,
+    "quote": "O & M Costs % on Plant & Equip 4 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 43,
+    "quote": "Annual Escalation % age 5 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 43,
+    "quote": "St. line Depn. % age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 43,
+    "quote": "Depreciation in the first year % age 80 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 43,
+    "quote": "Income Tax % age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 35,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "reduction_efficiency_kw",
+    "expression": "power_drawn_27pct_kw - suggested_power_kw",
+    "stated_result": 4.7,
+    "unit": "kW",
+    "page": 40
+   },
+   {
+    "output": "reduction_losses_kw",
+    "expression": "reduction_losses_pct * power_drawn_27pct_kw / 100",
+    "stated_result": 1.4,
+    "unit": "kW",
+    "page": 40
+   },
+   {
+    "output": "total_reduction_kw",
+    "expression": "reduction_efficiency_kw + reduction_losses_kw",
+    "stated_result": 6.1,
+    "unit": "kW",
+    "page": 40
+   },
+   {
+    "output": "energy_savings_kwh",
+    "expression": "total_reduction_kw * operating_hours_per_day * operating_days_per_year",
+    "stated_result": 25622.0,
+    "unit": "kWh/yr",
+    "page": 40
+   },
+   {
+    "output": "annual_savings",
+    "expression": "energy_savings_kwh * electricity_tariff",
+    "stated_result": 209332.0,
+    "unit": "rs",
+    "page": 40
+   }
+  ],
+  "flags": [
+   "extract: step reduction_efficiency_kw: could not evaluate (KeyError('power_drawn_27pct_kw'))",
+   "extract: step reduction_losses_kw: could not evaluate (KeyError('power_drawn_27pct_kw'))",
+   "extract: step total_reduction_kw: could not evaluate (KeyError('reduction_efficiency_kw'))",
+   "extract: step energy_savings_kwh: could not evaluate (KeyError('total_reduction_kw'))",
+   "extract: step annual_savings: could not evaluate (KeyError('energy_savings_kwh'))"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 206350.2,
+   "s1_annual_after": 180600.0,
+   "s1_price_per_unit": 8.17
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "ask",
+ "unit": {
+  "unit_name": "Unit from dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-dc-motor-of-160-kw-with-ac-motor-of-90-kw-with-vfd",
+  "sector": "galvanizing_wire_drawing",
+  "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "motor, 47.7 kW",
+    "type": "motor",
+    "nameplate_kw": 47.7,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4200.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "existing_motor_rating_kw",
+    "value": 160.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_motor_rated_efficiency",
+    "value": 89.9,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_operating_hours_per_day",
+    "value": 12.0,
+    "unit": "hr/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days_per_year",
+    "value": 350.0,
+    "unit": "Days/Year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_tariff",
+    "value": 8.17,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 8.17,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [
+  {
+   "parameter": "existing_motor_present_efficiency",
+   "value": 85.7,
+   "unit": "%",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "existing_motor_power_factor",
+   "value": 0.3,
+   "unit": "ratio",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "existing_motor_voltage",
+   "value": 238.0,
+   "unit": "V",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "conversion_losses_dc_pct",
+   "value": 6.0,
+   "unit": "%",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "specific_energy_consumption_extrusion",
+   "value": 95.0,
+   "unit": "kWh/Ton",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "unit_electricity_consumption",
+   "value": 295310.0,
+   "unit": "kWh/year",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "questions": [
+  "Which motor is the measured one: the 47.7 kW equipment entry or the 160 kW DC motor in spot readings? Please confirm the rated kW of the existing DC drive motor.",
+  "What is the measured electrical input power (kW) of the existing DC motor under normal wire-drawing operation, and the average load factor (% of rated)?",
+  "What are the proposed AC motor rating (kW), its efficiency (%), and the VFD efficiency or the quoted proposed power consumption (kW or kWh/yr) for the new AC-motor-with-VFD system?",
+  "What is the investment (Rs) quoted for the DC-to-AC motor and VFD conversion?",
+  "Is the 12 h/day, 350 days/yr operation the same for the existing DC drive, and are there idle or no-load periods (hours/day)?"
+ ],
+ "answers": [
+  {
+   "parameter": "existing_motor_measured_power_kw",
+   "value": 47.7,
+   "unit": "kW",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "existing_motor_loading_pct",
+   "value": 27.0,
+   "unit": "%",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "report": {
+  "unit_name": "Unit from dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-dc-motor-of-160-kw-with-ac-motor-of-90-kw-with-vfd",
+  "measures": [
+   {
+    "title": "Replace oversized DC drive motor with efficient motor (efficiency uplift 89.9% to 94.5%)",
+    "technology": "efficient_motor",
+    "calculator_name": "motor_input_power",
+    "description": "The existing drive motor draws 47.7 kW measured at 27% loading, 4200 h/yr. Replacing it with a high-efficiency motor at 94.5% (same shaft output) cuts input from 47.7 kW to about 45.4 kW. Target efficiency is borrowed from a precedent and must be confirmed against the quoted motor. Figures are for the existing motor only; the AC-motor-with-VFD conversion is proposed separately and overlaps with this saving.",
+    "annual_savings_value": 79673.83999999998,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-bhimavaram-ice-making-cluster-energy-efficient-motor-for-compressor-150-hp-bhimavrm-imc",
+      "text": "Energy Efficient Motor for Compressor (150 HP), Bhimavaram Ice Making Cluster\nCluster: bhimavaram-ice-making-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 1.90 lakh, energy saved 50698 kWh/yr, investment Rs 3.32 lakh, payback 1.75 years.\nInputs: rated hp existing 150 HP; existing motor rpm 1000 RPM; baseline power consumption 103.7 kW; existing motor efficiency 89 %; ee motor efficiency 94.5 %; proposed power consumption 97.66 kWh; power savings kw 6.04 kW; operating hours 24 hrs",
+      "source_id": "dpr-bhimavaram-ice-making-cluster-energy-efficient-motor-for-compressor-150-hp-bhimavrm-imc",
+      "source_type": "dpr",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03125,
+      "calculator_name": "efficient_motor",
+      "source_document": "Bhimavaram_ice_making_cluster/Energy_efficient_motor_for_compressor_150_HP_Bhimavrm_IMC.pdf",
+      "source_pages": [
+       15,
+       16,
+       19,
+       20,
+       22,
+       24,
+       25,
+       27,
+       29,
+       30
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "motor_input_power",
+     "inputs": {
+      "measured_input_kw": 47.7,
+      "baseline_efficiency_pct": 89.9,
+      "target_efficiency_pct": 94.5,
+      "operating_hours_per_year": 4200.0,
+      "energy_rate_per_kwh": 8.17
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 9751.999999999998,
+      "annual_cost_savings": 79673.83999999998
+     },
+     "trace": [
+      "new input = 47.7 kW x 89.9 / 94.5 = 45.37809523809524 kW (same shaft output)",
+      "saved = 2.3219047619047615 kW x 4200.0 h = 9751.999999999998 kWh/yr",
+      "annual_cost_savings = 9751.999999999998 kWh x 8.17 = 79673.83999999998"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "measured_input_kw": "unit:spot_readings[5].value",
+     "baseline_efficiency_pct": "unit:spot_readings[1].value",
+     "target_efficiency_pct": "case:dpr-bhimavaram-ice-making-cluster-energy-efficient-motor-for-compressor-150-hp-bhimavrm-imc",
+     "operating_hours_per_year": "unit:equipment[0].operating_hours_per_year",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "target_efficiency_pct 94.5 borrowed from precedent; confirm with the quoted motor's efficiency",
+     "investment cost for the efficient motor not provided"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Convert DC drive to AC motor with VFD and right-size motor (160 kW DC to ~90 kW AC)",
+    "technology": "vfd",
+    "calculator_name": null,
+    "description": "The existing DC motor is rated 160 kW but runs at about 27% loading (47.7 kW measured) for 12 h/day, 350 days/yr. Replacing it with a right-sized AC induction motor (proposed 90 kW) on a VFD lets speed follow the wire-drawing line demand, removing DC drive losses and part-load inefficiency. Precedent VFD cases on compressor and fan motors show large part-load reductions, but the proposed power, efficiency and investment for this unit are not yet provided, so no saving is calculated.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-bhimavaram-ice-making-cluster-vfd-for-compresor-motor-150-hp-bhimavrm-imc",
+      "text": "Variable Frequency Drive for Compressor Motor 150 HP (Bhimavaram Ice Making Cluster)\nCluster: bhimavaram-ice-making-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 1.23 lakh, energy saved 32690 kWh/annum, investment Rs 3.10 lakh, payback 2.52 years.\nInputs: installed motor capacity 150 HP; rated motor rpm 1440 rpm; rated amps 190 A; required full load speed 1000 rpm; speed part load without vfd 884 rpm; power without vfd 103.7 kW; speed part load with vfd 400 rpm; power with vfd 57 kW",
+      "source_id": "dpr-bhimavaram-ice-making-cluster-vfd-for-compresor-motor-150-hp-bhimavrm-imc",
+      "source_type": "dpr",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "vfd",
+      "score": 0.03202,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Bhimavaram_ice_making_cluster/VFD_for_compresor_motor_150_HP_Bhimavrm_IMC.pdf",
+      "source_pages": [
+       11,
+       15,
+       16,
+       19,
+       22,
+       23,
+       26,
+       28
+      ]
+     },
+     {
+      "chunk_id": "dpr-bhimavaram-ice-making-cluster-vfd-for-compresor-motor-60-hp-bhimavrm-imc",
+      "text": "Variable Frequency Drive for Compressor Motor - 60 HP (Bhimavaram Ice Making Cluster)\nCluster: bhimavaram-ice-making-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 44,000, energy saved 11690 kWh/yr, investment Rs 1.59 lakh, payback 3.61 years.\nInputs: rated hp 60 HP; rated amps 84 A; power consumption existing 37.1 kW; motor rpm existing 1440 rpm; required full load speed 1000 rpm; actual power anand fisheries 37.8 kW; actual power dhanalaxami 37.76 kW; actual power surya 37.1 kW",
+      "source_id": "dpr-bhimavaram-ice-making-cluster-vfd-for-compresor-motor-60-hp-bhimavrm-imc",
+      "source_type": "dpr",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "vfd",
+      "score": 0.02967,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Bhimavaram_ice_making_cluster/VFD_for_compresor_motor_60_HP_Bhimavrm_IMC.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       19,
+       23,
+       24,
+       26,
+       28,
+       29
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Proposed AC motor rating (kW) and efficiency (%)",
+     "VFD efficiency or proposed measured power consumption (kW) at the wire-drawing operating points",
+     "Investment quote for AC motor, VFD and installation (Rs)",
+     "Load profile: average kW at each line speed and idle hours per day",
+     "Existing DC drive losses (armature/field) if measurable"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflict: equipment list shows a 47.7 kW motor, while spot readings give a 160 kW rated motor. The measured draw of 47.7 kW at 27% loading was confirmed by the auditor and used as the operating basis. No energy bill was provided, so the bill cross-check could not be run. The tariff of Rs 8.17/kWh is taken from the unit."
+  ]
+ },
+ "seconds": 43.22748887492344,
+ "cost_usd": 0.00850199
+}

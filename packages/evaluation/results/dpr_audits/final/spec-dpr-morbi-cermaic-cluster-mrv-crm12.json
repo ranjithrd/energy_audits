@@ -1,0 +1,590 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-morbi-cermaic-cluster-mrv-crm12",
+  "cluster": "morbi-cermaic-cluster",
+  "technology": "vfd",
+  "calculator_name": "pump_fan_affinity",
+  "baseline_fields": {
+   "rated_capacity_main_motor": 90.0,
+   "press_electricity_consumption_baseline_table": 859694.0,
+   "present_electricity_consumption": 270158.0,
+   "specific_electricity_press": 0.23,
+   "production_per_day_floor_tile_unit": 5112.0
+  },
+  "formula": "electricity_saving_kwh = present_electricity_consumption - electricity_after_project\nannual_savings = electricity_saving_kwh * cost_of_electricity / 100000",
+  "annual_savings_value": 156000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 364000.0,
+  "payback_years": 2.33,
+  "irr": 0.1593,
+  "npv": 52000.0,
+  "co2_savings_tonnes_per_year": 32.0,
+  "source_document": "Morbi_Cermaic_Cluster/MRV_CRM12.pdf",
+  "source_page": 10,
+  "measure_title": "Variable Frequency Drive on Hydraulic Press",
+  "energy_source": "electricity",
+  "roi": 0.3178,
+  "dscr": 1.54,
+  "annual_energy_savings_value": 40524.0,
+  "annual_energy_savings_unit": "kWh/year",
+  "inputs": [
+   {
+    "name": "rated_capacity_main_motor",
+    "value": 90.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 24,
+    "quote": "one hydraulic press of rated capacity of main motor about 90 kW",
+    "value_max": null
+   },
+   {
+    "name": "press_electricity_consumption_baseline_table",
+    "value": 859694.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 20,
+    "quote": "Press | kWh/year | 8,59,694",
+    "value_max": null
+   },
+   {
+    "name": "present_electricity_consumption",
+    "value": 270158.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 25,
+    "quote": "Presently electricity consumption in hydraulic press is 2,70,158 kWh per year",
+    "value_max": null
+   },
+   {
+    "name": "electricity_after_project",
+    "value": 229634.0,
+    "unit": "MWh/year",
+    "role": "proposed",
+    "page": 25,
+    "quote": "Electricity consumption after project implemented | MWh/year | 229634",
+    "value_max": null
+   },
+   {
+    "name": "specific_electricity_press",
+    "value": 0.23,
+    "unit": "kWh/m2",
+    "role": "baseline",
+    "page": 20,
+    "quote": "Press | kWh/m2 | 0.23",
+    "value_max": null
+   },
+   {
+    "name": "electricity_saving_percent",
+    "value": 15.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 25,
+    "quote": "Implementation of this project results about 15% saving in electricity of present electricity consumption in hydraulic press",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 330.0,
+    "unit": "days/year",
+    "role": "operating",
+    "page": 25,
+    "quote": "Total working days | days/year | 330",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 24.0,
+    "unit": "hr/days",
+    "role": "operating",
+    "page": 26,
+    "quote": "Total operating hours | hr/days | 24",
+    "value_max": null
+   },
+   {
+    "name": "shifts_per_day",
+    "value": 3.0,
+    "unit": "Shifts",
+    "role": "operating",
+    "page": 34,
+    "quote": "No of Shifts per day | Shifts | 3",
+    "value_max": null
+   },
+   {
+    "name": "cost_of_electricity",
+    "value": 3.85,
+    "unit": "` /kWh",
+    "role": "price",
+    "page": 26,
+    "quote": "Cost of electricity | ` /kWh | 3.85",
+    "value_max": null
+   },
+   {
+    "name": "production_per_day_floor_tile_unit",
+    "value": 5112.0,
+    "unit": "m2 per day",
+    "role": "baseline",
+    "page": 24,
+    "quote": "production capacity of about 5112 m2 per day and one hydraulic press",
+    "value_max": null
+   },
+   {
+    "name": "Cost of VFD equipment",
+    "value": 2.85,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Cost of VFD equipment | ` (in lakh) | 2.85",
+    "value_max": null
+   },
+   {
+    "name": "Erection & Commissioning cost",
+    "value": 0.29,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Erection & Commissioning cost | ` (in lakh) | 0.29",
+    "value_max": null
+   },
+   {
+    "name": "Interest during implementation",
+    "value": 0.08,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Interest during implementation | ` (in lakh) | 0.08",
+    "value_max": null
+   },
+   {
+    "name": "Taxes (VAT)",
+    "value": 0.14,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Taxes( VAT) | ` (in lakh) | 0.14",
+    "value_max": null
+   },
+   {
+    "name": "Other misc. cost",
+    "value": 0.29,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Other misc. cost | ` (in lakh) | 0.29",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 3.64,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Total cost | ` (in lakh) | 3.64",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "Interest Rate | % | 10.00",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 4.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 34,
+    "quote": "Loan Tenure | years | 4",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 34,
+    "quote": "Moratorium Period | Months | 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "O & M Costs | % on Plant & Equip | 5.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 3.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "Annual Escalation | % | 3.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "St. line Depn. | %age | 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "IT Depreciation | %age | 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "Income Tax | %age | 33.99",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "electricity_saving_kwh",
+    "expression": "present_electricity_consumption - electricity_after_project",
+    "stated_result": 40524.0,
+    "unit": "kWh/year",
+    "page": 25
+   },
+   {
+    "output": "annual_savings",
+    "expression": "electricity_saving_kwh * cost_of_electricity / 100000",
+    "stated_result": 1.56,
+    "unit": "lakh/year",
+    "page": 25
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 270158.0,
+   "s1_annual_after": 229634.0,
+   "s1_price_per_unit": 3.85
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-morbi-cermaic-cluster-mrv-crm12",
+  "sector": "morbi cermaic",
+  "cluster": "morbi-cermaic-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "motor",
+    "type": "motor",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 7920.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "rated_capacity_main_motor",
+    "value": 90.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "press_electricity_consumption_baseline_table",
+    "value": 859694.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "present_electricity_consumption",
+    "value": 270158.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "specific_electricity_press",
+    "value": 0.23,
+    "unit": "kWh/m2",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_days",
+    "value": 330.0,
+    "unit": "days/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 24.0,
+    "unit": "hr/days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "shifts_per_day",
+    "value": 3.0,
+    "unit": "Shifts",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "cost_of_electricity",
+    "value": 3.85,
+    "unit": "` /kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "production_per_day_floor_tile_unit",
+    "value": 5112.0,
+    "unit": "m2 per day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: electricity_after_project",
+    "value": 229634.0,
+    "unit": "MWh/year",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 3.85,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-morbi-cermaic-cluster-mrv-crm12",
+  "measures": [
+   {
+    "title": "Ceramic tile press drive/motor upgrade to proposed post-project consumption",
+    "technology": "efficient_motor",
+    "calculator_name": "consumption_change",
+    "description": "Upgrade of the 90 kW press main motor system from present electricity use of 270,158 kWh/yr to the proposed-spec 229,634 kWh/yr, a saving of about 40,524 kWh/yr at Rs 3.85/kWh. The saving is a stated before/after comparison, so no load factor or efficiency is borrowed. Investment and payback are not in the unit data and need a vendor quote.",
+    "annual_savings_value": 156017.4,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": 28.772039999999997,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-east-and-west-godavari-refractories-cluster-13-ee-motor-for-brick-press-10hp",
+      "text": "Energy Efficient Motor for Brick Press -10HP\nCluster: east-and-west-godavari-refractories-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 11,000, energy saved 2800 kWh/annum, investment Rs 20,600, payback 1.96 years.\nInputs: rated hp 10 HP; voltage v 440 V; rated current existing a 15 Amps; existing efficiency pct 80 %; actual power kw 6 kW; present rated kw 7.46 kW; percent loading 64.34 %; operating hours per day 12 hours",
+      "source_id": "dpr-east-and-west-godavari-refractories-cluster-13-ee-motor-for-brick-press-10hp",
+      "source_type": "dpr",
+      "cluster": "east-and-west-godavari-refractories-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02804,
+      "calculator_name": "efficient_motor",
+      "source_document": "East_and_West_Godavari_refractories_cluster/13_EE_Motor_for_Brick_Press_10HP.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       20,
+       22,
+       24,
+       25,
+       27,
+       29
+      ]
+     },
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+      "text": "Replacement of under loaded motors with suitable rating energy efficient motors in hydraulic press\nCluster manual: jamnagar-brass-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Under loaded (40-60%) conventional motors on hydraulic press. Proposed: Energy efficient motor (Eff1) of suitable rating.\nFigures are for one unit: annual savings Rs 42,000, investment Rs 1.50 lakh, payback 3.57 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02739,
+      "calculator_name": "efficient_motor",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       59,
+       60,
+       68
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "electricity",
+      "s1_unit": "kWh",
+      "s1_annual_before": 270158.0,
+      "s1_annual_after": 229634.0,
+      "s1_price_per_unit": 3.85,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 156017.4,
+      "annual_energy_savings_kwh": 40524.0
+     },
+     "trace": [
+      "electricity: (270158.0 - 229634.0) kWh/yr x 3.85 per kWh = 156017.4 per year",
+      "annual_cost_savings = sum of streams = 156017.4 (negative streams are added costs)"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "s1_carrier": "constant:discount_rate_pct",
+     "s1_unit": "constant:discount_rate_pct",
+     "s1_annual_before": "unit:spot_readings[2].value",
+     "s1_annual_after": "unit:spot_readings[9].value",
+     "s1_price_per_unit": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "investment cost of the press motor/drive upgrade (vendor quote needed for payback and finance_metrics)",
+     "confirmation that the proposed spec of 229,634 is kWh/yr (the unit labels it MWh/yr)"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Waste heat recovery from tile kiln/dryer flue gas for combustion air or dryer air preheat",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Ceramic tile kilns and spray dryers vent hot flue gas. Recovering that heat to preheat dryer or combustion air would cut fuel (gas/biomass) use. Quantification needs the kiln/dryer flue gas flow, inlet and outlet temperatures, the fuel type and calorific value, and the heater efficiency. None of these are in the unit data.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-east-and-west-godavari-refractories-cluster-10-whr100ton-20kiln-godavari-refr-cluster",
+      "text": "Waste Heat Recovery System for preheating of refractories (100 tons/batch DD kiln)\nCluster: east-and-west-godavari-refractories-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: coal.\nAnnual savings Rs 33.52 lakh, energy saved 768.79 tons/annum, investment Rs 15.00 lakh, payback 0.45 years.\nInputs: coal consumption per batch 140000 kgs/batch; excess air 30 %; theoretical air required 8.5 kg/kg; actual air quantity 11.05 kg/kg; total flue gas quantity 1.687e+06 kgs/batch; avg flue gas temp 650 oC; flue gas temp after whr 210 oC; specific heat flue gas 0.29 kcal/kg oC",
+      "source_id": "dpr-east-and-west-godavari-refractories-cluster-10-whr100ton-20kiln-godavari-refr-cluster",
+      "source_type": "dpr",
+      "cluster": "east-and-west-godavari-refractories-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03175,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "East_and_West_Godavari_refractories_cluster/10_WHR100Ton%20kiln_Godavari_Refr_cluster.pdf",
+      "source_pages": [
+       10,
+       11,
+       15,
+       16,
+       17,
+       20,
+       22,
+       23,
+       26,
+       28,
+       29
+      ]
+     },
+     {
+      "chunk_id": "dpr-orissa-sponge-iron-cluster-raw-material-preheating-50-tpd-orissa",
+      "text": "Raw Material Preheating - 50 TPD\nCluster: orissa-sponge-iron-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: coal.\nAnnual savings Rs 192.00 lakh, energy saved 8251 MT/Year, investment Rs 165.00 lakh, payback 0.90 years.\nInputs: kiln capacity 50 TPD; coal consumption existing kiln 90 TPD; flue gas flow 12000 Nm3/Hr; flue gas density 1.31 kg/m3; flue gas temp kiln outlet 900 oC; flue gas temp esp inlet 300 oC; sp heat flue gas 0.3 kcal/kg C; coal calorific value 3000 kcal/kg",
+      "source_id": "dpr-orissa-sponge-iron-cluster-raw-material-preheating-50-tpd-orissa",
+      "source_type": "dpr",
+      "cluster": "orissa-sponge-iron-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.02921,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Orissa_sponge_iron_cluster/Raw_material_preheating_50_tpd_Orissa.pdf",
+      "source_pages": [
+       9,
+       16,
+       17,
+       19,
+       20,
+       24,
+       25,
+       27,
+       28,
+       30
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "kiln and dryer flue gas flow (Nm3/hr) and temperature at outlet and after recovery",
+     "fuel type, calorific value and annual consumption of the kiln/dryer",
+     "heater efficiency (%)",
+     "fuel cost per unit",
+     "operating hours per year"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflict: the baseline table value of 859,694 kWh/yr is about three times the present consumption of 270,158 kWh/yr and was not used. The proposed-spec value 229,634 is labelled MWh/yr but is only plausible as kWh/yr against the 270,158 kWh present figure. The energy bill is absent, so the 3.85 Rs/kWh tariff and the consumption figures could not be cross-checked against a bill. Confirm the meter readings before relying on the savings."
+  ]
+ },
+ "seconds": 37.20125287491828,
+ "cost_usd": 0.007283955
+}

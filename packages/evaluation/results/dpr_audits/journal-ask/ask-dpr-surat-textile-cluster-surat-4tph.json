@@ -1,0 +1,719 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-surat-textile-cluster-surat-4tph",
+  "cluster": "surat-textile-cluster",
+  "technology": "boiler_thermal",
+  "calculator_name": "boiler_combustion",
+  "baseline_fields": {
+   "boiler_capacity": 4000.0,
+   "existing_fuel_consumption": 850.0,
+   "calorific_value_fuel": 4000.0,
+   "existing_boiler_efficiency": 38.8,
+   "lignite_consumption_typical_unit": 3974.0,
+   "fuel_consumption_tpd_existing_boiler": 7.85
+  },
+  "formula": "fuel_saving_per_hour = existing_fuel_consumption - new_fuel_consumption\nfuel_savings_tonnes = fuel_saving_per_hour * total_operating_hours / 1000\nannual_savings = fuel_savings_tonnes * cost_of_fuel_lignite / 100000",
+  "annual_savings_value": 5915000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 2498000.0,
+  "payback_years": 0.4166666666666667,
+  "irr": 1.7423,
+  "npv": 18815000.0,
+  "co2_savings_tonnes_per_year": 1515.0,
+  "source_document": "Surat_Textile_Cluster/surat_4TPH.pdf",
+  "source_page": 10,
+  "measure_title": "Energy Efficient Boiler (4 TPH) replacing conventional lignite-fired boiler, Surat textile cluster",
+  "energy_source": "coal (lignite)",
+  "roi": 0.315,
+  "dscr": 9.66,
+  "annual_energy_savings_value": 2089.9,
+  "annual_energy_savings_unit": "tonne",
+  "inputs": [
+   {
+    "name": "boiler_capacity",
+    "value": 4000.0,
+    "unit": "kg/hr",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Boiler Capacity kg/hr 4000",
+    "value_max": null
+   },
+   {
+    "name": "steam_generated",
+    "value": 2000.0,
+    "unit": "kg/hr",
+    "role": "operating",
+    "page": 26,
+    "quote": "Quantity of steam generated kg/hr 2000",
+    "value_max": null
+   },
+   {
+    "name": "feed_water_temperature",
+    "value": 30.0,
+    "unit": "0C",
+    "role": "operating",
+    "page": 26,
+    "quote": "Boiler feed water temperature 0C 30",
+    "value_max": null
+   },
+   {
+    "name": "existing_fuel_consumption",
+    "value": 850.0,
+    "unit": "kg/hr",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Fuel Consumption kg/hr 850",
+    "value_max": null
+   },
+   {
+    "name": "calorific_value_fuel",
+    "value": 4000.0,
+    "unit": "kCal/kg",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Calorific value of fuel* kCal/kg 4000",
+    "value_max": null
+   },
+   {
+    "name": "enthalpy_of_steam",
+    "value": 663.1,
+    "unit": "kCal/kg",
+    "role": "operating",
+    "page": 26,
+    "quote": "Enthalpy of steam kCal/kg 663.1",
+    "value_max": null
+   },
+   {
+    "name": "existing_boiler_efficiency",
+    "value": 38.8,
+    "unit": "% age",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Efficiency of existing boiler % age 38.8",
+    "value_max": null
+   },
+   {
+    "name": "new_boiler_efficiency",
+    "value": 70.0,
+    "unit": "% age",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Efficiency of new energy efficient boiler % age 70",
+    "value_max": null
+   },
+   {
+    "name": "new_fuel_consumption",
+    "value": 429.0,
+    "unit": "kg/hr",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Fuel consumption in new energy efficient boiler kg/hr 429",
+    "value_max": null
+   },
+   {
+    "name": "fuel_saving_per_hour",
+    "value": 421.0,
+    "unit": "Kg/hr",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Fuel saving per hours Kg/hr 421",
+    "value_max": null
+   },
+   {
+    "name": "total_operating_hours",
+    "value": 4960.0,
+    "unit": "Hrs/annum",
+    "role": "operating",
+    "page": 26,
+    "quote": "Total operating hours Hrs/annum 4960",
+    "value_max": null
+   },
+   {
+    "name": "cost_of_fuel_lignite",
+    "value": 2830.0,
+    "unit": "Rs/ton",
+    "role": "price",
+    "page": 26,
+    "quote": "Cost of fuel (Lignite) ` /tons 2830",
+    "value_max": null
+   },
+   {
+    "name": "no_of_working_days",
+    "value": 310.0,
+    "unit": "Days",
+    "role": "operating",
+    "page": 29,
+    "quote": "No of working days Days 310",
+    "value_max": null
+   },
+   {
+    "name": "rated_capacity",
+    "value": 4000.0,
+    "unit": "kg/hr",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Rated Capacity 4000 kg/hr",
+    "value_max": null
+   },
+   {
+    "name": "coal_savings_tons",
+    "value": 2090.0,
+    "unit": "Tons",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Coal savings Tons 2090",
+    "value_max": null
+   },
+   {
+    "name": "lignite_consumption_typical_unit",
+    "value": 3974.0,
+    "unit": "tonne/year",
+    "role": "baseline",
+    "page": 15,
+    "quote": "Coal/lignite consumption tonne/year 3974",
+    "value_max": null
+   },
+   {
+    "name": "fuel_consumption_tpd_existing_boiler",
+    "value": 7.85,
+    "unit": "tonne per day",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Present fuel consumption (Lignite) in the boiler is about 7.85 tonne per day",
+    "value_max": null
+   },
+   {
+    "name": "Plant equipment and machinery and electrical works",
+    "value": 24.49,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Plant equipment and machinery and electrical works 24.49",
+    "value_max": null
+   },
+   {
+    "name": "Erection & Commissioning",
+    "value": 0.49,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Erection & Commissioning 0.49",
+    "value_max": null
+   },
+   {
+    "name": "Interest during implementation",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Interest during implementation (preliminary & pre- operative expenses) 0.00",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 22,
+    "quote": "The term loan is 75% of the total project",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 22,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Interest Rate % 10.00% SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 29,
+    "quote": "Loan Tenure Years 5.00",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 29,
+    "quote": "Moratorium Period Months 6.00",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "O & M Costs % on Plant & Equip 4.00%",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Annual Escalation % 5.00%",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "St. line Depn. % 5.28%",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "IT Depreciation % 80.00%",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Income Tax % 33.99%",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 23,
+    "quote": "The Net present value of the investment at 10.00% interest rate",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 10,
+    "quote": "increases to ` 291.43 lakh at the end of eighth year",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "fuel_saving_per_hour",
+    "expression": "existing_fuel_consumption - new_fuel_consumption",
+    "stated_result": 421.0,
+    "unit": "kg/hr",
+    "page": 26
+   },
+   {
+    "output": "fuel_savings_tonnes",
+    "expression": "fuel_saving_per_hour * total_operating_hours / 1000",
+    "stated_result": 2089.9,
+    "unit": "tonne",
+    "page": 26
+   },
+   {
+    "output": "annual_savings",
+    "expression": "fuel_savings_tonnes * cost_of_fuel_lignite / 100000",
+    "stated_result": 59.1,
+    "unit": "lakh",
+    "page": 26
+   }
+  ],
+  "flags": [
+   "extract: annual_energy_savings has non-yearly unit 'tonne'"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "lignite",
+   "s1_unit": "tonne",
+   "s1_annual_before": 4216.0,
+   "s1_annual_after": 2127.84,
+   "s1_price_per_unit": 2830.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "ask",
+ "unit": {
+  "unit_name": "Unit from dpr-surat-textile-cluster-surat-4tph",
+  "sector": "surat textile",
+  "cluster": "surat-textile-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "boiler",
+    "type": "boiler",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4960.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "boiler_capacity",
+    "value": 4000.0,
+    "unit": "kg/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "steam_generated",
+    "value": 2000.0,
+    "unit": "kg/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "total_operating_hours",
+    "value": 4960.0,
+    "unit": "Hrs/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "cost_of_fuel_lignite",
+    "value": 2830.0,
+    "unit": "Rs/ton",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [
+  {
+   "parameter": "enthalpy_of_steam",
+   "value": 663.1,
+   "unit": "kCal/kg",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "no_of_working_days",
+   "value": 310.0,
+   "unit": "Days",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "fuel_consumption_tpd_existing_boiler",
+   "value": 7.85,
+   "unit": "tonne per day",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "questions": [
+  "What is the lignite gross calorific value (kcal/kg) from the fuel supplier or lab analysis?",
+  "What is the measured annual lignite consumption (tonnes/year), or the hourly lignite firing rate (kg/hr)?",
+  "What is the current boiler thermal efficiency (%) from a combustion test or the last efficiency measurement?",
+  "What are the flue gas exit temperature (deg C), the feed water temperature (deg C), and the O2 or excess air % in the flue gas?",
+  "What are the feed water temperature and the steam pressure (kg/cm2), and is there an existing economiser or air preheater?",
+  "What is the electricity tariff (Rs/kWh) and the annual electricity consumption for the boiler auxiliaries (ID/FD fans, feed pump)?"
+ ],
+ "answers": [
+  {
+   "parameter": "feed_water_temperature",
+   "value": 30.0,
+   "unit": "0C",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "existing_fuel_consumption",
+   "value": 850.0,
+   "unit": "kg/hr",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "calorific_value_fuel",
+   "value": 4000.0,
+   "unit": "kCal/kg",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "existing_boiler_efficiency",
+   "value": 38.8,
+   "unit": "% age",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "lignite_consumption_typical_unit",
+   "value": 3974.0,
+   "unit": "tonne/year",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "report": {
+  "unit_name": "Unit from dpr-surat-textile-cluster-surat-4tph",
+  "measures": [
+   {
+    "title": "Boiler efficiency upgrade (lignite-fired 4 TPH boiler, 38.8% to 65%)",
+    "technology": "boiler_thermal",
+    "calculator_name": "boiler_combustion",
+    "description": "Replace or refurbish the lignite-fired 4000 kg/hr boiler (currently 38.8% efficient, generating 2000 kg/hr on average) with a higher-efficiency unit targeting about 65% thermal efficiency. Fuel saved is 1 - 38.8/65 of the current lignite use of 3,974 t/yr (unit spot reading). Savings are at Rs 2,830/t lignite. Target efficiency is borrowed from the Solapur 600 kg/hr replacement DPR and must be confirmed for this unit. Investment is not quantified; no precedent for a 4 TPH unit was found.",
+    "annual_savings_value": 4533172.36923077,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-600-a",
+      "text": "Replacement of conventional wood-fired boiler with energy efficient 600 kg/hr wood-fired boiler (Solapur textile cluster)\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 5.18 lakh, energy saved 207 Tonne/yr, investment Rs 5.91 lakh, payback 1.14 years.\nInputs: wood consumption existing 480 Tonne/annum; wood consumption proposed 273 Tonne/annum; operating hours 8 Hours; operating days 240 Days; wood cost 2500 `/tonne; boiler capacity proposed 600 kg/hr; fuel consumption proposed 34.2 kg/hr; thermal efficiency proposed 65 %",
+      "source_id": "dpr-solapur-textile-cluster-dpr-600-a",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03504,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/dpr_600_a.pdf",
+      "source_pages": [
+       10,
+       24,
+       27,
+       29,
+       30,
+       32,
+       34,
+       36
+      ]
+     },
+     {
+      "chunk_id": "manual-solapur-textile-cluster-04-replace-old-boilers-with-energy-efficien",
+      "text": "Replace old boilers with energy efficient three-pass wet back boilers\nCluster manual: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Existing: Old single-pass boiler at about 32.6% efficiency. Proposed: New energy efficient boiler, 200 kg/hr, 75% efficiency.\nFigures are for one unit: annual savings Rs 1.00 lakh, investment Rs 3.00 lakh, payback 3.00 years.\nInputs: cluster units 600 units; units surveyed 51 units; annual production cluster 54000 tons; annual production surveyed units 6288 tonnes; production capacity per unit 150 kgs/day; operating hours per day 8 hours/day; operating days per week 6 days/week; electricity tariff subsidised 1.5 rs",
+      "source_id": "manual-solapur-textile-cluster-04-replace-old-boilers-with-energy-efficien",
+      "source_type": "manual",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03934,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_textile_cluster/Solapur_textile_cluster.pdf",
+      "source_pages": [
+       47,
+       48,
+       49,
+       58,
+       59,
+       60,
+       65,
+       66,
+       71,
+       72,
+       73
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "boiler_combustion",
+     "inputs": {
+      "fuel_type": "lignite",
+      "annual_fuel_consumption": 3974000.0,
+      "fuel_cost_per_unit": 2.83,
+      "baseline_efficiency_pct": 38.8,
+      "target_efficiency_pct": 65.0
+     },
+     "outputs": {
+      "annual_fuel_savings": 1601827.6923076925,
+      "annual_cost_savings": 4533172.36923077
+     },
+     "trace": [
+      "Assume constant annual useful heat, unchanged fuel and heating-value basis, and consistent fuel quantity/cost units (kg or litres).",
+      "fuel_type = lignite; annual_fuel_consumption = 3974000.0 fuel units/year; fuel_cost_per_unit = 2.83 currency/fuel unit",
+      "fuel_savings_fraction = 1 - baseline_efficiency_pct / target_efficiency_pct = 1 - 38.8 / 65.0 = 0.4030769230769231",
+      "annual_fuel_savings = annual_fuel_consumption * fuel_savings_fraction = 3974000.0 * 0.4030769230769231 = 1601827.6923076925 fuel units/year",
+      "annual_cost_savings = annual_fuel_savings * fuel_cost_per_unit = 1601827.6923076925 * 2.83 = 4533172.36923077 currency/year",
+      "Negative savings indicate increased fuel use and cost; no improvement is assumed."
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "fuel_type": "constant:lignite",
+     "annual_fuel_consumption": "derived:{unit:spot_readings[8].value} * 1000",
+     "fuel_cost_per_unit": "derived:{unit:spot_readings[3].value} / 1000",
+     "baseline_efficiency_pct": "unit:spot_readings[7].value",
+     "target_efficiency_pct": "case:dpr-solapur-textile-cluster-dpr-600-a"
+    },
+    "missing_inputs": [
+     "target_efficiency_pct 65 borrowed from dpr-solapur-textile-cluster-dpr-600-a (600 kg/hr wood-fired unit); confirm achievable efficiency for a 4 TPH lignite boiler",
+     "investment cost for a 4 TPH boiler replacement (needed for payback)",
+     "lignite price Rs 2830/t is from the spot reading; confirm it is delivered cost",
+     "annual lignite tonnage 3974 t from spot reading differs from 850 kg/hr x 4960 h (about 4216 t); confirm"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Economiser / air preheater for flue gas heat recovery on lignite boiler",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Install an economiser to preheat boiler feed water (feed water currently at 30 C) and/or an air preheater, recovering heat from the flue gas. Precedents show flue gases at 220 to 360 C being vented, and economisers cut fuel use. Savings cannot be quantified because flue gas temperature at the stack, flue gas flow and the boiler's steam pressure were not provided, so the heat recovered cannot be calculated.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-economizer-boiler",
+      "text": "Waste Heat Recovery Through Economizer from Boiler (Solapur Textile Cluster)\nCluster: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: wood.\nAnnual savings Rs 1.14 lakh, energy saved 38 tonnes/yr, investment Rs 1.56 lakh, payback 1.37 years.\nInputs: installed capacity 2 tonne per hour; steam generated existing 1800 Kg/day; boiler operating hours 8 hr; id fan motor 10 hp; feed water pump 7.5 hp; wood consumption existing 480 Tonne per year; production 216 Tonne per year; wood consumption daily case1 800 kg/day",
+      "source_id": "dpr-solapur-textile-cluster-economizer-boiler",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03229,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_Textile_Cluster/economizer_boiler.pdf",
+      "source_pages": [
+       10,
+       15,
+       16,
+       21,
+       23,
+       24,
+       26,
+       27,
+       29,
+       31
+      ]
+     },
+     {
+      "chunk_id": "manual-solapur-textile-cluster-03-installation-of-economizer-waste-heat-re",
+      "text": "Installation of economizer (waste heat recovery) in boilers and thermic fluid heaters\nCluster manual: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Wood-fired boilers and thermic fluid heaters discharging flue gas at 260-360 C without heat recovery. Proposed: Economizer for hot water generation / boiler feed water preheating.\nFigures are for one unit: annual savings Rs 42,500, investment Rs 75,000, payback 1.76 years.\nInputs: cluster units 600 units; units surveyed 51 units; annual production cluster 54000 tons; annual production surveyed units 6288 tonnes; production capacity per unit 150 kgs/day; operating hours per day 8 hours/day; operating days per week 6 days/week; electricity tariff subsidised 1.5 rs",
+      "source_id": "manual-solapur-textile-cluster-03-installation-of-economizer-waste-heat-re",
+      "source_type": "manual",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03871,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_textile_cluster/Solapur_textile_cluster.pdf",
+      "source_pages": [
+       45,
+       46,
+       47,
+       58,
+       59,
+       60,
+       65,
+       66,
+       71,
+       72
+      ]
+     },
+     {
+      "chunk_id": "manual-pali-textile-cluster-15-waste-heat-recovery-from-thermopak-flue-",
+      "text": "Waste heat recovery from thermopak flue gas (economiser)\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Flue gas leaving thermopak at 220 to 300 C. Proposed: Economiser for waste heat recovery.\nFigures are for one unit: annual savings Rs 9.36 lakh, investment Rs 3.00 lakh, payback 0.32 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-15-waste-heat-recovery-from-thermopak-flue-",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03751,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       115,
+       164
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "flue gas exit temperature at stack (deg C) and ambient temperature",
+     "flue gas flow rate (kg/hr or Nm3/hr) or steam output and excess air",
+     "feed water flow rate (kg/hr) and temperature after economiser",
+     "boiler operating pressure and hours (4960 h stated)",
+     "investment quote for economiser"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Excess air / flue gas O2 control on lignite boiler",
+    "technology": "boiler_thermal",
+    "calculator_name": null,
+    "description": "Fit flue gas O2 monitoring and trim control so the lignite boiler runs at lower excess air. Precedent: a paper-cluster boiler running at about 13% O2 was brought to 5-7% O2, lifting efficiency from 61.1% to 70%. This measure overlaps the efficiency upgrade above, so savings are not additive with it. Savings are not quantified because the unit's flue gas O2 and stack temperature were not provided.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-muzaffarnagar-paper-cluster-01-boiler-efficiency-improvement-flue-gas-o",
+      "text": "Boiler Efficiency Improvement (flue gas oxygen control)\nCluster manual: muzaffarnagar-paper-cluster. Family: boiler_thermal (calculator boiler_combustion). Existing: Boiler running with flue gas O2 about 13%, efficiency 61.1%. Proposed: Flue gas oxygen controller (O2 sensor with PID) with combustion control loop, O2 5-7%, efficiency 70%.\nFigures are for one unit: annual savings Rs 44.69 lakh, investment Rs 30.25 lakh, payback 0.68 years.\nInputs: number of units 29 units; installed capacity 542700 MTPA; total energy consumption 102645 MTOE; cumulative power generation capacity 68.3 MW; specific electricity consumption 550 kWh/MT; specific fuel consumption 10.13 GJ/MT; electricity tariff 3 Rs/kWh; coal price 2770 Rs/MT",
+      "source_id": "manual-muzaffarnagar-paper-cluster-01-boiler-efficiency-improvement-flue-gas-o",
+      "source_type": "manual",
+      "cluster": "muzaffarnagar-paper-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03279,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Muzaffarnagar_paper_cluster/Muzaffarnagar_Paper.pdf",
+      "source_pages": [
+       47,
+       48,
+       49,
+       90,
+       91,
+       97
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "flue gas O2 % (or CO2 %) at the stack, measured under normal load",
+     "stack temperature (deg C)",
+     "current boiler efficiency basis (38.8% stated; confirm from a combustion test)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "The boiler is spot-read at 4000 kg/hr capacity but generates about 2000 kg/hr (50% load), and runs 4960 h/yr. Part-load operation lowers efficiency, so the 38.8% baseline may understate losses at full load. The lignite tonnage (3974 t/yr) differs from 850 kg/hr x 4960 h (about 4216 t/yr); the stated annual figure was used. Lignite CO2 could not be computed: the CO2 calculator has no lignite factor and needs a custom emission factor for coal."
+  ]
+ },
+ "seconds": 64.17501475010067,
+ "cost_usd": 0.011225359999999998
+}

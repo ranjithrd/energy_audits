@@ -1,0 +1,645 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-by-replacemt-of-reciprocatg-comprsr-with-screw-comprsr",
+  "cluster": "alwar-oil-mills-cluster",
+  "technology": "compressed_air",
+  "calculator_name": "compressed_air_vfd",
+  "baseline_fields": {
+   "compressors_existing_count": 4.0,
+   "existing_total_cfm": 200.0,
+   "existing_power_kw": 42.0
+  },
+  "formula": "power_saving_kw = existing_power_kw - proposed_power_kw\nenergy_saving_kwh_per_day = power_saving_kw * running_hours\nsimple_payback_years = 7.5 / annual_savings\nannual_savings = energy_saving_kwh_per_day * operating_days * tariff / 100000",
+  "annual_savings_value": 456000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 750000.0,
+  "payback_years": 1.8,
+  "irr": 0.337,
+  "npv": 390000.0,
+  "co2_savings_tonnes_per_year": null,
+  "source_document": "Alwar_oil_mills_cluster/Energy_cost_reduction_by_replacemt_of_reciprocatg_comprsr_with_screw_comprsr.pdf",
+  "source_page": 11,
+  "measure_title": "Energy cost reduction by replacement of reciprocating compressors with energy-efficient screw compressor (Alwar Oil Mill Cluster)",
+  "energy_source": "electricity",
+  "roi": 0.43,
+  "dscr": 1.97,
+  "annual_energy_savings_value": null,
+  "annual_energy_savings_unit": null,
+  "inputs": [
+   {
+    "name": "compressors_existing_count",
+    "value": 4.0,
+    "unit": "nos",
+    "role": "baseline",
+    "page": 9,
+    "quote": "Number of Reciprocating Compressors in the plant = 4 Nos",
+    "value_max": null
+   },
+   {
+    "name": "existing_total_cfm",
+    "value": 200.0,
+    "unit": "CFM",
+    "role": "baseline",
+    "page": 9,
+    "quote": "Total CFM = 200 CFM",
+    "value_max": null
+   },
+   {
+    "name": "existing_power_kw",
+    "value": 42.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 9,
+    "quote": "Total power consumption = 42 kW",
+    "value_max": null
+   },
+   {
+    "name": "proposed_rated_cfm",
+    "value": 203.0,
+    "unit": "CFM at 7.5 bar",
+    "role": "proposed",
+    "page": 9,
+    "quote": "Rated CFM = 203 CFM at 7.5 bar",
+    "value_max": null
+   },
+   {
+    "name": "proposed_power_kw",
+    "value": 30.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 9,
+    "quote": "Rated Power Consumption = 30 kW",
+    "value_max": null
+   },
+   {
+    "name": "power_saving_kw",
+    "value": 12.0,
+    "unit": "kW",
+    "role": "other",
+    "page": 9,
+    "quote": "Saving in Power Consumption = 12 kW",
+    "value_max": null
+   },
+   {
+    "name": "running_hours",
+    "value": 24.0,
+    "unit": "hrs/day",
+    "role": "operating",
+    "page": 9,
+    "quote": "Running hrs = 24 hrs/day",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 330.0,
+    "unit": "days/yr",
+    "role": "operating",
+    "page": 9,
+    "quote": "288 kWh/day x330 days/yr",
+    "value_max": null
+   },
+   {
+    "name": "tariff",
+    "value": 4.8,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 9,
+    "quote": "Rs. 4.8/kWh",
+    "value_max": null
+   },
+   {
+    "name": "Equipment cost",
+    "value": 7.25,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Equipment cost 7.25",
+    "value_max": null
+   },
+   {
+    "name": "Other cost",
+    "value": 0.15,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Other cost 0.15",
+    "value_max": null
+   },
+   {
+    "name": "Misc",
+    "value": 0.1,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Misc 0.10",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 7.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Total Cost 7.50",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "Debt component of Investment 75%",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "Equity component of investment 25%",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "Interest on term loan 10%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 26,
+    "quote": "Loan tenure Years 5",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 26,
+    "quote": "Moratorium period Months 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 0.375,
+    "unit": "Rs(Lakhs)",
+    "role": "financial",
+    "page": 26,
+    "quote": "O&M cost (5% of equipment cost) Rs(Lakhs) 0.375",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "Acceleration in O&M cost per year % 5%",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "Depreciation rate (Companies act) % 5.28%",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "Depreciation rate (IT act) % 80%",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "Income tax rate % 33.99%",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 12.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 23,
+    "quote": "The Net present value of the investment at 12% works out to be 3.9 Lakhs.",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 23,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 5 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "power_saving_kw",
+    "expression": "existing_power_kw - proposed_power_kw",
+    "stated_result": 12.0,
+    "unit": "kW",
+    "page": 9
+   },
+   {
+    "output": "energy_saving_kwh_per_day",
+    "expression": "power_saving_kw * running_hours",
+    "stated_result": 288.0,
+    "unit": "kWh/day",
+    "page": 9
+   },
+   {
+    "output": "simple_payback_years",
+    "expression": "7.5 / annual_savings",
+    "stated_result": 1.8,
+    "unit": "years",
+    "page": 23
+   },
+   {
+    "output": "annual_savings",
+    "expression": "energy_saving_kwh_per_day * operating_days * tariff / 100000",
+    "stated_result": 4.56,
+    "unit": "lakh",
+    "page": 9
+   }
+  ],
+  "flags": [
+   "report: step simple_payback_years: working gives 1.64474, report prints 1.8"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 332640.0,
+   "s1_annual_after": 237600.0,
+   "s1_price_per_unit": 4.8
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-alwar-oil-mills-cluster-energy-cost-reduction-by-replacemt-of-reciprocatg-comprsr-with-screw-comprsr",
+  "sector": "edible_oil",
+  "cluster": "alwar-oil-mills-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "compressor, 42 kW",
+    "type": "compressor",
+    "nameplate_kw": 42.0,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": null
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "compressors_existing_count",
+    "value": 4.0,
+    "unit": "nos",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_total_cfm",
+    "value": 200.0,
+    "unit": "CFM",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_power_kw",
+    "value": 42.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "running_hours",
+    "value": 24.0,
+    "unit": "hrs/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 330.0,
+    "unit": "days/yr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "tariff",
+    "value": 4.8,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 4.8,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-alwar-oil-mills-cluster-energy-cost-reduction-by-replacemt-of-reciprocatg-comprsr-with-screw-comprsr",
+  "measures": [
+   {
+    "title": "Replace reciprocating compressor system with VFD-controlled screw compressor",
+    "technology": "compressed_air",
+    "calculator_name": null,
+    "description": "Input sources: unit:spot_readings[2] existing_power_kw = 42 kW; unit:spot_readings[1] existing_total_cfm = 200 CFM (taken as air demand); unit:spot_readings[3] running_hours = 24 hrs/day; unit:spot_readings[4] operating_days = 330 days/yr; unit:spot_readings[5] tariff = Rs 4.8/kWh (matches unit:tariffs[0].energy_rate_per_kwh); unit:equipment[0].nameplate_kw = 42. Borrowed: screw specific power 0.18 kW/CFM (case gujarat-dairy-cluster-05, 0.18 kW/cfm); Bangalore DPR gives 0.183 kW/CFM. Baseline 42 kW at 200 CFM = 0.21 kW/CFM. Proposed: 200 CFM x 0.18 = 36 kW. Hours: 24 x 330 = 7,920 h/yr. Energy saved: (42 - 36) x 7,920 = 47,520 kWh/yr. Savings: 47,520 x Rs 4.8 = Rs 2.28 lakh/yr. Investment: borrowed scale from Bangalore screw compressor cost (Rs 2.12 lakh for 55 CFM, about Rs 3,850/CFM) plus VFD (Rs 25,000), scaled to 200 CFM, rounded to Rs 8.0 lakh (Gujarat 100-CFM screw+VFD unit cost Rs 8 lakh). Payback about 3.5 years. To confirm: actual FAD of the 4 existing compressors, measured kW under load, and supplier quote. Savings are sensitive to running hours (full 24 h assumed).",
+    "annual_savings_value": 228096.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 800000.0,
+    "payback_years": 3.51,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-bangalore-machine-tools-cluster-replacement-of-reciprocating-compressors-with-screw-compressors-bng-mtc",
+      "text": "Installation of Energy Efficient Screw Compressor (15 HP Capacity) replacing reciprocating air compressor\nCluster: bangalore-machine-tools-cluster. Family: compressed_air (calculator compressed_air_vfd). Energy source: electricity.\nAnnual savings Rs 1.43 lakh, energy saved 28567 kWh/yr, investment Rs 2.63 lakh, payback 1.84 years.\nInputs: existing power kw 16.8 kW; existing sec kw per cfm 0.307 kW/CFM; actual air requirement 55 CFM; existing annual kwh 70917 kWh/annum; existing designed fad 40 CFM; existing actual fad 27.3 CFM; existing volumetric efficiency 68 %; existing operating pressure 8.5 kg/cm2 (g)",
+      "source_id": "dpr-bangalore-machine-tools-cluster-replacement-of-reciprocating-compressors-with-screw-compressors-bng-mtc",
+      "source_type": "dpr",
+      "cluster": "bangalore-machine-tools-cluster",
+      "technology": "compressed_air",
+      "score": 0.03126,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Bangalore_machine_tools_cluster/Replacement_of_reciprocating_compressors_with_screw_compressors_BNG_MTC.pdf",
+      "source_pages": [
+       11,
+       22,
+       28,
+       33,
+       34,
+       35,
+       42
+      ]
+     },
+     {
+      "chunk_id": "manual-gujarat-dairy-cluster-05-replacing-reciprocating-air-compressor-w",
+      "text": "Replacing reciprocating air compressor with screw compressor with VFD\nCluster manual: gujarat-dairy-cluster. Family: vfd (calculator pump_fan_affinity). Existing: Reciprocating air compressor (0.26 kW/cfm). Proposed: Screw compressor with VFD (0.18 kW/cfm, 100 cfm).\nFigures are for one unit: annual savings Rs 2.31 lakh, investment Rs 8.00 lakh, payback 3.47 years.\nInputs: number of units audited 22 units; annual electricity consumption 3.54468e+07 kWh/year; annual total energy consumption 391369 GJ/year; average specific energy consumption 15.7 kWh/Ton; electricity tariff lt 5.05 Rs./kWh; electricity tariff ht 5.65 Rs./kWh; wood price 2 Rs./kg; fo price 28 Rs./kg",
+      "source_id": "manual-gujarat-dairy-cluster-05-replacing-reciprocating-air-compressor-w",
+      "source_type": "manual",
+      "cluster": "gujarat-dairy-cluster",
+      "technology": "vfd",
+      "score": 0.03202,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Gujarat_dairy_cluster/Gujarat_Dairy.pdf",
+      "source_pages": [
+       49,
+       50,
+       89
+      ]
+     },
+     {
+      "chunk_id": "manual-bangalore-machine-tools-cluster-07-replacement-of-reciprocating-compressors",
+      "text": "Replacement of reciprocating compressors with screw compressors with VFD\nCluster manual: bangalore-machine-tools-cluster. Family: vfd (calculator pump_fan_affinity). Existing: Reciprocating compressor (SPC 0.307 kW/CFM). Proposed: Screw compressor with VFD (SPC 0.17 kW/CFM).\nFigures are for one unit: annual savings Rs 1.59 lakh, investment Rs 3.00 lakh, payback 1.89 years.\nInputs: units studied 30 Nos.; annual electrical energy 2.26791e+07 kWh/year; annual total energy 85196 GJ/Year; annual diesel consumption 99376 Lt/Year; electricity tariff average 4.57 rs; energy cost share of production cost 5 %; plant load factor 55 %; contract demand 100 kVA",
+      "source_id": "manual-bangalore-machine-tools-cluster-07-replacement-of-reciprocating-compressors",
+      "source_type": "manual",
+      "cluster": "bangalore-machine-tools-cluster",
+      "technology": "vfd",
+      "score": 0.03252,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Bangalore_machine_tool_cluster/Bangalore_machine_tools_pcra.pdf",
+      "source_pages": [
+       56,
+       98
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Reduce compressed air delivery pressure and fix piping/ring main",
+    "technology": "compressed_air",
+    "calculator_name": null,
+    "description": "Precedents show reducing compressor discharge set-point and right-sizing piping (ring main) to cut specific power. Unit operating pressure is not recorded, so no saving can be computed. Confirm set-point and pressure drop across the header first.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-bangalore-machine-tools-cluster-09-optimisation-of-compressor-discharge-pre",
+      "text": "Optimisation of compressor discharge pressure\nCluster manual: bangalore-machine-tools-cluster. Family: compressed_air (calculator compressed_air_vfd). Existing: Compressor operating at 9.0 kg/cm2(g). Proposed: Compressor operating at 5.5 kg/cm2(g) upper cut-off.\nFigures are for one unit: annual savings Rs 9,908, investment n/a, payback n/a.\nInputs: units studied 30 Nos.; annual electrical energy 2.26791e+07 kWh/year; annual total energy 85196 GJ/Year; annual diesel consumption 99376 Lt/Year; electricity tariff average 4.57 rs; energy cost share of production cost 5 %; plant load factor 55 %; contract demand 100 kVA",
+      "source_id": "manual-bangalore-machine-tools-cluster-09-optimisation-of-compressor-discharge-pre",
+      "source_type": "manual",
+      "cluster": "bangalore-machine-tools-cluster",
+      "technology": "compressed_air",
+      "score": 0.03125,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Bangalore_machine_tool_cluster/Bangalore_machine_tools_pcra.pdf",
+      "source_pages": [
+       58,
+       98
+      ]
+     },
+     {
+      "chunk_id": "manual-gujarat-dairy-cluster-06-reducing-compressed-air-operating-pressu",
+      "text": "Reducing compressed air operating pressure by ring mains and properly sized piping\nCluster manual: gujarat-dairy-cluster. Family: compressed_air (calculator compressed_air_vfd). Existing: Compressed air at 8 kg/cm2 with undersized pipes and no ring main. Proposed: Ring main and properly sized compressed air pipe line allowing 5 kg/cm2.\nFigures are for one unit: annual savings Rs 22,362, investment Rs 89,000, payback 3.98 years.\nInputs: number of units audited 22 units; annual electricity consumption 3.54468e+07 kWh/year; annual total energy consumption 391369 GJ/year; average specific energy consumption 15.7 kWh/Ton; electricity tariff lt 5.05 Rs./kWh; electricity tariff ht 5.65 Rs./kWh; wood price 2 Rs./kg; fo price 28 Rs./kg",
+      "source_id": "manual-gujarat-dairy-cluster-06-reducing-compressed-air-operating-pressu",
+      "source_type": "manual",
+      "cluster": "gujarat-dairy-cluster",
+      "technology": "compressed_air",
+      "score": 0.03078,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Gujarat_dairy_cluster/Gujarat_Dairy.pdf",
+      "source_pages": [
+       51,
+       52,
+       89
+      ]
+     },
+     {
+      "chunk_id": "manual-vellore-rice-mills-cluster-06-reduction-of-compressed-air-generation-p",
+      "text": "Reduction of compressed air generation pressure\nCluster manual: vellore-rice-mills-cluster. Family: compressed_air (calculator compressed_air_vfd). Existing: Reciprocating air compressors generating air at 10 kg/cm2. Proposed: Compressed air generated at 6 kg/cm2.\nFigures are cluster-wide or unstated: annual savings Rs 126.00 lakh, investment Rs 0, payback 0.00 years.\nInputs: number of units 340 units; units below 15 tpd 125 units; units above 15 tpd 215 units; energy cost share of processing cost 4 %; typical unit paddy processing 4950 tons; wood price 2500 rs; gn husk price 3500 rs; rice husk price 2500 rs",
+      "source_id": "manual-vellore-rice-mills-cluster-06-reduction-of-compressed-air-generation-p",
+      "source_type": "manual",
+      "cluster": "vellore-rice-mills-cluster",
+      "technology": "compressed_air",
+      "score": 0.03202,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Vellore_rice_mills_cluster/Vellore_Rice_Millling.pdf",
+      "source_pages": [
+       41,
+       42,
+       44,
+       47,
+       68,
+       70,
+       73
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Current discharge pressure set-point (kg/cm2 g) and required end-use pressure",
+     "Header pressure drop and piping layout (ring main or dead-end)",
+     "Load/unload or pressure-band readings from the compressor controller"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Compressed air leak detection and repair",
+    "technology": "compressed_air",
+    "calculator_name": null,
+    "description": "Leakage in the header and drops at the oil mill is a common loss. Ultrasonic leak survey and repair, with continuous monitoring, is supported by precedents, but no leakage rate was measured here. Leakage would be a share of the 42 kW compressor load and is not quantified.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-bangalore-machine-tools-cluster-28-housekeeping-continuous-monitoring-of-co",
+      "text": "Housekeeping: continuous monitoring of compressed air leakage\nCluster manual: bangalore-machine-tools-cluster. Family: compressed_air (calculator compressed_air_vfd). Existing: Compressed air leakage not monitored. Proposed: Continuous monitoring of compressed air leakage.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: units studied 30 Nos.; annual electrical energy 2.26791e+07 kWh/year; annual total energy 85196 GJ/Year; annual diesel consumption 99376 Lt/Year; electricity tariff average 4.57 rs; energy cost share of production cost 5 %; plant load factor 55 %; contract demand 100 kVA",
+      "source_id": "manual-bangalore-machine-tools-cluster-28-housekeeping-continuous-monitoring-of-co",
+      "source_type": "manual",
+      "cluster": "bangalore-machine-tools-cluster",
+      "technology": "compressed_air",
+      "score": 0.03279,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Bangalore_machine_tool_cluster/Bangalore_machine_tools_pcra.pdf",
+      "source_pages": [
+       97
+      ]
+     },
+     {
+      "chunk_id": "manual-sundergarh-secondary-steel-cluster-07-arresting-compressed-air-leakages-pellet",
+      "text": "Arresting compressed air leakages (pellet and DRI plants)\nCluster manual: sundergarh-secondary-steel-cluster. Family: compressed_air (calculator compressed_air_vfd). Existing: compressed air systems with leakages. Proposed: arrested compressed air leakages.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of industries 87 industries; total energy consumption 1.85 mtoe; total co2 emissions 8.46 mtCO2; dri sponge iron production 2.5 mt; pig iron production 0.9 mt; eif production 1 mt; srrm production 0.5 mt; ferro alloy production 0.014 mt",
+      "source_id": "manual-sundergarh-secondary-steel-cluster-07-arresting-compressed-air-leakages-pellet",
+      "source_type": "manual",
+      "cluster": "sundergarh-secondary-steel-cluster",
+      "technology": "compressed_air",
+      "score": 0.03175,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Sundergarh_secondary_steel_cluster/Cluster%20Profile%20report%20-%20Sundergarh%20sec%20steel%20cluster.pdf",
+      "source_pages": [
+       29,
+       38
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Leak test: compressor load/unload run time with all users off (leakage % of FAD)",
+     "Header and drop-line layout, count of take-off points",
+     "Measured kW during no-demand period"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Overhaul of compressors, valves and cooler/condenser cleaning",
+    "technology": "compressed_air",
+    "calculator_name": null,
+    "description": "Worn valves, rings and fouled coolers raise the kW per CFM of the existing reciprocating units (0.21 kW/CFM here, against 0.26-0.31 in precedents). A major overhaul and regular cooler/filter cleaning is a low-cost measure in the Bhimavaram case. Its saving is not quantified here because the unit's condition and hours are not recorded.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-bhimavaram-ice-making-cluster-18-compressor-overhauling-and-condenser-cle",
+      "text": "Compressor Overhauling and Condenser Cleaning\nCluster manual: bhimavaram-ice-making-cluster. Family: compressed_air (calculator compressed_air_vfd). Existing: Compressor with worn parts and fouled condenser (40.6 kW input). Proposed: Major overhauling of compressor and regular condenser tube cleaning.\nFigures are for one unit: annual savings Rs 1.44 lakh, investment Rs 50,000, payback 0.33 years to 0.42 years.\nInputs: number of units 80 units; annual production 376131 TPY; turnover 36 crore; electricity consumption 3.84109e+07 kWh/Year; diesel consumption 762220 Ltrs/Year; total energy toe 3971 TOE/Year; electricity tariff 3.75 rs/kWh; diesel price 38.9 rs/L",
+      "source_id": "manual-bhimavaram-ice-making-cluster-18-compressor-overhauling-and-condenser-cle",
+      "source_type": "manual",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "compressed_air",
+      "score": 0.03009,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Bhimavaram_ice-making_cluster/Bhimavaram_Ice_Making.pdf",
+      "source_pages": [
+       71,
+       72
+      ]
+     },
+     {
+      "chunk_id": "manual-bangalore-machine-tools-cluster-26-housekeeping-cleaning-of-compressor-filt",
+      "text": "Housekeeping: cleaning of compressor filters regularly\nCluster manual: bangalore-machine-tools-cluster. Family: compressed_air (calculator compressed_air_vfd). Existing: Compressor filters not cleaned regularly. Proposed: Regular cleaning of compressor filters.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: units studied 30 Nos.; annual electrical energy 2.26791e+07 kWh/year; annual total energy 85196 GJ/Year; annual diesel consumption 99376 Lt/Year; electricity tariff average 4.57 rs; energy cost share of production cost 5 %; plant load factor 55 %; contract demand 100 kVA",
+      "source_id": "manual-bangalore-machine-tools-cluster-26-housekeeping-cleaning-of-compressor-filt",
+      "source_type": "manual",
+      "cluster": "bangalore-machine-tools-cluster",
+      "technology": "compressed_air",
+      "score": 0.03105,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Bangalore_machine_tool_cluster/Bangalore_machine_tools_pcra.pdf",
+      "source_pages": [
+       97
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Compressor condition and last overhaul date",
+     "Measured kW and FAD of each existing compressor (for kW/CFM before and after)",
+     "Filter, cooler and intercooler cleaning schedule"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data gaps: unit:energy_bills is empty, so the annual energy cost is taken from spot readings (42 kW x 24 h x 330 days x Rs 4.8/kWh = about Rs 16 lakh/yr), not from billed consumption. The 42 kW spot reading is assumed to be the average running power, and the 200 CFM total is taken as the air demand; neither was measured under load. unit:equipment[0].quantity is 1, but spot_readings lists 4 existing compressors, so the equipment list is incomplete. The unit's pressure, load factor and FAD are not recorded. The investment of Rs 8 lakh is borrowed from precedents, not from a vendor quote."
+  ]
+ },
+ "seconds": 37.16987624997273,
+ "cost_usd": 0.006954455
+}

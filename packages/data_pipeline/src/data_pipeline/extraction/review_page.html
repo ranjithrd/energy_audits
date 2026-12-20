@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Extraction Check</title>
+<style>
+:root{--bg:#fafaf9;--fg:#1c1917;--muted:#78716c;--line:#e7e5e4;--ok:#15803d;--bad:#b91c1c;--unsure:#a16207;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1917;--fg:#f5f5f4;--muted:#a8a29e;--line:#44403c;--card:#292524}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:16px}
+header{position:sticky;top:0;background:var(--bg);padding:12px 0;border-bottom:1px solid var(--line);z-index:1}
+h1{font-size:20px;margin:0 0 4px}.muted{color:var(--muted);font-size:13px}
+h2{font-size:15px;margin:22px 0 6px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:8px;margin:6px 0}
+.v{font-variant-numeric:tabular-nums;font-weight:600}.q{color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.btns button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:6px;padding:4px 10px;cursor:pointer}
+.row[data-v=ok] .ok{background:var(--ok);color:#fff}.row[data-v=wrong] .wrong{background:var(--bad);color:#fff}
+.row[data-v=unsure] .unsure{background:var(--unsure);color:#fff}
+.snip{display:block;max-width:100%;margin-top:8px;border:1px solid var(--line);border-radius:6px;background:#fff}
+a{color:inherit}#export{font:inherit;padding:6px 14px;border-radius:6px;border:0;background:var(--fg);color:var(--bg);cursor:pointer}
+input.note{font:inherit;width:100%;box-sizing:border-box;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:6px;padding:3px 6px;grid-column:1/-1}
+</style></head><body><main>
+<header><h1>Extraction check</h1>
+<div class="muted">Compare each value and unit with the boxed number in the PDF extract below it (open the page link
+if you need more context), then mark it. Use "Unsure" if the PDF
+is ambiguous. Progress saves in this browser. <span id="count"></span></div>
+<p><button id="export">Export verdicts</button></p></header>
+<div id="list"></div></main>
+<script>
+const ITEMS = __ITEMS__;
+const KEY = "extraction-check-__SEED__";
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} count(); };
+const count = () => { const n = Object.values(state).filter(s => s.v).length;
+  document.getElementById("count").textContent = `${n} of ${ITEMS.length} checked.`; };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let last = "", out = "";
+for (const it of ITEMS) {
+  if (it.doc !== last) { out += `<h2>${esc(it.doc)}</h2>`; last = it.doc; }
+  out += `<div class="row" data-id="${it.id}"><div><div>${esc(it.field)}: <span class="v">${esc(it.value)} ${esc(it.unit)}</span>
+  &middot; <a href="${esc(it.pdf)}" target="_blank" rel="noopener">PDF page ${it.page}</a></div>
+  <div class="q">Quote: ${esc(it.quote)}</div>
+  <img class="snip" src="${it.image}" alt="PDF page ${it.page}, around ${esc(it.value)}" loading="lazy"></div>
+  <div class="btns"><button class="ok">Correct</button> <button class="wrong">Wrong</button> <button class="unsure">Unsure</button></div>
+  <input class="note" placeholder="Note (for Wrong: what the PDF says)"></div>`;
+}
+document.getElementById("list").innerHTML = out;
+for (const row of document.querySelectorAll(".row")) {
+  const id = row.dataset.id, s = state[id] || {};
+  if (s.v) row.dataset.v = s.v;
+  const note = row.querySelector(".note"); note.value = s.note || "";
+  for (const v of ["ok", "wrong", "unsure"]) row.querySelector("." + v).onclick = () => {
+    state[id] = {...(state[id] || {}), v}; row.dataset.v = v; save(); };
+  note.oninput = () => { state[id] = {...(state[id] || {}), note: note.value}; save(); };
+}
+document.getElementById("export").onclick = () => {
+  const data = ITEMS.map(({image, ...it}) => ({...it, verdict: (state[it.id] || {}).v || null, note: (state[it.id] || {}).note || ""}));
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], {type: "application/json"}));
+  a.download = "extraction_verdicts.json"; a.click();
+};
+count();
+</script></body></html>

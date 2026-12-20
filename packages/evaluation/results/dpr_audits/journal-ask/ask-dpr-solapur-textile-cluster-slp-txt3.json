@@ -1,0 +1,714 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-solapur-textile-cluster-slp-txt3",
+  "cluster": "solapur-textile-cluster",
+  "technology": "boiler_thermal",
+  "calculator_name": "boiler_combustion",
+  "baseline_fields": {
+   "wood_consumption_existing": 140.0,
+   "existing_tfh_capacity": 300000.0,
+   "existing_fuel_consumption": 80.5,
+   "existing_thermal_efficiency": 16.0,
+   "electricity_consumption_existing": 18400.0
+  },
+  "formula": "wood_saving = wood_consumption_existing - wood_consumption_proposed\nco2_reduction = wood_saving * co2_emission_factor\nannual_savings = wood_saving * wood_cost / 100000",
+  "annual_savings_value": 185000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 356000.0,
+  "payback_years": 1.9,
+  "irr": 0.3394,
+  "npv": 345000.0,
+  "co2_savings_tonnes_per_year": 104.0,
+  "source_document": "Solapur_Textile_Cluster/SLP_TXT3.pdf",
+  "source_page": 10,
+  "measure_title": "Energy efficient wood fired Hot Water Generator replacing wood-fired thermic fluid heater (Solapur textile cluster)",
+  "energy_source": "wood",
+  "roi": 0.3235,
+  "dscr": 2.27,
+  "annual_energy_savings_value": 74.0,
+  "annual_energy_savings_unit": "Tonnes /year",
+  "inputs": [
+   {
+    "name": "wood_consumption_existing",
+    "value": 140.0,
+    "unit": "Tonnes/annum",
+    "role": "baseline",
+    "page": 29,
+    "quote": "Present wood consumption of existing thermic fluid heater | Tonnes/annum | 140",
+    "value_max": null
+   },
+   {
+    "name": "wood_consumption_proposed",
+    "value": 66.0,
+    "unit": "Tonnes/annum",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Wood consumption of Energy efficient hot water generator | Tonnes/annum | 66",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 8.0,
+    "unit": "hours/day",
+    "role": "operating",
+    "page": 29,
+    "quote": "Operational hours | hours/day | 8",
+    "value_max": null
+   },
+   {
+    "name": "operating_days_per_year",
+    "value": 240.0,
+    "unit": "Days/annum",
+    "role": "operating",
+    "page": 29,
+    "quote": "Operational days per annum | Days/annum | 240",
+    "value_max": null
+   },
+   {
+    "name": "wood_cost",
+    "value": 2500.0,
+    "unit": "rs/Tonne",
+    "role": "price",
+    "page": 42,
+    "quote": "Cost | `/Tonne | 2500",
+    "value_max": null
+   },
+   {
+    "name": "co2_emission_factor",
+    "value": 1.4,
+    "unit": "tCO2 per tonne of wood",
+    "role": "other",
+    "page": 30,
+    "quote": "taking CO2 emission factor as 1.4tCO2 per tonne of wood consumption",
+    "value_max": null
+   },
+   {
+    "name": "existing_tfh_capacity",
+    "value": 300000.0,
+    "unit": "kCal/hr",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Capacity | kCal/hr | 3,00,000 | 1,00,000",
+    "value_max": null
+   },
+   {
+    "name": "proposed_hwg_capacity",
+    "value": 100000.0,
+    "unit": "kCal/hr",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Capacity | kCal/hr | 3,00,000 | 1,00,000",
+    "value_max": null
+   },
+   {
+    "name": "existing_fuel_consumption",
+    "value": 80.5,
+    "unit": "kg/hr",
+    "role": "baseline",
+    "page": 27,
+    "quote": "Fuel consumption | kg/hr | 80.5 | 41",
+    "value_max": null
+   },
+   {
+    "name": "proposed_fuel_consumption",
+    "value": 41.0,
+    "unit": "kg/hr",
+    "role": "proposed",
+    "page": 27,
+    "quote": "Fuel consumption | kg/hr | 80.5 | 41",
+    "value_max": null
+   },
+   {
+    "name": "existing_thermal_efficiency",
+    "value": 16.0,
+    "unit": "%age",
+    "role": "baseline",
+    "page": 27,
+    "quote": "Thermal efficiency | %age | 16 | 70\u00b12",
+    "value_max": null
+   },
+   {
+    "name": "proposed_thermal_efficiency",
+    "value": 70.0,
+    "unit": "%age",
+    "role": "proposed",
+    "page": 27,
+    "quote": "Thermal efficiency %age 16 70\u00b12",
+    "value_max": null
+   },
+   {
+    "name": "hot_water_flow_rate_proposed",
+    "value": 20000.0,
+    "unit": "litre/hr",
+    "role": "proposed",
+    "page": 27,
+    "quote": "Hot water flow rate | litre/hr | 10,000 | 20,000",
+    "value_max": null
+   },
+   {
+    "name": "electricity_consumption_existing",
+    "value": 18400.0,
+    "unit": "kWh",
+    "role": "baseline",
+    "page": 27,
+    "quote": "Electricity consumption | kWh | 18,400 | 10,000",
+    "value_max": null
+   },
+   {
+    "name": "electricity_consumption_proposed",
+    "value": 10000.0,
+    "unit": "kWh",
+    "role": "proposed",
+    "page": 27,
+    "quote": "Electricity consumption | kWh | 18,400 | 10,000",
+    "value_max": null
+   },
+   {
+    "name": "total_connected_load_proposed",
+    "value": 3.0,
+    "unit": "hp",
+    "role": "proposed",
+    "page": 27,
+    "quote": "Total connected load | hp | 10.5 | 3.0",
+    "value_max": null
+   },
+   {
+    "name": "plant_and_machinery_cost",
+    "value": 2.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 42,
+    "quote": "Plant & Machinery | ` (in lakh) | 2.00",
+    "value_max": null
+   },
+   {
+    "name": "om_cost_pct_plant_equipment",
+    "value": 4.0,
+    "unit": "%",
+    "role": "other",
+    "page": 42,
+    "quote": "O & M Costs | % Plant & Equip | 4.00",
+    "value_max": null
+   },
+   {
+    "name": "book_depreciation_rate",
+    "value": 5.28,
+    "unit": "%",
+    "role": "other",
+    "page": 42,
+    "quote": "St. line Depn. | % | 5.28",
+    "value_max": null
+   },
+   {
+    "name": "Plant & Machinery",
+    "value": 2.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 42,
+    "quote": "Plant & Machinery | ` (in lakh) | 2.00",
+    "value_max": null
+   },
+   {
+    "name": "Erection & Commissioning (15%)",
+    "value": 0.3,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 42,
+    "quote": "Erection & Commissioning (15%) | % on Plant & Equip | 0.30",
+    "value_max": null
+   },
+   {
+    "name": "Investment without IDC",
+    "value": 2.3,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 42,
+    "quote": "Investment without IDC | ` (in lakh) | 2.30",
+    "value_max": null
+   },
+   {
+    "name": "Interest During Implementation",
+    "value": 0.06,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 42,
+    "quote": "Interest During Implementation | ` (in lakh) | 0.06",
+    "value_max": null
+   },
+   {
+    "name": "Other charges (Contingency)",
+    "value": 1.2,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 42,
+    "quote": "Other charges(Contingency) | ` (in lakh) | 1.20",
+    "value_max": null
+   },
+   {
+    "name": "Total Investment",
+    "value": 3.56,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 42,
+    "quote": "Total Investment | ` (in lakh) | 3.56",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 42,
+    "quote": "Interest Rate | % | 10",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 42,
+    "quote": "Loan Tenure | Years | 5",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 42,
+    "quote": "Moratorium Period | Months | 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 42,
+    "quote": "O & M Costs | % Plant & Equip | 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 42,
+    "quote": "Annual Escalation | % | 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 42,
+    "quote": "St. line Depn. | % | 5.28",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "The Net present value of the investment at 10.00% works out to be",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "wood_saving",
+    "expression": "wood_consumption_existing - wood_consumption_proposed",
+    "stated_result": 74.0,
+    "unit": "Tonnes/year",
+    "page": 29
+   },
+   {
+    "output": "co2_reduction",
+    "expression": "wood_saving * co2_emission_factor",
+    "stated_result": 104.0,
+    "unit": "t/yr",
+    "page": 30
+   },
+   {
+    "output": "annual_savings",
+    "expression": "wood_saving * wood_cost / 100000",
+    "stated_result": 1.85,
+    "unit": "lakh",
+    "page": 29
+   }
+  ],
+  "flags": [
+   "report: cost items sum to 586000, investment is 356000",
+   "report: NPV from printed cash flows is 225101, report states 345000",
+   "report: IRR from cash flows is 30.2%, report states 33.94%"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "wood",
+   "s1_unit": "tonne",
+   "s1_annual_before": 140.0,
+   "s1_annual_after": 66.0,
+   "s1_price_per_unit": 2500.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "ask",
+ "unit": {
+  "unit_name": "Unit from dpr-solapur-textile-cluster-slp-txt3",
+  "sector": "solapur textile",
+  "cluster": "solapur-textile-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "boiler",
+    "type": "boiler",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 1920.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 8.0,
+    "unit": "hours/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days_per_year",
+    "value": 240.0,
+    "unit": "Days/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "wood_cost",
+    "value": 2500.0,
+    "unit": "rs/Tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_tfh_capacity",
+    "value": 300000.0,
+    "unit": "kCal/hr",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [
+  "Annual wood (firewood/biomass) consumption of the thermic fluid heater in tonnes/year, or the firing rate in kg/hr?",
+  "Gross calorific value of the wood fuel in kCal/kg and its moisture content?",
+  "Current thermic fluid heater (TFH) thermal efficiency in %, or a flue gas analysis (flue gas temperature in C and O2 or excess air %)?",
+  "Ambient combustion air temperature and flue gas exit temperature from the TFH stack in C?",
+  "Thermic fluid flow rate (m3/hr) and its inlet/outlet temperatures in C?",
+  "Electricity tariff (Rs/kWh) and the electrical load of the unit (connected kW or annual kWh), if the TFH circulation pump/fan is to be assessed?",
+  "Proposed spec of any new equipment (e.g., economiser or air preheater heat duty in kCal/hr, target efficiency of a replacement heater)?"
+ ],
+ "answers": [
+  {
+   "parameter": "wood_consumption_existing",
+   "value": 140.0,
+   "unit": "Tonnes/annum",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "existing_fuel_consumption",
+   "value": 80.5,
+   "unit": "kg/hr",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "existing_thermal_efficiency",
+   "value": 16.0,
+   "unit": "%age",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "electricity_consumption_existing",
+   "value": 18400.0,
+   "unit": "kWh",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "report": {
+  "unit_name": "Unit from dpr-solapur-textile-cluster-slp-txt3",
+  "measures": [
+   {
+    "title": "Replace or upgrade wood-fired thermic fluid heater to ~70% efficiency",
+    "technology": "boiler_thermal",
+    "calculator_name": "boiler_combustion",
+    "description": "The wood-fired thermic fluid heater runs at about 16% thermal efficiency on 140 t/yr of wood (80.5 kg/hr). Precedent efficient boilers in textile clusters reach about 70%. Replacing or retrofitting the heater to that level cuts wood use to about 32 t/yr for the same useful heat. Savings are priced at Rs 2,500/t wood. The 70% target is borrowed from the Surat 4 TPH precedent and must be confirmed by a vendor quote. Investment is not yet quantified because the precedent boilers are much larger than this 300,000 kcal/hr unit.",
+    "annual_savings_value": 270000.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-surat-textile-cluster-surat-4tph",
+      "text": "Energy Efficient Boiler (4 TPH) replacing conventional lignite-fired boiler, Surat textile cluster\nCluster: surat-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: coal (lignite).\nAnnual savings Rs 59.15 lakh, energy saved 2089.9 tonne, investment Rs 24.98 lakh, payback 0.42 years.\nInputs: boiler capacity 4000 kg/hr; steam generated 2000 kg/hr; feed water temperature 30 0C; existing fuel consumption 850 kg/hr; calorific value fuel 4000 kCal/kg; enthalpy of steam 663.1 kCal/kg; existing boiler efficiency 38.8 % age; new boiler efficiency 70 % age",
+      "source_id": "dpr-surat-textile-cluster-surat-4tph",
+      "source_type": "dpr",
+      "cluster": "surat-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03732,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Surat_Textile_Cluster/surat_4TPH.pdf",
+      "source_pages": [
+       10,
+       15,
+       16,
+       22,
+       23,
+       26,
+       29
+      ]
+     },
+     {
+      "chunk_id": "manual-surat-textile-cluster-05-energy-efficient-boilers",
+      "text": "Energy efficient boilers\nCluster manual: surat-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Existing: Old single or two pass boilers with efficiency about 60 percent as per Table 15 (36.3 percent as measured in Table 14). Proposed: Three pass wet back boiler with fixed grate.\nFigures are for one unit: annual savings Rs 33.00 lakh, investment Rs 32.00 lakh, payback 1.00 years.\nInputs: units in cluster 400 units; average production capacity 280 lakh meters per day; electricity tariff 5.6 rs; natural gas price 11.5 rs; lignite price 2500 rs; imported coal price 3500 rs; biomass price 3500 rs; total electricity consumption 725.7 GWh",
+      "source_id": "manual-surat-textile-cluster-05-energy-efficient-boilers",
+      "source_type": "manual",
+      "cluster": "surat-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03458,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Surat_textile_cluster/Surat_textile_cluster.pdf",
+      "source_pages": [
+       60,
+       62,
+       84,
+       85,
+       87
+      ]
+     },
+     {
+      "chunk_id": "dpr-ahmedabad-chemical-cluster-ahmedabad-60000",
+      "text": "Energy Efficient Gas Fired Hot Air Generator (60,000 kCal/hr) replacing conventional wood fired hot air generator, Ahmedabad Chemical Cluster\nCluster: ahmedabad-chemical-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood (existing) replaced by LNG (proposed), with added electricity.\nAnnual savings Rs 1.36 lakh, energy saved 259.2 tonnes/year, investment Rs 3.19 lakh, payback 2.35 years.\nInputs: wood consumption kg hr 72 kg/hr; operating hours per day 12 hours; operating days 300 Days/annum; wood cost per kg 3 Rs/kg; wood gcv 2700 kCal/kg; existing efficiency 32 %; unit1 wood consumption 36 kg/hr; unit2 fuel consumption 42 kg/hr",
+      "source_id": "dpr-ahmedabad-chemical-cluster-ahmedabad-60000",
+      "source_type": "dpr",
+      "cluster": "ahmedabad-chemical-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03226,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Ahmedabad_Chemical_Cluster/Ahmedabad_60000.pdf",
+      "source_pages": [
+       11,
+       19,
+       26,
+       31,
+       32,
+       36,
+       37,
+       39,
+       40,
+       43,
+       44,
+       47,
+       50
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "boiler_combustion",
+     "inputs": {
+      "fuel_type": "wood",
+      "annual_fuel_consumption": 140000.0,
+      "fuel_cost_per_unit": 2.5,
+      "baseline_efficiency_pct": 16.0,
+      "target_efficiency_pct": 70.0
+     },
+     "outputs": {
+      "annual_fuel_savings": 108000.0,
+      "annual_cost_savings": 270000.0
+     },
+     "trace": [
+      "Assume constant annual useful heat, unchanged fuel and heating-value basis, and consistent fuel quantity/cost units (kg or litres).",
+      "fuel_type = wood; annual_fuel_consumption = 140000.0 fuel units/year; fuel_cost_per_unit = 2.5 currency/fuel unit",
+      "fuel_savings_fraction = 1 - baseline_efficiency_pct / target_efficiency_pct = 1 - 16.0 / 70.0 = 0.7714285714285715",
+      "annual_fuel_savings = annual_fuel_consumption * fuel_savings_fraction = 140000.0 * 0.7714285714285715 = 108000.0 fuel units/year",
+      "annual_cost_savings = annual_fuel_savings * fuel_cost_per_unit = 108000.0 * 2.5 = 270000.0 currency/year",
+      "Negative savings indicate increased fuel use and cost; no improvement is assumed."
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "fuel_type": "constant:wood",
+     "annual_fuel_consumption": "derived:{unit:spot_readings[4].value} * 1000",
+     "fuel_cost_per_unit": "derived:{unit:spot_readings[2].value} / 1000",
+     "baseline_efficiency_pct": "unit:spot_readings[6].value",
+     "target_efficiency_pct": "case:dpr-surat-textile-cluster-surat-4tph"
+    },
+    "missing_inputs": [
+     "Target efficiency 70% borrowed from Surat 4 TPH DPR; confirm with vendor guarantee",
+     "Investment cost for a 300,000 kcal/hr thermic fluid heater (not calculated)",
+     "Wood calorific value and moisture content to confirm the heating-value basis"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Economiser / air preheater on thermic fluid heater flue gas",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Flue gas from the thermic fluid heater leaves at high temperature (precedents report 220 to 300 C) with no recovery. An economiser or combustion-air preheater can recover that sensible heat for feed water or combustion air and reduce wood use. Quantification needs the flue gas flow, flue and recovery temperatures, and operating hours. Pali and Alleppey precedents report payback of about 0.3 to 1 year for similar units.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-15-waste-heat-recovery-from-thermopak-flue-",
+      "text": "Waste heat recovery from thermopak flue gas (economiser)\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Flue gas leaving thermopak at 220 to 300 C. Proposed: Economiser for waste heat recovery.\nFigures are for one unit: annual savings Rs 9.36 lakh, investment Rs 3.00 lakh, payback 0.32 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-15-waste-heat-recovery-from-thermopak-flue-",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.0384,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       115,
+       164
+      ]
+     },
+     {
+      "chunk_id": "manual-pali-textile-cluster-05-air-preheater-and-waste-heat-recovery-in",
+      "text": "Air preheater and waste heat recovery in boiler\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Air preheater removed during RPC conversion; high flue gas temperature. Proposed: Air preheater / economiser for waste heat recovery.\nFigures are for one unit: annual savings Rs 3.26 lakh, investment Rs 3.00 lakh, payback 0.92 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-05-air-preheater-and-waste-heat-recovery-in",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03513,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       101,
+       163
+      ]
+     },
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pal-txt1",
+      "text": "Installation of Air Pre Heater in Thermopac (Thermic Fluid Heater), Pali Textile Cluster\nCluster: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: coal.\nAnnual savings Rs 6.18 lakh, energy saved 82.46 MT/year, investment Rs 2.50 lakh, payback 1.80 years.\nInputs: fuel firing rate 250 kg/hr; heat available per kg 450.8 kCal/kg of fuel; gcv fuel 8200 kCal/kg; operating hours 6000 hr/year; fuel price 7500 rs/MT; working days 300 days; shifts per day 3 shifts; thermic fluid flow 120 m3/hr",
+      "source_id": "dpr-pali-textile-cluster-pal-txt1",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.0384,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_Textile_Cluster/PAL_TXT1.pdf",
+      "source_pages": [
+       11,
+       33,
+       34,
+       36,
+       37,
+       39,
+       44
+      ]
+     },
+     {
+      "chunk_id": "manual-alleppey-coir-cluster-03-waste-heat-recovery-from-boiler-thermic-",
+      "text": "Waste heat recovery from boiler / thermic fluid heater flue gas\nCluster manual: alleppey-coir-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Flue gas vented at about 220 C without heat recovery. Proposed: Heat recovery system lowering flue gas to 130 C for feed water / combustion air preheating.\nFigures are for one unit: annual savings Rs 1.94 lakh, investment Rs 1.00 lakh, payback 0.50 years.\nInputs: number of units 451 industries; units proposed for audit 60 units; total energy consumption 8557 MTOE; electricity tariff 5 rs; firewood price 3 rs; firewood gcv 3800 kcal/kg; coconut husk price 2 rs; coconut husk gcv 4000 kcal/kg",
+      "source_id": "manual-alleppey-coir-cluster-03-waste-heat-recovery-from-boiler-thermic-",
+      "source_type": "manual",
+      "cluster": "alleppey-coir-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03279,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Alleppey_coir_cluster/Alleppey_Coir_Industries.pdf",
+      "source_pages": [
+       41,
+       42,
+       53,
+       54,
+       55,
+       57,
+       58,
+       60
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas exit temperature (C) and flue gas flow (m3/hr) at the heater stack",
+     "Target flue temperature after recovery (C) and the heat-recovery area or heat duty (kcal/hr)",
+     "Heater operating hours (already 1920 hr/yr in the unit; confirm)",
+     "Investment quote for economiser or air preheater"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Thermic fluid heater scale removal and combustion maintenance",
+    "technology": "housekeeping_management",
+    "calculator_name": null,
+    "description": "Scale or soot on the heater tubes and an unset excess air level depress heat transfer and raise flue losses. Regular cleaning of the tube surfaces, a flue gas check, and air-fuel ratio tuning are low-cost practices recorded in the cluster manuals. Savings depend on the measured change in thermal efficiency after cleaning, which the unit has not yet measured.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-13-boiler-scale-removal-and-purging-mainten",
+      "text": "Boiler scale removal and purging maintenance\nCluster manual: pali-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Existing: Scale on heat transfer surfaces. Proposed: Regular scale cleaning and purging.\nFigures are for one unit: annual savings n/a, investment n/a, payback n/a.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-13-boiler-scale-removal-and-purging-mainten",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.0333,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       104
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Thermal efficiency before and after tube cleaning (or flue gas O2 and temperature)",
+     "Date of last heater tube cleaning and the stack temperature trend",
+     "Wood consumption before and after the maintenance event"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "The reported 16% thermal efficiency of the thermic fluid heater is far below the 60% design efficiency quoted for old boilers in the Surat manual, so the value may reflect a measurement or fuel-basis error. The energy bill list is empty and there is no tariff, so no fuel-cost check against the bill is possible. Confirm the 16% figure with a flue gas test before relying on the boiler saving. [manual-surat-textile-cluster-05-energy-efficient-boilers]"
+  ]
+ },
+ "seconds": 33.33259995933622,
+ "cost_usd": 0.005359865
+}

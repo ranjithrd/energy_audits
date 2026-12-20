@@ -1,0 +1,834 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-melting-and-re-heating-furnace-250kg",
+  "cluster": "bhubaneshwar-brass-cluster",
+  "technology": "waste_heat_recovery",
+  "calculator_name": "waste_heat_recovery",
+  "baseline_fields": {
+   "melting_furnace_capacity": 250.0,
+   "hard_coke_consumption_baseline": 29988.0,
+   "charcoal_consumption_baseline": 47880.0,
+   "production": 36000.0,
+   "melting_furnace_efficiency_baseline": 3.91,
+   "reheating_furnace_efficiency_baseline": 0.99,
+   "hard_coke_calorific_value": 4500.0,
+   "charcoal_calorific_value": 6500.0,
+   "hard_coke_per_batch": 208.0,
+   "charcoal_per_batch": 333.0,
+   "heat_supplied_melting_per_batch": 936000.0,
+   "heat_supplied_reheating_per_batch": 2164500.0
+  },
+  "formula": "hard_coke_saving = hard_coke_consumption_baseline - hard_coke_consumption_proposed\ncharcoal_saving_calc = charcoal_consumption_baseline - charcoal_consumption_proposed\nhard_coke_saving_value = hard_coke_saving * hard_coke_price\ncharcoal_saving_value = charcoal_saving_calc * charcoal_price\nelectricity_kwh_melting = blower_rated_power * melting_annual_operational_hours\nelectricity_kwh_reheating = blower_rated_power * reheating_annual_operational_hours\nmonetary_saving_melting = hard_coke_saving_value - electricity_kwh_melting * electricity_price\nmonetary_saving_reheating = charcoal_saving_value - electricity_kwh_reheating * electricity_price\nannual_savings = monetary_saving_melting + monetary_saving_reheating",
+  "annual_savings_value": 1184000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 928000.0,
+  "payback_years": 0.78,
+  "irr": 0.9747,
+  "npv": 3396000.0,
+  "co2_savings_tonnes_per_year": 188.0,
+  "source_document": "Bhubaneshwar_brass_cluster/DPR_on_Common_Facility_Melting_and_Re-Heating_Furnace_250kg.pdf",
+  "source_page": 10,
+  "measure_title": "Energy Efficient Melting & Reheating Furnace (250 kg) for Bhubaneshwar Brass Cluster",
+  "energy_source": "hard_coke_and_charcoal",
+  "roi": 0.297,
+  "dscr": 5.22,
+  "annual_energy_savings_value": 22171.0,
+  "annual_energy_savings_unit": "kg/yr",
+  "inputs": [
+   {
+    "name": "melting_furnace_capacity",
+    "value": 250.0,
+    "unit": "kg",
+    "role": "baseline",
+    "page": 22,
+    "quote": "Capacity of Melting Furnace kg 250",
+    "value_max": null
+   },
+   {
+    "name": "hard_coke_consumption_baseline",
+    "value": 29988.0,
+    "unit": "kg/year",
+    "role": "baseline",
+    "page": 21,
+    "quote": "Hard Coke Consumption in melting furnace kg/year 29,988",
+    "value_max": null
+   },
+   {
+    "name": "charcoal_consumption_baseline",
+    "value": 47880.0,
+    "unit": "kg/year",
+    "role": "baseline",
+    "page": 21,
+    "quote": "Charcoal Consumption in reheating furnace kg/year 47,880",
+    "value_max": null
+   },
+   {
+    "name": "production",
+    "value": 36000.0,
+    "unit": "kg/year",
+    "role": "baseline",
+    "page": 21,
+    "quote": "Production kg/year 36,000",
+    "value_max": null
+   },
+   {
+    "name": "melting_temperature",
+    "value": 950.0,
+    "unit": "oC",
+    "role": "operating",
+    "page": 21,
+    "quote": "Melting Furnace Temperature oC 950",
+    "value_max": null
+   },
+   {
+    "name": "reheating_temperature",
+    "value": 800.0,
+    "unit": "oC",
+    "role": "operating",
+    "page": 21,
+    "quote": "Reheating Furnace temperature oC 800",
+    "value_max": null
+   },
+   {
+    "name": "melting_furnace_efficiency_baseline",
+    "value": 3.91,
+    "unit": "%",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Efficiency of the furnace % age 3.91",
+    "value_max": null
+   },
+   {
+    "name": "reheating_furnace_efficiency_baseline",
+    "value": 0.99,
+    "unit": "%",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Efficiency of the furnace % age 0.99",
+    "value_max": null
+   },
+   {
+    "name": "hard_coke_consumption_proposed",
+    "value": 7817.0,
+    "unit": "kg/year",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Fuel Consumption Kg/year 29,988 7817",
+    "value_max": null
+   },
+   {
+    "name": "charcoal_consumption_proposed",
+    "value": 3160.0,
+    "unit": "kg/year",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Fuel Consumption Kg/year 47,880 3160",
+    "value_max": null
+   },
+   {
+    "name": "furnace_efficiency_proposed",
+    "value": 15.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Furnace Efficiency %age 3.91 15 0.99 15",
+    "value_max": null
+   },
+   {
+    "name": "melting_annual_operational_hours",
+    "value": 432.0,
+    "unit": "hours/year",
+    "role": "operating",
+    "page": 34,
+    "quote": "Annual operational hours Hours/year 432",
+    "value_max": null
+   },
+   {
+    "name": "reheating_annual_operational_hours",
+    "value": 864.0,
+    "unit": "hours/year",
+    "role": "operating",
+    "page": 34,
+    "quote": "Annual operational hours Hours/year 864",
+    "value_max": null
+   },
+   {
+    "name": "blower_rated_power",
+    "value": 3.73,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Rated Blower Power kW 3.73",
+    "value_max": null
+   },
+   {
+    "name": "hard_coke_price",
+    "value": 8.5,
+    "unit": "rs/kg",
+    "role": "price",
+    "page": 34,
+    "quote": "Cost of Fuel `./kg 8.5",
+    "value_max": null
+   },
+   {
+    "name": "charcoal_price",
+    "value": 22.5,
+    "unit": "rs/kg",
+    "role": "price",
+    "page": 34,
+    "quote": "Cost of Fuel `./kg 22.5",
+    "value_max": null
+   },
+   {
+    "name": "electricity_price",
+    "value": 2.3,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 34,
+    "quote": "Cost of Electricity `./kWh 2.3",
+    "value_max": null
+   },
+   {
+    "name": "electricity_consumption_total",
+    "value": 4834.0,
+    "unit": "kWh/Year",
+    "role": "proposed",
+    "page": 37,
+    "quote": "Electricity consumption kWh/Year 4834",
+    "value_max": null
+   },
+   {
+    "name": "hard_coke_saving",
+    "value": 22171.0,
+    "unit": "kg/Year",
+    "role": "proposed",
+    "page": 37,
+    "quote": "Fuel savings(Melting furnace) kg/Year 22171",
+    "value_max": null
+   },
+   {
+    "name": "charcoal_saving",
+    "value": 44720.0,
+    "unit": "kg/Year",
+    "role": "proposed",
+    "page": 37,
+    "quote": "Fuel savings(Re-heating furnace) kg/Year 44720",
+    "value_max": null
+   },
+   {
+    "name": "hard_coke_calorific_value",
+    "value": 4500.0,
+    "unit": "kCal/kg",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Calorific value of hard coke kCal/kg 4500",
+    "value_max": null
+   },
+   {
+    "name": "charcoal_calorific_value",
+    "value": 6500.0,
+    "unit": "kCal/kg",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Calorific value of Charcoal kCal/kg 6500",
+    "value_max": null
+   },
+   {
+    "name": "hard_coke_per_batch",
+    "value": 208.0,
+    "unit": "kg",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Quantity of hard coke per batch kg 208",
+    "value_max": null
+   },
+   {
+    "name": "charcoal_per_batch",
+    "value": 333.0,
+    "unit": "kg",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Quantity of charcoal per batch kg 333",
+    "value_max": null
+   },
+   {
+    "name": "heat_supplied_melting_per_batch",
+    "value": 936000.0,
+    "unit": "kCal",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Heat Supplied by the fuel per batch kCal 936000",
+    "value_max": null
+   },
+   {
+    "name": "heat_supplied_reheating_per_batch",
+    "value": 2164500.0,
+    "unit": "kCal",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Heat Supplied by the fuel per batch kCal 2164500",
+    "value_max": null
+   },
+   {
+    "name": "Cost of melting furnace (structure, recuperator, blower etc.)",
+    "value": 245000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 29,
+    "quote": "Cost of melting furnace includes Furnace structure ... 2,45,000",
+    "value_max": null
+   },
+   {
+    "name": "Cost of reheating furnace (structure, recuperator, blower etc.)",
+    "value": 340000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 29,
+    "quote": "Cost of reheating furnace includes Furnace structure ... 3,40,000",
+    "value_max": null
+   },
+   {
+    "name": "Service charges",
+    "value": 150000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 29,
+    "quote": "Service charges ` 1,50,000",
+    "value_max": null
+   },
+   {
+    "name": "VAT",
+    "value": 73125.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 29,
+    "quote": "Vat ` 73,125",
+    "value_max": null
+   },
+   {
+    "name": "Transportation cost",
+    "value": 32906.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 29,
+    "quote": "Transportation Cost ` 32,906",
+    "value_max": null
+   },
+   {
+    "name": "Total equipment cost",
+    "value": 8.41,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 29,
+    "quote": "Total equipment Cost ` in lakh 8.41",
+    "value_max": null
+   },
+   {
+    "name": "Erection & commissioning cost",
+    "value": 0.29,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 29,
+    "quote": "Erection & Commissioning Cost ` in lakh 0.29",
+    "value_max": null
+   },
+   {
+    "name": "Contingency value",
+    "value": 0.59,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 29,
+    "quote": "Contingency Value ` in lakh 0.59",
+    "value_max": null
+   },
+   {
+    "name": "Total capital cost",
+    "value": 9.28,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 29,
+    "quote": "Total Capital Cost ` in lakh 9.28",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "Remaining 75% cost of the proposed project will be funded by the bank",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "Interest Rate %age 10.00% SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 37,
+    "quote": "Loan Tenure years 5.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 37,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "O & M Costs % on Plant & Equip 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 3.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "Annual Escalation %age 3.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "The Net present value of the investment at 10% works out to be",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 30,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 5 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "hard_coke_saving",
+    "expression": "hard_coke_consumption_baseline - hard_coke_consumption_proposed",
+    "stated_result": 22171.0,
+    "unit": "kg/yr",
+    "page": 34
+   },
+   {
+    "output": "charcoal_saving_calc",
+    "expression": "charcoal_consumption_baseline - charcoal_consumption_proposed",
+    "stated_result": 44720.0,
+    "unit": "kg/yr",
+    "page": 34
+   },
+   {
+    "output": "hard_coke_saving_value",
+    "expression": "hard_coke_saving * hard_coke_price",
+    "stated_result": 188455.0,
+    "unit": "rs/yr",
+    "page": 34
+   },
+   {
+    "output": "charcoal_saving_value",
+    "expression": "charcoal_saving_calc * charcoal_price",
+    "stated_result": 1006198.0,
+    "unit": "rs/yr",
+    "page": 34
+   },
+   {
+    "output": "electricity_kwh_melting",
+    "expression": "blower_rated_power * melting_annual_operational_hours",
+    "stated_result": 1611.0,
+    "unit": "kWh/yr",
+    "page": 34
+   },
+   {
+    "output": "electricity_kwh_reheating",
+    "expression": "blower_rated_power * reheating_annual_operational_hours",
+    "stated_result": 3223.0,
+    "unit": "kWh/yr",
+    "page": 34
+   },
+   {
+    "output": "monetary_saving_melting",
+    "expression": "hard_coke_saving_value - electricity_kwh_melting * electricity_price",
+    "stated_result": 184748.0,
+    "unit": "rs",
+    "page": 34
+   },
+   {
+    "output": "monetary_saving_reheating",
+    "expression": "charcoal_saving_value - electricity_kwh_reheating * electricity_price",
+    "stated_result": 998786.0,
+    "unit": "rs",
+    "page": 34
+   },
+   {
+    "output": "annual_savings",
+    "expression": "monetary_saving_melting + monetary_saving_reheating",
+    "stated_result": 1183534.0,
+    "unit": "rs",
+    "page": 34
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "hard coke",
+   "s1_unit": "kg",
+   "s1_annual_before": 29988.0,
+   "s1_annual_after": 7817.0,
+   "s1_price_per_unit": 8.5,
+   "s2_carrier": "charcoal",
+   "s2_unit": "kg",
+   "s2_annual_before": 47880.0,
+   "s2_annual_after": 3160.0,
+   "s2_price_per_unit": 22.5,
+   "s3_carrier": "electricity",
+   "s3_unit": "kWh",
+   "s3_annual_before": 0.0,
+   "s3_annual_after": 4834.08,
+   "s3_price_per_unit": 2.3
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-melting-and-re-heating-furnace-250kg",
+  "sector": "bhubaneshwar brass",
+  "cluster": "bhubaneshwar-brass-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "melting_furnace_capacity",
+    "value": 250.0,
+    "unit": "kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "hard_coke_consumption_baseline",
+    "value": 29988.0,
+    "unit": "kg/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "charcoal_consumption_baseline",
+    "value": 47880.0,
+    "unit": "kg/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "production",
+    "value": 36000.0,
+    "unit": "kg/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "melting_temperature",
+    "value": 950.0,
+    "unit": "oC",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "reheating_temperature",
+    "value": 800.0,
+    "unit": "oC",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "melting_furnace_efficiency_baseline",
+    "value": 3.91,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "reheating_furnace_efficiency_baseline",
+    "value": 0.99,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "melting_annual_operational_hours",
+    "value": 432.0,
+    "unit": "hours/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "reheating_annual_operational_hours",
+    "value": 864.0,
+    "unit": "hours/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "hard_coke_price",
+    "value": 8.5,
+    "unit": "rs/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "charcoal_price",
+    "value": 22.5,
+    "unit": "rs/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_price",
+    "value": 2.3,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "hard_coke_calorific_value",
+    "value": 4500.0,
+    "unit": "kCal/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "charcoal_calorific_value",
+    "value": 6500.0,
+    "unit": "kCal/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "hard_coke_per_batch",
+    "value": 208.0,
+    "unit": "kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "charcoal_per_batch",
+    "value": 333.0,
+    "unit": "kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "heat_supplied_melting_per_batch",
+    "value": 936000.0,
+    "unit": "kCal",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "heat_supplied_reheating_per_batch",
+    "value": 2164500.0,
+    "unit": "kCal",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-melting-and-re-heating-furnace-250kg",
+  "measures": [
+   {
+    "title": "Melting furnace combustion and heat-transfer upgrade",
+    "technology": "furnace_efficiency",
+    "calculator_name": null,
+    "description": "The melting furnace (250 kg capacity, 950 \u00b0C melt) burns about 29,988 kg/yr of hard coke and 47,880 kg/yr of charcoal in the unit's data. The recorded melting efficiency of 3.91% is far below what a brass melting furnace normally achieves, so the figure needs checking. Options: refractory and lid sealing to cut heat loss, burner or grate tuning for better combustion, and charge preheating. Savings cannot be quantified yet because the target efficiency is missing.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured melting furnace efficiency (or a fuel-to-metal energy balance) to confirm the 3.91% baseline",
+     "Target efficiency after refractory/lid/combustion upgrade",
+     "Investment quote for refractory and lid works",
+     "Flue gas temperature and excess air at the melting furnace"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Reheating furnace efficiency and wall insulation",
+    "technology": "furnace_efficiency",
+    "calculator_name": null,
+    "description": "The reheating furnace (800 \u00b0C, 864 h/yr) burns about 47,880 kg/yr of charcoal in the unit's data. Its recorded efficiency of 0.99% is implausibly low, so either the figure or the measurement is wrong. Insulating the furnace walls, roof and door, and sealing openings, would cut radiation and leakage losses at 800 \u00b0C. The saving cannot be computed yet because the surface area, surface temperatures and the target efficiency are missing.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured reheating furnace efficiency and a heat balance to confirm the 0.99% baseline",
+     "External surface area and surface temperatures of the reheating furnace",
+     "Existing refractory/insulation type and thickness",
+     "Target efficiency and insulation investment quote"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Waste heat recovery from reheating furnace flue gas",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Flue gas leaving the reheating furnace at 800 \u00b0C carries heat that can preheat combustion air or the charge (billets/ingots) before reheating. Recovering this heat reduces charcoal use for the same output. The saving needs the flue gas flow and the temperature gain achieved, which the unit has not measured.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas or combustion air mass flow (kg/hr or m3/hr)",
+     "Flue gas temperature at the stack and the target air or charge temperature gain (\u00b0C)",
+     "Fuel calorific value and heater efficiency (available in part; confirm)",
+     "Recuperator or preheater investment quote"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Switch from hard coke and charcoal to producer gas, LPG or electric melting",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "Hard coke (Rs 8.5/kg) and charcoal (Rs 22.5/kg) are the two main fuels, costing about Rs 1.33 million a year on the unit's figures. Charcoal is the costlier per kcal. A gasifier or LPG-fired burner, or an electric induction melter, could deliver the same heat at lower fuel cost and with better control. The new fuel cost and efficiency are not in the unit data, so the saving cannot be computed.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Proposed new fuel or electricity tariff and calorific value",
+     "Proposed burner or gasifier efficiency",
+     "Investment quote for the gasifier, burner or induction melter",
+     "Confirmation that the existing furnace can be converted"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Batch charge and furnace operating practice (housekeeping)",
+    "technology": "housekeeping_management",
+    "calculator_name": null,
+    "description": "The unit's data imply about 144 melting batches a year (about 208 kg coke or 333 kg charcoal per batch), with 432 melting hours and 864 reheating hours. Practices such as full-load batching, pre-heating charge, closing furnace lids between charges, avoiding idle running, and logging fuel per batch could reduce fuel per kg of production (36,000 kg/yr). The saving cannot be computed without a baseline of idle time and fuel per batch.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Idle or standby hours of the melting and reheating furnaces",
+     "Fuel use per batch logged over several batches",
+     "Batch size and charge weight records",
+     "Fuel-use log for the reheating furnace"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: the unit has no energy bills, no equipment list and no tariff records, so electricity use cannot be audited. The stated furnace efficiencies (melting 3.91%, reheating 0.99%) are implausibly low. The per-batch heat supplied equals the fuel calorific value (208 kg x 4,500 kcal/kg = 936,000 kcal; 333 kg x 6,500 kcal/kg = 2,164,500 kcal), so the efficiency figures may be a different measure. Confirm them with a heat balance before relying on any furnace savings. Annual fuel cost on the given prices is about Rs 0.25 million for hard coke and Rs 1.08 million for charcoal. Hard coke and charcoal use also imply roughly 144 batches a year in both furnaces."
+  ]
+ },
+ "seconds": 20.775182334240526,
+ "cost_usd": 0.003242075
+}

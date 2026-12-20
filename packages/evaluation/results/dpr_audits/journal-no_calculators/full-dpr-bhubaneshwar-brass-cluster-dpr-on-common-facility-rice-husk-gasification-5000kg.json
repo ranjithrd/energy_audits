@@ -1,0 +1,976 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-rice-husk-gasification-5000kg",
+  "cluster": "bhubaneshwar-brass-cluster",
+  "technology": "fuel_switch_gasifier",
+  "calculator_name": "fuel_switch",
+  "baseline_fields": {
+   "hard_coke_consumption": 60048.0,
+   "charcoal_consumption": 95760.0,
+   "production_per_unit": 72000.0,
+   "hard_coke_calorific_value": 4500.0,
+   "charcoal_calorific_value": 6500.0,
+   "existing_melting_furnace_efficiency": 3.91,
+   "existing_reheating_furnace_efficiency": 0.99
+  },
+  "formula": "rice_husk_melting_gasifier = 60048*4500/(0.75*2500)\nrice_husk_melting = 144115*(3.91/25)\nrice_husk_reheating_gasifier = 95760*6500/(0.75*2500)\nrice_husk_reheating = 331968*(0.99/25)\nhard_coke_cost_present = 60048*8.5\nrice_husk_cost_melting = 22540*1.5\ncharcoal_cost_present = 95760*22.5\nrice_husk_cost_reheating = 13146*1.5\nmonetary_saving_melting = 510408-33809\nmonetary_saving_reheating = 2154600-19719\nelectricity_cost_year = 14515*2.3\nannual_savings_rs = 476599+2134881-33385",
+  "annual_savings_value": 2578000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 3840000.0,
+  "payback_years": 1.49,
+  "irr": 0.4798,
+  "npv": 5572000.0,
+  "co2_savings_tonnes_per_year": 439.0,
+  "source_document": "Bhubaneshwar_brass_cluster/DPR_on_Common_Facility_Rice_Husk_Gasification_5000kg.pdf",
+  "source_page": 10,
+  "measure_title": "Rice Husk Gasifier for Melting and Reheating Process (500 kg)",
+  "energy_source": "rice husk (replacing hard coke in melting furnace and charcoal in reheating furnace)",
+  "roi": 0.2741,
+  "dscr": 2.76,
+  "annual_energy_savings_value": 60048.0,
+  "annual_energy_savings_unit": "kg/yr",
+  "inputs": [
+   {
+    "name": "melting_batch_quantity",
+    "value": 500.0,
+    "unit": "kg",
+    "role": "proposed",
+    "page": 31,
+    "quote": "Quantity of production per batch ... 500",
+    "value_max": null
+   },
+   {
+    "name": "melting_furnace_temperature",
+    "value": 950.0,
+    "unit": "oC",
+    "role": "operating",
+    "page": 20,
+    "quote": "Melting Furnace Temperature ... 950",
+    "value_max": null
+   },
+   {
+    "name": "reheating_furnace_temperature",
+    "value": 800.0,
+    "unit": "oC",
+    "role": "operating",
+    "page": 20,
+    "quote": "Reheating Furnace Temperature ... 800",
+    "value_max": null
+   },
+   {
+    "name": "hard_coke_consumption",
+    "value": 60048.0,
+    "unit": "kg/year",
+    "role": "baseline",
+    "page": 20,
+    "quote": "Hard Coke Consumption in melting furnace ... 60,048",
+    "value_max": null
+   },
+   {
+    "name": "charcoal_consumption",
+    "value": 95760.0,
+    "unit": "kg/year",
+    "role": "baseline",
+    "page": 20,
+    "quote": "Charcoal Consumption in reheating furnace ... 95,760",
+    "value_max": null
+   },
+   {
+    "name": "production_per_unit",
+    "value": 72000.0,
+    "unit": "kg/year",
+    "role": "baseline",
+    "page": 20,
+    "quote": "Production of a unit ... 72,000",
+    "value_max": null
+   },
+   {
+    "name": "hard_coke_cost",
+    "value": 8.5,
+    "unit": "rs/kg",
+    "role": "price",
+    "page": 20,
+    "quote": "Cost of Hard Coke ... 8.5",
+    "value_max": null
+   },
+   {
+    "name": "charcoal_cost",
+    "value": 22.5,
+    "unit": "rs/kg",
+    "role": "price",
+    "page": 20,
+    "quote": "Cost of Charcoal ... 22.5",
+    "value_max": null
+   },
+   {
+    "name": "hard_coke_calorific_value",
+    "value": 4500.0,
+    "unit": "kcal/kg",
+    "role": "baseline",
+    "page": 33,
+    "quote": "Calorific Value of Hard Coke, Kcal/Kg ... 4500",
+    "value_max": null
+   },
+   {
+    "name": "charcoal_calorific_value",
+    "value": 6500.0,
+    "unit": "kcal/kg",
+    "role": "baseline",
+    "page": 33,
+    "quote": "Calorific Value of Charcoal, Kcal/Kg ... 6500",
+    "value_max": null
+   },
+   {
+    "name": "rice_husk_calorific_value",
+    "value": 2500.0,
+    "unit": "kcal/kg",
+    "role": "proposed",
+    "page": 33,
+    "quote": "Calorific Value of Rice Husk, Kcal/Kg ... 2500",
+    "value_max": null
+   },
+   {
+    "name": "gasifier_efficiency",
+    "value": 75.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 33,
+    "quote": "Gasifier Efficiency, % ... 75",
+    "value_max": null
+   },
+   {
+    "name": "existing_melting_furnace_efficiency",
+    "value": 3.91,
+    "unit": "%",
+    "role": "baseline",
+    "page": 33,
+    "quote": "Efficiency of existing melting furnace, % ... 3.91",
+    "value_max": null
+   },
+   {
+    "name": "existing_reheating_furnace_efficiency",
+    "value": 0.99,
+    "unit": "%",
+    "role": "baseline",
+    "page": 33,
+    "quote": "Efficiency of existing reheating furnace, % ... 0.99",
+    "value_max": null
+   },
+   {
+    "name": "pg_furnace_efficiency",
+    "value": 25.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 33,
+    "quote": "Efficiency of proposed producer gas fired melting furnace, % ... 25",
+    "value_max": null
+   },
+   {
+    "name": "rice_husk_cost",
+    "value": 1.5,
+    "unit": "rs/kg",
+    "role": "price",
+    "page": 38,
+    "quote": "Rice Husk consumption(Melting furnace) ... Cost ... 1.5",
+    "value_max": null
+   },
+   {
+    "name": "electricity_consumption",
+    "value": 14515.0,
+    "unit": "kWh/year",
+    "role": "operating",
+    "page": 38,
+    "quote": "Electricity consumption ... 14515",
+    "value_max": null
+   },
+   {
+    "name": "electricity_cost",
+    "value": 2.3,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 38,
+    "quote": "Cost of electricity ... 2.3",
+    "value_max": null
+   },
+   {
+    "name": "rated_blower_power_gasifier",
+    "value": 5.6,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Rated Blower power of Gasifier ... 5.6",
+    "value_max": null
+   },
+   {
+    "name": "melting_operating_hours",
+    "value": 432.0,
+    "unit": "hours/year",
+    "role": "operating",
+    "page": 34,
+    "quote": "Annual operational hours ... 432",
+    "value_max": null
+   },
+   {
+    "name": "reheating_operating_hours",
+    "value": 864.0,
+    "unit": "hours/year",
+    "role": "operating",
+    "page": 34,
+    "quote": "Annual operational hours ... 864",
+    "value_max": null
+   },
+   {
+    "name": "Cost of gasifier",
+    "value": 15.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Cost of Gasifier ... 15.00",
+    "value_max": null
+   },
+   {
+    "name": "PG fired melting furnace",
+    "value": 5.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Cost of PG fired melting furnace ... 5.50",
+    "value_max": null
+   },
+   {
+    "name": "PG fired reheating furnace",
+    "value": 6.45,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Cost of PG fired reheating furnace ... 6.45",
+    "value_max": null
+   },
+   {
+    "name": "Service charges",
+    "value": 2.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Service charges ... 2.50",
+    "value_max": null
+   },
+   {
+    "name": "VAT",
+    "value": 3.37,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Vat ... 3.37",
+    "value_max": null
+   },
+   {
+    "name": "Transportation cost",
+    "value": 1.52,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Transportation Cost ... 1.52",
+    "value_max": null
+   },
+   {
+    "name": "Total equipment cost",
+    "value": 34.34,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Total Equipment Cost ... 34.34",
+    "value_max": null
+   },
+   {
+    "name": "Erection and commissioning",
+    "value": 1.37,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Erection & Commissioning Cost ... 1.37",
+    "value_max": null
+   },
+   {
+    "name": "Contingency / miscellaneous",
+    "value": 2.7,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Contingency Value ... 2.70",
+    "value_max": null
+   },
+   {
+    "name": "Total capital cost",
+    "value": 38.4,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Total Capital Cost ... 38.40",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Remaining 75 % cost of the proposed project will be funded by the bank",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Entrepreneur will contribute 25 % of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "Interest Rate ... 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 38,
+    "quote": "Loan Tenure ... 5.00",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 38,
+    "quote": "Moratorium Period ... 6.00",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "O & M Costs ... % on Plant & Equip ... 5.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 3.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "Annual Escalation ... 3.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "St. line Depn. ... 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "IT Depreciation ... 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "Income Tax ... 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "The Net present value of the project investment at 10 % works out to be",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 29,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "rice_husk_melting_gasifier",
+    "expression": "60048*4500/(0.75*2500)",
+    "stated_result": 144115.0,
+    "unit": "kg/year",
+    "page": 33
+   },
+   {
+    "output": "rice_husk_melting",
+    "expression": "144115*(3.91/25)",
+    "stated_result": 22540.0,
+    "unit": "kg/year",
+    "page": 33
+   },
+   {
+    "output": "rice_husk_reheating_gasifier",
+    "expression": "95760*6500/(0.75*2500)",
+    "stated_result": 331968.0,
+    "unit": "kg/year",
+    "page": 33
+   },
+   {
+    "output": "rice_husk_reheating",
+    "expression": "331968*(0.99/25)",
+    "stated_result": 13146.0,
+    "unit": "kg/year",
+    "page": 33
+   },
+   {
+    "output": "hard_coke_cost_present",
+    "expression": "60048*8.5",
+    "stated_result": 510408.0,
+    "unit": "rs/year",
+    "page": 34
+   },
+   {
+    "output": "rice_husk_cost_melting",
+    "expression": "22540*1.5",
+    "stated_result": 33809.0,
+    "unit": "rs/year",
+    "page": 34
+   },
+   {
+    "output": "charcoal_cost_present",
+    "expression": "95760*22.5",
+    "stated_result": 2154600.0,
+    "unit": "rs/year",
+    "page": 34
+   },
+   {
+    "output": "rice_husk_cost_reheating",
+    "expression": "13146*1.5",
+    "stated_result": 19719.0,
+    "unit": "rs/year",
+    "page": 34
+   },
+   {
+    "output": "monetary_saving_melting",
+    "expression": "510408-33809",
+    "stated_result": 476599.0,
+    "unit": "rs/year",
+    "page": 34
+   },
+   {
+    "output": "monetary_saving_reheating",
+    "expression": "2154600-19719",
+    "stated_result": 2134881.0,
+    "unit": "rs/year",
+    "page": 34
+   },
+   {
+    "output": "electricity_cost_year",
+    "expression": "14515*2.3",
+    "stated_result": 33385.0,
+    "unit": "rs/year",
+    "page": 34
+   },
+   {
+    "output": "annual_savings_rs",
+    "expression": "476599+2134881-33385",
+    "stated_result": 2578095.0,
+    "unit": "rs/year",
+    "page": 34
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "hard coke",
+   "s1_unit": "kg",
+   "s1_annual_before": 60048.0,
+   "s1_annual_after": 0.0,
+   "s1_price_per_unit": 8.5,
+   "s2_carrier": "charcoal",
+   "s2_unit": "kg",
+   "s2_annual_before": 95760.0,
+   "s2_annual_after": 0.0,
+   "s2_price_per_unit": 22.5,
+   "s3_carrier": "rice husk (incl. electricity added, as husk-kg equivalent)",
+   "s3_unit": "kg",
+   "s3_annual_before": 0.0,
+   "s3_annual_after": 57941.88341333333,
+   "s3_price_per_unit": 1.5
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-rice-husk-gasification-5000kg",
+  "sector": "bhubaneshwar brass",
+  "cluster": "bhubaneshwar-brass-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "thermal system",
+    "type": "thermal_system",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 432.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "melting_furnace_temperature",
+    "value": 950.0,
+    "unit": "oC",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "reheating_furnace_temperature",
+    "value": 800.0,
+    "unit": "oC",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "hard_coke_consumption",
+    "value": 60048.0,
+    "unit": "kg/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "charcoal_consumption",
+    "value": 95760.0,
+    "unit": "kg/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "production_per_unit",
+    "value": 72000.0,
+    "unit": "kg/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "hard_coke_cost",
+    "value": 8.5,
+    "unit": "rs/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "charcoal_cost",
+    "value": 22.5,
+    "unit": "rs/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "hard_coke_calorific_value",
+    "value": 4500.0,
+    "unit": "kcal/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "charcoal_calorific_value",
+    "value": 6500.0,
+    "unit": "kcal/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_melting_furnace_efficiency",
+    "value": 3.91,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_reheating_furnace_efficiency",
+    "value": 0.99,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_consumption",
+    "value": 14515.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_cost",
+    "value": 2.3,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "melting_operating_hours",
+    "value": 432.0,
+    "unit": "hours/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "reheating_operating_hours",
+    "value": 864.0,
+    "unit": "hours/year",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 2.3,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-rice-husk-gasification-5000kg",
+  "measures": [
+   {
+    "title": "Rice husk gasifier replacing hard coke and charcoal in brass melting/reheating",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "input_sources: unit:spot_readings[2] hard_coke_consumption 60,048 kg/yr; unit:spot_readings[3] charcoal_consumption 95,760 kg/yr; unit:spot_readings[7] hard_coke CV 4,500 kcal/kg; unit:spot_readings[8] charcoal CV 6,500 kcal/kg; unit:spot_readings[5] hard_coke_cost Rs 8.5/kg; unit:spot_readings[6] charcoal_cost Rs 22.5/kg; unit:spot_readings[11] electricity 14,515 kWh/yr at unit:spot_readings[12] Rs 2.3/kWh (unchanged); unit:spot_readings[4] production 72,000 kg/yr.\nMethod (hand calculation): Fuel heat today = 60,048x4,500 + 95,760x6,500 = 892.7 million kcal/yr; fuel cost today = Rs 5.10 lakh (coke) + Rs 21.55 lakh (charcoal) = Rs 26.65 lakh/yr. Gasifier heat scaled on the Jagadhri DPR ratio (225 kg wood x 3,500 kcal vs 112 kg coke x 6,000 kcal, i.e. about 1.17x coke heat input): rice husk input about 1,046 million kcal/yr = about 299 t/yr at an assumed 3,500 kcal/kg (wood CV used as proxy; husk CV to be measured). At Rs 1.8/kg (rice husk price from Warangal rice mills case) that is Rs 5.38 lakh/yr. Ancillary cost from Jagadhri DPR per 600 kg batch (electricity Rs 41 + manpower Rs 80 + pilot furnace oil Rs 200 = Rs 321/batch) x 120 batches/yr (72,000 kg / 600 kg) = Rs 0.39 lakh/yr. Proposed energy cost = 5.38 + 0.39 + 0.33 (electricity, unchanged) = Rs 6.10 lakh/yr. Saving = Rs 26.98 - 6.10 = about Rs 20.9 lakh/yr (about 77% of today's energy bill; Jagadhri DPR achieved 83% on coke). Investment: Jagadhri 600 kg gasifier Rs 16.38 lakh for about 806 million kcal/yr coke heat; scaled to 893 million kcal/yr gives about Rs 18.1 lakh. Payback = 18.1 / 20.9 = 0.87 years.\nBorrowed/ to confirm: rice husk CV and price, gasifier efficiency and sizing (multiple modules may be needed), batch count, ancillary costs, investment scale. Electricity for gasifier fan/blower not included. Overlaps with furnace-side measures below: they are alternatives, not additive.",
+    "annual_savings_value": 2088486.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 1813000.0,
+    "payback_years": 0.87,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-12-wood-gasifier-for-coke-fired-brass-melting-furnace-jagadhri-cluster",
+      "text": "Wood Gasifier for Coke Fired Brass Melting (600 kg)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: coke.\nAnnual savings Rs 17.62 lakh, energy saved 134.4 tonne/year, investment Rs 16.38 lakh, payback 0.93 years.\nInputs: pit furnace capacity 600 kg/batch; brass melted per batch 600 kg/batch; coke consumption per batch 112 kg/batch; melting temperature 970 \u00b0C; pit furnace efficiency 10.81 %; coke calorific value 6000 kCal/kg; typical unit coke consumption 96 tonne/annum; batches per day 4 batch/day",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-12-wood-gasifier-for-coke-fired-brass-melting-furnace-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03903,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/12_Wood_gasifier_for_coke_fired_brass_melting_furnace_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       17,
+       19,
+       22,
+       27,
+       28,
+       31,
+       33,
+       34,
+       36,
+       37
+      ]
+     },
+     {
+      "chunk_id": "manual-jagadhri-brass-and-aluminium-cluster-01-wood-gasifier-for-brass-and-aluminium-me",
+      "text": "Wood gasifier for Brass and Aluminium melting furnaces\nCluster manual: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: Coke fired and furnace oil fired pit melting furnaces. Proposed: Wood gasifier (GT-700, 200 kW) for melting furnaces.\nFigures are for one unit: annual savings Rs 11.30 lakh, investment Rs 15.00 lakh, payback 1.30 years.\nInputs: number of units 175 units; operating hours per day 12 hours/day; operating days per year 300 days/annum; electricity price 4.5 rs; furnace oil price 30 rs; imported coke price 19000 rs; wood price 2500 rs; cluster electricity consumption 25 GWh",
+      "source_id": "manual-jagadhri-brass-and-aluminium-cluster-01-wood-gasifier-for-brass-and-aluminium-me",
+      "source_type": "manual",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.0378,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_Brass_and_Aluminium_Cluster/Jagadhri_Brass_and_Aluminium_Cluster.pdf",
+      "source_pages": [
+       37,
+       38,
+       39,
+       49,
+       52,
+       68
+      ]
+     },
+     {
+      "chunk_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "text": "Waste heat recovery from flue gas by air pre-heater (3 TPH, chapter and summary row)\nCluster manual: warangal-rice-mills-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Boiler flue gas exhausted at 170 C to chimney. Proposed: Air pre-heater recovering flue gas heat for combustion air.\nFigures are for one unit: annual savings Rs 97,237, investment Rs 2.00 lakh, payback 2.00 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg",
+      "source_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "source_type": "manual",
+      "cluster": "warangal-rice-mills-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03132,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Warangal_rice_mills_cluster/Warangal_Rice.pdf",
+      "source_pages": [
+       63,
+       64,
+       65,
+       73
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Improved pit melting furnace (modified refractory/design) for brass melting",
+    "technology": "furnace_efficiency",
+    "calculator_name": null,
+    "description": "The unit's melting furnace is recorded at 3.91% efficiency (unit:spot_readings[9]) against 10.8-12.3% in Jagadhri pit furnaces. A modified pit furnace raised efficiency from 11.4% to 12.3% and cut coke use by 7.5% in the DPR, for about Rs 50,000. This is an alternative to, not an addition to, the gasifier above, because it acts on the same fuel. Quantify once the gasifier path is decided, or if the gasifier is rejected.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-05-modified-pit-furnace-for-brass-600-kg-jagadhri-cluster",
+      "text": "Modified Pit Furnace for Brass Melting (600 kg batch capacity)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: furnace_efficiency (calculator boiler_combustion). Energy source: coke.\nAnnual savings Rs 1.58 lakh, energy saved 7.2 tonne/year, investment Rs 50,000, payback 0.32 years.\nInputs: batch capacity 600 kg/batch; brass per batch 600 kg/batch; coke per batch 80 kg/batch; batches per day 4 batches/day; operating hours per day 12 hours; shifts per day 1 shifts; working days 300 days/annum; melting temperature 1021 oC",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-05-modified-pit-furnace-for-brass-600-kg-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "furnace_efficiency",
+      "score": 0.03693,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/05_Modified_Pit_Furnace_for_brass_600_kg_Jagadhri_cluster.pdf",
+      "source_pages": [
+       17,
+       18,
+       19,
+       22,
+       23,
+       25,
+       26,
+       28,
+       31,
+       33,
+       34
+      ]
+     },
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-03-energy-efficient-pit-furnace-600-kg-jagadhri-cluster",
+      "text": "Energy Efficient Pit Furnace for Brass Melting (600 kg)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: coke.\nAnnual savings Rs 3.17 lakh, energy saved 14.4 tonne/year, investment Rs 95,000, payback 0.30 years.\nInputs: brass melted per batch 600 kg/batch; coke consumption per batch 80 kg/batch; batches per day 4 batch/day; working days 300 days/annum; shifts per day 1 shifts; present coke consumption 96 tonnes/annum; coke saving pct 15 %; cost of coke rs per kg 22 Rs/kg",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-03-energy-efficient-pit-furnace-600-kg-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03394,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/03_Energy_Efficient_Pit_Furnace_600_kg_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       17,
+       18,
+       19,
+       23,
+       25,
+       26,
+       31,
+       32,
+       34,
+       35
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured melting furnace fuel rate per batch and batch size (kg/batch)",
+     "Measured flue gas temperature and furnace surface losses",
+     "Which fuel (hard coke or charcoal) is charged to the melting furnace and its share of the 60 t/yr and 96 t/yr",
+     "Confirmation of the 3.91% efficiency reading",
+     "Installed cost quote for the modification"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Waste heat recovery from melting pit furnace flue gas (charge or combustion air preheat)",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Melting furnace flue gas leaves at about 500-550 C and is not recovered in the unit. A recuperator or charge-preheat system on the pit furnace recovers part of that heat. Precedents report savings of Rs 1.6-1.9 lakh/yr at an investment of Rs 30,000-50,000 per 600 kg pit furnace, with payback under 0.4 years. This overlaps with the gasifier and furnace-modification options (alternatives on the same fuel), so compare before adding. Quantify with the flue gas flow and temperature data below.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jagadhri-brass-and-aluminium-cluster-03-waste-heat-recovery-system-for-pit-furna",
+      "text": "Waste heat recovery system for Pit furnaces\nCluster manual: jagadhri-brass-and-aluminium-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Pit furnaces venting hot flue gases without heat recovery. Proposed: Waste heat recovery system for pre-heating charge and/or combustion air.\nFigures are for one unit: annual savings Rs 1.92 lakh, investment Rs 30,000, payback 0.17 years.\nInputs: number of units 175 units; operating hours per day 12 hours/day; operating days per year 300 days/annum; electricity price 4.5 rs; furnace oil price 30 rs; imported coke price 19000 rs; wood price 2500 rs; cluster electricity consumption 25 GWh",
+      "source_id": "manual-jagadhri-brass-and-aluminium-cluster-03-waste-heat-recovery-system-for-pit-furna",
+      "source_type": "manual",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03505,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Jagadhri_Brass_and_Aluminium_Cluster/Jagadhri_Brass_and_Aluminium_Cluster.pdf",
+      "source_pages": [
+       41,
+       42,
+       49,
+       52,
+       68
+      ]
+     },
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-07-waste-heat-recovery-for-coke-fired-pit-furnace-600kg-jagadhri-cluster",
+      "text": "Waste Heat Recovery System for Coke Fired Pit Furnaces (Brass Melting)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: coke.\nAnnual savings Rs 1.58 lakh, energy saved 7.2 tonne/year, investment Rs 50,000, payback 0.32 years.\nInputs: coke consumption annual 96 tonne/annum; coke sec typical unit 0.133 tonne/ tonne of production; average production 720 tonne; pit furnace sec avg 0.13 SEC cluster average; pit furnace capacity 600 kg/batch; brass melted per batch 600 kg/batch; furnace oil per batch table 80 kg/batch; melting temperature measured 1021 oC",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-07-waste-heat-recovery-for-coke-fired-pit-furnace-600kg-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.033,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/07_Waste_heat_recovery_for_coke_fired_pit_furnace_600kg_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       17,
+       18,
+       19,
+       25,
+       26,
+       28,
+       31,
+       32,
+       34
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas flow rate (m3/h) and measured temperature at the pit furnace outlet",
+     "Combustion air or charge temperature before and after recovery",
+     "Operating hours of the melting furnace (unit:spot_readings[13] gives 432 h/yr)",
+     "Fuel cost per kg for the charged fuel (unit:spot_readings[5] or [6])",
+     "Recuperator or heat-exchanger cost quote"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Recuperator / waste heat recovery on the reheating furnace (800 C, 864 h/yr)",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The reheating furnace runs at 800 C for 864 h/yr (unit:spot_readings[1], [14]) and is recorded at 0.99% efficiency, which points to very large flue losses. A recuperator preheating combustion air from flue gas, as in the Morbi roller-kiln case, is the standard fix, and the Jamnagar reheating-furnace DPRs show efficiency upgrades. The share of fuel used by the reheating furnace is not given in the unit data, so the saving cannot yet be calculated.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-morbi-cermaic-cluster-mrv-crm13",
+      "text": "Waste heat recovery in roller kiln using a recuperator to preheat combustion air (Morbi ceramic cluster)\nCluster: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: natural_gas.\nAnnual savings Rs 10.44 lakh, energy saved 69620 SCM/yr, investment Rs 8.46 lakh, payback 0.80 years.\nInputs: flue gas flow rate 3365 m3/hr; combustion air flow rate 2968 m3/hr; inlet combustion air temperature existing 40 \u00b0C; inlet combustion air temperature proposed 180 \u00b0C; outlet flue gas temperature existing 249 \u00b0C; outlet flue gas temperature proposed 125 \u00b0C; recuperator heat transfer area 32 m2; overall heat transfer coefficient 52 KCal/m2-hr-0C",
+      "source_id": "dpr-morbi-cermaic-cluster-mrv-crm13",
+      "source_type": "dpr",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.02996,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Cermaic_Cluster/MRV_CRM13.pdf",
+      "source_pages": [
+       10,
+       20,
+       22,
+       25,
+       26,
+       27,
+       32,
+       36
+      ]
+     },
+     {
+      "chunk_id": "dpr-jamnagar-brass-cluster-dpr-on-energy-efficient-gas-fired-reheating-furnace-2000-kg",
+      "text": "Energy Efficient Gas Fired Reheating Furnace (2000 kg/hr) replacing conventional oil-fired reheating furnace\nCluster: jamnagar-brass-cluster. Family: furnace_efficiency (calculator boiler_combustion). Energy source: natural gas (replacing furnace oil).\nAnnual savings Rs 16.33 lakh, energy saved 148120 litre/yr, investment Rs 18.70 lakh, payback 1.15 years.\nInputs: existing furnace capacity 2 TPH; existing operational hours 2000 Hrs/year; existing furnace efficiency indirect 18.73 %; existing furnace efficiency stated 18 % age; existing furnace efficiency direct 20.44 % age; spec oil consumption 37.03 litre/tonne; oil price 28 Rs/litre; annual production 4000 tonne",
+      "source_id": "dpr-jamnagar-brass-cluster-dpr-on-energy-efficient-gas-fired-reheating-furnace-2000-kg",
+      "source_type": "dpr",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "furnace_efficiency",
+      "score": 0.0365,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Jamnagar_brass_cluster/DPR_on_Energy_Efficient_Gas_Fired_Reheating_Furnace_2000_Kg.pdf",
+      "source_pages": [
+       11,
+       18,
+       24,
+       27,
+       30,
+       31,
+       33,
+       34,
+       37,
+       38
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Split of hard coke and charcoal between melting and reheating furnaces",
+     "Reheating furnace flue gas flow and outlet temperature",
+     "Reheating furnace fuel rate and fuel type",
+     "Verification of the 0.99% reheating efficiency reading"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: energy_bills is empty, so all costs come from spot readings (hard coke Rs 8.5/kg, charcoal Rs 22.5/kg, electricity Rs 2.3/kWh). Recorded efficiencies of 3.91% (melting) and 0.99% (reheating) are far below the 10-19% in cluster precedents and need verifying. Operating hours look inconsistent with fuel use: 432 h/yr melting plus 864 h/yr reheating with about 156 t/yr of fuel implies a heat rate of about 2 Gcal per operating hour. The unit name cites 5000 kg, but production is 72,000 kg/yr. The rice husk calorific value and price are not in the unit data and are borrowed from precedent (wood 3,500 kcal/kg, husk Rs 1.8/kg). Electricity is only about 1% of the energy bill (14,515 kWh, about Rs 0.33 lakh/yr), so no electricity measure is proposed."
+  ]
+ },
+ "seconds": 63.18914199993014,
+ "cost_usd": 0.00996378
+}

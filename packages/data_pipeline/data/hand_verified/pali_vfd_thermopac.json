@@ -1,0 +1,44 @@
+{
+  "source": "Pali_Textile_Cluster/pali_thermopac.pdf",
+  "verified_by": "Claude reading the PDF text before seeing any extraction; not yet checked by a person",
+  "headline": {"investment": 175000, "annual_savings": 357000, "npv": 1118000, "payback_years": 0.5, "irr_pct": 152.14, "roi_pct": 24.10, "dscr": 7.96, "co2_tonnes_per_year": 65},
+  "parameters": {
+    "rated_flow_m3_hr": 120,
+    "proposed_flow_m3_hr": 96,
+    "flow_ratio": 1.25,
+    "power_drawn_kw": 23,
+    "present_consumption_kwh": 165600,
+    "affinity_saving_kwh": 80812,
+    "vfd_self_consumption_pct": 4,
+    "vfd_self_consumption_kwh": 3232,
+    "tariff": 4.6
+  },
+  "cost_items": {"equipment": 1.5, "erection": 0.25},
+  "assumptions": {"interest_pct": 10, "loan_tenure_years": 5, "moratorium_months": 6, "om_cost": [4, 0.07], "om_escalation_pct": 5, "depreciation_book_pct": 5.28, "depreciation_it_pct": 80, "tax_pct": 33.99, "discount_rate_pct": 10, "analysis_years": 8},
+  "yearly": {
+    "1": {"total_saving": 3.57, "om_cost": 0.07, "interest": 0.15, "principal": 0.06, "book_depreciation": 0.09, "tax": 0.66, "pat": 2.59, "net_cash_inflow": 2.84, "dscr": 13.36},
+    "2": {"total_saving": 3.57, "om_cost": 0.07, "interest": 0.12, "principal": 0.12, "book_depreciation": 0.09, "tax": 1.05, "pat": 2.23, "net_cash_inflow": 2.44, "dscr": 10.19},
+    "3": {"total_saving": 3.57, "om_cost": 0.08, "interest": 0.11, "principal": 0.16, "book_depreciation": 0.09, "tax": 1.15, "pat": 2.14, "net_cash_inflow": 2.34, "dscr": 8.76},
+    "4": {"total_saving": 3.57, "om_cost": 0.08, "interest": 0.09, "principal": 0.24, "book_depreciation": 0.09, "tax": 1.16, "pat": 2.15, "net_cash_inflow": 2.33, "dscr": 7.12},
+    "5": {"total_saving": 3.57, "om_cost": 0.09, "interest": 0.05, "principal": 0.48, "book_depreciation": 0.09, "tax": 1.17, "pat": 2.17, "net_cash_inflow": 2.32, "dscr": 4.35},
+    "6": {"total_saving": 3.57, "om_cost": 0.09, "principal": 0.25, "book_depreciation": 0.09, "tax": 1.18, "pat": 2.20, "net_cash_inflow": 2.30, "dscr": 9.19},
+    "7": {"total_saving": 3.57, "om_cost": 0.09, "book_depreciation": 0.09, "tax": 1.18, "pat": 2.20, "net_cash_inflow": 2.29},
+    "8": {"total_saving": 3.57, "om_cost": 0.10, "book_depreciation": 0.09, "tax": 1.18, "pat": 2.20, "net_cash_inflow": 2.29}
+  },
+  "sensitivity": {
+    "pessimistic": {"irr_pct": 145.08, "npv": 10.55, "roi_pct": 24.04, "dscr": 7.58},
+    "base": {"irr_pct": 152.14, "npv": 11.18, "roi_pct": 24.10, "dscr": 7.96},
+    "optimistic": {"irr_pct": 159.18, "npv": 11.81, "roi_pct": 24.16, "dscr": 8.35}
+  },
+  "conflicts": {
+    "electricity_saving": [77578, 77587],
+    "payback_months": [6, 5],
+    "roi": [24.10, 24.01]
+  },
+  "report_errors_found_by_recomputing": {
+    "none_material": "23 kW x 24 x 300 = 165,600; 165,600 x (1 - 1/1.25^3) = 80,812; 77,578 x 4.6 = Rs 3.57 lakh. Headline savings reproduce exactly.",
+    "copy_paste": "section 4.3.1 mentions hot water storage tanks; sections mention 'one Stenter' for a thermopac pump",
+    "cluster_table": "table 1.1 prints electricity 51.3 MWh/year for the entire cluster, implausibly low",
+    "dscr_method": "average DSCR 7.96 is total inflow / total debt service, not the mean of the yearly ratios (8.83)"
+  }
+}

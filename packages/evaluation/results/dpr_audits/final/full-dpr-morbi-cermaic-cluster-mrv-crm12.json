@@ -1,0 +1,542 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-morbi-cermaic-cluster-mrv-crm12",
+  "cluster": "morbi-cermaic-cluster",
+  "technology": "vfd",
+  "calculator_name": "pump_fan_affinity",
+  "baseline_fields": {
+   "rated_capacity_main_motor": 90.0,
+   "press_electricity_consumption_baseline_table": 859694.0,
+   "present_electricity_consumption": 270158.0,
+   "specific_electricity_press": 0.23,
+   "production_per_day_floor_tile_unit": 5112.0
+  },
+  "formula": "electricity_saving_kwh = present_electricity_consumption - electricity_after_project\nannual_savings = electricity_saving_kwh * cost_of_electricity / 100000",
+  "annual_savings_value": 156000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 364000.0,
+  "payback_years": 2.33,
+  "irr": 0.1593,
+  "npv": 52000.0,
+  "co2_savings_tonnes_per_year": 32.0,
+  "source_document": "Morbi_Cermaic_Cluster/MRV_CRM12.pdf",
+  "source_page": 10,
+  "measure_title": "Variable Frequency Drive on Hydraulic Press",
+  "energy_source": "electricity",
+  "roi": 0.3178,
+  "dscr": 1.54,
+  "annual_energy_savings_value": 40524.0,
+  "annual_energy_savings_unit": "kWh/year",
+  "inputs": [
+   {
+    "name": "rated_capacity_main_motor",
+    "value": 90.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 24,
+    "quote": "one hydraulic press of rated capacity of main motor about 90 kW",
+    "value_max": null
+   },
+   {
+    "name": "press_electricity_consumption_baseline_table",
+    "value": 859694.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 20,
+    "quote": "Press | kWh/year | 8,59,694",
+    "value_max": null
+   },
+   {
+    "name": "present_electricity_consumption",
+    "value": 270158.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 25,
+    "quote": "Presently electricity consumption in hydraulic press is 2,70,158 kWh per year",
+    "value_max": null
+   },
+   {
+    "name": "electricity_after_project",
+    "value": 229634.0,
+    "unit": "MWh/year",
+    "role": "proposed",
+    "page": 25,
+    "quote": "Electricity consumption after project implemented | MWh/year | 229634",
+    "value_max": null
+   },
+   {
+    "name": "specific_electricity_press",
+    "value": 0.23,
+    "unit": "kWh/m2",
+    "role": "baseline",
+    "page": 20,
+    "quote": "Press | kWh/m2 | 0.23",
+    "value_max": null
+   },
+   {
+    "name": "electricity_saving_percent",
+    "value": 15.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 25,
+    "quote": "Implementation of this project results about 15% saving in electricity of present electricity consumption in hydraulic press",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 330.0,
+    "unit": "days/year",
+    "role": "operating",
+    "page": 25,
+    "quote": "Total working days | days/year | 330",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 24.0,
+    "unit": "hr/days",
+    "role": "operating",
+    "page": 26,
+    "quote": "Total operating hours | hr/days | 24",
+    "value_max": null
+   },
+   {
+    "name": "shifts_per_day",
+    "value": 3.0,
+    "unit": "Shifts",
+    "role": "operating",
+    "page": 34,
+    "quote": "No of Shifts per day | Shifts | 3",
+    "value_max": null
+   },
+   {
+    "name": "cost_of_electricity",
+    "value": 3.85,
+    "unit": "` /kWh",
+    "role": "price",
+    "page": 26,
+    "quote": "Cost of electricity | ` /kWh | 3.85",
+    "value_max": null
+   },
+   {
+    "name": "production_per_day_floor_tile_unit",
+    "value": 5112.0,
+    "unit": "m2 per day",
+    "role": "baseline",
+    "page": 24,
+    "quote": "production capacity of about 5112 m2 per day and one hydraulic press",
+    "value_max": null
+   },
+   {
+    "name": "Cost of VFD equipment",
+    "value": 2.85,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Cost of VFD equipment | ` (in lakh) | 2.85",
+    "value_max": null
+   },
+   {
+    "name": "Erection & Commissioning cost",
+    "value": 0.29,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Erection & Commissioning cost | ` (in lakh) | 0.29",
+    "value_max": null
+   },
+   {
+    "name": "Interest during implementation",
+    "value": 0.08,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Interest during implementation | ` (in lakh) | 0.08",
+    "value_max": null
+   },
+   {
+    "name": "Taxes (VAT)",
+    "value": 0.14,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Taxes( VAT) | ` (in lakh) | 0.14",
+    "value_max": null
+   },
+   {
+    "name": "Other misc. cost",
+    "value": 0.29,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Other misc. cost | ` (in lakh) | 0.29",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 3.64,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Total cost | ` (in lakh) | 3.64",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "Interest Rate | % | 10.00",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 4.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 34,
+    "quote": "Loan Tenure | years | 4",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 34,
+    "quote": "Moratorium Period | Months | 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "O & M Costs | % on Plant & Equip | 5.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 3.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "Annual Escalation | % | 3.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "St. line Depn. | %age | 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "IT Depreciation | %age | 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "Income Tax | %age | 33.99",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "electricity_saving_kwh",
+    "expression": "present_electricity_consumption - electricity_after_project",
+    "stated_result": 40524.0,
+    "unit": "kWh/year",
+    "page": 25
+   },
+   {
+    "output": "annual_savings",
+    "expression": "electricity_saving_kwh * cost_of_electricity / 100000",
+    "stated_result": 1.56,
+    "unit": "lakh/year",
+    "page": 25
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 270158.0,
+   "s1_annual_after": 229634.0,
+   "s1_price_per_unit": 3.85
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-morbi-cermaic-cluster-mrv-crm12",
+  "sector": "morbi cermaic",
+  "cluster": "morbi-cermaic-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "motor",
+    "type": "motor",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 7920.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "rated_capacity_main_motor",
+    "value": 90.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "press_electricity_consumption_baseline_table",
+    "value": 859694.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "present_electricity_consumption",
+    "value": 270158.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "specific_electricity_press",
+    "value": 0.23,
+    "unit": "kWh/m2",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_days",
+    "value": 330.0,
+    "unit": "days/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 24.0,
+    "unit": "hr/days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "shifts_per_day",
+    "value": 3.0,
+    "unit": "Shifts",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "cost_of_electricity",
+    "value": 3.85,
+    "unit": "` /kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "production_per_day_floor_tile_unit",
+    "value": 5112.0,
+    "unit": "m2 per day",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 3.85,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-morbi-cermaic-cluster-mrv-crm12",
+  "measures": [
+   {
+    "title": "Energy-efficient press drive (servo or energy-recovering hydraulic press) replacing conventional hydraulic press",
+    "technology": "process_equipment",
+    "calculator_name": null,
+    "description": "The unit runs one 90 kW press motor for 24 h x 3 shifts (7,920 h/yr) to produce about 5,112 m2/day of floor tile. Precedents show that replacing a conventional machine with a more efficient one, such as a screw press or membrane filter press, cuts specific energy per unit of output. A servo or energy-recovering hydraulic press drive would cut the press's specific energy (currently stated as 0.23 kWh/m2) by an amount that the vendor's proposed specification must set. The saving cannot be quantified yet: no proposed energy per m2 is given, and the baseline itself conflicts (see note). Quantify with specific_energy_reduction once the vendor gives the proposed kWh/m2 and cost.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-muzaffarnagar-paper-cluster-09-installation-of-screw-press-washing",
+      "text": "Installation of Screw Press (washing)\nCluster manual: muzaffarnagar-paper-cluster. Family: process_equipment (calculator specific_energy_reduction). Existing: Twin drum washers, average electricity 631.30 kW. Proposed: Screw press, average electricity 565.20 kW.\nFigures are for one unit: annual savings Rs 20.68 lakh, investment Rs 45.55 lakh, payback 2.20 years.\nInputs: number of units 29 units; installed capacity 542700 MTPA; total energy consumption 102645 MTOE; cumulative power generation capacity 68.3 MW; specific electricity consumption 550 kWh/MT; specific fuel consumption 10.13 GJ/MT; electricity tariff 3 Rs/kWh; coal price 2770 Rs/MT",
+      "source_id": "manual-muzaffarnagar-paper-cluster-09-installation-of-screw-press-washing",
+      "source_type": "manual",
+      "cluster": "muzaffarnagar-paper-cluster",
+      "technology": "process_equipment",
+      "score": 0.03279,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Muzaffarnagar_paper_cluster/Muzaffarnagar_Paper.pdf",
+      "source_pages": [
+       66,
+       67,
+       90,
+       91
+      ]
+     },
+     {
+      "chunk_id": "dpr-ahmedabad-chemical-cluster-ah-60-1",
+      "text": "Membrane Filter Press (60 Plates) replacing conventional recess filter press\nCluster: ahmedabad-chemical-cluster. Family: process_equipment (calculator specific_energy_reduction). Energy source: wood.\nAnnual savings Rs 16.29 lakh, energy saved 543 tonnes/year, investment Rs 37.29 lakh, payback 2.29 years.\nInputs: installed plates 60 plates; working days 300 days; operating hours 12 hrs; moisture content conventional 65 % age; moisture content membrane 38 % age; drying time conventional 72 hrs/batch; drying time membrane 49 hrs/batch; wood consumption hag 70 Kg/hr",
+      "source_id": "dpr-ahmedabad-chemical-cluster-ah-60-1",
+      "source_type": "dpr",
+      "cluster": "ahmedabad-chemical-cluster",
+      "technology": "process_equipment",
+      "score": 0.02976,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Ahmedabad_Chemical_Cluster/Ah_60_1.pdf",
+      "source_pages": [
+       11,
+       26,
+       27,
+       29,
+       32,
+       33
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Vendor proposed specification: kWh per m2 (or installed kW and cycle time) for the servo or energy-recovering press drive",
+     "Investment quote for the new press drive (Rs)",
+     "Metered press energy over one month (kWh) and press running hours, to fix the baseline",
+     "Measured specific energy per m2 (confirm 0.23 kWh/m2 versus 0.16 kWh/m2 implied by present consumption)",
+     "Current press cycle time and tile output per cycle"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Energy-efficient motor and right-sizing for the 90 kW press motor (loaded at about 38%)",
+    "technology": "efficient_motor",
+    "calculator_name": null,
+    "description": "The 90 kW main motor averages about 34 kW input (present consumption 270,158 kWh/yr over 7,920 h), which is roughly 38% of its rating. Under-loaded motors on hydraulic presses have been replaced with suitably rated energy-efficient (IE3/Eff1) motors in precedent clusters. Check whether the 90 kW motor is oversized for the press duty, and whether an IE3 replacement or a rightsized unit, or a VFD matched to press cycle demand, lowers input power. The saving cannot be calculated yet: the unit does not give the motor's nameplate efficiency, measured input kW, or load profile, and the borrowed efficiency figures would not fit this motor. Quantify with motor_input_power (measured input kW, baseline and target efficiency) once these are measured.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+      "text": "Replacement of under loaded motors with suitable rating energy efficient motors in hydraulic press\nCluster manual: jamnagar-brass-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Under loaded (40-60%) conventional motors on hydraulic press. Proposed: Energy efficient motor (Eff1) of suitable rating.\nFigures are for one unit: annual savings Rs 42,000, investment Rs 1.50 lakh, payback 3.57 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03105,
+      "calculator_name": "efficient_motor",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       59,
+       60,
+       68
+      ]
+     },
+     {
+      "chunk_id": "dpr-east-and-west-godavari-refractories-cluster-13-ee-motor-for-brick-press-10hp",
+      "text": "Energy Efficient Motor for Brick Press -10HP\nCluster: east-and-west-godavari-refractories-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 11,000, energy saved 2800 kWh/annum, investment Rs 20,600, payback 1.96 years.\nInputs: rated hp 10 HP; voltage v 440 V; rated current existing a 15 Amps; existing efficiency pct 80 %; actual power kw 6 kW; present rated kw 7.46 kW; percent loading 64.34 %; operating hours per day 12 hours",
+      "source_id": "dpr-east-and-west-godavari-refractories-cluster-13-ee-motor-for-brick-press-10hp",
+      "source_type": "dpr",
+      "cluster": "east-and-west-godavari-refractories-cluster",
+      "technology": "efficient_motor",
+      "score": 0.0315,
+      "calculator_name": "efficient_motor",
+      "source_document": "East_and_West_Godavari_refractories_cluster/13_EE_Motor_for_Brick_Press_10HP.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       20,
+       22,
+       24,
+       25,
+       27,
+       29
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Motor nameplate efficiency and power factor (90 kW motor)",
+     "Measured input kW over a full press cycle (power logger, one week minimum)",
+     "Press cycle profile: idle versus pressing time, press tonnage used",
+     "IE3 (or Eff1) motor price quote for the same kW and for a rightsized rating",
+     "Whether a VFD or servo drive is already fitted (none recorded in equipment[0])"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflict: spot_readings 'press_electricity_consumption_baseline_table' (859,694 kWh/yr, spot_readings[1].value) exceeds the 90 kW main motor's maximum annual energy at 7,920 h/yr (712,800 kWh; spot_readings[0].value x operating_hours). 'present_electricity_consumption' (270,158 kWh/yr, spot_readings[2].value) implies ~34 kW average (about 38% of rating). The specific_electricity_press figure (0.23 kWh/m2, spot_readings[3].value) x annual output (5112 m2/day x 330 days, spot_readings[8].value x spot_readings[4].value) gives ~388,000 kWh/yr, which also does not match the 270,158 kWh/yr present figure. Energy bills are empty (energy_bills: []), so no measured bill confirms either. No saving has been quantified from the baseline table. The site must confirm the baseline (metered kWh, press-hour logs, or the energy audit basis) before any saving is quoted. Tariff used: spot_readings[7].value / tariffs[0].energy_rate_per_kwh = Rs 3.85/kWh."
+  ]
+ },
+ "seconds": 55.405061915982515,
+ "cost_usd": 0.00639316
+}

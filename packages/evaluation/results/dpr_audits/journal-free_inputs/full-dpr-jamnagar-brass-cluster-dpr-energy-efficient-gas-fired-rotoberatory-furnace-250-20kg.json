@@ -1,0 +1,891 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-jamnagar-brass-cluster-dpr-energy-efficient-gas-fired-rotoberatory-furnace-250-20kg",
+  "cluster": "jamnagar-brass-cluster",
+  "technology": "furnace_efficiency",
+  "calculator_name": "boiler_combustion",
+  "baseline_fields": {
+   "specific_fuel_consumption_coal": 192.16,
+   "efficiency_existing_unit1": 12.77,
+   "efficiency_existing_unit2": 9.71,
+   "total_material_melt_unit2": 255.0,
+   "total_fuel_consumption_unit2": 49.0,
+   "coal_consumption_base": 64.0
+  },
+  "formula": "gas_specific_m3 = fuel_consumption_proposed / density_gas\ncoal_replaced_tonnes = specific_fuel_consumption_coal * production / 1000\ngas_annual_m3 = gas_specific_m3 * production\nfuel_cost_benefit_per_tonne = cost_fuel_coal_per_tonne - cost_fuel_gas_per_tonne\nannual_savings = (fuel_cost_benefit_per_tonne * production - electricity_consumption * electricity_tariff) / 100000",
+  "annual_savings_value": 695000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 880000.0,
+  "payback_years": 1.27,
+  "irr": 0.5984,
+  "npv": 1705000.0,
+  "co2_savings_tonnes_per_year": 128.0,
+  "source_document": "Jamnagar_brass_cluster/DPR_Energy_Efficient_Gas_Fired_Rotoberatory_Furnace_250%20kg.pdf",
+  "source_page": 11,
+  "measure_title": "Energy Efficient Gas Fired Rotoberatory Furnace (250 kg/batch), Jamnagar Brass Cluster",
+  "energy_source": "coal (existing), gas (proposed)",
+  "roi": 0.2787,
+  "dscr": 3.28,
+  "annual_energy_savings_value": 64.0,
+  "annual_energy_savings_unit": "tons/yr",
+  "inputs": [
+   {
+    "name": "capacity_per_batch",
+    "value": 250.0,
+    "unit": "kg/batch",
+    "role": "proposed",
+    "page": 25,
+    "quote": "Capacity 250 kg/Batch",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours",
+    "value": 2000.0,
+    "unit": "hrs",
+    "role": "operating",
+    "page": 38,
+    "quote": "Total operating hours ... hrs ... 2000",
+    "value_max": null
+   },
+   {
+    "name": "production",
+    "value": 333.0,
+    "unit": "Tone/year",
+    "role": "operating",
+    "page": 38,
+    "quote": "Total production ... Tone/year ... 333",
+    "value_max": null
+   },
+   {
+    "name": "specific_fuel_consumption_coal",
+    "value": 192.16,
+    "unit": "kg/tonne",
+    "role": "baseline",
+    "page": 38,
+    "quote": "Specific fuel consumption ... kg/tonne ... 192.16",
+    "value_max": null
+   },
+   {
+    "name": "fuel_consumption_proposed",
+    "value": 45.0,
+    "unit": "kg/tone",
+    "role": "proposed",
+    "page": 38,
+    "quote": "Fuel consumption in proposed furnace ... kg/tone ... 45",
+    "value_max": null
+   },
+   {
+    "name": "density_gas",
+    "value": 0.8,
+    "unit": "m3/kg",
+    "role": "proposed",
+    "page": 38,
+    "quote": "Density of gas ... m3/kg ... 0.80",
+    "value_max": null
+   },
+   {
+    "name": "gas_consumption_proposed_per_tonne",
+    "value": 56.25,
+    "unit": "m3/tonne",
+    "role": "proposed",
+    "page": 38,
+    "quote": "Gas consumption in proposed furnace ... m3/tonne ... 56.25",
+    "value_max": null
+   },
+   {
+    "name": "efficiency_rotoberatory_furnace",
+    "value": 31.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 38,
+    "quote": "Efficiency of rotoberatory furnace ... % age ... 31",
+    "value_max": null
+   },
+   {
+    "name": "efficiency_existing_unit1",
+    "value": 12.77,
+    "unit": "%",
+    "role": "baseline",
+    "page": 34,
+    "quote": "Furnace Efficiency ... % ... 12.77",
+    "value_max": null
+   },
+   {
+    "name": "efficiency_existing_unit2",
+    "value": 9.71,
+    "unit": "%",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Furnace Efficiency ... % ... 9.71",
+    "value_max": null
+   },
+   {
+    "name": "total_material_melt_unit2",
+    "value": 255.0,
+    "unit": "kg",
+    "role": "baseline",
+    "page": 38,
+    "quote": "Total Material Melt ... Kg ... 255",
+    "value_max": null
+   },
+   {
+    "name": "total_fuel_consumption_unit2",
+    "value": 49.0,
+    "unit": "kg",
+    "role": "baseline",
+    "page": 38,
+    "quote": "Total Fuel Consumption ... Kg ... 49",
+    "value_max": null
+   },
+   {
+    "name": "operating_temp",
+    "value": 1050.0,
+    "unit": "deg C",
+    "role": "proposed",
+    "page": 25,
+    "quote": "Operating Temp. ... 1050\u00b0 C",
+    "value_max": null
+   },
+   {
+    "name": "gas_consumption_range_table",
+    "value": 40.0,
+    "unit": "kg/Ton",
+    "role": "proposed",
+    "page": 25,
+    "quote": "Gas Consumption ... 40-45 kg/Ton",
+    "value_max": 45.0
+   },
+   {
+    "name": "cost_coal",
+    "value": 18.0,
+    "unit": "Rs/kg",
+    "role": "price",
+    "page": 38,
+    "quote": "Cost of coal ... Rs/kg ... 18",
+    "value_max": null
+   },
+   {
+    "name": "cost_gas",
+    "value": 24.0,
+    "unit": "Rs/m3",
+    "role": "price",
+    "page": 38,
+    "quote": "Cost of gas ... Rs/m3 ... 24",
+    "value_max": null
+   },
+   {
+    "name": "cost_fuel_coal_per_tonne",
+    "value": 3459.0,
+    "unit": "Rs/tone",
+    "role": "price",
+    "page": 38,
+    "quote": "Cost of fuel (Coal) in existing furnace ... Rs/tone ... 3459",
+    "value_max": null
+   },
+   {
+    "name": "cost_fuel_gas_per_tonne",
+    "value": 1350.0,
+    "unit": "Rs/tone",
+    "role": "price",
+    "page": 38,
+    "quote": "Cost of fuel (Gas) in proposed furnace ... Rs/tone ... 1350",
+    "value_max": null
+   },
+   {
+    "name": "cost_benefit_per_tonne",
+    "value": 2109.0,
+    "unit": "Rs/tone",
+    "role": "price",
+    "page": 38,
+    "quote": "Cost benefit due to fuel change ... Rs/tone ... 2109",
+    "value_max": null
+   },
+   {
+    "name": "batch_time",
+    "value": 1.5,
+    "unit": "hrs",
+    "role": "operating",
+    "page": 38,
+    "quote": "Total batch time required ... hrs ... 1.5",
+    "value_max": null
+   },
+   {
+    "name": "coal_consumption_base",
+    "value": 64.0,
+    "unit": "tons",
+    "role": "baseline",
+    "page": 38,
+    "quote": "Total coal consumption in base case ... tons ... 64",
+    "value_max": null
+   },
+   {
+    "name": "gas_consumption_annual",
+    "value": 18750.0,
+    "unit": "m3",
+    "role": "proposed",
+    "page": 38,
+    "quote": "Total gas consumption in proposed case ... m3 ... 18750",
+    "value_max": null
+   },
+   {
+    "name": "connected_load",
+    "value": 1.0,
+    "unit": "HP",
+    "role": "operating",
+    "page": 38,
+    "quote": "Total connected load ... HP ... 1",
+    "value_max": null
+   },
+   {
+    "name": "electricity_consumption",
+    "value": 1492.0,
+    "unit": "kWh",
+    "role": "operating",
+    "page": 38,
+    "quote": "Total Electricity consumption ... kWh ... 1492",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff",
+    "value": 5.0,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 38,
+    "quote": "Cost of electricity consumption @ 5/kWh",
+    "value_max": null
+   },
+   {
+    "name": "Equipment cost",
+    "value": 8.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Equipment cost ... 8.00",
+    "value_max": null
+   },
+   {
+    "name": "Erection & commissioning cost",
+    "value": 0.8,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Erection & Commissioning cost ... 0.80",
+    "value_max": null
+   },
+   {
+    "name": "Other misc. cost",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Other misc. cost ... 0.00",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 8.8,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Total cost ... 8.80",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "75% of the project cost would be available as term loan",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "promoter's contribution works out to 25% of the project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 40,
+    "quote": "Interest Rate ... % ... 10.00",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 40,
+    "quote": "Loan Tenure ... Years ... 5",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 40,
+    "quote": "Moratorium Period ... Months ... 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 40,
+    "quote": "O& M Costs ... %( on Plant & Equip) ... 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 40,
+    "quote": "Annual Escalation ... % ... 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 40,
+    "quote": "St. line Depreciation ... % ... 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 40,
+    "quote": "IT Depreciation ... % ... 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 40,
+    "quote": "Income Tax ... % ... 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 32,
+    "quote": "Net Present Value ... @10.00% interest",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 32,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "gas_specific_m3",
+    "expression": "fuel_consumption_proposed / density_gas",
+    "stated_result": 56.25,
+    "unit": "m3/tonne",
+    "page": 38
+   },
+   {
+    "output": "coal_replaced_tonnes",
+    "expression": "specific_fuel_consumption_coal * production / 1000",
+    "stated_result": 64.0,
+    "unit": "tons",
+    "page": 38
+   },
+   {
+    "output": "gas_annual_m3",
+    "expression": "gas_specific_m3 * production",
+    "stated_result": 18750.0,
+    "unit": "m3",
+    "page": 38
+   },
+   {
+    "output": "fuel_cost_benefit_per_tonne",
+    "expression": "cost_fuel_coal_per_tonne - cost_fuel_gas_per_tonne",
+    "stated_result": 2109.0,
+    "unit": "Rs/tonne",
+    "page": 38
+   },
+   {
+    "output": "annual_savings",
+    "expression": "(fuel_cost_benefit_per_tonne * production - electricity_consumption * electricity_tariff) / 100000",
+    "stated_result": 6.95,
+    "unit": "lakh",
+    "page": 38
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "coal",
+   "s1_unit": "kg",
+   "s1_annual_before": 63989.28,
+   "s1_annual_after": 0.0,
+   "s1_price_per_unit": 18.0,
+   "s2_carrier": "natural gas",
+   "s2_unit": "m3",
+   "s2_annual_before": 0.0,
+   "s2_annual_after": 18731.25,
+   "s2_price_per_unit": 24.0,
+   "s3_carrier": "electricity",
+   "s3_unit": "kWh",
+   "s3_annual_before": 0.0,
+   "s3_annual_after": 1492.0,
+   "s3_price_per_unit": 5.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-jamnagar-brass-cluster-dpr-energy-efficient-gas-fired-rotoberatory-furnace-250-20kg",
+  "sector": "jamnagar brass",
+  "cluster": "jamnagar-brass-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "furnace",
+    "type": "furnace",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 2000.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "operating_hours",
+    "value": 2000.0,
+    "unit": "hrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "production",
+    "value": 333.0,
+    "unit": "Tone/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "specific_fuel_consumption_coal",
+    "value": 192.16,
+    "unit": "kg/tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "efficiency_existing_unit1",
+    "value": 12.77,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "efficiency_existing_unit2",
+    "value": 9.71,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "total_material_melt_unit2",
+    "value": 255.0,
+    "unit": "kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "total_fuel_consumption_unit2",
+    "value": 49.0,
+    "unit": "kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "cost_coal",
+    "value": 18.0,
+    "unit": "Rs/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "cost_fuel_coal_per_tonne",
+    "value": 3459.0,
+    "unit": "Rs/tone",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "batch_time",
+    "value": 1.5,
+    "unit": "hrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coal_consumption_base",
+    "value": 64.0,
+    "unit": "tons",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "connected_load",
+    "value": 1.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_consumption",
+    "value": 1492.0,
+    "unit": "kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_tariff",
+    "value": 5.0,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.0,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-jamnagar-brass-cluster-dpr-energy-efficient-gas-fired-rotoberatory-furnace-250-20kg",
+  "measures": [
+   {
+    "title": "Furnace efficiency upgrade (recuperative melting furnace) to raise coal-fired furnace efficiency from 12.77% to 15%",
+    "technology": "furnace_efficiency",
+    "calculator_name": "consumption_change",
+    "description": "Upgrade the rotary melting furnace with a recuperative/improved combustion design so that coal use falls from about 63,989 kg/yr (192.16 kg/t x 333 t) to about 54,470 kg/yr. The 15% target efficiency and the kg reduction come from the Bhubaneshwar melting-furnace precedent; the unit's current 12.77% efficiency is its own reading. Saving priced at the unit's coal rate of Rs 3.459/kg (spot reading, Rs 3,459/tonne). Finance is unfavourable on the precedent investment of Rs 9.28 lakh (payback about 28 years, NPV negative at 10%). The investment is borrowed from a larger furnace pair, so it must be re-quoted for this single unit before a decision. CO2 uses a stated coal factor of 2.42 kg/kg.",
+    "annual_savings_value": 32927.18952,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 928000.0,
+    "payback_years": 28.18339534980148,
+    "irr": -0.2178513069698202,
+    "co2_savings_tonnes_per_year": 23.03598,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-melting-and-re-heating-furnace-250kg",
+      "text": "Energy Efficient Melting & Reheating Furnace (250 kg) for Bhubaneshwar Brass Cluster\nCluster: bhubaneshwar-brass-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: hard_coke_and_charcoal.\nAnnual savings Rs 11.84 lakh, energy saved 22171 kg/yr, investment Rs 9.28 lakh, payback 0.78 years.\nInputs: melting furnace capacity 250 kg; hard coke consumption baseline 29988 kg/year; charcoal consumption baseline 47880 kg/year; production 36000 kg/year; melting temperature 950 oC; reheating temperature 800 oC; melting furnace efficiency baseline 3.91 %; reheating furnace efficiency baseline 0.99 %",
+      "source_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-melting-and-re-heating-furnace-250kg",
+      "source_type": "dpr",
+      "cluster": "bhubaneshwar-brass-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03463,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Bhubaneshwar_brass_cluster/DPR_on_Common_Facility_Melting_and_Re-Heating_Furnace_250kg.pdf",
+      "source_pages": [
+       10,
+       21,
+       22,
+       29,
+       30,
+       32,
+       34,
+       37
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "coal",
+      "s1_unit": "kg",
+      "s1_annual_before": 63989.28,
+      "s1_annual_after": 54470.0,
+      "s1_price_per_unit": 3.459,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 32927.18952,
+      "annual_energy_savings_kwh": 0.0
+     },
+     "trace": [
+      "coal: (63989.28 - 54470.0) kg/yr x 3.459 per kg = 32927.18952 per year",
+      "annual_cost_savings = sum of streams = 32927.18952 (negative streams are added costs)"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 928000.0,
+      "annual_savings": 32927.18952,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": -752335.8740064458,
+      "payback_years": 28.18339534980148,
+      "irr": -0.2178513069698202
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 928000.0 currency; annual_savings = 32927.18952 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 175664.12599355428 - 928000.0 = -752335.8740064458 currency",
+      "payback_years = investment / annual_savings = 928000.0 / 32927.18952 = 28.18339534980148 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: -0.2178513069698202 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "s1_carrier": "stated:coal, unit spot reading",
+     "s1_unit": "stated:kg",
+     "s1_annual_before": "derived:{unit:spot_readings[2].value} * {unit:spot_readings[3].value} / {unit:spot_readings[3].value} * {unit:spot_readings[1].value}",
+     "s1_annual_after": "stated:existing 12.77% efficiency scaled to 15% proposed efficiency from case dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-melting-and-re-heating-furnace-250kg (63,989 x 12.77/15 = 54,470 kg)",
+     "s1_price_per_unit": "derived:{unit:spot_readings[8].value} / 1000"
+    },
+    "missing_inputs": [
+     "Proposed furnace efficiency (15%) and post-retrofit coal consumption (54,470 kg/yr) borrowed from precedent",
+     "Investment for this unit's single furnace (precedent Rs 9.28 lakh used as placeholder)",
+     "Coal emission factor 2.42 kgCO2/kg stated, not from unit data",
+     "Confirm coal price: spot reading Rs 18/kg conflicts with Rs 3,459/tonne (Rs 3.459/kg) and the saving uses the lower figure"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Waste heat recovery / combustion-air preheat on the furnace flue gas",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Flue gas from the melting furnace leaves at high temperature. Recovering it to preheat combustion air or the charge, as the Jagadhri pit-furnace WHR precedents do, would lower fuel use. Not quantified: the unit gives no flue temperature, air flow or stack loss. The precedent WHR percentages are for different furnace scales and cannot be borrowed.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jagadhri-brass-and-aluminium-cluster-03-waste-heat-recovery-system-for-pit-furna",
+      "text": "Waste heat recovery system for Pit furnaces\nCluster manual: jagadhri-brass-and-aluminium-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Pit furnaces venting hot flue gases without heat recovery. Proposed: Waste heat recovery system for pre-heating charge and/or combustion air.\nFigures are for one unit: annual savings Rs 1.92 lakh, investment Rs 30,000, payback 0.17 years.\nInputs: number of units 175 units; operating hours per day 12 hours/day; operating days per year 300 days/annum; electricity price 4.5 rs; furnace oil price 30 rs; imported coke price 19000 rs; wood price 2500 rs; cluster electricity consumption 25 GWh",
+      "source_id": "manual-jagadhri-brass-and-aluminium-cluster-03-waste-heat-recovery-system-for-pit-furna",
+      "source_type": "manual",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03595,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Jagadhri_Brass_and_Aluminium_Cluster/Jagadhri_Brass_and_Aluminium_Cluster.pdf",
+      "source_pages": [
+       41,
+       42,
+       49,
+       52,
+       68
+      ]
+     },
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-07-waste-heat-recovery-for-coke-fired-pit-furnace-600kg-jagadhri-cluster",
+      "text": "Waste Heat Recovery System for Coke Fired Pit Furnaces (Brass Melting)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: coke.\nAnnual savings Rs 1.58 lakh, energy saved 7.2 tonne/year, investment Rs 50,000, payback 0.32 years.\nInputs: coke consumption annual 96 tonne/annum; coke sec typical unit 0.133 tonne/ tonne of production; average production 720 tonne; pit furnace sec avg 0.13 SEC cluster average; pit furnace capacity 600 kg/batch; brass melted per batch 600 kg/batch; furnace oil per batch table 80 kg/batch; melting temperature measured 1021 oC",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-07-waste-heat-recovery-for-coke-fired-pit-furnace-600kg-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03721,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/07_Waste_heat_recovery_for_coke_fired_pit_furnace_600kg_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       17,
+       18,
+       19,
+       25,
+       26,
+       28,
+       31,
+       32,
+       34
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas temperature at furnace exit and at stack",
+     "Combustion air and flue gas mass or volumetric flow (m3/hr)",
+     "Furnace operating hours and fuel use per batch",
+     "Specific heat and fuel calorific value used for the calculation"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Fuel switch from coal to a cleaner fuel (gasifier or gas) for the melting furnace",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "Coal is a costly, high-emission fuel for brass melting. Precedents replace coke or furnace oil with wood gasifier or rice-husk gasifier producing lower fuel cost. The unit's name refers to a gas-fired rotary furnace, which suggests fuel switching may already be in place or planned. Not quantified: the fuel the furnace actually burns is unconfirmed, and the precedent fuel-switch inputs do not match this unit.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-12-wood-gasifier-for-coke-fired-brass-melting-furnace-jagadhri-cluster",
+      "text": "Wood Gasifier for Coke Fired Brass Melting (600 kg)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: coke.\nAnnual savings Rs 17.62 lakh, energy saved 134.4 tonne/year, investment Rs 16.38 lakh, payback 0.93 years.\nInputs: pit furnace capacity 600 kg/batch; brass melted per batch 600 kg/batch; coke consumption per batch 112 kg/batch; melting temperature 970 \u00b0C; pit furnace efficiency 10.81 %; coke calorific value 6000 kCal/kg; typical unit coke consumption 96 tonne/annum; batches per day 4 batch/day",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-12-wood-gasifier-for-coke-fired-brass-melting-furnace-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03751,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/12_Wood_gasifier_for_coke_fired_brass_melting_furnace_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       17,
+       19,
+       22,
+       27,
+       28,
+       31,
+       33,
+       34,
+       36,
+       37
+      ]
+     },
+     {
+      "chunk_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-rice-husk-based-mordern-unit-250kg",
+      "text": "Energy Efficient Melting and Reheating Furnace (250 kg Rice Husk Common Facility), Bhubaneshwar Brass Cluster\nCluster: bhubaneshwar-brass-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: rice husk (replacing hard coke and charcoal).\nAnnual savings Rs 14.02 lakh, energy saved 29952 kg/yr, investment Rs 37.76 lakh, payback 2.69 years.\nInputs: reheating furnace capacity 250 Kg; melting furnace capacity 250 Kg; hard coke consumption melting 29952 Kg/year; charcoal consumption reheating 47952 Kg/year; annual production 36000 Kg/year; reheating furnace temperature 800 oC; melting furnace temperature 950 oC; existing electricity consumption 720 KWh/year",
+      "source_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-rice-husk-based-mordern-unit-250kg",
+      "source_type": "dpr",
+      "cluster": "bhubaneshwar-brass-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03758,
+      "calculator_name": "fuel_switch",
+      "source_document": "Bhubaneshwar_brass_cluster/DPR_on_common_facility_rice_husk_based_Mordern_Unit_(250kg).pdf",
+      "source_pages": [
+       11,
+       23,
+       31,
+       33,
+       34,
+       39,
+       44
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Confirmed fuel type (coal vs. gas) and its calorific value",
+     "Annual fuel consumption and tariff/price per unit of gas or other fuel",
+     "Batch size and batches per year, and melting temperature",
+     "Gasifier or burner investment quote"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Electrical load (1 HP connected) and electricity use",
+    "technology": "efficient_motor",
+    "calculator_name": null,
+    "description": "The unit reports 1,492 kWh/yr of electricity against a 1 HP connected load, which is high for a single small motor. Auxiliary equipment (blower, rotation drive) could be checked for oversizing or improved efficiency. Not quantified: no measured kW, load factor or motor details.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-mordern-unit-250kg",
+      "text": "Energy Efficient Melting and Reheating Furnace (250 kg Common Facility Modern Unit), Bhubaneshwar Brass Cluster\nCluster: bhubaneshwar-brass-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: hard_coke_and_charcoal.\nAnnual savings Rs 12.98 lakh, energy saved 22135 Kg/year, investment Rs 21.43 lakh, payback 1.65 years.\nInputs: melting furnace capacity 250 Kg; batches per year 144 Nos.; melting temperature 950 oC; reheating temperature 800 oC; melting furnace efficiency existing 3.91 %; melting furnace efficiency proposed 15 %; reheating furnace efficiency existing 0.99 %; reheating furnace efficiency proposed 15 %",
+      "source_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-mordern-unit-250kg",
+      "source_type": "dpr",
+      "cluster": "bhubaneshwar-brass-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03514,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Bhubaneshwar_brass_cluster/DPR_on_Common_Facility_Mordern_Unit_250kg.pdf",
+      "source_pages": [
+       10,
+       21,
+       32,
+       33,
+       35,
+       36,
+       38,
+       41
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured input kW of each motor (blower, drive) and operating hours",
+     "Motor nameplate efficiency and rated kW",
+     "Load factor of each motor"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflicts and gaps: (1) The unit is named as a gas-fired rotary furnace, but its spot readings and cost data describe coal (Rs 18/kg and Rs 3,459/tonne, which differ by about 5x). Fuel type and price must be confirmed. (2) energy_bills is empty, so the coal and electricity figures could not be checked against a bill. (3) Electricity is 1,492 kWh/yr at Rs 5/kWh, and the connected load is 1 HP. These do not reconcile well and need checking. (4) The unit has no furnace capacity, batch or temperature data, so the Bhubaneshwar precedent's efficiency and fuel figures are used as borrowed inputs."
+  ]
+ },
+ "seconds": 69.60243591619655,
+ "cost_usd": 0.013356900000000001
+}

@@ -1,0 +1,699 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-bangalore-machine-tools-cluster-replacement-of-reciprocating-compressors-with-screw-compressors-bng-mtc",
+  "cluster": "bangalore-machine-tools-cluster",
+  "technology": "compressed_air",
+  "calculator_name": "compressed_air_vfd",
+  "baseline_fields": {
+   "existing_power_kw": 16.8,
+   "existing_sec_kw_per_cfm": 0.307,
+   "actual_air_requirement": 55.0,
+   "existing_annual_kwh": 70917.0,
+   "existing_designed_fad": 40.0,
+   "existing_actual_fad": 27.3,
+   "existing_volumetric_efficiency": 68.0,
+   "existing_operating_pressure": 8.5
+  },
+  "formula": "annual_operating_hours = operating_hours_per_day * working_days\nreduction_kwh = existing_annual_kwh - proposed_annual_kwh\nannual_savings = reduction_kwh * tariff",
+  "annual_savings_value": 143000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 263000.0,
+  "payback_years": 1.84,
+  "irr": 0.3584,
+  "npv": 251000.0,
+  "co2_savings_tonnes_per_year": 20.6,
+  "source_document": "Bangalore_machine_tools_cluster/Replacement_of_reciprocating_compressors_with_screw_compressors_BNG_MTC.pdf",
+  "source_page": 11,
+  "measure_title": "Installation of Energy Efficient Screw Compressor (15 HP Capacity) replacing reciprocating air compressor",
+  "energy_source": "electricity",
+  "roi": 0.2648,
+  "dscr": 2.12,
+  "annual_energy_savings_value": 28567.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "existing_power_kw",
+    "value": 16.8,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 33,
+    "quote": "Active Power Consumption Specific kW 16.8",
+    "value_max": null
+   },
+   {
+    "name": "existing_sec_kw_per_cfm",
+    "value": 0.307,
+    "unit": "kW/CFM",
+    "role": "baseline",
+    "page": 33,
+    "quote": "Energy Consumption kW/CFM 0.307",
+    "value_max": null
+   },
+   {
+    "name": "actual_air_requirement",
+    "value": 55.0,
+    "unit": "CFM",
+    "role": "baseline",
+    "page": 33,
+    "quote": "Actual Air Requirement CFM 55",
+    "value_max": null
+   },
+   {
+    "name": "existing_annual_kwh",
+    "value": 70917.0,
+    "unit": "kWh/annum",
+    "role": "baseline",
+    "page": 34,
+    "quote": "Annual Electrical Consumption kWh/annum 70917",
+    "value_max": null
+   },
+   {
+    "name": "existing_designed_fad",
+    "value": 40.0,
+    "unit": "CFM",
+    "role": "baseline",
+    "page": 22,
+    "quote": "Designed FAD 40 CFM",
+    "value_max": null
+   },
+   {
+    "name": "existing_actual_fad",
+    "value": 27.3,
+    "unit": "CFM",
+    "role": "baseline",
+    "page": 22,
+    "quote": "Actual FAD 27.3 CFM",
+    "value_max": null
+   },
+   {
+    "name": "existing_volumetric_efficiency",
+    "value": 68.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 22,
+    "quote": "Volumetric Efficiency 68 %",
+    "value_max": null
+   },
+   {
+    "name": "existing_operating_pressure",
+    "value": 8.5,
+    "unit": "kg/cm2 (g)",
+    "role": "baseline",
+    "page": 22,
+    "quote": "Operating Pressure 8.5 kg/cm2 (g)",
+    "value_max": null
+   },
+   {
+    "name": "proposed_power_kw",
+    "value": 11.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Active Power Consumption kW 11",
+    "value_max": null
+   },
+   {
+    "name": "proposed_sec_kw_per_cfm",
+    "value": 0.183,
+    "unit": "kW/CFM",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Specific Energy Consumption kW/CFM 0.183",
+    "value_max": null
+   },
+   {
+    "name": "proposed_annual_kwh",
+    "value": 42350.0,
+    "unit": "kWh/annum",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Annual Electrical Consumption kWh/annum 42350",
+    "value_max": null
+   },
+   {
+    "name": "proposed_fad_max",
+    "value": 60.0,
+    "unit": "CFM",
+    "role": "proposed",
+    "page": 28,
+    "quote": "FAD (Maximum) 60 CFM (Variable Controller)",
+    "value_max": null
+   },
+   {
+    "name": "installed_capacity_hp",
+    "value": 15.0,
+    "unit": "HP",
+    "role": "other",
+    "page": 42,
+    "quote": "Installed Capacity HP 15",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 350.0,
+    "unit": "Days",
+    "role": "operating",
+    "page": 42,
+    "quote": "No of working days Days 350",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "Hrs./day",
+    "role": "operating",
+    "page": 42,
+    "quote": "No of operating hours per day Hrs./day 12",
+    "value_max": null
+   },
+   {
+    "name": "tariff",
+    "value": 5.0,
+    "unit": "`/kWh",
+    "role": "price",
+    "page": 34,
+    "quote": "Rate of Electricity `/kWh 5",
+    "value_max": null
+   },
+   {
+    "name": "Cost of 55 CFM screw compressor",
+    "value": 212000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 35,
+    "quote": "Cost of 55 CFM screw compressor ` 2,12,000",
+    "value_max": null
+   },
+   {
+    "name": "VFD retrofitment",
+    "value": 25000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 35,
+    "quote": "VFD Retro fitment ` 25,000",
+    "value_max": null
+   },
+   {
+    "name": "Electrical & utility expenses and other charges",
+    "value": 26400.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 35,
+    "quote": "Electrical & Utility Expanses & other Charges ` 26,400/-",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "promoter contribution works out to 25% of the project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 42,
+    "quote": "Interest Rate %age 10.00 SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 42,
+    "quote": "Loan Tenure years 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 42,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 42,
+    "quote": "O & M Costs % on Plant & Equip 5.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 42,
+    "quote": "Annual Escalation %age 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 42,
+    "quote": "St. line Depn. %age 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 42,
+    "quote": "IT Depreciation %age 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 42,
+    "quote": "Income Tax %age 33.99",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "annual_operating_hours",
+    "expression": "operating_hours_per_day * working_days",
+    "stated_result": 4200.0,
+    "unit": "hours/annum",
+    "page": 34
+   },
+   {
+    "output": "reduction_kwh",
+    "expression": "existing_annual_kwh - proposed_annual_kwh",
+    "stated_result": 28567.0,
+    "unit": "kWh/annum",
+    "page": 34
+   },
+   {
+    "output": "annual_savings",
+    "expression": "reduction_kwh * tariff",
+    "stated_result": 142835.0,
+    "unit": "rs/year",
+    "page": 34
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 70917.0,
+   "s1_annual_after": 42350.0,
+   "s1_price_per_unit": 5.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-bangalore-machine-tools-cluster-replacement-of-reciprocating-compressors-with-screw-compressors-bng-mtc",
+  "sector": "bangalore machine tools",
+  "cluster": "bangalore-machine-tools-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "compressor, 16.8 kW",
+    "type": "compressor",
+    "nameplate_kw": 16.8,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4200.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "existing_power_kw",
+    "value": 16.8,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_sec_kw_per_cfm",
+    "value": 0.307,
+    "unit": "kW/CFM",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "actual_air_requirement",
+    "value": 55.0,
+    "unit": "CFM",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_annual_kwh",
+    "value": 70917.0,
+    "unit": "kWh/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_designed_fad",
+    "value": 40.0,
+    "unit": "CFM",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_actual_fad",
+    "value": 27.3,
+    "unit": "CFM",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_volumetric_efficiency",
+    "value": 68.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_operating_pressure",
+    "value": 8.5,
+    "unit": "kg/cm2 (g)",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_days",
+    "value": 350.0,
+    "unit": "Days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "Hrs./day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "tariff",
+    "value": 5.0,
+    "unit": "`/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_power_kw",
+    "value": 11.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_sec_kw_per_cfm",
+    "value": 0.183,
+    "unit": "kW/CFM",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_annual_kwh",
+    "value": 42350.0,
+    "unit": "kWh/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_fad_max",
+    "value": 60.0,
+    "unit": "CFM",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: installed_capacity_hp",
+    "value": 15.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.0,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-bangalore-machine-tools-cluster-replacement-of-reciprocating-compressors-with-screw-compressors-bng-mtc",
+  "measures": [
+   {
+    "title": "Replace reciprocating compressor (16.8 kW) with screw compressor (11 kW proposed spec)",
+    "technology": "compressed_air",
+    "calculator_name": "consumption_change",
+    "description": "Existing 15 HP reciprocating compressor draws 16.8 kW, 0.307 kW/CFM at 27.3 CFM actual FAD (designed 40 CFM, 68% volumetric efficiency), 70,917 kWh/yr over 4,200 h. Proposed screw compressor: 11 kW, 0.183 kW/CFM, 60 CFM max FAD, 42,350 kWh/yr. Savings are the measured/spec consumption difference at Rs 5/kWh. Investment is borrowed from the Alwar Oil Mill screw-compressor DPR (Rs 5.25 lakh basis, scaled to a comparable 100-116 CFM class), so it must be confirmed against vendor quotes for this unit.",
+    "annual_savings_value": 142835.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 525000.0,
+    "payback_years": 3.6755697133055625,
+    "irr": 0.21464402019518128,
+    "co2_savings_tonnes_per_year": 20.28257,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-by-replacement-of-reciprocatg-compresrs-with-screw-comprsr",
+      "text": "Energy cost reduction by replacement of old reciprocating compressors with energy efficient screw compressor (Alwar Oil Mill Cluster)\nCluster: alwar-oil-mills-cluster. Family: compressed_air (calculator compressed_air_vfd). Energy source: electricity.\nAnnual savings Rs 2.28 lakh, energy saved 47520 kWh/yr, investment Rs 5.25 lakh, payback 2.30 years.\nInputs: number of old compressors 4 count; rated cfm each old compressor 25 CFM; total cfm old 100 CFM; power old kw 24 kW; number of screw compressors 1 count; rated cfm screw 116 CFM; power new kw 18 kW; operating hours per day 24 Hrs/day",
+      "source_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-by-replacement-of-reciprocatg-compresrs-with-screw-comprsr",
+      "source_type": "dpr",
+      "cluster": "alwar-oil-mills-cluster",
+      "technology": "compressed_air",
+      "score": 0.03279,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Alwar_oil_mills_cluster/Energy_cost_reduction_by_replacement_of_reciprocatg_compresrs_with_screw_comprsr.pdf",
+      "source_pages": [
+       9,
+       21,
+       22,
+       24,
+       25
+      ]
+     },
+     {
+      "chunk_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-by-replacemt-of-reciprocatg-comprsr-with-screw-comprsr",
+      "text": "Energy cost reduction by replacement of reciprocating compressors with energy-efficient screw compressor (Alwar Oil Mill Cluster)\nCluster: alwar-oil-mills-cluster. Family: compressed_air (calculator compressed_air_vfd). Energy source: electricity.\nAnnual savings Rs 4.56 lakh, energy saved n/a, investment Rs 7.50 lakh, payback 1.80 years.\nInputs: compressors existing count 4 nos; existing total cfm 200 CFM; existing power kw 42 kW; proposed rated cfm 203 CFM at 7.5 bar; proposed power kw 30 kW; power saving kw 12 kW; running hours 24 hrs/day; operating days 330 days/yr",
+      "source_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-by-replacemt-of-reciprocatg-comprsr-with-screw-comprsr",
+      "source_type": "dpr",
+      "cluster": "alwar-oil-mills-cluster",
+      "technology": "compressed_air",
+      "score": 0.0311,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Alwar_oil_mills_cluster/Energy_cost_reduction_by_replacemt_of_reciprocatg_comprsr_with_screw_comprsr.pdf",
+      "source_pages": [
+       9,
+       11,
+       22,
+       23,
+       26
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "electricity",
+      "s1_unit": "kWh",
+      "s1_annual_before": 70917.0,
+      "s1_annual_after": 42350.0,
+      "s1_price_per_unit": 5.0,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 142835.0,
+      "annual_energy_savings_kwh": 28567.0
+     },
+     "trace": [
+      "electricity: (70917.0 - 42350.0) kWh/yr x 5.0 per kWh = 142835.0 per year",
+      "annual_cost_savings = sum of streams = 142835.0 (negative streams are added costs)"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 525000.0,
+      "annual_savings": 142835.0,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 237014.183477427,
+      "payback_years": 3.6755697133055625,
+      "irr": 0.21464402019518128
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 525000.0 currency; annual_savings = 142835.0 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 762014.183477427 - 525000.0 = 237014.183477427 currency",
+      "payback_years = investment / annual_savings = 525000.0 / 142835.0 = 3.6755697133055625 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.21464402019518128 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "s1_carrier": "constant:none",
+     "s1_unit": "constant:none",
+     "s1_annual_before": "unit:spot_readings[3].value",
+     "s1_annual_after": "unit:spot_readings[13].value",
+     "s1_price_per_unit": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Investment for this unit's screw compressor (borrowed Rs 5.25 lakh from Alwar DPR; obtain vendor quote)",
+     "Finance life and discount rate are system constants (8 years, 10%) used in run3",
+     "Proposed 42,350 kWh/yr is a vendor spec, not measured; confirm after commissioning",
+     "Energy bills absent; tariff Rs 5/kWh taken from the unit's tariff record"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Compressed-air leak survey and repair",
+    "technology": "compressed_air",
+    "calculator_name": null,
+    "description": "Actual FAD (27.3 CFM) is well below designed FAD (40 CFM) and the stated air requirement is 55 CFM, which points to a large part of the delivered air being lost or the compressor being undersized for demand. A leak survey and repair of the distribution network and point-of-use connections should be done before sizing the new unit. Savings cannot be quantified without a leak test or ultrasonic survey of the line.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-tirupur-textiles-cluster-11-air-compressor-pressure-reduction",
+      "text": "Air compressor pressure reduction\nCluster manual: tirupur-textiles-cluster. Family: compressed_air (calculator compressed_air_vfd). Existing: Compressed air generated at higher pressure than required. Proposed: Optimised compressed air generation pressure set point.\nFigures are cluster-wide or unstated: annual savings Rs 32,000, investment n/a, payback n/a.\nInputs: units total 3200 units; dyeing units 570 units; capacity utilization 80 %; cluster total energy 817965 toe; dyeing specific power 0.71 kWh/kg; dyeing specific fuel 4 kg/kg; compacting specific power 0.05 kWh/kg; power tariff 4.7 Rs/kWh",
+      "source_id": "manual-tirupur-textiles-cluster-11-air-compressor-pressure-reduction",
+      "source_type": "manual",
+      "cluster": "tirupur-textiles-cluster",
+      "technology": "compressed_air",
+      "score": 0.03151,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Tirupur_textiles_cluster/Tirupur_Textile_Industries.pdf",
+      "source_pages": [
+       30,
+       31,
+       50
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured leak rate or ultrasonic leak survey of the air network",
+     "Compressor run/unload hours and measured kW under load and unload",
+     "Receiver and distribution pipe layout"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Reduce compressor delivery pressure setpoint",
+    "technology": "compressed_air",
+    "calculator_name": null,
+    "description": "The unit runs at 8.5 kg/cm2(g). If the end-use equipment does not need that pressure, lowering the setpoint reduces compressor power draw per unit of delivered air. The saving depends on the minimum pressure the machine tools actually require, which is not in the data.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-vellore-rice-mills-cluster-06-reduction-of-compressed-air-generation-p",
+      "text": "Reduction of compressed air generation pressure\nCluster manual: vellore-rice-mills-cluster. Family: compressed_air (calculator compressed_air_vfd). Existing: Reciprocating air compressors generating air at 10 kg/cm2. Proposed: Compressed air generated at 6 kg/cm2.\nFigures are cluster-wide or unstated: annual savings Rs 126.00 lakh, investment Rs 0, payback 0.00 years.\nInputs: number of units 340 units; units below 15 tpd 125 units; units above 15 tpd 215 units; energy cost share of processing cost 4 %; typical unit paddy processing 4950 tons; wood price 2500 rs; gn husk price 3500 rs; rice husk price 2500 rs",
+      "source_id": "manual-vellore-rice-mills-cluster-06-reduction-of-compressed-air-generation-p",
+      "source_type": "manual",
+      "cluster": "vellore-rice-mills-cluster",
+      "technology": "compressed_air",
+      "score": 0.032,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Vellore_rice_mills_cluster/Vellore_Rice_Millling.pdf",
+      "source_pages": [
+       41,
+       42,
+       44,
+       47,
+       68,
+       70,
+       73
+      ]
+     },
+     {
+      "chunk_id": "manual-sundergarh-secondary-steel-cluster-08-reduction-of-pressure-setting-in-air-com",
+      "text": "Reduction of pressure setting in air compressor (pellet and DRI plants)\nCluster manual: sundergarh-secondary-steel-cluster. Family: compressed_air (calculator compressed_air_vfd). Existing: air compressor at existing pressure setting. Proposed: reduced pressure setting in air compressor.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of industries 87 industries; total energy consumption 1.85 mtoe; total co2 emissions 8.46 mtCO2; dri sponge iron production 2.5 mt; pig iron production 0.9 mt; eif production 1 mt; srrm production 0.5 mt; ferro alloy production 0.014 mt",
+      "source_id": "manual-sundergarh-secondary-steel-cluster-08-reduction-of-pressure-setting-in-air-com",
+      "source_type": "manual",
+      "cluster": "sundergarh-secondary-steel-cluster",
+      "technology": "compressed_air",
+      "score": 0.03227,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Sundergarh_secondary_steel_cluster/Cluster%20Profile%20report%20-%20Sundergarh%20sec%20steel%20cluster.pdf",
+      "source_pages": [
+       29,
+       38
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Minimum required pressure at the point of use for machine tool pneumatics",
+     "Measured pressure drop across the distribution network",
+     "Pressure-to-kW sensitivity from a before/after test at the new setpoint"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data check: existing 16.8 kW x 4,200 h = 70,560 kWh, consistent with the metered 70,917 kWh/yr. Operating hours from the spot readings (12 h/day x 350 days = 4,200 h) match the equipment record. The energy bill list is empty, so the Rs 5/kWh tariff is taken from the tariff record and not verified against a bill."
+  ]
+ },
+ "seconds": 46.86270295782015,
+ "cost_usd": 0.008841375
+}

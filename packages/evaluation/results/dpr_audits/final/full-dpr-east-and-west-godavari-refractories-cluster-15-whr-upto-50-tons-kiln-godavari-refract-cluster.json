@@ -1,0 +1,1069 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-east-and-west-godavari-refractories-cluster-15-whr-upto-50-tons-kiln-godavari-refract-cluster",
+  "cluster": "east-and-west-godavari-refractories-cluster",
+  "technology": "waste_heat_recovery",
+  "calculator_name": "waste_heat_recovery",
+  "baseline_fields": {
+   "coal_consumption_per_batch_kg": 45000.0,
+   "coal_consumption_per_batch_operating_tons": 15.0,
+   "annual_coal_consumption_unit": 914.0,
+   "average_annual_production": 800.0,
+   "kiln_capacity_text_15": 30.0,
+   "kiln_design_capacity": 50.0,
+   "kiln_production_per_batch": 35.0,
+   "kiln_efficiency": 10.2,
+   "calorific_value_coal": 4200.0,
+   "excess_air": 30.0,
+   "theoretical_air_required": 8.5,
+   "actual_air_supplied": 11.05,
+   "total_flue_gas_kg_per_batch": 542250.0,
+   "avg_flue_gas_temp_c": 650.0
+  },
+  "formula": "waste_heat_potential_kcal_per_batch = total_flue_gas_kg_per_batch*flue_gas_specific_heat*(avg_flue_gas_temp_c-flue_gas_temp_after_whr_c)\nrecovered_heat_kcal_per_batch = waste_heat_potential_kcal_per_batch*he_efficiency_pct/100\nequivalent_coal_kg_per_batch = recovered_heat_kcal_per_batch/calorific_value_coal\ncoal_savings_kg_per_year = equivalent_coal_kg_per_batch*batches_per_annum\ncoal_savings_tons_per_year = coal_savings_kg_per_year/1000\nmonetary_savings_lakh = coal_savings_tons_per_year*coal_cost_per_ton/100000\nelectricity_cost_lakh = blower_electricity_kwh*electricity_tariff_per_kwh/100000\nannual_savings = monetary_savings_lakh-electricity_cost_lakh",
+  "annual_savings_value": 1569000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 900000.0,
+  "payback_years": 0.57,
+  "irr": 1.4904,
+  "npv": 5035000.0,
+  "co2_savings_tonnes_per_year": 379.0,
+  "source_document": "East_and_West_Godavari_refractories_cluster/15_WHR_upto_50_Tons_kiln_Godavari_Refract_cluster.pdf",
+  "source_page": 11,
+  "measure_title": "Waste heat recovery system for preheating of refractories (50 tons/batch DD kiln)",
+  "energy_source": "coal",
+  "roi": 0.2921,
+  "dscr": 7.27,
+  "annual_energy_savings_value": 370.67,
+  "annual_energy_savings_unit": "tons/annum",
+  "inputs": [
+   {
+    "name": "coal_consumption_per_batch_kg",
+    "value": 45000.0,
+    "unit": "kgs/batch",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Quantity of Coal Consumption kgs/batch 45000",
+    "value_max": null
+   },
+   {
+    "name": "coal_consumption_per_batch_operating_tons",
+    "value": 15.0,
+    "unit": "tons",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Coal consumption : 15 tons",
+    "value_max": null
+   },
+   {
+    "name": "annual_coal_consumption_unit",
+    "value": 914.0,
+    "unit": "Tons",
+    "role": "baseline",
+    "page": 15,
+    "quote": "Dwaraka Refractories 914 25371 110",
+    "value_max": null
+   },
+   {
+    "name": "average_annual_production",
+    "value": 800.0,
+    "unit": "tons",
+    "role": "baseline",
+    "page": 15,
+    "quote": "The average production in a year in a typical unit is 800 tons.",
+    "value_max": null
+   },
+   {
+    "name": "kiln_capacity_text_15",
+    "value": 30.0,
+    "unit": "tons/batch",
+    "role": "baseline",
+    "page": 15,
+    "quote": "the capacity of the down draft kiln is 30 tons/batch",
+    "value_max": null
+   },
+   {
+    "name": "kiln_design_capacity",
+    "value": 50.0,
+    "unit": "Tons",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Designed capacity :50Tons",
+    "value_max": null
+   },
+   {
+    "name": "kiln_production_per_batch",
+    "value": 35.0,
+    "unit": "tons",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Production : 35 tons",
+    "value_max": null
+   },
+   {
+    "name": "batch_duration",
+    "value": 8.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 16,
+    "quote": "Duration of the batch : 8 days",
+    "value_max": null
+   },
+   {
+    "name": "kiln_efficiency",
+    "value": 10.2,
+    "unit": "%",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Dwarka Refractories 914 25371 10.2",
+    "value_max": null
+   },
+   {
+    "name": "calorific_value_coal",
+    "value": 4200.0,
+    "unit": "kcal/kg",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Calorific value of coal : 4200 kcal/kg",
+    "value_max": null
+   },
+   {
+    "name": "excess_air",
+    "value": 30.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Excess air measured 30",
+    "value_max": null
+   },
+   {
+    "name": "theoretical_air_required",
+    "value": 8.5,
+    "unit": "kg/kg",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Theoretical Air required kg/kg 8.50",
+    "value_max": null
+   },
+   {
+    "name": "actual_air_supplied",
+    "value": 11.05,
+    "unit": "kg/kg",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Actual air quantity supplied kg/kg 11.05",
+    "value_max": null
+   },
+   {
+    "name": "total_flue_gas_kg_per_batch",
+    "value": 542250.0,
+    "unit": "kgs/batch",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Total Quantity of flue gases kgs/batch 542250",
+    "value_max": null
+   },
+   {
+    "name": "avg_flue_gas_temp_c",
+    "value": 650.0,
+    "unit": "oC",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Average temperature of flue gases oC 650",
+    "value_max": null
+   },
+   {
+    "name": "flue_gas_temp_after_whr_c",
+    "value": 210.0,
+    "unit": "oC",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Temperature of flue Gas after WHR oC 210",
+    "value_max": null
+   },
+   {
+    "name": "flue_gas_specific_heat",
+    "value": 0.29,
+    "unit": "kcal/kg oC",
+    "role": "operating",
+    "page": 26,
+    "quote": "Specific heat of flue gases kcal/kg oC 0.29",
+    "value_max": null
+   },
+   {
+    "name": "he_efficiency_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Efficiency of Heat Exchanger % 75",
+    "value_max": null
+   },
+   {
+    "name": "batches_per_annum",
+    "value": 30.0,
+    "unit": "No.",
+    "role": "operating",
+    "page": 26,
+    "quote": "No. of batches per annum No. 30",
+    "value_max": null
+   },
+   {
+    "name": "blower_electricity_kwh",
+    "value": 26319.0,
+    "unit": "kWh/Year",
+    "role": "operating",
+    "page": 26,
+    "quote": "Electricity consumption of the blower kWh/Year 26319",
+    "value_max": null
+   },
+   {
+    "name": "coal_cost_per_ton",
+    "value": 4500.0,
+    "unit": "`/ton",
+    "role": "price",
+    "page": 26,
+    "quote": "Coal cost `/ton 4500",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff_per_kwh",
+    "value": 3.75,
+    "unit": "`/kWh",
+    "role": "price",
+    "page": 28,
+    "quote": "Cost of electricity `/kWh 3.75",
+    "value_max": null
+   },
+   {
+    "name": "Waste heat recovery system",
+    "value": 7.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Waste heat recovery system `in lakh 7.0",
+    "value_max": null
+   },
+   {
+    "name": "Blower, ducting, erection and commissioning",
+    "value": 1.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Blower, ducting, erection and commissioning `in lakh 1.0",
+    "value_max": null
+   },
+   {
+    "name": "Misc. costs",
+    "value": 1.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Misc. Costs `in lakh 1.0",
+    "value_max": null
+   },
+   {
+    "name": "Total investment",
+    "value": 9.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Total Investment `in lakh 9.0",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 22,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 22,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Interest Rate % 10.00",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 28,
+    "quote": "Loan Tenure Years 5",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 28,
+    "quote": "Moratorium Period Months 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "O& M Costs %( on Plant & Equip) 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Annual Escalation % 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "St. line Depreciation % 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "IT Depreciation % 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Income Tax % 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 23,
+    "quote": "Net present value of the investment at 10.0% interest rate",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 29,
+    "quote": "Particulars / Years 1 2 3 4 5 6 7 8",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "waste_heat_potential_kcal_per_batch",
+    "expression": "total_flue_gas_kg_per_batch*flue_gas_specific_heat*(avg_flue_gas_temp_c-flue_gas_temp_after_whr_c)",
+    "stated_result": 69191100.0,
+    "unit": "kcal/batch",
+    "page": 26
+   },
+   {
+    "output": "recovered_heat_kcal_per_batch",
+    "expression": "waste_heat_potential_kcal_per_batch*he_efficiency_pct/100",
+    "stated_result": 51893325.0,
+    "unit": "kcal/batch",
+    "page": 26
+   },
+   {
+    "output": "equivalent_coal_kg_per_batch",
+    "expression": "recovered_heat_kcal_per_batch/calorific_value_coal",
+    "stated_result": 12355.6,
+    "unit": "kgs/batch",
+    "page": 26
+   },
+   {
+    "output": "coal_savings_kg_per_year",
+    "expression": "equivalent_coal_kg_per_batch*batches_per_annum",
+    "stated_result": 370667.0,
+    "unit": "kgs/annum",
+    "page": 26
+   },
+   {
+    "output": "coal_savings_tons_per_year",
+    "expression": "coal_savings_kg_per_year/1000",
+    "stated_result": 370.67,
+    "unit": "Tons/annum",
+    "page": 26
+   },
+   {
+    "output": "monetary_savings_lakh",
+    "expression": "coal_savings_tons_per_year*coal_cost_per_ton/100000",
+    "stated_result": 16.68,
+    "unit": "lakh/annum",
+    "page": 26
+   },
+   {
+    "output": "electricity_cost_lakh",
+    "expression": "blower_electricity_kwh*electricity_tariff_per_kwh/100000",
+    "stated_result": 0.99,
+    "unit": "lakh/year",
+    "page": 26
+   },
+   {
+    "output": "annual_savings",
+    "expression": "monetary_savings_lakh-electricity_cost_lakh",
+    "stated_result": 15.69,
+    "unit": "lakh/year",
+    "page": 26
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "recovered_heat",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "heat_recovered_kcal_per_hr": 270277.734375,
+   "operating_hours_per_year": 5760.0,
+   "fuel_type": "coal",
+   "fuel_calorific_value_kcal": 4200.0,
+   "heater_efficiency_pct": 100.0,
+   "fuel_cost_per_unit": 4.5,
+   "added_annual_cost": 98696.25
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-east-and-west-godavari-refractories-cluster-15-whr-upto-50-tons-kiln-godavari-refract-cluster",
+  "sector": "east and west godavari refractories",
+  "cluster": "east-and-west-godavari-refractories-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "coal_consumption_per_batch_kg",
+    "value": 45000.0,
+    "unit": "kgs/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coal_consumption_per_batch_operating_tons",
+    "value": 15.0,
+    "unit": "tons",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_coal_consumption_unit",
+    "value": 914.0,
+    "unit": "Tons",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "average_annual_production",
+    "value": 800.0,
+    "unit": "tons",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "kiln_capacity_text_15",
+    "value": 30.0,
+    "unit": "tons/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "kiln_design_capacity",
+    "value": 50.0,
+    "unit": "Tons",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "kiln_production_per_batch",
+    "value": 35.0,
+    "unit": "tons",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "batch_duration",
+    "value": 8.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "kiln_efficiency",
+    "value": 10.2,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "calorific_value_coal",
+    "value": 4200.0,
+    "unit": "kcal/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "excess_air",
+    "value": 30.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "theoretical_air_required",
+    "value": 8.5,
+    "unit": "kg/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "actual_air_supplied",
+    "value": 11.05,
+    "unit": "kg/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "total_flue_gas_kg_per_batch",
+    "value": 542250.0,
+    "unit": "kgs/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "avg_flue_gas_temp_c",
+    "value": 650.0,
+    "unit": "oC",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "flue_gas_specific_heat",
+    "value": 0.29,
+    "unit": "kcal/kg oC",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "batches_per_annum",
+    "value": 30.0,
+    "unit": "No.",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "blower_electricity_kwh",
+    "value": 26319.0,
+    "unit": "kWh/Year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coal_cost_per_ton",
+    "value": 4500.0,
+    "unit": "`/ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_tariff_per_kwh",
+    "value": 3.75,
+    "unit": "`/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 3.75,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-east-and-west-godavari-refractories-cluster-15-whr-upto-50-tons-kiln-godavari-refract-cluster",
+  "measures": [
+   {
+    "title": "Flue gas heat recovery: combustion air preheater or fuel economizer on kiln exhaust",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The kiln exhausts flue gas at about 650 \u00b0C (spot reading), carried at 542,250 kg per batch with specific heat 0.29 kcal/kg\u00b0C, over 30 batches a year. Coal is about 45 t per batch at 4,200 kcal/kg, so a large share of heat leaves up the stack. Install an air preheater or fuel economizer to heat combustion air (or a process stream) with this gas. Precedents show coal-fired kilns and furnaces recovering flue heat: the sponge-iron kiln fuel economizer (Rs 190 lakh investment, coal saving about 5%), the ceramic roller-kiln recuperator, and the Pali boiler air preheater. The waste_heat_recovery calculator needs a temperature gain for the heated stream, which the unit does not state, so this is indicative until that is measured.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-orissa-sponge-iron-cluster-fuel-economizer-100-tpd-orissa",
+      "text": "Fuel Economizer - 100 TPD sponge iron kiln (ore and dolomite pre-heating using kiln flue gas)\nCluster: orissa-sponge-iron-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: coal.\nAnnual savings Rs 92.86 lakh, energy saved 3095 Tons/annum, investment Rs 190.00 lakh, payback 1.83 years.\nInputs: kiln capacity 100 TPD; coal consumption rate 7.5 TPH; coal calorific value 3000 kcal/kg; iron ore throughput 7.5 TPH; flue gas quantity 24000 nm3/hr; hot gas density 1.164 kg/m3; sp heat flue gas 0.31 kcal/kg C; flue gas temperature 950 C",
+      "source_id": "dpr-orissa-sponge-iron-cluster-fuel-economizer-100-tpd-orissa",
+      "source_type": "dpr",
+      "cluster": "orissa-sponge-iron-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03139,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Orissa_sponge_iron_cluster/Fuel_economizer_100_tpd_Orissa.pdf",
+      "source_pages": [
+       7,
+       16,
+       19,
+       21,
+       22,
+       24,
+       26,
+       27
+      ]
+     },
+     {
+      "chunk_id": "dpr-morbi-cermaic-cluster-mrv-crm13",
+      "text": "Waste heat recovery in roller kiln using a recuperator to preheat combustion air (Morbi ceramic cluster)\nCluster: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: natural_gas.\nAnnual savings Rs 10.44 lakh, energy saved 69620 SCM/yr, investment Rs 8.46 lakh, payback 0.80 years.\nInputs: flue gas flow rate 3365 m3/hr; combustion air flow rate 2968 m3/hr; inlet combustion air temperature existing 40 \u00b0C; inlet combustion air temperature proposed 180 \u00b0C; outlet flue gas temperature existing 249 \u00b0C; outlet flue gas temperature proposed 125 \u00b0C; recuperator heat transfer area 32 m2; overall heat transfer coefficient 52 KCal/m2-hr-0C",
+      "source_id": "dpr-morbi-cermaic-cluster-mrv-crm13",
+      "source_type": "dpr",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.032,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Cermaic_Cluster/MRV_CRM13.pdf",
+      "source_pages": [
+       10,
+       20,
+       22,
+       25,
+       26,
+       27,
+       32,
+       36
+      ]
+     },
+     {
+      "chunk_id": "manual-pali-textile-cluster-05-air-preheater-and-waste-heat-recovery-in",
+      "text": "Air preheater and waste heat recovery in boiler\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Air preheater removed during RPC conversion; high flue gas temperature. Proposed: Air preheater / economiser for waste heat recovery.\nFigures are for one unit: annual savings Rs 3.26 lakh, investment Rs 3.00 lakh, payback 0.92 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-05-air-preheater-and-waste-heat-recovery-in",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03203,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       101,
+       163
+      ]
+     },
+     {
+      "chunk_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "text": "Waste heat recovery from flue gas by air pre-heater (3 TPH, chapter and summary row)\nCluster manual: warangal-rice-mills-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Boiler flue gas exhausted at 170 C to chimney. Proposed: Air pre-heater recovering flue gas heat for combustion air.\nFigures are for one unit: annual savings Rs 97,237, investment Rs 2.00 lakh, payback 2.00 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg",
+      "source_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "source_type": "manual",
+      "cluster": "warangal-rice-mills-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03619,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Warangal_rice_mills_cluster/Warangal_Rice.pdf",
+      "source_pages": [
+       63,
+       64,
+       65,
+       73
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas exit temperature after the proposed recovery unit and the stack temperature profile over a batch",
+     "Combustion air flow (m3/hr or kg/hr) and its inlet temperature",
+     "Measured temperature gain available for combustion air or feed stream",
+     "Flue gas mass flow measured in kg/hr during the firing period, not only the per-batch total",
+     "Investment quote for the air preheater or economizer"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Excess air and combustion control on coal-fired kiln (30% excess air)",
+    "technology": "monitoring_control",
+    "calculator_name": null,
+    "description": "The unit runs about 30% excess air (actual air 11.05 kg/kg against 8.5 kg/kg theoretical), and the kiln's stated efficiency is only 10.2%. Install a flue gas O2 analyser with an air-fuel ratio or oxygen-trim controller so excess air is held near the design minimum. Precedents show large savings from cutting excess air in solid- and liquid-fired furnaces, for example from 181% to 15% in a galvanizing furnace, and oxygen trim in boilers. The percentage_saving and boiler_combustion calculators need a cited percentage or target efficiency for a comparable coal kiln, which the corpus does not give for this scale, so the measure is indicative.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-air-fuel-ratio-control-with-oxygen-sensor",
+      "text": "Air Fuel Ratio Control with Oxygen Sensor (excess air control in galvanizing furnace)\nCluster: howrah-galvinising-and-wire-drawing-cluster. Family: monitoring_control (calculator percentage_saving). Energy source: furnace oil.\nAnnual savings Rs 5.22 lakh, energy saved 17400 kilolitre/year, investment Rs 4.68 lakh, payback 0.90 years.\nInputs: blower motor rating 15 kW; fuel pump rating 0.5 HP; oxygen probe length 18 inch; furnace oil rate per hour 31 litre/hr; furnace oil annual consumption 112500 litre/yr; operating hours per day 12 hours; operating days per year 300 days; furnace oil cost typical 29.75 rs/litre",
+      "source_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-air-fuel-ratio-control-with-oxygen-sensor",
+      "source_type": "dpr",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "monitoring_control",
+      "score": 0.03504,
+      "calculator_name": "percentage_saving",
+      "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_Air_Fuel_Ratio_Control_with_Oxygen_Sensor.pdf",
+      "source_pages": [
+       11,
+       22,
+       23,
+       24,
+       26,
+       30,
+       31,
+       33,
+       35,
+       36,
+       38
+      ]
+     },
+     {
+      "chunk_id": "manual-howrah-galvinising-and-wire-drawing-cluster-04-installation-of-air-fuel-controller-to-o",
+      "text": "Installation of air-fuel controller to optimize excess air\nCluster manual: howrah-galvinising-and-wire-drawing-cluster. Family: monitoring_control (calculator percentage_saving). Existing: Furnace operating at measured oxygen 11 % and actual excess air 181 %. Proposed: Automatic air/fuel ratio controller with oxygen analyzer and VFD, 15 % excess air.\nFigures are for one unit: annual savings Rs 5.98 lakh, investment Rs 1.05 lakh, payback 0.18 years.\nInputs: units galvanizing 50 units; units wire drawing 51 units; operating hours per day 10 hours/day; working days per year galvanizing 240 days; electricity price galvanizing 4.59 rs/kWh; electricity price wire drawing 4.98 rs/kWh; furnace oil price 29.75 rs/l; coal price 4.7 rs/kg",
+      "source_id": "manual-howrah-galvinising-and-wire-drawing-cluster-04-installation-of-air-fuel-controller-to-o",
+      "source_type": "manual",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "monitoring_control",
+      "score": 0.03637,
+      "calculator_name": "percentage_saving",
+      "source_document": "Howrah_galvanizing_and_wire_drawing_cluster/Howrah_Galvanizing_&_Wire_Drawing.pdf",
+      "source_pages": [
+       57,
+       58,
+       59,
+       60,
+       97
+      ]
+     },
+     {
+      "chunk_id": "manual-pali-textile-cluster-02-boiler-excess-air-control-with-oxygen-tr",
+      "text": "Boiler excess air control with oxygen trim and VFD on FD/ID fans\nCluster manual: pali-textile-cluster. Family: monitoring_control (calculator percentage_saving). Existing: Boiler excess O2 15-17 percent, excess air 250-425 percent. Proposed: Oxygen trim, excess air reduced to about 65 percent, VFD on FD and ID fans.\nFigures are for one unit: annual savings Rs 8.29 lakh, investment Rs 5.00 lakh, payback 0.36 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-02-boiler-excess-air-control-with-oxygen-tr",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "monitoring_control",
+      "score": 0.03636,
+      "calculator_name": "percentage_saving",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       97,
+       98,
+       163
+      ]
+     },
+     {
+      "chunk_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-installation-of-flue-gas-analyser-to-reduce-excess-air-and-optimising-furnace-combustion-eff-batala-jlndr-ludh-fdry-cluster",
+      "text": "Installation of flue gas analyser to reduce excess air and optimising furnace combustion efficiency\nCluster: batala-jalandhar-ludhiana-foundry-cluster. Family: monitoring_control (calculator percentage_saving). Energy source: coal.\nAnnual savings Rs 48,000, energy saved 3.21 tonne/yr, investment Rs 1.00 lakh, payback 2.07 years.\nInputs: excess oxygen baseline 9.95 %; excess air baseline 90 %; flue gas temp baseline 250 \u00b0C; raw material per batch 2.38 tonne/batch; coal per batch baseline 384.8 kg/batch; coal per batch proposed 372 kg/batch; raw material rejection 160 kg/batch; cost per batch baseline 5772 rs/batch",
+      "source_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-installation-of-flue-gas-analyser-to-reduce-excess-air-and-optimising-furnace-combustion-eff-batala-jlndr-ludh-fdry-cluster",
+      "source_type": "dpr",
+      "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+      "technology": "monitoring_control",
+      "score": 0.03903,
+      "calculator_name": "percentage_saving",
+      "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/Installation_of_flue_gas_analyser_to_reduce_excess_air_and_optimising_furnace_combustion_eff_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+      "source_pages": [
+       10,
+       18,
+       25,
+       26,
+       27,
+       28,
+       32
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured flue gas O2 and CO at the kiln stack across a full batch cycle",
+     "Measured flue gas temperature at stack",
+     "Coal feed rate and air flow records to confirm the 30% excess air figure",
+     "Target excess air for this kiln and fuel",
+     "Investment quote for analyser and controller"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Kiln wall and roof insulation / refractory upgrade to cut radiation and conduction losses",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "A batch kiln loses heat through its walls and roof at each firing and cooling cycle. Improve the refractory lining and insulation, for example with ceramic fibre back-up and better hot-face refractory. Precedents report kiln surface losses of about 20% of heat supplied in ceramic kilns, and rotary kiln lining upgrades in the sponge-iron cluster. The insulation_heat_loss calculator needs measured surface areas and temperatures, which the unit does not provide, so this is indicative.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-05-improvement-in-kiln-insulation",
+      "text": "Improvement in kiln insulation\nCluster manual: morbi-cermaic-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Kiln surface heat loss due to poor insulation (20.28% of heat supplied). Proposed: Improved kiln, spray dryer and hot surface insulation.\nFigures are for one unit: annual savings Rs 60,000 to Rs 15.00 lakh, investment Rs 2.00 lakh to Rs 30.00 lakh, payback 1.67 years to 3.00 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-05-improvement-in-kiln-insulation",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "insulation",
+      "score": 0.03903,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       59,
+       75,
+       80
+      ]
+     },
+     {
+      "chunk_id": "manual-sundergarh-secondary-steel-cluster-13-improved-insulation-and-better-refractor",
+      "text": "Improved insulation and better refractory lining in rotary kiln\nCluster manual: sundergarh-secondary-steel-cluster. Family: insulation (calculator insulation_heat_loss). Existing: existing rotary kiln refractory lining. Proposed: improved insulation and better refractory material.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of industries 87 industries; total energy consumption 1.85 mtoe; total co2 emissions 8.46 mtCO2; dri sponge iron production 2.5 mt; pig iron production 0.9 mt; eif production 1 mt; srrm production 0.5 mt; ferro alloy production 0.014 mt",
+      "source_id": "manual-sundergarh-secondary-steel-cluster-13-improved-insulation-and-better-refractor",
+      "source_type": "manual",
+      "cluster": "sundergarh-secondary-steel-cluster",
+      "technology": "insulation",
+      "score": 0.0384,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Sundergarh_secondary_steel_cluster/Cluster%20Profile%20report%20-%20Sundergarh%20sec%20steel%20cluster.pdf",
+      "source_pages": [
+       38
+      ]
+     },
+     {
+      "chunk_id": "manual-howrah-galvinising-and-wire-drawing-cluster-05-improving-furnace-insulation-to-bring-ou",
+      "text": "Improving furnace insulation to bring outside surface temperature to 60 deg C\nCluster manual: howrah-galvinising-and-wire-drawing-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Furnace walls at 70 to 175 deg C surface temperature with present insulation. Proposed: Ceramic insulation blocks (5 mm, about Rs 500/m2) bringing surface to 60 deg C.\nFigures are for one unit: annual savings Rs 25.84 lakh, investment Rs 54,116, payback 0.02 years.\nInputs: units galvanizing 50 units; units wire drawing 51 units; operating hours per day 10 hours/day; working days per year galvanizing 240 days; electricity price galvanizing 4.59 rs/kWh; electricity price wire drawing 4.98 rs/kWh; furnace oil price 29.75 rs/l; coal price 4.7 rs/kg",
+      "source_id": "manual-howrah-galvinising-and-wire-drawing-cluster-05-improving-furnace-insulation-to-bring-ou",
+      "source_type": "manual",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "insulation",
+      "score": 0.03529,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Howrah_galvanizing_and_wire_drawing_cluster/Howrah_Galvanizing_&_Wire_Drawing.pdf",
+      "source_pages": [
+       60,
+       61,
+       62,
+       97
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Kiln external surface area by face (walls, roof, door)",
+     "Measured outer surface temperatures during firing and cooling",
+     "Refractory and insulation thickness and conductivity",
+     "Firing cycle fuel per batch to scale the heat loss",
+     "Investment quote for the lining upgrade"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Combustion blower (ID/FD fan) VFD and fan efficiency upgrade",
+    "technology": "vfd",
+    "calculator_name": null,
+    "description": "The kiln combustion blower uses about 26,319 kWh a year (spot reading, about Rs 98,700 at Rs 3.75/kWh). Fit a VFD to match airflow to firing demand in place of damper control, and check fan efficiency. Precedents show VFDs on ID/FD and blower motors cutting fan energy where dampers throttle flow. The pump_fan_affinity calculator needs current and required flow percentages and measured motor kW, which the unit does not supply, so the measure is indicative.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-surat-textile-cluster-surat-vfdblower",
+      "text": "Installation of Variable Frequency Drives on stenter machine blower motors\nCluster: surat-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 1.88 lakh, energy saved 33600 kWh/yr, investment Rs 2.03 lakh, payback 1.08 years.\nInputs: chambers 4 Nos.; blowers per stenter 8 Nos.; operating hours 24 hours; blower rated power 5.5 kW; damper control opening 40 %age; power consumption per blower sec 1 4 1 3.5 kWh; power consumption per blower 3.3 kWh; daily electricity consumption 633 kWh",
+      "source_id": "dpr-surat-textile-cluster-surat-vfdblower",
+      "source_type": "dpr",
+      "cluster": "surat-textile-cluster",
+      "technology": "vfd",
+      "score": 0.0315,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Surat_Textile_Cluster/surat_VFDblower.pdf",
+      "source_pages": [
+       10,
+       16,
+       17,
+       22,
+       25,
+       26,
+       27,
+       29,
+       34
+      ]
+     },
+     {
+      "chunk_id": "manual-tirupur-textiles-cluster-03-variable-frequency-drives-for-boiler-id-",
+      "text": "Variable frequency drives for boiler ID/FD fans\nCluster manual: tirupur-textiles-cluster. Family: vfd (calculator pump_fan_affinity). Existing: Mechanical dampers controlling fan air flow. Proposed: VFD on ID and FD fans.\nFigures are for one unit: annual savings Rs 23,011, investment Rs 25,000, payback 1.10 years.\nInputs: units total 3200 units; dyeing units 570 units; capacity utilization 80 %; cluster total energy 817965 toe; dyeing specific power 0.71 kWh/kg; dyeing specific fuel 4 kg/kg; compacting specific power 0.05 kWh/kg; power tariff 4.7 Rs/kWh",
+      "source_id": "manual-tirupur-textiles-cluster-03-variable-frequency-drives-for-boiler-id-",
+      "source_type": "manual",
+      "cluster": "tirupur-textiles-cluster",
+      "technology": "vfd",
+      "score": 0.03253,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Tirupur_textiles_cluster/Tirupur_Textile_Industries.pdf",
+      "source_pages": [
+       31,
+       32,
+       35,
+       36,
+       47,
+       50
+      ]
+     },
+     {
+      "chunk_id": "manual-alleppey-coir-cluster-02-variable-frequency-drives-on-id-fd-fans-",
+      "text": "Variable frequency drives on ID/FD fans, oil pumps and blowers\nCluster manual: alleppey-coir-cluster. Family: vfd (calculator pump_fan_affinity). Existing: Mechanical dampers and throttling valves control fan/pump flow. Proposed: VFD on fan and pump motors.\nFigures are for one unit: annual savings Rs 6.23 lakh, investment Rs 3.68 lakh, payback 0.58 years.\nInputs: number of units 451 industries; units proposed for audit 60 units; total energy consumption 8557 MTOE; electricity tariff 5 rs; firewood price 3 rs; firewood gcv 3800 kcal/kg; coconut husk price 2 rs; coconut husk gcv 4000 kcal/kg",
+      "source_id": "manual-alleppey-coir-cluster-02-variable-frequency-drives-on-id-fd-fans-",
+      "source_type": "manual",
+      "cluster": "alleppey-coir-cluster",
+      "technology": "vfd",
+      "score": 0.03431,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Alleppey_coir_cluster/Alleppey_Coir_Industries.pdf",
+      "source_pages": [
+       38,
+       39,
+       40,
+       53,
+       55,
+       57,
+       58,
+       60
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured blower motor input kW at several firing stages",
+     "Damper position or flow measurement at the blower outlet",
+     "Blower rating (kW) and duty cycle hours per batch",
+     "Current fan efficiency or pressure readings",
+     "VFD investment quote"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Kiln loading and batch-cycle optimisation toward design capacity",
+    "technology": "housekeeping_management",
+    "calculator_name": null,
+    "description": "The kiln is designed for 50 t per batch but averages about 35 t (and 26.7 t on the annual production figure), so the fuel per tonne of product is well above what a full load would need. Fill the kiln to design capacity, schedule batches back to back, and monitor batch time and charging. Precedents from lime and ceramic kilns show that monitored charging and scheduled kiln operation avoid idle firing and cut specific fuel use. The specific_energy_reduction calculator needs a sourced proposed energy per tonne, which the unit does not give, so the measure is indicative.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jodhpur-lime-kiln-cluster-11-improve-operational-housekeeping-practic",
+      "text": "Improve operational/housekeeping practices\nCluster manual: jodhpur-lime-kiln-cluster. Family: housekeeping_management (calculator percentage_saving). Existing: poor housekeeping, no operating procedures. Proposed: monitored kiln charging time, scheduled kiln operation, avoidance of idle running.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of units 115 units; production capacity 600000 MT/annum; kiln output per day 10 tons; limestone input per day 30 tons; petcoke per kiln per day 2.5 Metric Tonnes; petcoke per t quicklime 0.2 Metric Ton Pet coke/T quicklime; petcoke price per kg 6.5 rs; petcoke calorific value 7400 Kcal/kg",
+      "source_id": "manual-jodhpur-lime-kiln-cluster-11-improve-operational-housekeeping-practic",
+      "source_type": "manual",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "housekeeping_management",
+      "score": 0.03252,
+      "calculator_name": "percentage_saving",
+      "source_document": "Jodhpur_limestone_cluster/Jodhpur.pdf",
+      "source_pages": [
+       29
+      ]
+     },
+     {
+      "chunk_id": "manual-tirupur-textiles-cluster-18-good-operational-and-housekeeping-practi",
+      "text": "Good operational and housekeeping practices in utilities\nCluster manual: tirupur-textiles-cluster. Family: housekeeping_management (calculator percentage_saving). Existing: Outdated operational practices in utilities without monitoring. Proposed: Batch time monitoring, air-fuel ratio control, automatic dosing, digital temperature controllers, compressed air pressure set point.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: units total 3200 units; dyeing units 570 units; capacity utilization 80 %; cluster total energy 817965 toe; dyeing specific power 0.71 kWh/kg; dyeing specific fuel 4 kg/kg; compacting specific power 0.05 kWh/kg; power tariff 4.7 Rs/kWh",
+      "source_id": "manual-tirupur-textiles-cluster-18-good-operational-and-housekeeping-practi",
+      "source_type": "manual",
+      "cluster": "tirupur-textiles-cluster",
+      "technology": "housekeeping_management",
+      "score": 0.03903,
+      "calculator_name": "percentage_saving",
+      "source_document": "Tirupur_textiles_cluster/Tirupur_Textile_Industries.pdf",
+      "source_pages": [
+       30
+      ]
+     },
+     {
+      "chunk_id": "manual-orissa-sponge-iron-cluster-19-total-energy-management-small-group-acti",
+      "text": "Total Energy Management / small group activities (SGA) and 5S housekeeping\nCluster manual: orissa-sponge-iron-cluster. Family: housekeeping_management (calculator percentage_saving). Existing: No formal energy management in cluster units. Proposed: TEM with energy manager, SGA and 5S.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: units studied 30 units; units cluster 107 units; production 1.37686e+06 TPA; turnover 1376 crore; employment 1800 No; electricity consumption 107 units 6177 lakh kWh/year; coal consumption 107 units 9.53561e+06 MT; electricity consumption 30 units 125.07 lakh kWh/year",
+      "source_id": "manual-orissa-sponge-iron-cluster-19-total-energy-management-small-group-acti",
+      "source_type": "manual",
+      "cluster": "orissa-sponge-iron-cluster",
+      "technology": "housekeeping_management",
+      "score": 0.0381,
+      "calculator_name": "percentage_saving",
+      "source_document": "Odisha_sponge_iron_cluster/ODISHA_SPONGE_IRON_CLUSTER.pdf",
+      "source_pages": [
+       62
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Batch-wise production and coal records for at least 12 months",
+     "Actual loaded weight per batch versus the 50 t design",
+     "Batch duration breakdown: heating, soaking, cooling",
+     "Coal consumption per tonne of product at full versus partial load"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflicts to resolve before the report is final: (1) Annual coal is 914 t, but 45,000 kg per batch over 30 batches gives about 1,350 t, so either the batch count, the batch coal or the annual figure is wrong. (2) Kiln batch capacity is given as 30 t in one reading and 35 t in another, and the design capacity is 50 t. (3) Annual production is 800 t, which is about 26.7 t per batch over 30 batches. (4) The energy_bills and equipment lists are empty, so no fuel or electricity bill checks the coal or blower figures. (5) The stated kiln efficiency of 10.2% is very low; confirm it with a heat balance before using it as a baseline."
+  ]
+ },
+ "seconds": 105.25731641682796,
+ "cost_usd": 0.01489945
+}

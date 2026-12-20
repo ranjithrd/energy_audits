@@ -1,0 +1,647 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-solapur-textile-cluster-dpr-1000lpd",
+  "cluster": "solapur-textile-cluster",
+  "technology": "solar_renewable",
+  "calculator_name": "solar_water_heating",
+  "baseline_fields": {
+   "kerosene_consumption_existing": 1500.0,
+   "stove_efficiency": 10.0,
+   "hot_water_quantity": 400.0,
+   "initial_water_temp": 30.0,
+   "final_water_temp": 80.0,
+   "kerosene_per_day": 20.0,
+   "calorific_value": 8500.0
+  },
+  "formula": "heat_input = kerosene_per_day*calorific_value\nheat_output = hot_water_quantity*(final_water_temp-initial_water_temp)\nstove_efficiency_calc = heat_output/heat_input*100\nannual_savings = kerosene_consumption_existing*kerosene_cost/100000",
+  "annual_savings_value": 61000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 161000.0,
+  "payback_years": 2.64,
+  "irr": 0.1144,
+  "npv": 5000.0,
+  "co2_savings_tonnes_per_year": 6.0,
+  "source_document": "Solapur_Textile_Cluster/dpr_1000LPD.pdf",
+  "source_page": 10,
+  "measure_title": "Solar Water Heating System (1000 LPD) for dyeing and soaping in Solapur textile cluster",
+  "energy_source": "kerosene",
+  "roi": 0.3034,
+  "dscr": 1.5,
+  "annual_energy_savings_value": 1500.0,
+  "annual_energy_savings_unit": "litre/annum",
+  "inputs": [
+   {
+    "name": "kerosene_consumption_existing",
+    "value": 1500.0,
+    "unit": "litre/annum",
+    "role": "baseline",
+    "page": 25,
+    "quote": "Kerosene consumption in existing stove litre/annum 1500",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours",
+    "value": 8.0,
+    "unit": "hours",
+    "role": "operating",
+    "page": 25,
+    "quote": "Operational hours hours 8",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 240.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 25,
+    "quote": "Operational days per annum Days 240",
+    "value_max": null
+   },
+   {
+    "name": "kerosene_cost",
+    "value": 40.66,
+    "unit": "Rs/litre",
+    "role": "price",
+    "page": 25,
+    "quote": "Cost of kerosene oil `/litre 40.66",
+    "value_max": null
+   },
+   {
+    "name": "stove_efficiency",
+    "value": 10.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 18,
+    "quote": "The operating efficiency of the kerosene stove ... is 10%",
+    "value_max": null
+   },
+   {
+    "name": "hot_water_quantity",
+    "value": 400.0,
+    "unit": "litre",
+    "role": "baseline",
+    "page": 30,
+    "quote": "Quantity of hot water generated litre 400",
+    "value_max": null
+   },
+   {
+    "name": "initial_water_temp",
+    "value": 30.0,
+    "unit": "deg C",
+    "role": "baseline",
+    "page": 30,
+    "quote": "Initial temperature of water 0C 30",
+    "value_max": null
+   },
+   {
+    "name": "final_water_temp",
+    "value": 80.0,
+    "unit": "deg C",
+    "role": "baseline",
+    "page": 30,
+    "quote": "Final temperature of water 0C 80",
+    "value_max": null
+   },
+   {
+    "name": "kerosene_per_day",
+    "value": 20.0,
+    "unit": "litre/day",
+    "role": "baseline",
+    "page": 30,
+    "quote": "Kerosene oil consumption litre/day 20",
+    "value_max": null
+   },
+   {
+    "name": "calorific_value",
+    "value": 8500.0,
+    "unit": "kCal/litre",
+    "role": "baseline",
+    "page": 30,
+    "quote": "Calorific value of kerosene oil kCal/litre 8500",
+    "value_max": null
+   },
+   {
+    "name": "solar_capacity",
+    "value": 1000.0,
+    "unit": "LPD",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Capacity LPD 1000",
+    "value_max": null
+   },
+   {
+    "name": "proposed_hot_water_temp",
+    "value": 60.0,
+    "unit": "deg C",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Temperature of hot water oC 60",
+    "value_max": null
+   },
+   {
+    "name": "collector_count",
+    "value": 4.0,
+    "unit": "nos",
+    "role": "proposed",
+    "page": 23,
+    "quote": "4 nos. of TBP make solar flat plate collectors",
+    "value_max": null
+   },
+   {
+    "name": "storage_tank_capacity",
+    "value": 1000.0,
+    "unit": "litre",
+    "role": "proposed",
+    "page": 23,
+    "quote": "1 nos. x 1000 lit. insulated SS304 hot water storage tanks",
+    "value_max": null
+   },
+   {
+    "name": "Equipment and machinery",
+    "value": 1.55,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Equipment and machinery 1.55",
+    "value_max": null
+   },
+   {
+    "name": "Erection & Commissioning",
+    "value": 0.02,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Erection & Commissioning 0.02",
+    "value_max": null
+   },
+   {
+    "name": "Investment without interest",
+    "value": 1.57,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Investment without interest 1.57",
+    "value_max": null
+   },
+   {
+    "name": "Interest during implementation",
+    "value": 0.03,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Interest during implementation 0.03",
+    "value_max": null
+   },
+   {
+    "name": "Total project cost",
+    "value": 1.6,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Total 1.60",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "Interest Rate % 10",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 4.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 34,
+    "quote": "Loan Tenure Years 4",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 3.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 34,
+    "quote": "Moratorium Period Months 3",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "O & M Costs % Plant & Equip 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "Annual Escalation % 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "St. line Depn. % 5.28",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "The net present value of the investment at 10 % works out to be",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 28,
+    "quote": "considers net cash accruals ... at the end of fifth year",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "heat_input",
+    "expression": "kerosene_per_day*calorific_value",
+    "stated_result": 170000.0,
+    "unit": "kCal/day",
+    "page": 30
+   },
+   {
+    "output": "heat_output",
+    "expression": "hot_water_quantity*(final_water_temp-initial_water_temp)",
+    "stated_result": 20000.0,
+    "unit": "kCal/day",
+    "page": 30
+   },
+   {
+    "output": "stove_efficiency_calc",
+    "expression": "heat_output/heat_input*100",
+    "stated_result": 11.76,
+    "unit": "%",
+    "page": 30
+   },
+   {
+    "output": "annual_savings",
+    "expression": "kerosene_consumption_existing*kerosene_cost/100000",
+    "stated_result": 0.61,
+    "unit": "lakh",
+    "page": 25
+   }
+  ],
+  "flags": [
+   "report: cost items sum to 317000, investment is 161000"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "kerosene",
+   "s1_unit": "litre",
+   "s1_annual_before": 1500.0,
+   "s1_annual_after": 0.0,
+   "s1_price_per_unit": 40.66
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-solapur-textile-cluster-dpr-1000lpd",
+  "sector": "solapur textile",
+  "cluster": "solapur-textile-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "kerosene_consumption_existing",
+    "value": 1500.0,
+    "unit": "litre/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours",
+    "value": 8.0,
+    "unit": "hours",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 240.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "kerosene_cost",
+    "value": 40.66,
+    "unit": "Rs/litre",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "stove_efficiency",
+    "value": 10.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "hot_water_quantity",
+    "value": 400.0,
+    "unit": "litre",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "initial_water_temp",
+    "value": 30.0,
+    "unit": "deg C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "final_water_temp",
+    "value": 80.0,
+    "unit": "deg C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "kerosene_per_day",
+    "value": 20.0,
+    "unit": "litre/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "calorific_value",
+    "value": 8500.0,
+    "unit": "kCal/litre",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: solar_capacity",
+    "value": 1000.0,
+    "unit": "LPD",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_hot_water_temp",
+    "value": 60.0,
+    "unit": "deg C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: collector_count",
+    "value": 4.0,
+    "unit": "nos",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: storage_tank_capacity",
+    "value": 1000.0,
+    "unit": "litre",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-solapur-textile-cluster-dpr-1000lpd",
+  "measures": [
+   {
+    "title": "Solar water heater (1000 LPD) replacing kerosene stove hot-water heating",
+    "technology": "solar_renewable",
+    "calculator_name": "solar_water_heating",
+    "description": "Install a 1000 LPD solar water heater (4 collectors, 1000 L storage, proposed spec) to deliver 400 L/day of water heated from 30 C to 60 C, replacing the kerosene stove that currently heats it to 80 C at 10% efficiency. The solar share is 60% of the 30-80 C lift, so the kerosene stove only tops up the remaining 20 C. Saving basis is 20 L/day kerosene x 240 days, which is 4,800 L/yr, not the 1,500 L/yr stated; the calculator uses the per-day figures. Investment is borrowed from a precedent and needs confirming.",
+    "annual_savings_value": 137765.6470588235,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 161000.0,
+    "payback_years": 1.1686512816308687,
+    "irr": 0.849435499665305,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-tirupur-textiles-cluster-09-solar-hot-water-system",
+      "text": "Solar hot water system\nCluster manual: tirupur-textiles-cluster. Family: solar_renewable (calculator solar_water_heating). Existing: Hot water generated by wood fired heating at 15% efficiency. Proposed: Solar hot water system, 1000 LPD.\nFigures are for one unit: annual savings Rs 75,000, investment Rs 1.61 lakh, payback 2.10 years.\nInputs: units total 3200 units; dyeing units 570 units; capacity utilization 80 %; cluster total energy 817965 toe; dyeing specific power 0.71 kWh/kg; dyeing specific fuel 4 kg/kg; compacting specific power 0.05 kWh/kg; power tariff 4.7 Rs/kWh",
+      "source_id": "manual-tirupur-textiles-cluster-09-solar-hot-water-system",
+      "source_type": "manual",
+      "cluster": "tirupur-textiles-cluster",
+      "technology": "solar_renewable",
+      "score": 0.03054,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Tirupur_textiles_cluster/Tirupur_Textile_Industries.pdf",
+      "source_pages": [
+       32,
+       41,
+       42,
+       47,
+       50
+      ]
+     },
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pal-txt11",
+      "text": "Solar Water Heater for hot water supply to Jigger Dyeing Machine (Pali Textile Cluster)\nCluster: pali-textile-cluster. Family: solar_renewable (calculator solar_water_heating). Energy source: residual_pet_coke.\nAnnual savings Rs 82,300, energy saved 10.976 MT/year, investment Rs 4.50 lakh, payback 5.42 years.\nInputs: jigger batch size 36 kg; batches per day 2.3 batches per day; steam requirement per day 165.6 kg; jigger hot water temperature 80 \u00b0C; specific steam consumption 1.5 kg/kg of fabric; hot water quantity per day 3000 litre; water heated temperature 95 \u00b0C; ambient temperature 35 \u00b0C",
+      "source_id": "dpr-pali-textile-cluster-pal-txt11",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "solar_renewable",
+      "score": 0.03934,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Pali_Textile_Cluster/PAL_TXT11.pdf",
+      "source_pages": [
+       11,
+       25,
+       28,
+       33,
+       34,
+       44,
+       49
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "solar_water_heating",
+     "inputs": {
+      "fuel_type": "kerosene",
+      "fuel_calorific_value_kcal": 8500.0,
+      "heater_efficiency_pct": 10.0,
+      "fuel_cost_per_unit": 40.66,
+      "litres_per_day": 400.0,
+      "temperature_rise_c": 50.0,
+      "days_per_year": 240.0,
+      "solar_fraction_pct": 60.0
+     },
+     "outputs": {
+      "annual_heat_kcal": 2880000.0,
+      "annual_fuel_savings": 3388.235294117647,
+      "annual_cost_savings": 137765.6470588235
+     },
+     "trace": [
+      "annual_heat_kcal = litres_per_day * temperature_rise_c * days_per_year * solar_fraction_pct / 100 (1 kcal per litre per C) = 400.0 * 50.0 * 240.0 * 60.0 / 100 = 2880000.0 kcal/year",
+      "annual_fuel_savings = annual_heat_kcal / (fuel_calorific_value_kcal * heater_efficiency_pct / 100) = 2880000.0 / (8500.0 * 10.0 / 100) = 3388.235294117647 kerosene units/year",
+      "annual_cost_savings = annual_fuel_savings * fuel_cost_per_unit = 3388.235294117647 * 40.66 = 137765.6470588235 currency/year"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 161000.0,
+      "annual_savings": 137765.6470588235,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 573969.55966513,
+      "payback_years": 1.1686512816308687,
+      "irr": 0.849435499665305
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 161000.0 currency; annual_savings = 137765.6470588235 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 734969.55966513 - 161000.0 = 573969.55966513 currency",
+      "payback_years = investment / annual_savings = 161000.0 / 137765.6470588235 = 1.1686512816308687 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.849435499665305 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "fuel_type": "constant:fuel_type_text",
+     "fuel_calorific_value_kcal": "unit:spot_readings[9].value",
+     "heater_efficiency_pct": "unit:spot_readings[4].value",
+     "fuel_cost_per_unit": "unit:spot_readings[3].value",
+     "litres_per_day": "unit:spot_readings[5].value",
+     "temperature_rise_c": "derived:{unit:spot_readings[7].value} - {unit:spot_readings[6].value}",
+     "days_per_year": "unit:spot_readings[2].value",
+     "solar_fraction_pct": "derived:({unit:spot_readings[11].value} - {unit:spot_readings[6].value}) / ({unit:spot_readings[7].value} - {unit:spot_readings[6].value}) * 100"
+    },
+    "missing_inputs": [
+     "Investment cost for the 1000 LPD system at this unit (borrowed Rs 1.61 lakh from Tirupur precedent)",
+     "Solar fraction 60% derived from temperature lift (30 to 60 of 30 to 80 C), not measured",
+     "Kerosene consumption: stated 1,500 L/yr conflicts with 20 L/day x 240 days = 4,800 L/yr; confirm from bills",
+     "Heater efficiency 10% and kerosene price Rs 40.66/L: confirm against bills",
+     "Project life 8 years from calculator constant; no site value",
+     "No kerosene option in co2_savings calculator, so emissions not quantified"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Replace the 10%-efficient kerosene top-up heater with a higher-efficiency or cleaner backup heater",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "After solar pre-heating, the kerosene stove still lifts water from 60 to 80 C at about 10% efficiency. A cleaner or more efficient backup (LPG burner, an efficient stove or a small boiler, or an electric top-up geyser) would deliver the same heat with less fuel and lower cost. Precedents are for much larger furnaces and thermic fluid heaters, so the saving cannot be scaled reliably from them.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-tirupur-textiles-cluster-02-wood-gasifier-for-thermic-fluid-heater-i",
+      "text": "Wood gasifier for thermic fluid heater in heat setting units\nCluster manual: tirupur-textiles-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: HSD fired thermic fluid heater. Proposed: Wood gasifier with thermic fluid heater.\nFigures are for one unit: annual savings Rs 83.51 lakh, investment Rs 22.00 lakh, payback 0.25 years.\nInputs: units total 3200 units; dyeing units 570 units; capacity utilization 80 %; cluster total energy 817965 toe; dyeing specific power 0.71 kWh/kg; dyeing specific fuel 4 kg/kg; compacting specific power 0.05 kWh/kg; power tariff 4.7 Rs/kWh",
+      "source_id": "manual-tirupur-textiles-cluster-02-wood-gasifier-for-thermic-fluid-heater-i",
+      "source_type": "manual",
+      "cluster": "tirupur-textiles-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03178,
+      "calculator_name": "fuel_switch",
+      "source_document": "Tirupur_textiles_cluster/Tirupur_Textile_Industries.pdf",
+      "source_pages": [
+       31,
+       32,
+       34,
+       35,
+       46,
+       47,
+       50
+      ]
+     },
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-09-installation-of-briquette-fired-hot-air-",
+      "text": "Installation of briquette fired hot air generator for kiln, dryer and spray dryer\nCluster manual: morbi-cermaic-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: Natural gas used for combustion air in kiln, dryer and spray dryer. Proposed: Briquette fired hot air generator supplying about 300 C combustion air.\nFigures are for one unit: annual savings Rs 12.00 lakh to Rs 40.00 lakh, investment Rs 10.00 lakh to Rs 30.00 lakh, payback 0.83 years to 1.00 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-09-installation-of-briquette-fired-hot-air-",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03016,
+      "calculator_name": "fuel_switch",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       61,
+       62,
+       76,
+       82
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured efficiency and fuel use of the existing kerosene stove on a day with solar pre-heating",
+     "Delivered backup heat per day after solar (400 L x 20 C)",
+     "Quoted cost and efficiency of the proposed backup heater (LPG, efficient stove, or electric top-up)",
+     "LPG or electricity tariff at the unit",
+     "Confirmed annual kerosene use (1,500 L/yr stated vs 4,800 L/yr from per-day figures)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: the unit gives no energy bills or tariffs, and its equipment list is empty. The only energy use is kerosene for hot water. The stated annual kerosene (1,500 L/yr) conflicts with the per-day figure (20 L/day over 240 days), and the per-day basis is used in the measure. The 1,500 L/yr figure should be confirmed from purchase records. The Tirupur precedent's heat step has a printed arithmetic error, so its figures were not used beyond the investment cost. The unit's own temperatures were used for the solar share. [manual-tirupur-textiles-cluster-09-solar-hot-water-system]",
+   "Kerosene is not an energy source in the co2_savings calculator, so the emissions reduction for the solar measure could not be calculated. Add kerosene emission factor support or convert to a listed fuel before reporting CO2."
+  ]
+ },
+ "seconds": 38.114890665980056,
+ "cost_usd": 0.007101025000000001
+}

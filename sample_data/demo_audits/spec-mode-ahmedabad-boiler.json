@@ -1,0 +1,1735 @@
+{
+ "label": "Spec mode: Ahmedabad boiler (plant data + vendor spec)",
+ "unit": {
+  "unit_name": "Unit from dpr-ahmedabad-chemical-cluster-ah-2-new",
+  "sector": "ahmedabad chemical",
+  "cluster": "ahmedabad-chemical-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "existing_wood_consumption",
+    "value": 144.0,
+    "unit": "kg/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operational_hours",
+    "value": 12.0,
+    "unit": "hours",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operational_days",
+    "value": 300.0,
+    "unit": "Days/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "wood_cost",
+    "value": 3.0,
+    "unit": "`/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_tariff",
+    "value": 5.0,
+    "unit": "`/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "wood_gcv",
+    "value": 2700.0,
+    "unit": "kCal/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_hag_direct_efficiency",
+    "value": 37.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "process_downtime",
+    "value": 7.0,
+    "unit": "Days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: ee_wood_consumption",
+    "value": 75.0,
+    "unit": "kg/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: electricity_consumption",
+    "value": 22800.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: total_connected_load",
+    "value": 8.5,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: equipment_cost",
+    "value": 4.5,
+    "unit": "lakh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: erection_commissioning_cost",
+    "value": 0.45,
+    "unit": "lakh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.0,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "report": {
+  "unit_name": "Unit from dpr-ahmedabad-chemical-cluster-ah-2-new",
+  "measures": [
+   {
+    "title": "Replace existing wood-fired hot air generator with energy-efficient unit (37% to proposed spec)",
+    "technology": "boiler_thermal",
+    "calculator_name": "consumption_change",
+    "description": "Replace the existing wood-fired hot air generator (about 144 kg/hr wood at 37% direct efficiency) with an energy-efficient unit that uses 75 kg/hr wood, running 12 h/day for 300 days. Wood saving is 248,400 kg/yr at Rs 3/kg. The new unit adds 22,800 kWh/yr of electricity (blower and auxiliaries) at Rs 5/kWh. Net saving is Rs 631,200/yr after the electricity cost. Investment is equipment Rs 4.5 lakh plus erection and commissioning Rs 0.45 lakh. CO2 avoided is 347.76 t/yr (biomass factor 1.4 kg per kg wood from the Solapur precedent). Savings come from the unit's stated before and after consumption, with the proposed spec as the new-equipment side.",
+    "annual_savings_value": 631200.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 495000.0,
+    "payback_years": 0.7842205323193916,
+    "irr": 1.273364164708801,
+    "co2_savings_tonnes_per_year": 347.76,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-slp-txt3",
+      "text": "Energy efficient wood fired Hot Water Generator replacing wood-fired thermic fluid heater (Solapur textile cluster)\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.85 lakh, energy saved 74 Tonnes /year, investment Rs 3.56 lakh, payback 1.90 years.\nInputs: wood consumption existing 140 Tonnes/annum; wood consumption proposed 66 Tonnes/annum; operating hours per day 8 hours/day; operating days per year 240 Days/annum; wood cost 2500 rs/Tonne; co2 emission factor 1.4 tCO2 per tonne of wood; existing tfh capacity 300000 kCal/hr; proposed hwg capacity 100000 kCal/hr",
+      "source_id": "dpr-solapur-textile-cluster-slp-txt3",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03279,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/SLP_TXT3.pdf",
+      "source_pages": [
+       10,
+       26,
+       27,
+       29,
+       30,
+       33,
+       42
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-80000kcal",
+      "text": "Energy Efficient Hot Water Generator (80000kCal/hr) replacing wood-fired thermic fluid heater in Solapur textile cluster\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.68 lakh, energy saved 40 tonnes / year, investment Rs 2.76 lakh, payback 1.64 years.\nInputs: existing wood consumption 104 tonne/annum; proposed wood consumption 64 tonne/annum; existing thermal efficiency 22 %; proposed thermal efficiency 70 %; existing fuel consumption 104 kg/hr; proposed fuel consumption 33 kg/hr; proposed capacity 80000 kCal/hr; existing max temperature 200 \u00b0C",
+      "source_id": "dpr-solapur-textile-cluster-dpr-80000kcal",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03226,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/dpr_80000kCal.pdf",
+      "source_pages": [
+       10,
+       24,
+       26,
+       27,
+       28,
+       30,
+       35,
+       37,
+       38
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-400-a",
+      "text": "Replacement of conventional wood-fired boiler with 400 kg/hr energy efficient wood-fired boiler (Solapur textile cluster)\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.14 lakh, energy saved 38 tonne/annum, investment Rs 3.22 lakh, payback 2.82 years.\nInputs: wood consumption existing 72 tonne/annum; wood consumption proposed 34 tonne/annum; operational hours 6 hours; operational days 240 days; wood cost 2500 rs/tonne; wood cost annex3 3000 rs/tonne; wood cost annex5 3000 rs/tonne; calorific value wood 3200 kCal/kg",
+      "source_id": "dpr-solapur-textile-cluster-dpr-400-a",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.02967,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/dpr_400_a.pdf",
+      "source_pages": [
+       10,
+       24,
+       25,
+       27,
+       28,
+       29,
+       30,
+       32,
+       35,
+       37
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "wood",
+      "s1_unit": "kg",
+      "s1_annual_before": 518400.0,
+      "s1_annual_after": 270000.0,
+      "s1_price_per_unit": 3.0,
+      "s2_carrier": "electricity",
+      "s2_unit": "kWh",
+      "s2_annual_before": 0.0,
+      "s2_annual_after": 22800.0,
+      "s2_price_per_unit": 5.0,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 631200.0,
+      "annual_energy_savings_kwh": -22800.0
+     },
+     "trace": [
+      "wood: (518400.0 - 270000.0) kg/yr x 3.0 per kg = 745200.0 per year",
+      "electricity: (0.0 - 22800.0) kWh/yr x 5.0 per kWh = -114000.0 per year",
+      "annual_cost_savings = sum of streams = 631200.0 (negative streams are added costs)"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 495000.0,
+      "annual_savings": 631200.0,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 2872405.416116165,
+      "payback_years": 0.7842205323193916,
+      "irr": 1.273364164708801
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 495000.0 currency; annual_savings = 631200.0 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 3367405.416116165 - 495000.0 = 2872405.416116165 currency",
+      "payback_years = investment / annual_savings = 495000.0 / 631200.0 = 0.7842205323193916 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 1.273364164708801 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "s1_carrier": "constant:wood",
+     "s1_unit": "constant:kg",
+     "s1_annual_before": "derived:{unit:spot_readings[0].value} * {unit:spot_readings[1].value} * {unit:spot_readings[2].value}",
+     "s1_annual_after": "derived:{unit:spot_readings[8].value} * {unit:spot_readings[1].value} * {unit:spot_readings[2].value}",
+     "s1_price_per_unit": "unit:spot_readings[3].value",
+     "s2_carrier": "constant:electricity",
+     "s2_unit": "constant:kWh",
+     "s2_annual_before": "derived:0",
+     "s2_annual_after": "unit:spot_readings[9].value",
+     "s2_price_per_unit": "unit:spot_readings[4].value"
+    },
+    "missing_inputs": [
+     "Confirm the 37% existing efficiency and whether 300 operating days already net off the 7-day process downtime",
+     "Confirm the 22,800 kWh/yr electricity figure is the full new-unit electricity demand (blower and auxiliaries)",
+     "Wood price Rs 3/kg and electricity tariff Rs 5/kWh to be confirmed against bills (energy_bills is empty)",
+     "CO2 emission factor 1.4 kg CO2/kg wood borrowed from Solapur precedent; confirm for local wood",
+     "Project life of 8 years is the calculator constant, not a site figure"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Flue gas heat recovery (air preheater) on wood-fired hot air generator exhaust",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The hot air generator exhaust carries heat that can preheat combustion or dryer air through an air preheater or recuperator. Precedents show this is cost-effective on gas and solid-fuel heaters. Quantifying it needs the flue gas flow and temperature, the combustion air flow and temperature, and the heat transfer area.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-morbi-cermaic-cluster-mrv-crm13",
+      "text": "Waste heat recovery in roller kiln using a recuperator to preheat combustion air (Morbi ceramic cluster)\nCluster: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: natural_gas.\nAnnual savings Rs 10.44 lakh, energy saved 69620 SCM/yr, investment Rs 8.46 lakh, payback 0.80 years.\nInputs: flue gas flow rate 3365 m3/hr; combustion air flow rate 2968 m3/hr; inlet combustion air temperature existing 40 \u00b0C; inlet combustion air temperature proposed 180 \u00b0C; outlet flue gas temperature existing 249 \u00b0C; outlet flue gas temperature proposed 125 \u00b0C; recuperator heat transfer area 32 m2; overall heat transfer coefficient 52 KCal/m2-hr-0C",
+      "source_id": "dpr-morbi-cermaic-cluster-mrv-crm13",
+      "source_type": "dpr",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03101,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Cermaic_Cluster/MRV_CRM13.pdf",
+      "source_pages": [
+       10,
+       20,
+       22,
+       25,
+       26,
+       27,
+       32,
+       36
+      ]
+     },
+     {
+      "chunk_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "text": "Waste heat recovery from flue gas by air pre-heater (3 TPH, chapter and summary row)\nCluster manual: warangal-rice-mills-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Boiler flue gas exhausted at 170 C to chimney. Proposed: Air pre-heater recovering flue gas heat for combustion air.\nFigures are for one unit: annual savings Rs 97,237, investment Rs 2.00 lakh, payback 2.00 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg",
+      "source_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "source_type": "manual",
+      "cluster": "warangal-rice-mills-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03132,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Warangal_rice_mills_cluster/Warangal_Rice.pdf",
+      "source_pages": [
+       63,
+       64,
+       65,
+       73
+      ]
+     },
+     {
+      "chunk_id": "manual-pali-textile-cluster-05-air-preheater-and-waste-heat-recovery-in",
+      "text": "Air preheater and waste heat recovery in boiler\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Air preheater removed during RPC conversion; high flue gas temperature. Proposed: Air preheater / economiser for waste heat recovery.\nFigures are for one unit: annual savings Rs 3.26 lakh, investment Rs 3.00 lakh, payback 0.92 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-05-air-preheater-and-waste-heat-recovery-in",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03062,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       101,
+       163
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas exit temperature and flow (m3/hr) at the stack",
+     "Combustion or dryer air flow (m3/hr) and inlet temperature",
+     "Wood calorific value confirmation (2700 kcal/kg given) and heater efficiency",
+     "Available heat transfer area for a preheater or recuperator",
+     "Wood fuel cost per kg (Rs 3/kg given)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Wood gasifier firing the hot air generator heat source",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "Precedents show a wood gasifier can fire a thermic fluid heater or melting furnace in place of direct wood or oil firing, with payback under two years. The unit's wood-fired hot air generator runs at about 37% direct efficiency, so a gasifier-fired hot air system could raise the heat delivered per kg of wood. Quantifying it needs the gasifier's proposed efficiency and quote, and the actual hot air duty (kcal/hr or m3/hr at temperature).",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-alleppey-coir-cluster-01-wood-gasifier-for-thermic-fluid-heater",
+      "text": "Wood gasifier for thermic fluid heater\nCluster manual: alleppey-coir-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: Furnace oil fired thermic fluid heater. Proposed: Wood gasifier firing the thermic fluid heater.\nFigures are for one unit: annual savings Rs 69.24 lakh, investment Rs 20.00 lakh, payback 0.25 years.\nInputs: number of units 451 industries; units proposed for audit 60 units; total energy consumption 8557 MTOE; electricity tariff 5 rs; firewood price 3 rs; firewood gcv 3800 kcal/kg; coconut husk price 2 rs; coconut husk gcv 4000 kcal/kg",
+      "source_id": "manual-alleppey-coir-cluster-01-wood-gasifier-for-thermic-fluid-heater",
+      "source_type": "manual",
+      "cluster": "alleppey-coir-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03102,
+      "calculator_name": "fuel_switch",
+      "source_document": "Alleppey_coir_cluster/Alleppey_Coir_Industries.pdf",
+      "source_pages": [
+       36,
+       37,
+       38,
+       53,
+       54,
+       55,
+       57,
+       58,
+       60
+      ]
+     },
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-08-wood-gasifier-aluminium-400kg-jagadhri-cluster",
+      "text": "Wood Gasifier (400 kg) for Aluminium Melting\nCluster: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: furnace oil replaced by wood chips (biomass); grid electricity for auxiliaries.\nAnnual savings Rs 9.69 lakh, energy saved 76.8 kilolitre/year, investment Rs 16.38 lakh, payback 1.69 years.\nInputs: batch size kg 400 kg/batch; fo per batch 64 litre/batch; fo price 25 `/litre; wood per batch 224 kg/batch; wood price 3 `/kg; electricity cost per batch 41 `/batch; manpower cost per batch 80 `/batch; batches per day 5 batch/day",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-08-wood-gasifier-aluminium-400kg-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03041,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/08_Wood_gasifier_aluminium_400kg_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       16,
+       18,
+       21,
+       24,
+       26,
+       27,
+       32,
+       33,
+       35,
+       36
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Hot air duty: flow (m3/hr) and delivery temperature of the hot air generator",
+     "Proposed gasifier unit efficiency and capital quote",
+     "Measured stack temperature and existing combustion efficiency",
+     "Wood chip or briquette price per kg at the site"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "The unit record has empty energy_bills and equipment arrays. The savings figure rests on spot readings (wood 144 kg/hr, 12 h/day, 300 days; wood Rs 3/kg; tariff Rs 5/kWh) and the proposed-spec readings. Confirm all of these against actual bills and nameplate data. Spot readings also list 7 process-downtime days, which may already be excluded from the 300 operating days; confirm. The wood GCV of 2700 kcal/kg is recorded but was not used in the consumption-based calculation."
+  ]
+ },
+ "events": [
+  {
+   "type": "step",
+   "tool": "search_cases",
+   "summary": "Searching cases for \"wood fired hot air generator efficiency improvement\" \u00b7 5 found",
+   "ok": true,
+   "arguments": {
+    "query": "wood fired hot air generator efficiency improvement",
+    "family": "furnace_efficiency"
+   },
+   "result": {
+    "cases": [
+     {
+      "case_id": "manual-jagadhri-brass-and-aluminium-cluster-05-modified-wood-fired-annealing-furnace-so",
+      "type": "manual",
+      "card": "Modified wood fired annealing furnace (Source NPC)\nCluster manual: jagadhri-brass-and-aluminium-cluster. Family: furnace_efficiency (calculator boiler_combustion). Existing: Old wood fired annealing furnace with combustion air through front door. Proposed: Modified wood fired annealing furnace with floor flue passage, chimney with damper and separate combustion air passage.\nFigures are for one unit: annual savings Rs 95,000, investment Rs 60,000, payback 0.58 years.\nInputs: number of units 175 units; operating hours per day 12 hours/day; operating days per year 300 days/annum; electricity price 4.5 rs; furnace oil price 30 rs; imported coke price 19000 rs; wood price 2500 rs; cluster electricity consumption 25 GWh"
+     },
+     {
+      "case_id": "manual-jorhat-tea-cluster-07-modification-of-coal-fired-heaters-multi",
+      "type": "manual",
+      "card": "Modification of coal fired heaters (multiple combustion air inlets, lump breaker)\nCluster manual: jorhat-tea-cluster. Family: furnace_efficiency (calculator boiler_combustion). Existing: Coal fired heaters with single combustion air inlet, efficiency below 30%. Proposed: Heater with multiple air inlet ports with controls and manual coal lump breaker.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: made tea production 100 million kgs; electricity unit cost total 7.45 rs; grid electricity unit cost 5.5 rs; grid availability 70 %; coal calorific value 4500 kcal/kg; coal price 4.5 rs; natural gas price 8.3 rs; hsd price 38 rs"
+     },
+     {
+      "case_id": "dpr-jagadhri-brass-and-aluminium-cluster-01-bogies-brass-anneling-funace36kw-jagadhri-cluster",
+      "type": "dpr",
+      "card": "Bogies Brass Annealing Furnace (36 kW) for Jagadhri Brass & Aluminium Cluster\nCluster: jagadhri-brass-and-aluminium-cluster. Family: furnace_efficiency (calculator boiler_combustion). Energy source: wood (existing) replaced by electricity (proposed).\nAnnual savings Rs 3.46 lakh, energy saved 220.8 tonne/year, investment Rs 6.75 lakh, payback 1.95 years.\nInputs: brass annealed per batch kg 2000 kg/batch; wood per batch kg 368 kg/batch; furnace efficiency existing 11.1 %; annealing temperature 600 \u00b0C; annual wood consumption base 220.8 tonne/year; wood cost per kg 4.5 `/kg; wood calorific value 3200 kcal/kg; electricity per batch kwh 240 kWh/batch"
+     },
+     {
+      "case_id": "manual-jamnagar-brass-cluster-08-replacement-of-conventional-oil-fired-pi",
+      "type": "manual",
+      "card": "Replacement of conventional oil fired pit furnace with energy efficient oil fired furnace\nCluster manual: jamnagar-brass-cluster. Family: furnace_efficiency (calculator boiler_combustion). Existing: Conventional oil fired pit melting furnace (about 10.2% efficiency). Proposed: Energy efficient oil fired melting furnace.\nFigures are for one unit: annual savings Rs 1.88 lakh, investment Rs 4.00 lakh, payback 2.20 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa"
+     },
+     {
+      "case_id": "manual-jamnagar-brass-cluster-06-replacement-of-conventional-coal-fired-f",
+      "type": "manual",
+      "card": "Replacement of conventional coal fired furnace with gas fired furnace\nCluster manual: jamnagar-brass-cluster. Family: furnace_efficiency (calculator boiler_combustion). Existing: Conventional coal fired brass melting furnace (about 11% efficiency). Proposed: Energy efficient gas fired melting furnace.\nFigures are for one unit: annual savings Rs 3.40 lakh, investment Rs 2.50 lakh, payback 0.74 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa"
+     }
+    ]
+   }
+  },
+  {
+   "type": "step",
+   "tool": "list_calculators",
+   "summary": "Listing calculators",
+   "ok": true,
+   "arguments": {},
+   "result": {
+    "calculators": [
+     {
+      "name": "boiler_combustion",
+      "purpose": "Fuel and cost savings from reducing excess air / improving boiler combustion efficiency.",
+      "required_inputs": [
+       "fuel_type",
+       "annual_fuel_consumption (kg_or_litre_per_year)",
+       "fuel_cost_per_unit (currency_per_kg_or_litre)",
+       "baseline_efficiency_pct (%)",
+       "target_efficiency_pct (%)"
+      ]
+     },
+     {
+      "name": "compressed_air_vfd",
+      "purpose": "Compressed-air savings from an explicitly evidenced fraction of baseline electrical energy. Leak/pressure fields are context only; their effects must already be included in that fraction. VFDs do not eliminate 100% of unloaded running energy unless metered or stop/start verified.",
+      "required_inputs": [
+       "compressor_kw (kW)",
+       "operating_hours_per_year (hours)",
+       "load_factor_pct (%)",
+       "energy_rate_per_kwh (currency_per_kWh)",
+       "vfd_savings_fraction (fraction)",
+       "savings_basis"
+      ]
+     },
+     {
+      "name": "pump_fan_affinity",
+      "purpose": "Energy savings from matching centrifugal pump or fan speed to required flow via the affinity laws. Do not use for positive-displacement, screw, or refrigeration compressors.",
+      "required_inputs": [
+       "motor_kw (kW)",
+       "current_flow_pct (%)",
+       "required_flow_pct (%)",
+       "operating_hours_per_year (hours)",
+       "energy_rate_per_kwh (currency_per_kWh)"
+      ]
+     },
+     {
+      "name": "efficient_motor",
+      "purpose": "Energy savings from replacing a standard-efficiency motor with a high-efficiency one.",
+      "required_inputs": [
+       "rated_kw (kW)",
+       "load_factor_pct (%)",
+       "baseline_efficiency_pct (%)",
+       "target_efficiency_pct (%)",
+       "operating_hours_per_year (hours)",
+       "energy_rate_per_kwh (currency_per_kWh)"
+      ]
+     },
+     {
+      "name": "insulation_heat_loss",
+      "purpose": "Steady heat-loss savings from adding insulation to a bare plane surface or straight pipe.",
+      "required_inputs": [
+       "surface_area_m2 (m2)",
+       "surface_temp_c (celsius)",
+       "ambient_temp_c (celsius)",
+       "insulation_thickness_mm (mm)",
+       "operating_hours_per_year (hours)",
+       "fuel_cost_per_unit_energy (currency_per_kWh_fuel_input)",
+       "geometry",
+       "insulation_conductivity_w_mk (W_per_m_K)",
+       "surface_heat_transfer_coefficient_w_m2k (W_per_m2_K)",
+       "heat_supply_efficiency_pct (%)"
+      ]
+     },
+     {
+      "name": "finance_metrics",
+      "purpose": "Flat year-end net savings: simple payback, NPV, fractional IRR and savings-based DSCR. Unavailable metrics are omitted with an explanation in trace.",
+      "required_inputs": [
+       "investment (currency)",
+       "annual_savings (currency_per_year)",
+       "project_life_years (years)",
+       "discount_rate_pct (%)"
+      ]
+     },
+     {
+      "name": "co2_savings",
+      "purpose": "Converts an energy or fuel saving into avoided CO2 emissions per year.",
+      "required_inputs": [
+       "energy_source",
+       "annual_quantity_saved"
+      ]
+     },
+     {
+      "name": "bill_based_checks",
+      "purpose": "Power factor, contract demand, time-of-day, and DG-vs-grid cost checks using explicit billing/tariff assumptions. Recommendations are in trace, not numeric outputs.",
+      "required_inputs": [
+       "check_type",
+       "billing_data"
+      ]
+     },
+     {
+      "name": "waste_heat_recovery",
+      "purpose": "Fuel saved by heating a stream (combustion air, feed water, charge) with recovered waste heat. Convert volumetric air flow (m3/hr) using air_density_kg_per_m3; if temperature_gain_c is absent, propose indicatively rather than borrowing an unrelated percentage saving.",
+      "required_inputs": [
+       "fuel_type (text)",
+       "fuel_calorific_value_kcal (kcal_per_fuel_unit)",
+       "heater_efficiency_pct (%)",
+       "fuel_cost_per_unit (currency_per_fuel_unit)",
+       "mass_flow_kg_per_hr (kg_per_hr)",
+       "specific_heat_kcal_per_kg_c (kcal_per_kg_C)",
+       "temperature_gain_c (C)",
+       "operating_hours_per_year (hours)"
+      ]
+     },
+     {
+      "name": "solar_water_heating",
+      "purpose": "Fuel saved when a solar water heater supplies hot water a fuel-fired heater used to make. Requires unit-stated daily hot-water demand, temperature rise and solar fraction (mark indicative when missing; solar PV or wind hybrids are outside this calculator).",
+      "required_inputs": [
+       "fuel_type (text)",
+       "fuel_calorific_value_kcal (kcal_per_fuel_unit)",
+       "heater_efficiency_pct (%)",
+       "fuel_cost_per_unit (currency_per_fuel_unit)",
+       "litres_per_day (litres_per_day)",
+       "temperature_rise_c (C)",
+       "days_per_year (days)",
+       "solar_fraction_pct (%)"
+      ]
+     },
+     {
+      "name": "fuel_switch",
+      "purpose": "Cost saved by delivering the same useful heat from a cheaper fuel (gasifiers, briquettes, gas).",
+      "required_inputs": [
+       "baseline_fuel_type (text)",
+       "annual_baseline_fuel (fuel_units_per_year)",
+       "baseline_calorific_value_kcal (kcal_per_fuel_unit)",
+       "baseline_efficiency_pct (%)",
+       "baseline_fuel_cost_per_unit (currency_per_fuel_unit)",
+       "new_fuel_type (text)",
+       "new_calorific_value_kcal (kcal_per_fuel_unit)",
+       "new_efficiency_pct (%)",
+       "new_fuel_cost_per_unit (currency_per_fuel_unit)"
+      ]
+     },
+     {
+      "name": "specific_energy_reduction",
+      "purpose": "Savings from equipment that makes the same output with less energy per unit: efficient process machines, CNC machines, induction furnaces, kiln and process changes. Requires a sourced proposed_energy_per_output; propose indicatively when missing.",
+      "required_inputs": [
+       "energy_unit (text)",
+       "output_unit (text)",
+       "baseline_energy_per_output (energy_unit_per_output_unit)",
+       "proposed_energy_per_output (energy_unit_per_output_unit)",
+       "annual_output (output_units_per_year)",
+       "energy_cost_per_unit (currency_per_energy_unit)"
+      ]
+     },
+     {
+      "name": "refrigeration_efficiency",
+      "purpose": "Electricity saved by a more efficient refrigeration system (compressor, ice plant, chiller).",
+      "required_inputs": [
+       "refrigeration_load_tr (TR)",
+       "baseline_kw_per_tr (kW_per_TR)",
+       "proposed_kw_per_tr (kW_per_TR)",
+       "operating_hours_per_year (hours)",
+       "energy_rate_per_kwh (currency_per_kWh)"
+      ]
+     },
+     {
+      "name": "captive_generation",
+      "purpose": "Savings from generating power on site (cogeneration, gasifier or WHR power) instead of buying it.",
+      "required_inputs": [
+       "average_output_kw (kW)",
+       "operating_hours_per_year (hours)",
+       "grid_tariff_per_kwh (currency_per_kWh)",
+       "generation_cost_per_kwh (currency_per_kWh)"
+      ]
+     },
+     {
+      "name": "lighting_retrofit",
+      "purpose": "Electricity saved by replacing lamps with lower-wattage ones (LED, T5, CFL).",
+      "required_inputs": [
+       "lamp_count (lamps)",
+       "baseline_watts_per_lamp (W)",
+       "proposed_watts_per_lamp (W)",
+       "operating_hours_per_year (hours)",
+       "energy_rate_per_kwh (currency_per_kWh)"
+      ]
+     },
+     {
+      "name": "percentage_saving",
+      "purpose": "Savings from a control or practice whose effect is only known as a percentage (oxygen trim, temperature or humidity control, VFDs quoted as % savings, housekeeping). The percentage must be cited from a matching equipment type and operating scale \u2014 never borrow across dissimilar equipment (e.g. an agitator % for fans, or a small furnace WHR % for a large kiln), and do not substitute a generic % when centrifugal VFD flow targets are simply missing.",
+      "required_inputs": [
+       "energy_unit (text)",
+       "baseline_annual_consumption (energy_units_per_year)",
+       "saving_pct (%)",
+       "energy_cost_per_unit (currency_per_energy_unit)",
+       "saving_basis (text)"
+      ]
+     },
+     {
+      "name": "consumption_change",
+      "purpose": "Savings from stated or measured consumption before and after a measure, for up to three energy streams, each at its own price: measured kW before/after a VFD or motor (as kWh/yr), a fuel switch (old fuel used before, new fuel used after), a new system that also adds electricity, or a load removed entirely (after = 0). Net saving = sum over streams of (before - after) x price.",
+      "required_inputs": [
+       "s1_carrier (text)",
+       "s1_unit (text)",
+       "s1_annual_before (s1_unit_per_year)",
+       "s1_annual_after (s1_unit_per_year)",
+       "s1_price_per_unit (currency_per_s1_unit)"
+      ]
+     },
+     {
+      "name": "recovered_heat",
+      "purpose": "Fuel saved by heat recovered or a heat loss avoided, when the source states the heat in kcal/hr: economisers, air preheaters, condensate and flash-steam recovery, excess-air control, furnace loss reduction. Fuel saved = heat x hours / (calorific value x heater efficiency).",
+      "required_inputs": [
+       "heat_recovered_kcal_per_hr (kcal_per_hr)",
+       "operating_hours_per_year (hours)",
+       "fuel_type (text)",
+       "fuel_calorific_value_kcal (kcal_per_fuel_unit)",
+       "heater_efficiency_pct (%)",
+       "fuel_cost_per_unit (currency_per_fuel_unit)"
+      ]
+     },
+     {
+      "name": "motor_input_power",
+      "purpose": "Efficient motor replacement when the existing motor's input power is measured (no load factor needed): the same shaft output at a higher efficiency draws input x old/new efficiency.",
+      "required_inputs": [
+       "measured_input_kw (kW)",
+       "baseline_efficiency_pct (%)",
+       "target_efficiency_pct (%)",
+       "operating_hours_per_year (hours)",
+       "energy_rate_per_kwh (currency_per_kWh)"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "step",
+   "tool": "search_cases",
+   "summary": "Searching cases for \"hot air generator wood fired energy efficient replacement electric blower\" \u00b7 5 found",
+   "ok": true,
+   "arguments": {
+    "query": "hot air generator wood fired energy efficient replacement electric blower"
+   },
+   "result": {
+    "cases": [
+     {
+      "case_id": "dpr-solapur-textile-cluster-slp-txt3",
+      "type": "dpr",
+      "card": "Energy efficient wood fired Hot Water Generator replacing wood-fired thermic fluid heater (Solapur textile cluster)\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.85 lakh, energy saved 74 Tonnes /year, investment Rs 3.56 lakh, payback 1.90 years.\nInputs: wood consumption existing 140 Tonnes/annum; wood consumption proposed 66 Tonnes/annum; operating hours per day 8 hours/day; operating days per year 240 Days/annum; wood cost 2500 rs/Tonne; co2 emission factor 1.4 tCO2 per tonne of wood; existing tfh capacity 300000 kCal/hr; proposed hwg capacity 100000 kCal/hr"
+     },
+     {
+      "case_id": "dpr-solapur-textile-cluster-dpr-80000kcal",
+      "type": "dpr",
+      "card": "Energy Efficient Hot Water Generator (80000kCal/hr) replacing wood-fired thermic fluid heater in Solapur textile cluster\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.68 lakh, energy saved 40 tonnes / year, investment Rs 2.76 lakh, payback 1.64 years.\nInputs: existing wood consumption 104 tonne/annum; proposed wood consumption 64 tonne/annum; existing thermal efficiency 22 %; proposed thermal efficiency 70 %; existing fuel consumption 104 kg/hr; proposed fuel consumption 33 kg/hr; proposed capacity 80000 kCal/hr; existing max temperature 200 \u00b0C"
+     },
+     {
+      "case_id": "manual-vellore-rice-mills-cluster-07-energy-efficient-hot-air-dryer-blowers",
+      "type": "manual",
+      "card": "Energy efficient hot air dryer blowers\nCluster manual: vellore-rice-mills-cluster. Family: boiler_thermal (calculator boiler_combustion). Existing: Local make blowers with efficiency 44.9% (blower and motor). Proposed: Heat Flow Engineers double impeller blower with 70% efficiency.\nFigures are cluster-wide or unstated: annual savings Rs 57.50 lakh, investment Rs 60.00 lakh, payback 1.10 years.\nInputs: number of units 340 units; units below 15 tpd 125 units; units above 15 tpd 215 units; energy cost share of processing cost 4 %; typical unit paddy processing 4950 tons; wood price 2500 rs; gn husk price 3500 rs; rice husk price 2500 rs"
+     },
+     {
+      "case_id": "manual-morbi-cermaic-cluster-09-installation-of-briquette-fired-hot-air-",
+      "type": "manual",
+      "card": "Installation of briquette fired hot air generator for kiln, dryer and spray dryer\nCluster manual: morbi-cermaic-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: Natural gas used for combustion air in kiln, dryer and spray dryer. Proposed: Briquette fired hot air generator supplying about 300 C combustion air.\nFigures are for one unit: annual savings Rs 12.00 lakh to Rs 40.00 lakh, investment Rs 10.00 lakh to Rs 30.00 lakh, payback 0.83 years to 1.00 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs"
+     },
+     {
+      "case_id": "dpr-solapur-textile-cluster-dpr-400-a",
+      "type": "dpr",
+      "card": "Replacement of conventional wood-fired boiler with 400 kg/hr energy efficient wood-fired boiler (Solapur textile cluster)\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.14 lakh, energy saved 38 tonne/annum, investment Rs 3.22 lakh, payback 2.82 years.\nInputs: wood consumption existing 72 tonne/annum; wood consumption proposed 34 tonne/annum; operational hours 6 hours; operational days 240 days; wood cost 2500 rs/tonne; wood cost annex3 3000 rs/tonne; wood cost annex5 3000 rs/tonne; calorific value wood 3200 kCal/kg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "step",
+   "tool": "get_case",
+   "summary": "Reading a case failed: dpr-ahmedabad-chemical-cluster-ah-2-new has not come up in a search; search first",
+   "ok": false,
+   "arguments": {
+    "case_id": "dpr-ahmedabad-chemical-cluster-ah-2-new"
+   },
+   "result": {
+    "error": "dpr-ahmedabad-chemical-cluster-ah-2-new has not come up in a search; search first"
+   }
+  },
+  {
+   "type": "step",
+   "tool": "get_calculator_schema",
+   "summary": "Reading the consumption_change calculator",
+   "ok": true,
+   "arguments": {
+    "name": "consumption_change"
+   },
+   "result": {
+    "additionalProperties": false,
+    "properties": {
+     "s1_carrier": {
+      "description": "what is consumed: electricity, coal, wood, furnace oil, ...",
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "S1 Carrier",
+      "type": "string",
+      "unit": "text"
+     },
+     "s1_unit": {
+      "description": "kWh, kg, litre, tonne, Nm3, ...",
+      "minLength": 1,
+      "pattern": "\\S",
+      "title": "S1 Unit",
+      "type": "string",
+      "unit": "text"
+     },
+     "s1_annual_before": {
+      "description": "consumption before the measure",
+      "minimum": 0,
+      "title": "S1 Annual Before",
+      "type": "number",
+      "unit": "s1_unit_per_year"
+     },
+     "s1_annual_after": {
+      "description": "consumption after; 0 if the load is removed",
+      "minimum": 0,
+      "title": "S1 Annual After",
+      "type": "number",
+      "unit": "s1_unit_per_year"
+     },
+     "s1_price_per_unit": {
+      "description": "",
+      "minimum": 0,
+      "title": "S1 Price Per Unit",
+      "type": "number",
+      "unit": "currency_per_s1_unit"
+     },
+     "s2_carrier": {
+      "anyOf": [
+       {
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "description": "second stream, e.g. the new fuel",
+      "title": "S2 Carrier",
+      "unit": "text"
+     },
+     "s2_unit": {
+      "anyOf": [
+       {
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "description": "",
+      "title": "S2 Unit",
+      "unit": "text"
+     },
+     "s2_annual_before": {
+      "anyOf": [
+       {
+        "minimum": 0,
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "description": "",
+      "title": "S2 Annual Before",
+      "unit": "s2_unit_per_year"
+     },
+     "s2_annual_after": {
+      "anyOf": [
+       {
+        "minimum": 0,
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "description": "",
+      "title": "S2 Annual After",
+      "unit": "s2_unit_per_year"
+     },
+     "s2_price_per_unit": {
+      "anyOf": [
+       {
+        "minimum": 0,
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "description": "",
+      "title": "S2 Price Per Unit",
+      "unit": "currency_per_s2_unit"
+     },
+     "s3_carrier": {
+      "anyOf": [
+       {
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "description": "third stream, e.g. electricity the new system adds",
+      "title": "S3 Carrier",
+      "unit": "text"
+     },
+     "s3_unit": {
+      "anyOf": [
+       {
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "description": "",
+      "title": "S3 Unit",
+      "unit": "text"
+     },
+     "s3_annual_before": {
+      "anyOf": [
+       {
+        "minimum": 0,
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "description": "",
+      "title": "S3 Annual Before",
+      "unit": "s3_unit_per_year"
+     },
+     "s3_annual_after": {
+      "anyOf": [
+       {
+        "minimum": 0,
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "description": "",
+      "title": "S3 Annual After",
+      "unit": "s3_unit_per_year"
+     },
+     "s3_price_per_unit": {
+      "anyOf": [
+       {
+        "minimum": 0,
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ],
+      "default": null,
+      "description": "",
+      "title": "S3 Price Per Unit",
+      "unit": "currency_per_s3_unit"
+     }
+    },
+    "required": [
+     "s1_carrier",
+     "s1_unit",
+     "s1_annual_before",
+     "s1_annual_after",
+     "s1_price_per_unit"
+    ],
+    "title": "ConsumptionChangeInputs",
+    "type": "object",
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "description": "Savings from stated or measured consumption before and after a measure, for up to three energy streams, each at its own price: measured kW before/after a VFD or motor (as kWh/yr), a fuel switch (old fuel used before, new fuel used after), a new system that also adds electricity, or a load removed entirely (after = 0). Net saving = sum over streams of (before - after) x price."
+   }
+  },
+  {
+   "type": "step",
+   "tool": "search_cases",
+   "summary": "Searching cases for \"ahmedabad chemical cluster wood fired hot air generator energy efficient\" \u00b7 5 found",
+   "ok": true,
+   "arguments": {
+    "query": "ahmedabad chemical cluster wood fired hot air generator energy efficient"
+   },
+   "result": {
+    "cases": [
+     {
+      "case_id": "dpr-solapur-textile-cluster-slp-txt3",
+      "type": "dpr",
+      "card": "Energy efficient wood fired Hot Water Generator replacing wood-fired thermic fluid heater (Solapur textile cluster)\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.85 lakh, energy saved 74 Tonnes /year, investment Rs 3.56 lakh, payback 1.90 years.\nInputs: wood consumption existing 140 Tonnes/annum; wood consumption proposed 66 Tonnes/annum; operating hours per day 8 hours/day; operating days per year 240 Days/annum; wood cost 2500 rs/Tonne; co2 emission factor 1.4 tCO2 per tonne of wood; existing tfh capacity 300000 kCal/hr; proposed hwg capacity 100000 kCal/hr"
+     },
+     {
+      "case_id": "dpr-solapur-textile-cluster-dpr-80000kcal",
+      "type": "dpr",
+      "card": "Energy Efficient Hot Water Generator (80000kCal/hr) replacing wood-fired thermic fluid heater in Solapur textile cluster\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.68 lakh, energy saved 40 tonnes / year, investment Rs 2.76 lakh, payback 1.64 years.\nInputs: existing wood consumption 104 tonne/annum; proposed wood consumption 64 tonne/annum; existing thermal efficiency 22 %; proposed thermal efficiency 70 %; existing fuel consumption 104 kg/hr; proposed fuel consumption 33 kg/hr; proposed capacity 80000 kCal/hr; existing max temperature 200 \u00b0C"
+     },
+     {
+      "case_id": "manual-morbi-cermaic-cluster-09-installation-of-briquette-fired-hot-air-",
+      "type": "manual",
+      "card": "Installation of briquette fired hot air generator for kiln, dryer and spray dryer\nCluster manual: morbi-cermaic-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: Natural gas used for combustion air in kiln, dryer and spray dryer. Proposed: Briquette fired hot air generator supplying about 300 C combustion air.\nFigures are for one unit: annual savings Rs 12.00 lakh to Rs 40.00 lakh, investment Rs 10.00 lakh to Rs 30.00 lakh, payback 0.83 years to 1.00 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs"
+     },
+     {
+      "case_id": "manual-solapur-textile-cluster-01-replace-inefficient-boilers-and-thermic-",
+      "type": "manual",
+      "card": "Replace inefficient boilers and thermic fluid heaters with hot water generator\nCluster manual: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Existing: Wood-fired boilers and thermic fluid heaters with low efficiency (22.8% for sampled boiler). Proposed: Packaged natural-draft hot water generator, 1,00,000 kcal/hr, 70% efficiency.\nFigures are for one unit: annual savings Rs 1.68 lakh, investment Rs 2.00 lakh, payback 1.20 years.\nInputs: cluster units 600 units; units surveyed 51 units; annual production cluster 54000 tons; annual production surveyed units 6288 tonnes; production capacity per unit 150 kgs/day; operating hours per day 8 hours/day; operating days per week 6 days/week; electricity tariff subsidised 1.5 rs"
+     },
+     {
+      "case_id": "dpr-solapur-textile-cluster-dpr-400-a",
+      "type": "dpr",
+      "card": "Replacement of conventional wood-fired boiler with 400 kg/hr energy efficient wood-fired boiler (Solapur textile cluster)\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.14 lakh, energy saved 38 tonne/annum, investment Rs 3.22 lakh, payback 2.82 years.\nInputs: wood consumption existing 72 tonne/annum; wood consumption proposed 34 tonne/annum; operational hours 6 hours; operational days 240 days; wood cost 2500 rs/tonne; wood cost annex3 3000 rs/tonne; wood cost annex5 3000 rs/tonne; calorific value wood 3200 kCal/kg"
+     }
+    ]
+   }
+  },
+  {
+   "type": "step",
+   "tool": "run_calculator",
+   "summary": "Running a calculator failed: s1_carrier: cannot evaluate derived formula 'wood': 'wood'",
+   "ok": false,
+   "arguments": {
+    "name": "consumption_change",
+    "inputs": {
+     "s1_carrier": "wood",
+     "s1_unit": "kg",
+     "s1_annual_before": 518400,
+     "s1_annual_after": 270000,
+     "s1_price_per_unit": 3,
+     "s2_carrier": "electricity",
+     "s2_unit": "kWh",
+     "s2_annual_before": 0,
+     "s2_annual_after": 22800,
+     "s2_price_per_unit": 5
+    },
+    "input_sources": {
+     "s1_annual_before": "derived:{unit:spot_readings[0].value} * {unit:spot_readings[1].value} * {unit:spot_readings[2].value}",
+     "s1_annual_after": "derived:{unit:spot_readings[8].value} * {unit:spot_readings[1].value} * {unit:spot_readings[2].value}",
+     "s1_price_per_unit": "unit:spot_readings[3].value",
+     "s2_annual_before": "derived:0",
+     "s2_annual_after": "unit:spot_readings[9].value",
+     "s2_price_per_unit": "unit:spot_readings[4].value",
+     "s1_carrier": "derived:wood",
+     "s1_unit": "derived:kg",
+     "s2_carrier": "derived:electricity",
+     "s2_unit": "derived:kWh"
+    }
+   },
+   "result": {
+    "error": "s1_carrier: cannot evaluate derived formula 'wood': 'wood'"
+   }
+  },
+  {
+   "type": "step",
+   "tool": "run_calculator",
+   "summary": "Running a calculator failed: annual_savings: no calculator run 'consumption_change' in this audit",
+   "ok": false,
+   "arguments": {
+    "name": "finance_metrics",
+    "inputs": {
+     "investment": 495000,
+     "annual_savings": 631200,
+     "project_life_years": 10,
+     "discount_rate_pct": 10
+    },
+    "input_sources": {
+     "investment": "derived:({unit:spot_readings[11].value} + {unit:spot_readings[12].value}) * 100000",
+     "annual_savings": "run:consumption_change.annual_cost_savings",
+     "project_life_years": "constant:project_life_years",
+     "discount_rate_pct": "constant:discount_rate_pct"
+    }
+   },
+   "result": {
+    "error": "annual_savings: no calculator run 'consumption_change' in this audit"
+   }
+  },
+  {
+   "type": "step",
+   "tool": "run_calculator",
+   "summary": "Running a calculator failed: energy_source: cannot evaluate derived formula 'wood': 'wood'",
+   "ok": false,
+   "arguments": {
+    "name": "co2_savings",
+    "inputs": {
+     "energy_source": "wood",
+     "annual_quantity_saved": 248400
+    },
+    "input_sources": {
+     "energy_source": "derived:wood",
+     "annual_quantity_saved": "derived:({unit:spot_readings[0].value} - {unit:spot_readings[8].value}) * {unit:spot_readings[1].value} * {unit:spot_readings[2].value}"
+    }
+   },
+   "result": {
+    "error": "energy_source: cannot evaluate derived formula 'wood': 'wood'"
+   }
+  },
+  {
+   "type": "step",
+   "tool": "search_cases",
+   "summary": "Searching cases for \"flue gas heat recovery air preheater wood fired hot air generator dryer\" \u00b7 5 found",
+   "ok": true,
+   "arguments": {
+    "query": "flue gas heat recovery air preheater wood fired hot air generator dryer",
+    "family": "waste_heat_recovery"
+   },
+   "result": {
+    "cases": [
+     {
+      "case_id": "dpr-morbi-cermaic-cluster-mrv-crm5",
+      "type": "dpr",
+      "card": "Briquette Fired Hot Air Generator for combustion air preheating in spray dryer and dryer (Morbi Ceramic Cluster)\nCluster: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: natural_gas.\nAnnual savings Rs 36.10 lakh, energy saved 671700 SCM/year, investment Rs 53.01 lakh, payback 1.47 years.\nInputs: spray dryer gas consumption present 18000 SCM/day; dryer gas consumption present 600 SCM/day; spray dryer gas saving 2096 SCM/day; dryer gas saving 143 SCM/day; spray dryer briquette consumption 5765 kg/day; dryer briquette consumption 393 kg/day; total operating hours 24 hr/days; working days 300 days"
+     },
+     {
+      "case_id": "dpr-morbi-cermaic-cluster-mrv-crm1",
+      "type": "dpr",
+      "card": "Briquette Fired Hot Air Generator for preheating combustion air in spray dryer and dryer (Morbi Ceramic Cluster)\nCluster: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: natural_gas (saved), briquette (consumed).\nAnnual savings Rs 36.10 lakh, energy saved 671700 SCM/year, investment Rs 53.01 lakh, payback 1.47 years.\nInputs: spray dryer ng consumption 18000 SCM/day; dryer ng consumption 600 SCM/day; spray dryer ng annual 7.60281e+06 SCM/year; dryer ng annual 684253 SCM/year; kiln ng annual 1.072e+07 SCM/year; spray dryer production 450 MT/day; dryer production 3600 m2/day; spray dryer sfc 40 SCM/MT"
+     },
+     {
+      "case_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "type": "manual",
+      "card": "Waste heat recovery from flue gas by air pre-heater (3 TPH, chapter and summary row)\nCluster manual: warangal-rice-mills-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Boiler flue gas exhausted at 170 C to chimney. Proposed: Air pre-heater recovering flue gas heat for combustion air.\nFigures are for one unit: annual savings Rs 97,237, investment Rs 2.00 lakh, payback 2.00 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg"
+     },
+     {
+      "case_id": "dpr-morbi-cermaic-cluster-mrv-crm13",
+      "type": "dpr",
+      "card": "Waste heat recovery in roller kiln using a recuperator to preheat combustion air (Morbi ceramic cluster)\nCluster: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: natural_gas.\nAnnual savings Rs 10.44 lakh, energy saved 69620 SCM/yr, investment Rs 8.46 lakh, payback 0.80 years.\nInputs: flue gas flow rate 3365 m3/hr; combustion air flow rate 2968 m3/hr; inlet combustion air temperature existing 40 \u00b0C; inlet combustion air temperature proposed 180 \u00b0C; outlet flue gas temperature existing 249 \u00b0C; outlet flue gas temperature proposed 125 \u00b0C; recuperator heat transfer area 32 m2; overall heat transfer coefficient 52 KCal/m2-hr-0C"
+     },
+     {
+      "case_id": "manual-pali-textile-cluster-05-air-preheater-and-waste-heat-recovery-in",
+      "type": "manual",
+      "card": "Air preheater and waste heat recovery in boiler\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Air preheater removed during RPC conversion; high flue gas temperature. Proposed: Air preheater / economiser for waste heat recovery.\nFigures are for one unit: annual savings Rs 3.26 lakh, investment Rs 3.00 lakh, payback 0.92 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs"
+     }
+    ]
+   }
+  },
+  {
+   "type": "step",
+   "tool": "run_calculator",
+   "summary": "Running consumption_change (run1) \u2192 \u20b9631,200/yr",
+   "ok": true,
+   "arguments": {
+    "name": "consumption_change",
+    "inputs": {
+     "s1_carrier": "wood",
+     "s1_unit": "kg",
+     "s1_annual_before": 518400,
+     "s1_annual_after": 270000,
+     "s1_price_per_unit": 3,
+     "s2_carrier": "electricity",
+     "s2_unit": "kWh",
+     "s2_annual_before": 0,
+     "s2_annual_after": 22800,
+     "s2_price_per_unit": 5
+    },
+    "input_sources": {
+     "s1_carrier": "constant:wood",
+     "s1_unit": "constant:kg",
+     "s1_annual_before": "derived:{unit:spot_readings[0].value} * {unit:spot_readings[1].value} * {unit:spot_readings[2].value}",
+     "s1_annual_after": "derived:{unit:spot_readings[8].value} * {unit:spot_readings[1].value} * {unit:spot_readings[2].value}",
+     "s1_price_per_unit": "unit:spot_readings[3].value",
+     "s2_carrier": "constant:electricity",
+     "s2_unit": "constant:kWh",
+     "s2_annual_before": "derived:0",
+     "s2_annual_after": "unit:spot_readings[9].value",
+     "s2_price_per_unit": "unit:spot_readings[4].value"
+    }
+   },
+   "result": {
+    "run_id": "run1",
+    "outputs": {
+     "annual_cost_savings": 631200.0,
+     "annual_energy_savings_kwh": -22800.0
+    },
+    "trace": [
+     "wood: (518400.0 - 270000.0) kg/yr x 3.0 per kg = 745200.0 per year",
+     "electricity: (0.0 - 22800.0) kWh/yr x 5.0 per kWh = -114000.0 per year",
+     "annual_cost_savings = sum of streams = 631200.0 (negative streams are added costs)"
+    ]
+   }
+  },
+  {
+   "type": "step",
+   "tool": "run_calculator",
+   "summary": "Running finance_metrics (run2)",
+   "ok": true,
+   "arguments": {
+    "name": "finance_metrics",
+    "inputs": {
+     "investment": 495000,
+     "annual_savings": 631200,
+     "project_life_years": 10,
+     "discount_rate_pct": 10
+    },
+    "input_sources": {
+     "investment": "derived:({unit:spot_readings[11].value} + {unit:spot_readings[12].value}) * 100000",
+     "annual_savings": "run:run1.annual_cost_savings",
+     "project_life_years": "constant:project_life_years",
+     "discount_rate_pct": "constant:discount_rate_pct"
+    }
+   },
+   "result": {
+    "run_id": "run2",
+    "outputs": {
+     "npv": 2872405.416116165,
+     "payback_years": 0.7842205323193916,
+     "irr": 1.273364164708801
+    },
+    "trace": [
+     "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+     "investment = 495000.0 currency; annual_savings = 631200.0 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+     "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 3367405.416116165 - 495000.0 = 2872405.416116165 currency",
+     "payback_years = investment / annual_savings = 495000.0 / 631200.0 = 0.7842205323193916 years; simple payback may exceed project life",
+     "irr solves npv(rate) = 0: 1.273364164708801 as a fraction, not a percentage.",
+     "dscr omitted: no positive annual_debt_service supplied."
+    ]
+   }
+  },
+  {
+   "type": "step",
+   "tool": "run_calculator",
+   "summary": "Running a calculator failed: 1 validation error for CO2Inputs\nenergy_source\n  Input should be 'grid_electricity', 'furnace_oil', 'coal', 'diesel', 'biomass', 'hard_coke' or 'natural_gas' [type=literal_error, input_value='wood', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error",
+   "ok": false,
+   "arguments": {
+    "name": "co2_savings",
+    "inputs": {
+     "energy_source": "wood",
+     "annual_quantity_saved": 248400
+    },
+    "input_sources": {
+     "energy_source": "constant:wood",
+     "annual_quantity_saved": "derived:({unit:spot_readings[0].value} - {unit:spot_readings[8].value}) * {unit:spot_readings[1].value} * {unit:spot_readings[2].value}"
+    }
+   },
+   "result": {
+    "error": "1 validation error for CO2Inputs\nenergy_source\n  Input should be 'grid_electricity', 'furnace_oil', 'coal', 'diesel', 'biomass', 'hard_coke' or 'natural_gas' [type=literal_error, input_value='wood', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+   }
+  },
+  {
+   "type": "step",
+   "tool": "run_calculator",
+   "summary": "Running a calculator failed: 1 validation error for CO2Inputs\n  Value error, fuel/custom factors require quantity_unit, emission_factor_kg_co2_per_unit and factor_source [type=value_error, input_value={'energy_source': 'biomas...antity_saved': 248400.0}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error",
+   "ok": false,
+   "arguments": {
+    "name": "co2_savings",
+    "inputs": {
+     "energy_source": "biomass",
+     "annual_quantity_saved": 248400
+    },
+    "input_sources": {
+     "energy_source": "constant:biomass",
+     "annual_quantity_saved": "derived:({unit:spot_readings[0].value} - {unit:spot_readings[8].value}) * {unit:spot_readings[1].value} * {unit:spot_readings[2].value}"
+    }
+   },
+   "result": {
+    "error": "1 validation error for CO2Inputs\n  Value error, fuel/custom factors require quantity_unit, emission_factor_kg_co2_per_unit and factor_source [type=value_error, input_value={'energy_source': 'biomas...antity_saved': 248400.0}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+   }
+  },
+  {
+   "type": "step",
+   "tool": "run_calculator",
+   "summary": "Running co2_savings (run3)",
+   "ok": true,
+   "arguments": {
+    "name": "co2_savings",
+    "inputs": {
+     "energy_source": "biomass",
+     "annual_quantity_saved": 248400,
+     "quantity_unit": "kg",
+     "emission_factor_kg_co2_per_unit": 1.4,
+     "factor_source": "Solapur textile DPR: 1.4 tCO2 per tonne of wood"
+    },
+    "input_sources": {
+     "energy_source": "constant:biomass",
+     "annual_quantity_saved": "derived:({unit:spot_readings[0].value} - {unit:spot_readings[8].value}) * {unit:spot_readings[1].value} * {unit:spot_readings[2].value}",
+     "quantity_unit": "constant:kg",
+     "emission_factor_kg_co2_per_unit": "case:dpr-solapur-textile-cluster-slp-txt3",
+     "factor_source": "case:dpr-solapur-textile-cluster-slp-txt3"
+    }
+   },
+   "result": {
+    "run_id": "run3",
+    "outputs": {
+     "co2_savings_tonnes_per_year": 347.76
+    },
+    "trace": [
+     "energy_source = biomass; annual_quantity_saved = 248400.0 kg/year",
+     "emission_factor = 1.4 kg CO2/kg; source = Solapur textile DPR: 1.4 tCO2 per tonne of wood",
+     "co2_savings_tonnes_per_year = annual_quantity_saved * emission_factor_kg_co2_per_unit / 1000 = 248400.0 * 1.4 / 1000 = 347.76 tonnes CO2/year",
+     "CO2 only, not CO2e or lifecycle emissions. Factor applicability is the caller's responsibility; negative savings indicate increased emissions. No density or heating value is inferred.",
+     "Biomass result is direct biogenic combustion CO2, reported separately; it is not a fossil-emissions reduction or a claim of carbon neutrality."
+    ]
+   }
+  },
+  {
+   "type": "step",
+   "tool": "propose_measure",
+   "summary": "Proposing: Replace existing wood-fired hot air generator with energy-efficient unit (37% to proposed spec)",
+   "ok": true,
+   "arguments": {
+    "title": "Replace existing wood-fired hot air generator with energy-efficient unit (37% to proposed spec)",
+    "family": "boiler_thermal",
+    "description": "Replace the existing wood-fired hot air generator (about 144 kg/hr wood at 37% direct efficiency) with an energy-efficient unit that uses 75 kg/hr wood, running 12 h/day for 300 days. Wood saving is 248,400 kg/yr at Rs 3/kg. The new unit adds 22,800 kWh/yr of electricity (blower and auxiliaries) at Rs 5/kWh. Net saving is Rs 631,200/yr after the electricity cost. Investment is equipment Rs 4.5 lakh plus erection and commissioning Rs 0.45 lakh. CO2 avoided is 347.76 t/yr (biomass factor 1.4 kg per kg wood from the Solapur precedent). Savings come from the unit's stated before and after consumption, with the proposed spec as the new-equipment side.",
+    "calculation_run": "run1",
+    "finance_run": "run2",
+    "co2_run": "run3",
+    "cited_cases": [
+     "dpr-solapur-textile-cluster-slp-txt3",
+     "dpr-solapur-textile-cluster-dpr-80000kcal",
+     "dpr-solapur-textile-cluster-dpr-400-a"
+    ],
+    "missing_inputs": [
+     "Confirm the 37% existing efficiency and whether 300 operating days already net off the 7-day process downtime",
+     "Confirm the 22,800 kWh/yr electricity figure is the full new-unit electricity demand (blower and auxiliaries)",
+     "Wood price Rs 3/kg and electricity tariff Rs 5/kWh to be confirmed against bills (energy_bills is empty)",
+     "CO2 emission factor 1.4 kg CO2/kg wood borrowed from Solapur precedent; confirm for local wood",
+     "Project life of 8 years is the calculator constant, not a site figure"
+    ]
+   },
+   "result": {
+    "accepted": true,
+    "measures_so_far": 1
+   }
+  },
+  {
+   "type": "measure",
+   "measure": {
+    "title": "Replace existing wood-fired hot air generator with energy-efficient unit (37% to proposed spec)",
+    "technology": "boiler_thermal",
+    "calculator_name": "consumption_change",
+    "description": "Replace the existing wood-fired hot air generator (about 144 kg/hr wood at 37% direct efficiency) with an energy-efficient unit that uses 75 kg/hr wood, running 12 h/day for 300 days. Wood saving is 248,400 kg/yr at Rs 3/kg. The new unit adds 22,800 kWh/yr of electricity (blower and auxiliaries) at Rs 5/kWh. Net saving is Rs 631,200/yr after the electricity cost. Investment is equipment Rs 4.5 lakh plus erection and commissioning Rs 0.45 lakh. CO2 avoided is 347.76 t/yr (biomass factor 1.4 kg per kg wood from the Solapur precedent). Savings come from the unit's stated before and after consumption, with the proposed spec as the new-equipment side.",
+    "annual_savings_value": 631200.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 495000.0,
+    "payback_years": 0.7842205323193916,
+    "irr": 1.273364164708801,
+    "co2_savings_tonnes_per_year": 347.76,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-slp-txt3",
+      "text": "Energy efficient wood fired Hot Water Generator replacing wood-fired thermic fluid heater (Solapur textile cluster)\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.85 lakh, energy saved 74 Tonnes /year, investment Rs 3.56 lakh, payback 1.90 years.\nInputs: wood consumption existing 140 Tonnes/annum; wood consumption proposed 66 Tonnes/annum; operating hours per day 8 hours/day; operating days per year 240 Days/annum; wood cost 2500 rs/Tonne; co2 emission factor 1.4 tCO2 per tonne of wood; existing tfh capacity 300000 kCal/hr; proposed hwg capacity 100000 kCal/hr",
+      "source_id": "dpr-solapur-textile-cluster-slp-txt3",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03279,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/SLP_TXT3.pdf",
+      "source_pages": [
+       10,
+       26,
+       27,
+       29,
+       30,
+       33,
+       42
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-80000kcal",
+      "text": "Energy Efficient Hot Water Generator (80000kCal/hr) replacing wood-fired thermic fluid heater in Solapur textile cluster\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.68 lakh, energy saved 40 tonnes / year, investment Rs 2.76 lakh, payback 1.64 years.\nInputs: existing wood consumption 104 tonne/annum; proposed wood consumption 64 tonne/annum; existing thermal efficiency 22 %; proposed thermal efficiency 70 %; existing fuel consumption 104 kg/hr; proposed fuel consumption 33 kg/hr; proposed capacity 80000 kCal/hr; existing max temperature 200 \u00b0C",
+      "source_id": "dpr-solapur-textile-cluster-dpr-80000kcal",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03226,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/dpr_80000kCal.pdf",
+      "source_pages": [
+       10,
+       24,
+       26,
+       27,
+       28,
+       30,
+       35,
+       37,
+       38
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-400-a",
+      "text": "Replacement of conventional wood-fired boiler with 400 kg/hr energy efficient wood-fired boiler (Solapur textile cluster)\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.14 lakh, energy saved 38 tonne/annum, investment Rs 3.22 lakh, payback 2.82 years.\nInputs: wood consumption existing 72 tonne/annum; wood consumption proposed 34 tonne/annum; operational hours 6 hours; operational days 240 days; wood cost 2500 rs/tonne; wood cost annex3 3000 rs/tonne; wood cost annex5 3000 rs/tonne; calorific value wood 3200 kCal/kg",
+      "source_id": "dpr-solapur-textile-cluster-dpr-400-a",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.02967,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/dpr_400_a.pdf",
+      "source_pages": [
+       10,
+       24,
+       25,
+       27,
+       28,
+       29,
+       30,
+       32,
+       35,
+       37
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "wood",
+      "s1_unit": "kg",
+      "s1_annual_before": 518400.0,
+      "s1_annual_after": 270000.0,
+      "s1_price_per_unit": 3.0,
+      "s2_carrier": "electricity",
+      "s2_unit": "kWh",
+      "s2_annual_before": 0.0,
+      "s2_annual_after": 22800.0,
+      "s2_price_per_unit": 5.0,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 631200.0,
+      "annual_energy_savings_kwh": -22800.0
+     },
+     "trace": [
+      "wood: (518400.0 - 270000.0) kg/yr x 3.0 per kg = 745200.0 per year",
+      "electricity: (0.0 - 22800.0) kWh/yr x 5.0 per kWh = -114000.0 per year",
+      "annual_cost_savings = sum of streams = 631200.0 (negative streams are added costs)"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 495000.0,
+      "annual_savings": 631200.0,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 2872405.416116165,
+      "payback_years": 0.7842205323193916,
+      "irr": 1.273364164708801
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 495000.0 currency; annual_savings = 631200.0 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 3367405.416116165 - 495000.0 = 2872405.416116165 currency",
+      "payback_years = investment / annual_savings = 495000.0 / 631200.0 = 0.7842205323193916 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 1.273364164708801 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "s1_carrier": "constant:wood",
+     "s1_unit": "constant:kg",
+     "s1_annual_before": "derived:{unit:spot_readings[0].value} * {unit:spot_readings[1].value} * {unit:spot_readings[2].value}",
+     "s1_annual_after": "derived:{unit:spot_readings[8].value} * {unit:spot_readings[1].value} * {unit:spot_readings[2].value}",
+     "s1_price_per_unit": "unit:spot_readings[3].value",
+     "s2_carrier": "constant:electricity",
+     "s2_unit": "constant:kWh",
+     "s2_annual_before": "derived:0",
+     "s2_annual_after": "unit:spot_readings[9].value",
+     "s2_price_per_unit": "unit:spot_readings[4].value"
+    },
+    "missing_inputs": [
+     "Confirm the 37% existing efficiency and whether 300 operating days already net off the 7-day process downtime",
+     "Confirm the 22,800 kWh/yr electricity figure is the full new-unit electricity demand (blower and auxiliaries)",
+     "Wood price Rs 3/kg and electricity tariff Rs 5/kWh to be confirmed against bills (energy_bills is empty)",
+     "CO2 emission factor 1.4 kg CO2/kg wood borrowed from Solapur precedent; confirm for local wood",
+     "Project life of 8 years is the calculator constant, not a site figure"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   }
+  },
+  {
+   "type": "step",
+   "tool": "propose_indicative",
+   "summary": "Proposing: Flue gas heat recovery (air preheater) on wood-fired hot air generator exhaust",
+   "ok": true,
+   "arguments": {
+    "title": "Flue gas heat recovery (air preheater) on wood-fired hot air generator exhaust",
+    "family": "waste_heat_recovery",
+    "description": "The hot air generator exhaust carries heat that can preheat combustion or dryer air through an air preheater or recuperator. Precedents show this is cost-effective on gas and solid-fuel heaters. Quantifying it needs the flue gas flow and temperature, the combustion air flow and temperature, and the heat transfer area.",
+    "cited_cases": [
+     "dpr-morbi-cermaic-cluster-mrv-crm13",
+     "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+     "manual-pali-textile-cluster-05-air-preheater-and-waste-heat-recovery-in"
+    ],
+    "data_needed": [
+     "Flue gas exit temperature and flow (m3/hr) at the stack",
+     "Combustion or dryer air flow (m3/hr) and inlet temperature",
+     "Wood calorific value confirmation (2700 kcal/kg given) and heater efficiency",
+     "Available heat transfer area for a preheater or recuperator",
+     "Wood fuel cost per kg (Rs 3/kg given)"
+    ]
+   },
+   "result": {
+    "accepted": true
+   }
+  },
+  {
+   "type": "measure",
+   "measure": {
+    "title": "Flue gas heat recovery (air preheater) on wood-fired hot air generator exhaust",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The hot air generator exhaust carries heat that can preheat combustion or dryer air through an air preheater or recuperator. Precedents show this is cost-effective on gas and solid-fuel heaters. Quantifying it needs the flue gas flow and temperature, the combustion air flow and temperature, and the heat transfer area.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-morbi-cermaic-cluster-mrv-crm13",
+      "text": "Waste heat recovery in roller kiln using a recuperator to preheat combustion air (Morbi ceramic cluster)\nCluster: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: natural_gas.\nAnnual savings Rs 10.44 lakh, energy saved 69620 SCM/yr, investment Rs 8.46 lakh, payback 0.80 years.\nInputs: flue gas flow rate 3365 m3/hr; combustion air flow rate 2968 m3/hr; inlet combustion air temperature existing 40 \u00b0C; inlet combustion air temperature proposed 180 \u00b0C; outlet flue gas temperature existing 249 \u00b0C; outlet flue gas temperature proposed 125 \u00b0C; recuperator heat transfer area 32 m2; overall heat transfer coefficient 52 KCal/m2-hr-0C",
+      "source_id": "dpr-morbi-cermaic-cluster-mrv-crm13",
+      "source_type": "dpr",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03101,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Cermaic_Cluster/MRV_CRM13.pdf",
+      "source_pages": [
+       10,
+       20,
+       22,
+       25,
+       26,
+       27,
+       32,
+       36
+      ]
+     },
+     {
+      "chunk_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "text": "Waste heat recovery from flue gas by air pre-heater (3 TPH, chapter and summary row)\nCluster manual: warangal-rice-mills-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Boiler flue gas exhausted at 170 C to chimney. Proposed: Air pre-heater recovering flue gas heat for combustion air.\nFigures are for one unit: annual savings Rs 97,237, investment Rs 2.00 lakh, payback 2.00 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg",
+      "source_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "source_type": "manual",
+      "cluster": "warangal-rice-mills-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03132,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Warangal_rice_mills_cluster/Warangal_Rice.pdf",
+      "source_pages": [
+       63,
+       64,
+       65,
+       73
+      ]
+     },
+     {
+      "chunk_id": "manual-pali-textile-cluster-05-air-preheater-and-waste-heat-recovery-in",
+      "text": "Air preheater and waste heat recovery in boiler\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Air preheater removed during RPC conversion; high flue gas temperature. Proposed: Air preheater / economiser for waste heat recovery.\nFigures are for one unit: annual savings Rs 3.26 lakh, investment Rs 3.00 lakh, payback 0.92 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-05-air-preheater-and-waste-heat-recovery-in",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03062,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       101,
+       163
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas exit temperature and flow (m3/hr) at the stack",
+     "Combustion or dryer air flow (m3/hr) and inlet temperature",
+     "Wood calorific value confirmation (2700 kcal/kg given) and heater efficiency",
+     "Available heat transfer area for a preheater or recuperator",
+     "Wood fuel cost per kg (Rs 3/kg given)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  },
+  {
+   "type": "step",
+   "tool": "search_cases",
+   "summary": "Searching cases for \"wood fired hot air generator replacement electric or energy efficient dryer\" \u00b7 5 found",
+   "ok": true,
+   "arguments": {
+    "query": "wood fired hot air generator replacement electric or energy efficient dryer",
+    "family": "fuel_switch_gasifier"
+   },
+   "result": {
+    "cases": [
+     {
+      "case_id": "manual-morbi-cermaic-cluster-09-installation-of-briquette-fired-hot-air-",
+      "type": "manual",
+      "card": "Installation of briquette fired hot air generator for kiln, dryer and spray dryer\nCluster manual: morbi-cermaic-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: Natural gas used for combustion air in kiln, dryer and spray dryer. Proposed: Briquette fired hot air generator supplying about 300 C combustion air.\nFigures are for one unit: annual savings Rs 12.00 lakh to Rs 40.00 lakh, investment Rs 10.00 lakh to Rs 30.00 lakh, payback 0.83 years to 1.00 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs"
+     },
+     {
+      "case_id": "manual-tirupur-textiles-cluster-02-wood-gasifier-for-thermic-fluid-heater-i",
+      "type": "manual",
+      "card": "Wood gasifier for thermic fluid heater in heat setting units\nCluster manual: tirupur-textiles-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: HSD fired thermic fluid heater. Proposed: Wood gasifier with thermic fluid heater.\nFigures are for one unit: annual savings Rs 83.51 lakh, investment Rs 22.00 lakh, payback 0.25 years.\nInputs: units total 3200 units; dyeing units 570 units; capacity utilization 80 %; cluster total energy 817965 toe; dyeing specific power 0.71 kWh/kg; dyeing specific fuel 4 kg/kg; compacting specific power 0.05 kWh/kg; power tariff 4.7 Rs/kWh"
+     },
+     {
+      "case_id": "manual-alleppey-coir-cluster-01-wood-gasifier-for-thermic-fluid-heater",
+      "type": "manual",
+      "card": "Wood gasifier for thermic fluid heater\nCluster manual: alleppey-coir-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: Furnace oil fired thermic fluid heater. Proposed: Wood gasifier firing the thermic fluid heater.\nFigures are for one unit: annual savings Rs 69.24 lakh, investment Rs 20.00 lakh, payback 0.25 years.\nInputs: number of units 451 industries; units proposed for audit 60 units; total energy consumption 8557 MTOE; electricity tariff 5 rs; firewood price 3 rs; firewood gcv 3800 kcal/kg; coconut husk price 2 rs; coconut husk gcv 4000 kcal/kg"
+     },
+     {
+      "case_id": "dpr-jagadhri-brass-and-aluminium-cluster-08-wood-gasifier-aluminium-400kg-jagadhri-cluster",
+      "type": "dpr",
+      "card": "Wood Gasifier (400 kg) for Aluminium Melting\nCluster: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: furnace oil replaced by wood chips (biomass); grid electricity for auxiliaries.\nAnnual savings Rs 9.69 lakh, energy saved 76.8 kilolitre/year, investment Rs 16.38 lakh, payback 1.69 years.\nInputs: batch size kg 400 kg/batch; fo per batch 64 litre/batch; fo price 25 `/litre; wood per batch 224 kg/batch; wood price 3 `/kg; electricity cost per batch 41 `/batch; manpower cost per batch 80 `/batch; batches per day 5 batch/day"
+     },
+     {
+      "case_id": "manual-jagadhri-brass-and-aluminium-cluster-01-wood-gasifier-for-brass-and-aluminium-me",
+      "type": "manual",
+      "card": "Wood gasifier for Brass and Aluminium melting furnaces\nCluster manual: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: Coke fired and furnace oil fired pit melting furnaces. Proposed: Wood gasifier (GT-700, 200 kW) for melting furnaces.\nFigures are for one unit: annual savings Rs 11.30 lakh, investment Rs 15.00 lakh, payback 1.30 years.\nInputs: number of units 175 units; operating hours per day 12 hours/day; operating days per year 300 days/annum; electricity price 4.5 rs; furnace oil price 30 rs; imported coke price 19000 rs; wood price 2500 rs; cluster electricity consumption 25 GWh"
+     }
+    ]
+   }
+  },
+  {
+   "type": "step",
+   "tool": "propose_indicative",
+   "summary": "Proposing: Wood gasifier firing the hot air generator heat source",
+   "ok": true,
+   "arguments": {
+    "title": "Wood gasifier firing the hot air generator heat source",
+    "family": "fuel_switch_gasifier",
+    "description": "Precedents show a wood gasifier can fire a thermic fluid heater or melting furnace in place of direct wood or oil firing, with payback under two years. The unit's wood-fired hot air generator runs at about 37% direct efficiency, so a gasifier-fired hot air system could raise the heat delivered per kg of wood. Quantifying it needs the gasifier's proposed efficiency and quote, and the actual hot air duty (kcal/hr or m3/hr at temperature).",
+    "cited_cases": [
+     "manual-alleppey-coir-cluster-01-wood-gasifier-for-thermic-fluid-heater",
+     "dpr-jagadhri-brass-and-aluminium-cluster-08-wood-gasifier-aluminium-400kg-jagadhri-cluster"
+    ],
+    "data_needed": [
+     "Hot air duty: flow (m3/hr) and delivery temperature of the hot air generator",
+     "Proposed gasifier unit efficiency and capital quote",
+     "Measured stack temperature and existing combustion efficiency",
+     "Wood chip or briquette price per kg at the site"
+    ]
+   },
+   "result": {
+    "accepted": true
+   }
+  },
+  {
+   "type": "measure",
+   "measure": {
+    "title": "Wood gasifier firing the hot air generator heat source",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "Precedents show a wood gasifier can fire a thermic fluid heater or melting furnace in place of direct wood or oil firing, with payback under two years. The unit's wood-fired hot air generator runs at about 37% direct efficiency, so a gasifier-fired hot air system could raise the heat delivered per kg of wood. Quantifying it needs the gasifier's proposed efficiency and quote, and the actual hot air duty (kcal/hr or m3/hr at temperature).",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-alleppey-coir-cluster-01-wood-gasifier-for-thermic-fluid-heater",
+      "text": "Wood gasifier for thermic fluid heater\nCluster manual: alleppey-coir-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: Furnace oil fired thermic fluid heater. Proposed: Wood gasifier firing the thermic fluid heater.\nFigures are for one unit: annual savings Rs 69.24 lakh, investment Rs 20.00 lakh, payback 0.25 years.\nInputs: number of units 451 industries; units proposed for audit 60 units; total energy consumption 8557 MTOE; electricity tariff 5 rs; firewood price 3 rs; firewood gcv 3800 kcal/kg; coconut husk price 2 rs; coconut husk gcv 4000 kcal/kg",
+      "source_id": "manual-alleppey-coir-cluster-01-wood-gasifier-for-thermic-fluid-heater",
+      "source_type": "manual",
+      "cluster": "alleppey-coir-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03102,
+      "calculator_name": "fuel_switch",
+      "source_document": "Alleppey_coir_cluster/Alleppey_Coir_Industries.pdf",
+      "source_pages": [
+       36,
+       37,
+       38,
+       53,
+       54,
+       55,
+       57,
+       58,
+       60
+      ]
+     },
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-08-wood-gasifier-aluminium-400kg-jagadhri-cluster",
+      "text": "Wood Gasifier (400 kg) for Aluminium Melting\nCluster: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: furnace oil replaced by wood chips (biomass); grid electricity for auxiliaries.\nAnnual savings Rs 9.69 lakh, energy saved 76.8 kilolitre/year, investment Rs 16.38 lakh, payback 1.69 years.\nInputs: batch size kg 400 kg/batch; fo per batch 64 litre/batch; fo price 25 `/litre; wood per batch 224 kg/batch; wood price 3 `/kg; electricity cost per batch 41 `/batch; manpower cost per batch 80 `/batch; batches per day 5 batch/day",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-08-wood-gasifier-aluminium-400kg-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03041,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/08_Wood_gasifier_aluminium_400kg_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       16,
+       18,
+       21,
+       24,
+       26,
+       27,
+       32,
+       33,
+       35,
+       36
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Hot air duty: flow (m3/hr) and delivery temperature of the hot air generator",
+     "Proposed gasifier unit efficiency and capital quote",
+     "Measured stack temperature and existing combustion efficiency",
+     "Wood chip or briquette price per kg at the site"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  },
+  {
+   "type": "step",
+   "tool": "add_note",
+   "summary": "Noting: The unit record has empty energy_bills and equipment arrays. The savings figure rests on s\u2026",
+   "ok": true,
+   "arguments": {
+    "text": "The unit record has empty energy_bills and equipment arrays. The savings figure rests on spot readings (wood 144 kg/hr, 12 h/day, 300 days; wood Rs 3/kg; tariff Rs 5/kWh) and the proposed-spec readings. Confirm all of these against actual bills and nameplate data. Spot readings also list 7 process-downtime days, which may already be excluded from the 300 operating days; confirm. The wood GCV of 2700 kcal/kg is recorded but was not used in the consumption-based calculation."
+   },
+   "result": {
+    "accepted": true
+   }
+  },
+  {
+   "type": "step",
+   "tool": "finish",
+   "summary": "Finished the audit",
+   "ok": true,
+   "arguments": {},
+   "result": {
+    "finished": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,729 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-ahmedabad-chemical-cluster-ah-200-1",
+  "cluster": "ahmedabad-chemical-cluster",
+  "technology": "solar_renewable",
+  "calculator_name": "solar_water_heating",
+  "baseline_fields": {
+   "tray_count": 200.0,
+   "wet_feed_weight": 800.0,
+   "moisture_content_inlet": 0.43,
+   "drying_time_conventional": 48.0,
+   "hag_wood_consumption_rate": 36.0,
+   "efficiency_existing": 5.9,
+   "specific_fuel_existing": 1728.0
+  },
+  "formula": "wood_saving_per_batch = specific_fuel_existing - specific_fuel_new*hag_operation_hours\nannual_wood_saving_tonnes = wood_saving_per_batch*batches_per_year/1000\nelectricity_cost_annual = electricity_increase*electricity_price\nannual_savings = (annual_wood_saving_tonnes*wood_cost - electricity_cost_annual)/100000",
+  "annual_savings_value": 604000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 1346000.0,
+  "payback_years": 2.22,
+  "irr": 0.2762,
+  "npv": 853000.0,
+  "co2_savings_tonnes_per_year": 206.0,
+  "source_document": "Ahmedabad_Chemical_Cluster/Ah_200_1.pdf",
+  "source_page": 11,
+  "measure_title": "Hybrid Solar Tray Dryer \u2013 200 Trays (Ahmedabad Chemical Cluster)",
+  "energy_source": "wood",
+  "roi": 0.2572,
+  "dscr": 1.83,
+  "annual_energy_savings_value": 226.1,
+  "annual_energy_savings_unit": "tonnes/year",
+  "inputs": [
+   {
+    "name": "tray_count",
+    "value": 200.0,
+    "unit": "nos",
+    "role": "baseline",
+    "page": 26,
+    "quote": "No. of trays 200",
+    "value_max": null
+   },
+   {
+    "name": "fan_count",
+    "value": 4.0,
+    "unit": "nos",
+    "role": "proposed",
+    "page": 26,
+    "quote": "No. of fans 4",
+    "value_max": null
+   },
+   {
+    "name": "fan_motor_rating",
+    "value": 1.0,
+    "unit": "HP",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Motor ratings of fans 1 H.P",
+    "value_max": null
+   },
+   {
+    "name": "heat_input_to_dryer",
+    "value": 30000.0,
+    "unit": "kCal/hr",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Heat input to dryer kCal/hr 30,000",
+    "value_max": null
+   },
+   {
+    "name": "wet_feed_weight",
+    "value": 800.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 35,
+    "quote": "wt. of feed material @ 4kg/tray kg/batch 800",
+    "value_max": null
+   },
+   {
+    "name": "moisture_content_inlet",
+    "value": 0.43,
+    "unit": "kg moisture/kg bone dry product",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Moisture content in feed @inlet 0.43",
+    "value_max": null
+   },
+   {
+    "name": "moisture_content_outlet",
+    "value": 0.03,
+    "unit": "kg moisture/kg bone dry product",
+    "role": "proposed",
+    "page": 35,
+    "quote": "Moisture content in feed @outlet 0.03",
+    "value_max": null
+   },
+   {
+    "name": "drying_time_conventional",
+    "value": 48.0,
+    "unit": "hrs/batch",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Drying time in conventional tray dryer 48",
+    "value_max": null
+   },
+   {
+    "name": "drying_time_efficient",
+    "value": 30.0,
+    "unit": "hrs/batch",
+    "role": "proposed",
+    "page": 35,
+    "quote": "Drying time in energy efficient tray dryer 30",
+    "value_max": null
+   },
+   {
+    "name": "hag_wood_consumption_rate",
+    "value": 36.0,
+    "unit": "kg/hr",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Wood consumption in HAG Kg/hr 36",
+    "value_max": null
+   },
+   {
+    "name": "efficiency_existing",
+    "value": 5.9,
+    "unit": "%",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Efficiency of the existing system % age 5.9",
+    "value_max": null
+   },
+   {
+    "name": "specific_fuel_existing",
+    "value": 1728.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 38,
+    "quote": "Specific fuel consumption in existing tray dryers (200 tray) Kg/batch 1728",
+    "value_max": null
+   },
+   {
+    "name": "efficiency_new",
+    "value": 9.5,
+    "unit": "%",
+    "role": "proposed",
+    "page": 38,
+    "quote": "Efficiency of new tray dryers % age 9.5",
+    "value_max": null
+   },
+   {
+    "name": "specific_fuel_new",
+    "value": 22.36,
+    "unit": "kg/hr",
+    "role": "proposed",
+    "page": 38,
+    "quote": "Specific fuel consumption in new energy efficient tray dryers kg/hr 22.36",
+    "value_max": null
+   },
+   {
+    "name": "solar_operation_hours",
+    "value": 14.0,
+    "unit": "hrs/batch",
+    "role": "operating",
+    "page": 38,
+    "quote": "Total solar dryer operation time in one batch Hrs 14",
+    "value_max": null
+   },
+   {
+    "name": "hag_operation_hours",
+    "value": 16.0,
+    "unit": "hrs/batch",
+    "role": "operating",
+    "page": 38,
+    "quote": "Total hot air generator operation time in one batch Hrs 16",
+    "value_max": null
+   },
+   {
+    "name": "wood_saving_per_batch",
+    "value": 1370.27,
+    "unit": "kg/batch",
+    "role": "operating",
+    "page": 38,
+    "quote": "Wood saving due to use of Hybrid Solar Tray Dryer Kg/batch 1370.27",
+    "value_max": null
+   },
+   {
+    "name": "batches_per_year",
+    "value": 165.0,
+    "unit": "batches",
+    "role": "operating",
+    "page": 38,
+    "quote": "Total nos. of batch in a year Batches 165",
+    "value_max": null
+   },
+   {
+    "name": "total_connected_load",
+    "value": 4.0,
+    "unit": "HP",
+    "role": "other",
+    "page": 38,
+    "quote": "Total connected load HP 4",
+    "value_max": null
+   },
+   {
+    "name": "electricity_increase",
+    "value": 14770.8,
+    "unit": "kWh/year",
+    "role": "other",
+    "page": 28,
+    "quote": "increase electricity consumption of about 14770.80 kWh per year",
+    "value_max": null
+   },
+   {
+    "name": "wood_cost",
+    "value": 3000.0,
+    "unit": "rs/tonne",
+    "role": "price",
+    "page": 38,
+    "quote": "Cost of wood /tonne 3000",
+    "value_max": null
+   },
+   {
+    "name": "electricity_price",
+    "value": 5.0,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 38,
+    "quote": "Cost of electricity /kWh 5",
+    "value_max": null
+   },
+   {
+    "name": "electricity_cost_annual",
+    "value": 73854.0,
+    "unit": "rs/year",
+    "role": "price",
+    "page": 39,
+    "quote": "Electricity cost /Annum 73854",
+    "value_max": null
+   },
+   {
+    "name": "equipment_cost",
+    "value": 12.13,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Equipment cost ` (in Lakh) 12.13",
+    "value_max": null
+   },
+   {
+    "name": "erection_commissioning_cost",
+    "value": 1.21,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Erection & Commissioning cost ` (in Lakh) 1.21",
+    "value_max": null
+   },
+   {
+    "name": "other_misc_cost",
+    "value": 0.12,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Other misc. cost ` (in Lakh) 0.12",
+    "value_max": null
+   },
+   {
+    "name": "total_project_cost",
+    "value": 13.46,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Total cost ` (in Lakh) 13.46",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "75% of the project cost would be available as term loan",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "promoter's contribution works out to 25% of the project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 32,
+    "quote": "Interest on term loan is estimated at 10%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 39,
+    "quote": "Loan Tenure Years 5",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 39,
+    "quote": "Moratorium Period Months 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "O& M Costs %( on Plant & Equip) 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Annual Escalation % 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "St. line Depreciation % 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "IT Depreciation % 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Income Tax % 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 32,
+    "quote": "The Net present value of the investment on project is at @10.00% interest",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 32,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "wood_saving_per_batch",
+    "expression": "specific_fuel_existing - specific_fuel_new*hag_operation_hours",
+    "stated_result": 1370.27,
+    "unit": "kg/batch",
+    "page": 38
+   },
+   {
+    "output": "annual_wood_saving_tonnes",
+    "expression": "wood_saving_per_batch*batches_per_year/1000",
+    "stated_result": 226.1,
+    "unit": "tonnes/year",
+    "page": 38
+   },
+   {
+    "output": "electricity_cost_annual",
+    "expression": "electricity_increase*electricity_price",
+    "stated_result": 73854.0,
+    "unit": "rs/year",
+    "page": 39
+   },
+   {
+    "output": "annual_savings",
+    "expression": "(annual_wood_saving_tonnes*wood_cost - electricity_cost_annual)/100000",
+    "stated_result": 6.04,
+    "unit": "lakh",
+    "page": 38
+   }
+  ],
+  "flags": [
+   "note: conflict electricity_increase: 14770.8 not on page 16",
+   "note: conflict annual_wood_saving: 226.1 not on page 16",
+   "note: conflict annual_wood_saving: 224.0 not on page 17"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "wood",
+   "s1_unit": "kg",
+   "s1_annual_before": 285120.0,
+   "s1_annual_after": 59030.4,
+   "s1_price_per_unit": 3.0,
+   "s2_carrier": "electricity",
+   "s2_unit": "kWh",
+   "s2_annual_before": 0.0,
+   "s2_annual_after": 14770.8,
+   "s2_price_per_unit": 5.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-ahmedabad-chemical-cluster-ah-200-1",
+  "sector": "ahmedabad chemical",
+  "cluster": "ahmedabad-chemical-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "tray_count",
+    "value": 200.0,
+    "unit": "nos",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "wet_feed_weight",
+    "value": 800.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "moisture_content_inlet",
+    "value": 0.43,
+    "unit": "kg moisture/kg bone dry product",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "drying_time_conventional",
+    "value": 48.0,
+    "unit": "hrs/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "hag_wood_consumption_rate",
+    "value": 36.0,
+    "unit": "kg/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "efficiency_existing",
+    "value": 5.9,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "specific_fuel_existing",
+    "value": 1728.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "wood_cost",
+    "value": 3000.0,
+    "unit": "rs/tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_price",
+    "value": 5.0,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: fan_count",
+    "value": 4.0,
+    "unit": "nos",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: fan_motor_rating",
+    "value": 1.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: heat_input_to_dryer",
+    "value": 30000.0,
+    "unit": "kCal/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: moisture_content_outlet",
+    "value": 0.03,
+    "unit": "kg moisture/kg bone dry product",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: drying_time_efficient",
+    "value": 30.0,
+    "unit": "hrs/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: efficiency_new",
+    "value": 9.5,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: specific_fuel_new",
+    "value": 22.36,
+    "unit": "kg/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: solar_operation_hours",
+    "value": 14.0,
+    "unit": "hrs/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: hag_operation_hours",
+    "value": 16.0,
+    "unit": "hrs/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: batches_per_year",
+    "value": 165.0,
+    "unit": "batches",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: total_connected_load",
+    "value": 4.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: electricity_increase",
+    "value": 14770.8,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: electricity_cost_annual",
+    "value": 73854.0,
+    "unit": "rs/year",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-ahmedabad-chemical-cluster-ah-200-1",
+  "measures": [
+   {
+    "title": "Efficient hot-air dryer retrofit: wood fuel and drying time reduction",
+    "technology": "boiler_thermal",
+    "calculator_name": "consumption_change",
+    "description": "Retrofit the tray dryer with an efficient hot-air generator (proposed spec: 30,000 kCal/hr heat input, 9.5% efficiency vs 5.9% existing). Specific wood use falls from 1,728 kg/batch to 22.36 kg/hr x 16 hr = 357.8 kg/batch, on 165 batches/yr. Drying time falls from 48 to 30 hr/batch, with 4 x 1 HP dryer fans added (14,770.8 kWh/yr, costed at 5 Rs/kWh). Net annual saving is the wood saving less the added fan electricity.",
+    "annual_savings_value": 604414.8,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "hag_wood_consumption_rate",
+      "s1_unit": "kg/batch",
+      "s1_annual_before": 285120.0,
+      "s1_annual_after": 59030.4,
+      "s1_price_per_unit": 3.0,
+      "s2_carrier": "proposed spec: fan_count",
+      "s2_unit": "rs/kWh",
+      "s2_annual_before": 0.0,
+      "s2_annual_after": 14770.8,
+      "s2_price_per_unit": 5.0,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 604414.8,
+      "annual_energy_savings_kwh": 0.0
+     },
+     "trace": [
+      "hag_wood_consumption_rate: (285120.0 - 59030.4) kg/batch/yr x 3.0 per kg/batch = 678268.8 per year",
+      "proposed spec: fan_count: (0.0 - 14770.8) rs/kWh/yr x 5.0 per rs/kWh = -73854.0 per year",
+      "annual_cost_savings = sum of streams = 604414.8 (negative streams are added costs)"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "s1_carrier": "unit:spot_readings[4].parameter",
+     "s1_unit": "unit:spot_readings[6].unit",
+     "s1_annual_before": "derived:{unit:spot_readings[6].value} * {unit:spot_readings[18].value}",
+     "s1_annual_after": "derived:{unit:spot_readings[15].value} * {unit:spot_readings[17].value} * {unit:spot_readings[18].value}",
+     "s1_price_per_unit": "derived:{unit:spot_readings[7].value} / 1000",
+     "s2_carrier": "unit:spot_readings[9].parameter",
+     "s2_unit": "unit:spot_readings[8].unit",
+     "s2_annual_before": "derived:{unit:spot_readings[20].value} - {unit:spot_readings[20].value}",
+     "s2_annual_after": "unit:spot_readings[20].value",
+     "s2_price_per_unit": "unit:spot_readings[8].value"
+    },
+    "missing_inputs": [
+     "Capital investment for the efficient HAG and dryer retrofit (needed for payback/NPV; none in the unit data)",
+     "Confirm the 14,770.8 kWh/yr fan electricity: 4 x 1 HP (about 2.98 kW) over 16 hr x 165 batches would be about 7,870 kWh, so the vendor figure may assume more run hours",
+     "Measured wood consumption and moisture outlet after retrofit to verify the proposed spec"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Solar-assisted pre-heating of dryer air",
+    "technology": "solar_renewable",
+    "calculator_name": null,
+    "description": "The proposed spec runs the solar operation for 14 hr of each batch, which suggests solar air heating ahead of the hot-air generator. This would cut wood use further, but no solar fraction, collector area or daily heat demand is given, so it cannot be quantified.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Solar collector area and type, and the solar fraction of dryer heat it can supply",
+     "Daily dryer heat demand (kCal/day) and the air temperature rise required",
+     "Local solar insolation data for the site",
+     "Investment cost of the solar collector system"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Throughput gain from shorter drying cycle",
+    "technology": "process_equipment",
+    "calculator_name": null,
+    "description": "Drying time falls from 48 to 30 hr/batch, so the same dryer can run more batches per year. This is a production-capacity benefit rather than an energy saving. It can be quantified only with the product value per batch and the demand that would fill the extra capacity.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Product selling price or margin per batch",
+     "Market demand or order book that would absorb extra batches",
+     "Current production schedule and dryer utilisation hours"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data gaps: the unit has no energy bills, tariffs, equipment list or investment figure, so the savings rest on the spot readings and the proposed spec. Wood is priced at 3 Rs/kg (3000 Rs/tonne), and the electricity price is 5 Rs/kWh. The CO2 calculator was not run because it needs an emission factor and source for wood/biomass, which the unit does not provide."
+  ]
+ },
+ "seconds": 76.09436404099688,
+ "cost_usd": 0.010890735
+}

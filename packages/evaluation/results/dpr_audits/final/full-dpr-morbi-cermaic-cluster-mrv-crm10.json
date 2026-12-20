@@ -1,0 +1,684 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-morbi-cermaic-cluster-mrv-crm10",
+  "cluster": "morbi-cermaic-cluster",
+  "technology": "kiln_process_change",
+  "calculator_name": "specific_energy_reduction",
+  "baseline_fields": {
+   "kiln_car_weight_existing": 465.0,
+   "gas_consumption_car_existing": 680.0,
+   "heat_gain_car_existing": 5984550.0,
+   "kiln_gas_consumption_total": 1800.0
+  },
+  "formula": "saving_scm_per_day = gas_consumption_car_existing - gas_consumption_car_proposed\nannual_gas_saving_scm = saving_scm_per_day * working_days\nannual_savings = annual_gas_saving_scm * gas_price / 100000",
+  "annual_savings_value": 751000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 2196000.0,
+  "payback_years": 2.92,
+  "irr": 0.1198,
+  "npv": 118000.0,
+  "co2_savings_tonnes_per_year": 103.0,
+  "source_document": "Morbi_Cermaic_Cluster/MRV_CRM10.pdf",
+  "source_page": 10,
+  "measure_title": "Use of Low Thermal Mass Cars in Tunnel Kiln",
+  "energy_source": "natural_gas",
+  "roi": 0.2537,
+  "dscr": 1.42,
+  "annual_energy_savings_value": 50076.0,
+  "annual_energy_savings_unit": "SCM/year",
+  "inputs": [
+   {
+    "name": "kiln_car_weight_existing",
+    "value": 465.0,
+    "unit": "kg",
+    "role": "baseline",
+    "page": 29,
+    "quote": "Weight of one high thermal mass kiln car kg 465 358",
+    "value_max": null
+   },
+   {
+    "name": "kiln_car_weight_proposed",
+    "value": 358.0,
+    "unit": "kg",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Weight of one high thermal mass kiln car kg 465 358",
+    "value_max": null
+   },
+   {
+    "name": "gas_consumption_car_existing",
+    "value": 680.0,
+    "unit": "SCM/day",
+    "role": "baseline",
+    "page": 29,
+    "quote": "Natural gas consumption LM Car SCM/day 680 524",
+    "value_max": null
+   },
+   {
+    "name": "gas_consumption_car_proposed",
+    "value": 524.0,
+    "unit": "SCM/day",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Natural gas consumption LM Car SCM/day 680 524",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 321.0,
+    "unit": "days/year",
+    "role": "operating",
+    "page": 29,
+    "quote": "Working day in a year days 321 321",
+    "value_max": null
+   },
+   {
+    "name": "gross_calorific_value",
+    "value": 8800.0,
+    "unit": "kCal/SCM",
+    "role": "other",
+    "page": 29,
+    "quote": "Gross calorific value of Natural Gas kCal/SCM 8800",
+    "value_max": null
+   },
+   {
+    "name": "specific_heat_combustion_air",
+    "value": 0.22,
+    "unit": "kCal/kg0C",
+    "role": "other",
+    "page": 29,
+    "quote": "Specific heat of combustion air kCal/kg0C 0.22",
+    "value_max": null
+   },
+   {
+    "name": "heat_gain_car_existing",
+    "value": 5984550.0,
+    "unit": "kCal/day",
+    "role": "baseline",
+    "page": 29,
+    "quote": "Heat gain by combustion LM Car kCal/ day 59,84,550",
+    "value_max": null
+   },
+   {
+    "name": "heat_gain_car_proposed",
+    "value": 4607460.0,
+    "unit": "kCal/day",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Heat gain by combustion LM Car kCal/ day 59,84,550 46,07,460",
+    "value_max": null
+   },
+   {
+    "name": "cars_per_day",
+    "value": 50.0,
+    "unit": "No.",
+    "role": "operating",
+    "page": 29,
+    "quote": "No. of cars/day No. 50 50",
+    "value_max": null
+   },
+   {
+    "name": "kiln_gas_consumption_total",
+    "value": 1800.0,
+    "unit": "SCM/day",
+    "role": "baseline",
+    "page": 27,
+    "quote": "Natural Gas Consumption SCM/day 1800",
+    "value_max": null
+   },
+   {
+    "name": "kiln_production",
+    "value": 13.5,
+    "unit": "MT/day",
+    "role": "operating",
+    "page": 27,
+    "quote": "Production from kiln MT/day 13.5",
+    "value_max": null
+   },
+   {
+    "name": "firing_temperature",
+    "value": 1210.0,
+    "unit": "oC",
+    "role": "operating",
+    "page": 29,
+    "quote": "Firing temperature of Tunnel Kiln oC 1210",
+    "value_max": null
+   },
+   {
+    "name": "inlet_temperature",
+    "value": 40.0,
+    "unit": "oC",
+    "role": "operating",
+    "page": 29,
+    "quote": "Inlet Temperature of material in Tunnel Kiln oC 40",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours",
+    "value": 24.0,
+    "unit": "hours/day",
+    "role": "operating",
+    "page": 22,
+    "quote": "Operational hours hours/day 24",
+    "value_max": null
+   },
+   {
+    "name": "shifts_per_day",
+    "value": 3.0,
+    "unit": "Shifts",
+    "role": "operating",
+    "page": 30,
+    "quote": "No of Shifts per day Shifts 3",
+    "value_max": null
+   },
+   {
+    "name": "gas_price",
+    "value": 15.0,
+    "unit": "Rs per SCM",
+    "role": "price",
+    "page": 29,
+    "quote": "Cost of Natural Gas ` SCM 15",
+    "value_max": null
+   },
+   {
+    "name": "blower_motor_rating",
+    "value": 5.0,
+    "unit": "hp",
+    "role": "proposed",
+    "page": 23,
+    "quote": "installation of blowers with 5 hp motors",
+    "value_max": null
+   },
+   {
+    "name": "kiln_fuel_saving_pct",
+    "value": 8.67,
+    "unit": "%",
+    "role": "other",
+    "page": 29,
+    "quote": "Saving in Natural Gas consumption in Tunnel kiln %age 8.67",
+    "value_max": null
+   },
+   {
+    "name": "plant_and_machinery",
+    "value": 20.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Plant & Machinery ` (in lakh) 20.00",
+    "value_max": null
+   },
+   {
+    "name": "erection_and_commissioning",
+    "value": 1.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Erection & Commissioning On Plant & Equip 1.00",
+    "value_max": null
+   },
+   {
+    "name": "interest_during_implementation",
+    "value": 0.53,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Interest during Implementation ` (in lakh) 0.53",
+    "value_max": null
+   },
+   {
+    "name": "other_misc_cost",
+    "value": 0.43,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Other Cost (Misc.) ` (in lakh) 0.43",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "Remaining 75 % cost of the proposed project will be taken from the bank",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "Entrepreneur will contribute 25 % of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "The interest rate is considered at 10%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 30,
+    "quote": "Loan Tenure Years 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 30,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "O & M Costs % on Plant & Equip 4.00%",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 3.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "Annual Escalation %age 3.00%",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "St. line Depn. %age 5.28%",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "IT Depreciation %age 80.00%",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "Income Tax %age 33.99%",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The Net present value of the investment at 10 % works out to be",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 6.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 24,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 6 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "saving_scm_per_day",
+    "expression": "gas_consumption_car_existing - gas_consumption_car_proposed",
+    "stated_result": 156.0,
+    "unit": "SCM/day",
+    "page": 29
+   },
+   {
+    "output": "annual_gas_saving_scm",
+    "expression": "saving_scm_per_day * working_days",
+    "stated_result": 50076.0,
+    "unit": "SCM/year",
+    "page": 29
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_gas_saving_scm * gas_price / 100000",
+    "stated_result": 7.51,
+    "unit": "lakh",
+    "page": 29
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "natural gas",
+   "s1_unit": "SCM",
+   "s1_annual_before": 218280.0,
+   "s1_annual_after": 168204.0,
+   "s1_price_per_unit": 15.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-morbi-cermaic-cluster-mrv-crm10",
+  "sector": "morbi cermaic",
+  "cluster": "morbi-cermaic-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "kiln_car_weight_existing",
+    "value": 465.0,
+    "unit": "kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "gas_consumption_car_existing",
+    "value": 680.0,
+    "unit": "SCM/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_days",
+    "value": 321.0,
+    "unit": "days/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "heat_gain_car_existing",
+    "value": 5984550.0,
+    "unit": "kCal/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "cars_per_day",
+    "value": 50.0,
+    "unit": "No.",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "kiln_gas_consumption_total",
+    "value": 1800.0,
+    "unit": "SCM/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "kiln_production",
+    "value": 13.5,
+    "unit": "MT/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "firing_temperature",
+    "value": 1210.0,
+    "unit": "oC",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "inlet_temperature",
+    "value": 40.0,
+    "unit": "oC",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours",
+    "value": 24.0,
+    "unit": "hours/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "shifts_per_day",
+    "value": 3.0,
+    "unit": "Shifts",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "gas_price",
+    "value": 15.0,
+    "unit": "Rs per SCM",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-morbi-cermaic-cluster-mrv-crm10",
+  "measures": [
+   {
+    "title": "Reduce kiln car thermal mass (lightweight kiln furniture)",
+    "technology": "kiln_process_change",
+    "calculator_name": null,
+    "description": "Each kiln car weighs about 465 kg and absorbs heat every cycle, and the kiln heat gain per car is about 5.98 million kcal/day. Replacing the car deck and furniture with lighter, low-thermal-mass refractory or fibre-based designs would cut the heat stored and lost per car, lowering gas per tonne of ware. Quantification needs the new car weight and material, and the specific heat of the refractory, which the unit has not supplied.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-east-and-west-godavari-refractories-cluster-08-tunnel-kiln-20-tpd-godavari-refr-cluster",
+      "text": "Installation of 20 TPD Tunnel Kiln in place of Down Draft (DD) kilns, East & West Godavari Refractories Cluster\nCluster: east-and-west-godavari-refractories-cluster. Family: kiln_process_change (calculator specific_energy_reduction). Energy source: coal.\nAnnual savings Rs 59.63 lakh, energy saved 1392 tons/annum, investment Rs 150.00 lakh, payback 2.52 years.\nInputs: installed capacity tpd 20 TPD; dd kiln designed capacity per batch 100 tons; production per batch 90 tons; coal consumption dd per batch 140 tons/batch; coal consumption tunnel per batch 70.41 tons/batch; calorific value coal 4200 kCal/kg; tunnel kiln efficiency 35 %; dd kiln efficiency 13.75 %",
+      "source_id": "dpr-east-and-west-godavari-refractories-cluster-08-tunnel-kiln-20-tpd-godavari-refr-cluster",
+      "source_type": "dpr",
+      "cluster": "east-and-west-godavari-refractories-cluster",
+      "technology": "kiln_process_change",
+      "score": 0.032,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "East_and_West_Godavari_refractories_cluster/08_Tunnel_Kiln_20_TPD_Godavari_Refr_cluster.pdf",
+      "source_pages": [
+       11,
+       15,
+       17,
+       18,
+       22,
+       23,
+       26,
+       27,
+       30,
+       31,
+       32
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Proposed lightweight kiln car weight (kg) and construction material from vendor quote",
+     "Specific heat and thermal conductivity of the existing car deck and furniture refractory",
+     "Kiln car count in the tunnel and car cycle time (cars per day, already 50)",
+     "Measured gas consumption per car or per kiln cycle, to reconcile the 680 SCM/day per-car reading with the 1800 SCM/day kiln total",
+     "Gross calorific value of the gas (kcal/SCM) and heater efficiency of the tunnel kiln"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Recover kiln exit / cooling-zone waste heat for combustion air or dryer preheating",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The tunnel kiln releases hot flue gas at the preheat zone and hot air from the cooling zone. Routing these streams through a heat exchanger to preheat combustion air (or the drying/atomised-glaze line) cuts gas per tonne of ware. Precedents on refractory and brick kilns recover this heat with short payback. The unit has no flue gas flow, temperature or cooling-zone air data, so the saving cannot yet be calculated.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-east-and-west-godavari-refractories-cluster-10-whr100ton-20kiln-godavari-refr-cluster",
+      "text": "Waste Heat Recovery System for preheating of refractories (100 tons/batch DD kiln)\nCluster: east-and-west-godavari-refractories-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: coal.\nAnnual savings Rs 33.52 lakh, energy saved 768.79 tons/annum, investment Rs 15.00 lakh, payback 0.45 years.\nInputs: coal consumption per batch 140000 kgs/batch; excess air 30 %; theoretical air required 8.5 kg/kg; actual air quantity 11.05 kg/kg; total flue gas quantity 1.687e+06 kgs/batch; avg flue gas temp 650 oC; flue gas temp after whr 210 oC; specific heat flue gas 0.29 kcal/kg oC",
+      "source_id": "dpr-east-and-west-godavari-refractories-cluster-10-whr100ton-20kiln-godavari-refr-cluster",
+      "source_type": "dpr",
+      "cluster": "east-and-west-godavari-refractories-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03178,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "East_and_West_Godavari_refractories_cluster/10_WHR100Ton%20kiln_Godavari_Refr_cluster.pdf",
+      "source_pages": [
+       10,
+       11,
+       15,
+       16,
+       17,
+       20,
+       22,
+       23,
+       26,
+       28,
+       29
+      ]
+     },
+     {
+      "chunk_id": "dpr-east-and-west-godavari-refractories-cluster-11-waste-heat-recovery-system-200-tons-capacity-kiln-godavari-refr-cluster",
+      "text": "Waste Heat Recovery System for Preheating of Refractories (200 TPB down draft kiln)\nCluster: east-and-west-godavari-refractories-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: coal.\nAnnual savings Rs 56.19 lakh, energy saved 1302.39 Tons/annum, investment Rs 25.00 lakh, payback 0.44 years.\nInputs: kiln designed capacity 200 tons; kiln production per batch 180 tons; kiln efficiency 15 %; existing coal consumption annual 1500 tons/annum; existing electricity annual 17695 kWh/annum; specific coal consumption 0.94 kg of coal / kg of Product; coal per batch 280000 kgs/batch; excess air pct 35 %",
+      "source_id": "dpr-east-and-west-godavari-refractories-cluster-11-waste-heat-recovery-system-200-tons-capacity-kiln-godavari-refr-cluster",
+      "source_type": "dpr",
+      "cluster": "east-and-west-godavari-refractories-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.0315,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "East_and_West_Godavari_refractories_cluster/11_Waste_heat_recovery_system_200_tons_capacity_kiln_Godavari_Refr_cluster.pdf",
+      "source_pages": [
+       11,
+       15,
+       16,
+       17,
+       22,
+       23,
+       26,
+       28,
+       29
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas mass flow (kg/hr or Nm3/hr) at the preheat-zone exhaust",
+     "Flue gas temperature at kiln exhaust and the target temperature after recovery",
+     "Cooling-zone air flow and temperature, and whether it is already reused for combustion",
+     "Gas calorific value (kcal/SCM) and current combustion/heater efficiency",
+     "Operating hours (currently 24 h/day, 321 days/year) and heat exchanger efficiency from vendor quote"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Improve kiln wall, car-seal and roof insulation to cut radiation and leakage losses",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "Surface heat losses through the tunnel walls, roof and kiln-car sealing (open cracks and sand seals) add to gas use. Upgrading to hot-face insulation with ceramic fibre or light-weight insulating castables and sealing the car-entry and exit gaps lowers the surface temperature and leakage. Precedents on lime and reheating kilns show the measure has short payback. The unit has no surface temperature or area data, so the saving cannot yet be calculated.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jodhpur-lime-kiln-cluster-04-en-cost-saving-by-kiln-insulation-improvement-for-50tpd-kiln-jodhpur-cluster",
+      "text": "Kiln insulation improvement (50 TPD quicklime kiln, Jodhpur Limestone SME cluster)\nCluster: jodhpur-lime-kiln-cluster. Family: insulation (calculator insulation_heat_loss). Energy source: pet_coke.\nAnnual savings Rs 9.00 lakh, energy saved 140 MT/yr, investment Rs 3.40 lakh, payback 0.42 years.\nInputs: pet coke consumption baseline 4000 MT/year; pet coke consumption proposed 3860 MT/year; saving potential pct 3.5 %; pet coke price 7000 Rs/MT; kiln operating efficiency 30 %; kiln surface temperature before 90 \u00b0C; kiln surface temperature after 60 \u00b0C; kiln firing temperature 1200 \u00b0C",
+      "source_id": "dpr-jodhpur-lime-kiln-cluster-04-en-cost-saving-by-kiln-insulation-improvement-for-50tpd-kiln-jodhpur-cluster",
+      "source_type": "dpr",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "insulation",
+      "score": 0.03202,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Jodhpur_lime_kiln_cluster/04_En_cost_saving_by_kiln_insulation_improvement_for_50tpd_kiln_Jodhpur_cluster.pdf",
+      "source_pages": [
+       11,
+       12,
+       25,
+       27,
+       28,
+       31,
+       33
+      ]
+     },
+     {
+      "chunk_id": "manual-jodhpur-lime-kiln-cluster-01-install-energy-efficient-kiln-with-high-",
+      "text": "Install energy efficient kiln with high insulation\nCluster manual: jodhpur-lime-kiln-cluster. Family: insulation (calculator insulation_heat_loss). Existing: traditional batch kiln with fire brick lining only (no insulation). Proposed: energy efficient kiln with high insulation.\nFigures are for one unit: annual savings Rs 12.00 lakh, investment Rs 7.50 lakh, payback 0.50 years to 1.00 years.\nInputs: number of units 115 units; production capacity 600000 MT/annum; kiln output per day 10 tons; limestone input per day 30 tons; petcoke per kiln per day 2.5 Metric Tonnes; petcoke per t quicklime 0.2 Metric Ton Pet coke/T quicklime; petcoke price per kg 6.5 rs; petcoke calorific value 7400 Kcal/kg",
+      "source_id": "manual-jodhpur-lime-kiln-cluster-01-install-energy-efficient-kiln-with-high-",
+      "source_type": "manual",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "insulation",
+      "score": 0.03105,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Jodhpur_limestone_cluster/Jodhpur.pdf",
+      "source_pages": [
+       23,
+       31,
+       33,
+       34,
+       68,
+       70,
+       73
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Outer surface temperatures on the kiln walls, roof and car-entry/exit (infrared survey)",
+     "Total surface area of the kiln shell and roof (m2)",
+     "Existing refractory and insulation thickness and conductivity",
+     "Measured air leakage at car seals and entry/exit doors",
+     "Gas calorific value and tunnel kiln heater efficiency"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data reconciliation: the spot readings do not tie together. Gas per car (680 SCM/day) cannot be squared with total kiln gas (1800 SCM/day) for 50 cars per day. Kiln production (13.5 MT/day) is also lower than 50 cars at 465 kg each. Confirm whether the car weight includes furniture, whether the gas figure is per car or per shift, and whether the 3-shift and 24 h/day operation matches the 321 working days.",
+   "Missing from the unit: energy bills, tariff and gas price structure beyond the Rs 15/SCM given, equipment list (burners, blowers, fans, kiln car count), and flue gas/cooling-zone measurements. Quantified savings need these before any measure can be costed. The corpus has no ceramic kiln-car precedent with a stated saving, so no quantified figure was borrowed."
+  ]
+ },
+ "seconds": 42.5310258329846,
+ "cost_usd": 0.008674204999999999
+}

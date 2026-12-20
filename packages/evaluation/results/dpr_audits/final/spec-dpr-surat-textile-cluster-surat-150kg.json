@@ -1,0 +1,912 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-surat-textile-cluster-surat-150kg",
+  "cluster": "surat-textile-cluster",
+  "technology": "pump",
+  "calculator_name": "pump_fan_affinity",
+  "baseline_fields": {
+   "motor_rating": 10.0,
+   "present_power_kwh": 6.8,
+   "present_efficiency_pct": 51.0,
+   "grid_electricity_consumption": 1078.0,
+   "navanidhi_pump_power": 136.0,
+   "navanidhi_pump_efficiency_pct": 42.5,
+   "niharika_pump_power": 124.0,
+   "niharika_pump_efficiency_pct": 53.7,
+   "akashaganga_pump_power": 112.0,
+   "akashaganga_pump_efficiency_pct": 58.0
+  },
+  "formula": "saving_per_hour_per_machine = present_power_kwh - new_pump_power_kwh\nannual_saving_per_machine_kwh = saving_per_hour_per_machine * operating_hours_per_day * operating_days_per_year\nannual_energy_saving_kwh = annual_saving_per_machine_kwh * pumps_replaced\nsaving_per_machine_lakh = annual_saving_per_machine_kwh * tariff / 100000\nannual_savings = annual_energy_saving_kwh * tariff / 100000",
+  "annual_savings_value": 346000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 440000.0,
+  "payback_years": 1.27,
+  "irr": 0.5954,
+  "npv": 847000.0,
+  "co2_savings_tonnes_per_year": 52.0,
+  "source_document": "Surat_Textile_Cluster/surat_150kg.pdf",
+  "source_page": 10,
+  "measure_title": "Energy Efficient Pump for Jet Dyeing Machine (150 kg), Surat Textile Cluster",
+  "energy_source": "electricity",
+  "roi": 0.2774,
+  "dscr": 3.71,
+  "annual_energy_savings_value": 61740.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "rated_capacity_kg",
+    "value": 150.0,
+    "unit": "kg",
+    "role": "other",
+    "page": 27,
+    "quote": "Rated Capacity 150 Kg",
+    "value_max": null
+   },
+   {
+    "name": "pump_flow_rate",
+    "value": 50.0,
+    "unit": "cum/hr",
+    "role": "proposed",
+    "page": 27,
+    "quote": "Flow and head 50 cum/hr and 30 m H",
+    "value_max": null
+   },
+   {
+    "name": "pump_head",
+    "value": 30.0,
+    "unit": "m H",
+    "role": "proposed",
+    "page": 27,
+    "quote": "Flow and head 50 cum/hr and 30 m H",
+    "value_max": null
+   },
+   {
+    "name": "pumps_replaced",
+    "value": 5.0,
+    "unit": "nos",
+    "role": "operating",
+    "page": 27,
+    "quote": "No. of pumps to be replaced 5",
+    "value_max": null
+   },
+   {
+    "name": "motor_rating",
+    "value": 10.0,
+    "unit": "hp",
+    "role": "baseline",
+    "page": 15,
+    "quote": "connected with 10 hp motor",
+    "value_max": null
+   },
+   {
+    "name": "present_power_kwh",
+    "value": 6.8,
+    "unit": "kWh",
+    "role": "baseline",
+    "page": 24,
+    "quote": "Present electricity consumption @ 51 % efficiency kWh 6.8",
+    "value_max": null
+   },
+   {
+    "name": "present_efficiency_pct",
+    "value": 51.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 24,
+    "quote": "Present electricity consumption @ 51 % efficiency",
+    "value_max": null
+   },
+   {
+    "name": "new_pump_power_kwh",
+    "value": 5.33,
+    "unit": "kWh",
+    "role": "proposed",
+    "page": 24,
+    "quote": "Electricity consumption in new pump @ 65 % efficiency kWh 5.33",
+    "value_max": null
+   },
+   {
+    "name": "new_pump_efficiency_pct",
+    "value": 65.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 24,
+    "quote": "Electricity consumption in new pump @ 65 % efficiency",
+    "value_max": null
+   },
+   {
+    "name": "saving_per_hour_kwh",
+    "value": 1.47,
+    "unit": "kWh",
+    "role": "operating",
+    "page": 24,
+    "quote": "Electricity Saving per hour per jet machine kWh 1.47",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 24.0,
+    "unit": "hr",
+    "role": "operating",
+    "page": 24,
+    "quote": "Operating hours per day hr 24",
+    "value_max": null
+   },
+   {
+    "name": "operating_days_per_year",
+    "value": 350.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 24,
+    "quote": "Operating days per year days 350",
+    "value_max": null
+   },
+   {
+    "name": "tariff",
+    "value": 5.6,
+    "unit": "`/kWh",
+    "role": "price",
+    "page": 24,
+    "quote": "Cost of electricity `/kWh 5.6",
+    "value_max": null
+   },
+   {
+    "name": "production_per_machine",
+    "value": 750.0,
+    "unit": "kg/day",
+    "role": "operating",
+    "page": 16,
+    "quote": "The average production is 750 kg/day per machine",
+    "value_max": null
+   },
+   {
+    "name": "grid_electricity_consumption",
+    "value": 1078.0,
+    "unit": "MWh/annum",
+    "role": "baseline",
+    "page": 15,
+    "quote": "Grid electricity consumption MWh/annum 1078",
+    "value_max": null
+   },
+   {
+    "name": "navanidhi_pump_power",
+    "value": 136.0,
+    "unit": "kWh/day",
+    "role": "baseline",
+    "page": 16,
+    "quote": "150 136 42.5",
+    "value_max": null
+   },
+   {
+    "name": "navanidhi_pump_efficiency_pct",
+    "value": 42.5,
+    "unit": "%",
+    "role": "baseline",
+    "page": 16,
+    "quote": "150 136 42.5",
+    "value_max": null
+   },
+   {
+    "name": "niharika_pump_power",
+    "value": 124.0,
+    "unit": "kWh/day",
+    "role": "baseline",
+    "page": 16,
+    "quote": "150 124 53.7",
+    "value_max": null
+   },
+   {
+    "name": "niharika_pump_efficiency_pct",
+    "value": 53.7,
+    "unit": "%",
+    "role": "baseline",
+    "page": 16,
+    "quote": "150 124 53.7",
+    "value_max": null
+   },
+   {
+    "name": "akashaganga_pump_power",
+    "value": 112.0,
+    "unit": "kWh/day",
+    "role": "baseline",
+    "page": 16,
+    "quote": "150 112 58.0",
+    "value_max": null
+   },
+   {
+    "name": "akashaganga_pump_efficiency_pct",
+    "value": 58.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 16,
+    "quote": "150 112 58.0",
+    "value_max": null
+   },
+   {
+    "name": "Equipment cost (pumps incl. motor, base coupling)",
+    "value": 4.15,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 21,
+    "quote": "Equipment Cost ` (In Lakh) 4.15",
+    "value_max": null
+   },
+   {
+    "name": "Panel, switch & cabling, electrical modifications",
+    "value": 0.25,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 21,
+    "quote": "Panel, switch & cabling, Elec.modi etc ` (In Lakh) 0.25",
+    "value_max": null
+   },
+   {
+    "name": "Interest during implementation",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 21,
+    "quote": "Interest during Implementation ` (In Lakh) 0.00",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 70.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 21,
+    "quote": "The term loan is 70% of the total project",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 21,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "Interest Rate % 10.00 SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 27,
+    "quote": "Loan Tenure years 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 27,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "O & M Costs % on Plant & Equip 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "Annual Escalation % 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "St. line Depn. %age 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "IT Depreciation %age 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "Income Tax %age 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 22,
+    "quote": "The Net present value of the investment at 10.00% interest rate",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 10,
+    "quote": "net cash accruals ... gradually increases to ` 14.38 lakh at the end of eighth year",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "saving_per_hour_per_machine",
+    "expression": "present_power_kwh - new_pump_power_kwh",
+    "stated_result": 1.47,
+    "unit": "kWh",
+    "page": 24
+   },
+   {
+    "output": "annual_saving_per_machine_kwh",
+    "expression": "saving_per_hour_per_machine * operating_hours_per_day * operating_days_per_year",
+    "stated_result": 12348.0,
+    "unit": "kWh/yr",
+    "page": 24
+   },
+   {
+    "output": "annual_energy_saving_kwh",
+    "expression": "annual_saving_per_machine_kwh * pumps_replaced",
+    "stated_result": 61740.0,
+    "unit": "kWh/yr",
+    "page": 19
+   },
+   {
+    "output": "saving_per_machine_lakh",
+    "expression": "annual_saving_per_machine_kwh * tariff / 100000",
+    "stated_result": 0.69,
+    "unit": "lakh",
+    "page": 24
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_energy_saving_kwh * tariff / 100000",
+    "stated_result": 3.46,
+    "unit": "lakh",
+    "page": 19
+   }
+  ],
+  "flags": [
+   "report: debt 70.0% + equity 25.0% is not 100%",
+   "report: DSCR recomputes to 3.30, 3.30, report states 3.71"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 285599.99999999994,
+   "s1_annual_after": 223860.0,
+   "s1_price_per_unit": 5.6
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-surat-textile-cluster-surat-150kg",
+  "sector": "surat textile",
+  "cluster": "surat-textile-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "pump",
+    "type": "pump",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 8400.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "motor_rating",
+    "value": 10.0,
+    "unit": "hp",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "present_power_kwh",
+    "value": 6.8,
+    "unit": "kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "present_efficiency_pct",
+    "value": 51.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 24.0,
+    "unit": "hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days_per_year",
+    "value": 350.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "tariff",
+    "value": 5.6,
+    "unit": "`/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "production_per_machine",
+    "value": 750.0,
+    "unit": "kg/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "grid_electricity_consumption",
+    "value": 1078.0,
+    "unit": "MWh/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "navanidhi_pump_power",
+    "value": 136.0,
+    "unit": "kWh/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "navanidhi_pump_efficiency_pct",
+    "value": 42.5,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "niharika_pump_power",
+    "value": 124.0,
+    "unit": "kWh/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "niharika_pump_efficiency_pct",
+    "value": 53.7,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "akashaganga_pump_power",
+    "value": 112.0,
+    "unit": "kWh/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "akashaganga_pump_efficiency_pct",
+    "value": 58.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: rated_capacity_kg",
+    "value": 150.0,
+    "unit": "kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: pump_flow_rate",
+    "value": 50.0,
+    "unit": "cum/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: pump_head",
+    "value": 30.0,
+    "unit": "m H",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: pumps_replaced",
+    "value": 5.0,
+    "unit": "nos",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: new_pump_power_kwh",
+    "value": 5.33,
+    "unit": "kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: new_pump_efficiency_pct",
+    "value": 65.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.6,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-surat-textile-cluster-surat-150kg",
+  "measures": [
+   {
+    "title": "Replace five oversized, low-efficiency pumps with high-efficiency pumps",
+    "technology": "pump",
+    "calculator_name": "consumption_change",
+    "description": "Replace the five existing pumps (6.8 kW each at 51% efficiency, 8,400 h/yr) with high-efficiency pumps at 5.33 kW input and 65% efficiency (proposed spec: 50 cum/hr, 30 m head). Savings of 61,740 kWh/yr at Rs 5.6/kWh. Investment is not in the unit data and must be confirmed. The measured per-pump readings (136, 124, 112 kWh/day) suggest the 6.8 kW baseline may be high.",
+    "annual_savings_value": 345744.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": 43.83539999999999,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-bhimavaram-ice-making-cluster-17-energy-efficient-pump-for-condenser-comp",
+      "text": "Energy Efficient Pump for Condenser / Compressor Cooling Water (3 HP replacing 5 HP pump)\nCluster manual: bhimavaram-ice-making-cluster. Family: pump (calculator pump_fan_affinity). Existing: Oversized 5 HP re-wound pump (34.33% pump-motor efficiency). Proposed: 3 HP energy efficient mono-block pump (52% pump-motor efficiency).\nFigures are for one unit: annual savings Rs 20,140, investment Rs 12,000, payback 0.60 years.\nInputs: number of units 80 units; annual production 376131 TPY; turnover 36 crore; electricity consumption 3.84109e+07 kWh/Year; diesel consumption 762220 Ltrs/Year; total energy toe 3971 TOE/Year; electricity tariff 3.75 rs/kWh; diesel price 38.9 rs/L",
+      "source_id": "manual-bhimavaram-ice-making-cluster-17-energy-efficient-pump-for-condenser-comp",
+      "source_type": "manual",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "pump",
+      "score": 0.03252,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Bhimavaram_ice-making_cluster/Bhimavaram_Ice_Making.pdf",
+      "source_pages": [
+       46,
+       47,
+       48,
+       49
+      ]
+     },
+     {
+      "chunk_id": "manual-muzaffarnagar-paper-cluster-08-energy-efficiency-improvement-in-process",
+      "text": "Energy Efficiency Improvement in Process Pumps\nCluster manual: muzaffarnagar-paper-cluster. Family: pump (calculator pump_fan_affinity). Existing: Process pumps operating at 18.8% to 60.5% efficiency (five pumps studied). Proposed: High efficiency pumps at 70% (55% for high pressure pump).\nFigures are for one unit: annual savings Rs 10.86 lakh, investment Rs 6.51 lakh, payback 0.60 years.\nInputs: number of units 29 units; installed capacity 542700 MTPA; total energy consumption 102645 MTOE; cumulative power generation capacity 68.3 MW; specific electricity consumption 550 kWh/MT; specific fuel consumption 10.13 GJ/MT; electricity tariff 3 Rs/kWh; coal price 2770 Rs/MT",
+      "source_id": "manual-muzaffarnagar-paper-cluster-08-energy-efficiency-improvement-in-process",
+      "source_type": "manual",
+      "cluster": "muzaffarnagar-paper-cluster",
+      "technology": "pump",
+      "score": 0.03125,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Muzaffarnagar_paper_cluster/Muzaffarnagar_Paper.pdf",
+      "source_pages": [
+       64,
+       65,
+       74,
+       90,
+       91
+      ]
+     },
+     {
+      "chunk_id": "dpr-orissa-sponge-iron-cluster-ee-water-pump-for-cooler-main-drive-15hp-orissa",
+      "text": "EE Water Pump for Cooler Main Drive - 15 HP\nCluster: orissa-sponge-iron-cluster. Family: pump (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 26,000, energy saved 7110 kWh/year, investment Rs 65,000, payback 0.21 years.\nInputs: flow lps 8 LPS; head m 60 meters; existing pump efficiency pct 47 %; existing power kw 10.01 kW; existing energy consumption kwh 36036 kWh/annum; installed capacity kw 11.19 kW; existing input power kw 12.86 kW; proposed input power kw 12.43 kW",
+      "source_id": "dpr-orissa-sponge-iron-cluster-ee-water-pump-for-cooler-main-drive-15hp-orissa",
+      "source_type": "dpr",
+      "cluster": "orissa-sponge-iron-cluster",
+      "technology": "pump",
+      "score": 0.03077,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Orissa_sponge_iron_cluster/EE_water_pump_for_cooler_main_drive_15HP_Orissa.pdf",
+      "source_pages": [
+       10,
+       16,
+       18,
+       20,
+       21,
+       23,
+       24,
+       26,
+       28,
+       29
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "electricity",
+      "s1_unit": "kWh",
+      "s1_annual_before": 285600.0,
+      "s1_annual_after": 223860.0,
+      "s1_price_per_unit": 5.6,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 345744.0,
+      "annual_energy_savings_kwh": 61740.0
+     },
+     "trace": [
+      "electricity: (285600.0 - 223860.0) kWh/yr x 5.6 per kWh = 345744.0 per year",
+      "annual_cost_savings = sum of streams = 345744.0 (negative streams are added costs)"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "s1_carrier": "constant:none",
+     "s1_unit": "constant:none",
+     "s1_annual_before": "derived:{unit:spot_readings[1].value} * {unit:equipment[0].operating_hours_per_year} * {unit:spot_readings[17].value}",
+     "s1_annual_after": "derived:{unit:spot_readings[18].value} * {unit:equipment[0].operating_hours_per_year} * {unit:spot_readings[17].value}",
+     "s1_price_per_unit": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Investment for five high-efficiency pumps (not in unit data; precedent Rs 65,000 for one 15 HP pump is per unit and was not scaled)",
+     "Confirmation that present_power_kwh 6.8 kW per pump is measured (the measured per-pump readings average about 5.2 kW)",
+     "Confirmation of the proposed pump's new_pump_power_kwh 5.33 kW at the 50 cum/hr, 30 m duty point"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Variable speed drive on process pump for flow matching",
+    "technology": "vfd",
+    "calculator_name": null,
+    "description": "If the five pumps run at full flow with valve or bypass throttling, a VFD matching speed to required flow would cut pump power in proportion to the affinity laws. Precedent: Pali thermic-fluid pump VFD cut about 77,578 kWh/yr, and jet-dyeing pump VFD about 27,600 kWh/yr. Quantification needs the current and required flow, and the duty cycle.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pali-thermopac",
+      "text": "Provision of VFD in Thermic Fluid Pump of Thermopac\nCluster: pali-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 3.57 lakh, energy saved 77578 kWh/yr, investment Rs 1.75 lakh, payback 0.50 years.\nInputs: pump rated power 20 kW; pump drawn power range 16 kW; pump power drawn 23 kW; rated flow 120 m3/hr; proposed flow 96 m3/hr; flow ratio 1.25 ratio; present electricity consumption 165600 kWh/year; pump saving affinity law 80812 kWh/year",
+      "source_id": "dpr-pali-textile-cluster-pali-thermopac",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03484,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Pali_Textile_Cluster/pali_thermopac.pdf",
+      "source_pages": [
+       11,
+       28,
+       31,
+       33,
+       34,
+       39,
+       44
+      ]
+     },
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pali-vfd-jet",
+      "text": "Installation of VFD in Jet Dyeing Machine Pumps\nCluster: pali-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 1.27 lakh, energy saved 27600 kWh/yr, investment Rs 1.05 lakh, payback 0.83 years.\nInputs: pump motor hp 10 HP; design head m 40 M; dyeing cycle hours 3 hours; pressure required minutes 55 min; pressure before kg cm2 3.5 kg/cm2; pressure after kg cm2 1.5 kg/cm2; power before kw 8 kW; power after kw 2.25 kW",
+      "source_id": "dpr-pali-textile-cluster-pali-vfd-jet",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "vfd",
+      "score": 0.0381,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Pali_Textile_Cluster/pali_VFD_jet.pdf",
+      "source_pages": [
+       11,
+       22,
+       23,
+       26,
+       29,
+       33,
+       34,
+       42,
+       47,
+       51
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Current operating flow and required flow (% of rated) for each pump",
+     "Whether flow is throttled by valve or bypass",
+     "Measured kW at two or more flow points",
+     "VFD cost quote"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Heat recovery from hot drained process water",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Hot process water discharged to drain from dyeing and washing can preheat incoming water through a plate heat exchanger. Precedent from the Solapur textile cluster identifies the measure, but the case gives no savings figure.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-solapur-textile-cluster-12-heat-recovery-from-hot-drained-water",
+      "text": "Heat recovery from hot drained water\nCluster manual: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Hot drained water discharged to drain. Proposed: Heat recovery from hot drained water for pre-heating process water.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: cluster units 600 units; units surveyed 51 units; annual production cluster 54000 tons; annual production surveyed units 6288 tonnes; production capacity per unit 150 kgs/day; operating hours per day 8 hours/day; operating days per week 6 days/week; electricity tariff subsidised 1.5 rs",
+      "source_id": "manual-solapur-textile-cluster-12-heat-recovery-from-hot-drained-water",
+      "source_type": "manual",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.0381,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_textile_cluster/Solapur_textile_cluster.pdf",
+      "source_pages": [
+       60,
+       62,
+       65,
+       78
+      ]
+     },
+     {
+      "chunk_id": "manual-solapur-textile-cluster-09-recover-heat-from-hank-dyeing-machines",
+      "text": "Recover heat from hank dyeing machines\nCluster manual: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Hank dyeing machines discharging heat. Proposed: Heat recovery from hank dyeing machines.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: cluster units 600 units; units surveyed 51 units; annual production cluster 54000 tons; annual production surveyed units 6288 tonnes; production capacity per unit 150 kgs/day; operating hours per day 8 hours/day; operating days per week 6 days/week; electricity tariff subsidised 1.5 rs",
+      "source_id": "manual-solapur-textile-cluster-09-recover-heat-from-hank-dyeing-machines",
+      "source_type": "manual",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03435,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_textile_cluster/Solapur_textile_cluster.pdf",
+      "source_pages": [
+       65,
+       73
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Drain water flow (kg/hr or litres/day) and temperature",
+     "Incoming water temperature and required process water temperature",
+     "Heater fuel type, calorific value and efficiency",
+     "Operating hours per year"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Solar water heating for dyeing and soaping hot water",
+    "technology": "solar_renewable",
+    "calculator_name": null,
+    "description": "If hot water for dyeing and soaping is currently raised by a steam, wood or other fuel-fired heater, a solar water heater can supply part of the daily demand. Precedents from Pali and Solapur show the approach.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pal-txt11",
+      "text": "Solar Water Heater for hot water supply to Jigger Dyeing Machine (Pali Textile Cluster)\nCluster: pali-textile-cluster. Family: solar_renewable (calculator solar_water_heating). Energy source: residual_pet_coke.\nAnnual savings Rs 82,300, energy saved 10.976 MT/year, investment Rs 4.50 lakh, payback 5.42 years.\nInputs: jigger batch size 36 kg; batches per day 2.3 batches per day; steam requirement per day 165.6 kg; jigger hot water temperature 80 \u00b0C; specific steam consumption 1.5 kg/kg of fabric; hot water quantity per day 3000 litre; water heated temperature 95 \u00b0C; ambient temperature 35 \u00b0C",
+      "source_id": "dpr-pali-textile-cluster-pal-txt11",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "solar_renewable",
+      "score": 0.03785,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Pali_Textile_Cluster/PAL_TXT11.pdf",
+      "source_pages": [
+       11,
+       25,
+       28,
+       33,
+       34,
+       44,
+       49
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-1000lpd",
+      "text": "Solar Water Heating System (1000 LPD) for dyeing and soaping in Solapur textile cluster\nCluster: solapur-textile-cluster. Family: solar_renewable (calculator solar_water_heating). Energy source: kerosene.\nAnnual savings Rs 61,000, energy saved 1500 litre/annum, investment Rs 1.61 lakh, payback 2.64 years.\nInputs: kerosene consumption existing 1500 litre/annum; operating hours 8 hours; operating days 240 days; kerosene cost 40.66 Rs/litre; stove efficiency 10 %; hot water quantity 400 litre; initial water temp 30 deg C; final water temp 80 deg C",
+      "source_id": "dpr-solapur-textile-cluster-dpr-1000lpd",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "solar_renewable",
+      "score": 0.03751,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Solapur_Textile_Cluster/dpr_1000LPD.pdf",
+      "source_pages": [
+       10,
+       18,
+       22,
+       23,
+       25,
+       27,
+       28,
+       30,
+       34
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Daily hot water quantity (litres/day) and target temperature",
+     "Inlet water temperature and days per year",
+     "Existing heater fuel type, calorific value, efficiency and annual consumption",
+     "Solar fraction the site can achieve"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflict: spot readings give 6.8 kW per pump, but the measured daily consumption for three pumps (136, 124, 112 kWh/day, i.e. 5.7, 5.2 and 4.7 kW average) is lower. The grid consumption of 1,078 MWh/yr is consistent with 285,600 kWh/yr for five pumps (about 26% of grid). Confirm the baseline with a logger before relying on the pump saving. Also, the unit has no energy bill data; the tariff of Rs 5.6/kWh is used."
+  ]
+ },
+ "seconds": 94.785188625101,
+ "cost_usd": 0.014463795000000002
+}

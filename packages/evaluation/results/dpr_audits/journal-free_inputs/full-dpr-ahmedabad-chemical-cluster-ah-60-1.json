@@ -1,0 +1,618 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-ahmedabad-chemical-cluster-ah-60-1",
+  "cluster": "ahmedabad-chemical-cluster",
+  "technology": "process_equipment",
+  "calculator_name": "specific_energy_reduction",
+  "baseline_fields": {
+   "moisture_content_conventional": 65.0,
+   "drying_time_conventional": 72.0,
+   "wood_consumption_hag": 70.0,
+   "wood_conventional_per_batch": 5040.0,
+   "sp_fuel_conventional": 3.94
+  },
+  "formula": "sp_fuel_saving = sp_fuel_conventional - sp_fuel_proposed\nannual_litres = batch_capacity_proposed * annual_operating_batches\nwood_energy_saved_tonnes = sp_fuel_saving * annual_litres / 1000\nannual_savings = 543 * avg_fuel_cost / 100000",
+  "annual_savings_value": 1629000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 3729000.0,
+  "payback_years": 2.29,
+  "irr": 0.2635,
+  "npv": 2182000.0,
+  "co2_savings_tonnes_per_year": 501.0,
+  "source_document": "Ahmedabad_Chemical_Cluster/Ah_60_1.pdf",
+  "source_page": 11,
+  "measure_title": "Membrane Filter Press (60 Plates) replacing conventional recess filter press",
+  "energy_source": "wood",
+  "roi": 0.2557,
+  "dscr": 1.79,
+  "annual_energy_savings_value": 543.0,
+  "annual_energy_savings_unit": "tonnes/year",
+  "inputs": [
+   {
+    "name": "installed_plates",
+    "value": 60.0,
+    "unit": "plates",
+    "role": "proposed",
+    "page": 33,
+    "quote": "Installed Capacity | Plates | 60",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 300.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 33,
+    "quote": "No of working days | Days | 300",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours",
+    "value": 12.0,
+    "unit": "hrs",
+    "role": "operating",
+    "page": 33,
+    "quote": "No of Operating Hours | Hrs. | 12",
+    "value_max": null
+   },
+   {
+    "name": "moisture_content_conventional",
+    "value": 65.0,
+    "unit": "% age",
+    "role": "baseline",
+    "page": 29,
+    "quote": "Moisture content in wet cake discharged from recess filter press | % age | 65",
+    "value_max": null
+   },
+   {
+    "name": "moisture_content_membrane",
+    "value": 38.0,
+    "unit": "% age",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Moisture content in wet cake discharged from membrane filter press | % age | 38",
+    "value_max": null
+   },
+   {
+    "name": "drying_time_conventional",
+    "value": 72.0,
+    "unit": "hrs/batch",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Drying time in conventional filter press | hrs/batch | 72",
+    "value_max": null
+   },
+   {
+    "name": "drying_time_membrane",
+    "value": 49.0,
+    "unit": "hrs/batch",
+    "role": "proposed",
+    "page": 32,
+    "quote": "Drying time in new membrane filter press | hrs/batch | 49",
+    "value_max": null
+   },
+   {
+    "name": "wood_consumption_hag",
+    "value": 70.0,
+    "unit": "Kg/hr",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Wood consumption in HAG | Kg/hr | 70",
+    "value_max": null
+   },
+   {
+    "name": "wood_conventional_per_batch",
+    "value": 5040.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Wood consumption in conventional filter press | kg/batch | 5040",
+    "value_max": null
+   },
+   {
+    "name": "wood_hag_after_membrane_per_batch",
+    "value": 3430.0,
+    "unit": "kg/batch",
+    "role": "proposed",
+    "page": 32,
+    "quote": "Wood consumption in HAG after 48 plate (1280 liter) filter press installation | kg/batch | 3430",
+    "value_max": null
+   },
+   {
+    "name": "sp_fuel_conventional",
+    "value": 3.94,
+    "unit": "kg/litre",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Sp. fuel consumption for conventional filter press | kg/litre | 3.94",
+    "value_max": null
+   },
+   {
+    "name": "sp_fuel_proposed",
+    "value": 2.68,
+    "unit": "kg/litre",
+    "role": "proposed",
+    "page": 32,
+    "quote": "Sp. fuel consumption for proposed filter press (2880 litre/batch) | kg/litre | 2.68",
+    "value_max": null
+   },
+   {
+    "name": "batch_capacity_proposed",
+    "value": 2880.0,
+    "unit": "litre/batch",
+    "role": "proposed",
+    "page": 32,
+    "quote": "Sp. fuel consumption for proposed filter press (2880 litre/batch)",
+    "value_max": null
+   },
+   {
+    "name": "annual_operating_batches",
+    "value": 150.0,
+    "unit": "Nos.",
+    "role": "operating",
+    "page": 32,
+    "quote": "Annual operating batches | Nos. | 150",
+    "value_max": null
+   },
+   {
+    "name": "annual_production_capacity",
+    "value": 432000.0,
+    "unit": "litre/annum",
+    "role": "operating",
+    "page": 32,
+    "quote": "Annual production capacity | litre/annum | 432000",
+    "value_max": null
+   },
+   {
+    "name": "avg_fuel_cost",
+    "value": 3000.0,
+    "unit": "rs/tonne",
+    "role": "price",
+    "page": 32,
+    "quote": "Average fuel cost | `/tonne | 3000",
+    "value_max": null
+   },
+   {
+    "name": "equipment_cost",
+    "value": 33.6,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Equipment cost | ` (in Lakh) | 33.60",
+    "value_max": null
+   },
+   {
+    "name": "erection_commissioning_cost",
+    "value": 3.36,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Erection & Commissioning cost | ` (in Lakh) | 3.36",
+    "value_max": null
+   },
+   {
+    "name": "other_misc_contingency",
+    "value": 0.33,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Other misc. cost (contingency) | ` (in Lakh) | 0.33",
+    "value_max": null
+   },
+   {
+    "name": "total_cost",
+    "value": 37.29,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Total cost | ` (in Lakh) | 37.29",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "75% of the project cost would be available as term loan",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "promoter's contribution works out to 25% of the project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Interest Rate | % | 10.00 | SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 33,
+    "quote": "Loan Tenure | Years | 5 | Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 33,
+    "quote": "Moratorium Period | Months | 6 | Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "O& M Costs | %( on Plant & Equip) | 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Annual Escalation | % | 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "St. line Depreciation | % | 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "IT Depreciation | % | 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Income Tax | % | 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The Net present value of the investment on project is at @ 10.00% interest",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 27,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "sp_fuel_saving",
+    "expression": "sp_fuel_conventional - sp_fuel_proposed",
+    "stated_result": 1.26,
+    "unit": "kg/litre",
+    "page": 32
+   },
+   {
+    "output": "annual_litres",
+    "expression": "batch_capacity_proposed * annual_operating_batches",
+    "stated_result": 432000.0,
+    "unit": "litre/annum",
+    "page": 32
+   },
+   {
+    "output": "wood_energy_saved_tonnes",
+    "expression": "sp_fuel_saving * annual_litres / 1000",
+    "stated_result": 543.0,
+    "unit": "tonnes/annum",
+    "page": 32
+   },
+   {
+    "output": "annual_savings",
+    "expression": "543 * avg_fuel_cost / 100000",
+    "stated_result": 16.29,
+    "unit": "lakh",
+    "page": 32
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "specific_energy_reduction",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "energy_unit": "kg wood",
+   "output_unit": "litre",
+   "baseline_energy_per_output": 3.94,
+   "proposed_energy_per_output": 2.68,
+   "annual_output": 432000.0,
+   "energy_cost_per_unit": 3.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-ahmedabad-chemical-cluster-ah-60-1",
+  "sector": "ahmedabad chemical",
+  "cluster": "ahmedabad-chemical-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "working_days",
+    "value": 300.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours",
+    "value": 12.0,
+    "unit": "hrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "moisture_content_conventional",
+    "value": 65.0,
+    "unit": "% age",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "drying_time_conventional",
+    "value": 72.0,
+    "unit": "hrs/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "wood_consumption_hag",
+    "value": 70.0,
+    "unit": "Kg/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "wood_conventional_per_batch",
+    "value": 5040.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "sp_fuel_conventional",
+    "value": 3.94,
+    "unit": "kg/litre",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_operating_batches",
+    "value": 150.0,
+    "unit": "Nos.",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_production_capacity",
+    "value": 432000.0,
+    "unit": "litre/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "avg_fuel_cost",
+    "value": 3000.0,
+    "unit": "rs/tonne",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-ahmedabad-chemical-cluster-ah-60-1",
+  "measures": [
+   {
+    "title": "Wood-fired hot air generator for moisture drying in place of conventional drying",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "Unit dries product from 65% moisture in batches. Its readings describe a wood-fired hot air generator (HAG) at 70 kg/hr, giving 5,040 kg wood per batch over a 72-hour drying cycle, and 150 batches a year, about 756 t/yr of wood at Rs 3,000/t. A wood-fired HAG replacing the conventional drying fuel route is supported by precedents for wood-based heat switching from purchased fuel. Savings cannot be computed because the conventional drying fuel type, its annual quantity and its efficiency are not stated. Note the spot readings conflict: 5,040 kg/batch equals 70 kg/hr x 72 h, so that figure looks like HAG wood rather than conventional fuel, and 12 h x 300 days (3,600 h) does not match 150 batches x 72 h (10,800 h) unless several dryers run in parallel.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-11-wood-gasifier-for-anneling-funace-above-3t-jagadhri-cluster",
+      "text": "Wood Gasifier for Annealing Furnace (Above 3 Tonne)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: wood.\nAnnual savings Rs 12.15 lakh, energy saved 70 tonne/annum, investment Rs 9.32 lakh, payback 0.77 years.\nInputs: wood consumption base 670 tonne/year; wood consumption proposed 600 tonne/year; calorific value base 3200 kcal/kg; calorific value proposed 3500 kcal/kg; wood cost base 4500 rs/tonne; wood cost proposed 3000 rs/tonne; annealing quantity per day 8500 kg/day; wood used per day base 2231 kg/day",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-11-wood-gasifier-for-anneling-funace-above-3t-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.02908,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/11_Wood_gasifier_for_anneling_funace_above_3T_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       16,
+       18,
+       21,
+       26,
+       27,
+       32,
+       33,
+       35
+      ]
+     },
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-09-installation-of-briquette-fired-hot-air-",
+      "text": "Installation of briquette fired hot air generator for kiln, dryer and spray dryer\nCluster manual: morbi-cermaic-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: Natural gas used for combustion air in kiln, dryer and spray dryer. Proposed: Briquette fired hot air generator supplying about 300 C combustion air.\nFigures are for one unit: annual savings Rs 12.00 lakh to Rs 40.00 lakh, investment Rs 10.00 lakh to Rs 30.00 lakh, payback 0.83 years to 1.00 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-09-installation-of-briquette-fired-hot-air-",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03279,
+      "calculator_name": "fuel_switch",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       61,
+       62,
+       76,
+       82
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Conventional drying fuel type (furnace oil, diesel, LPG, electric or other) and its annual consumption",
+     "Calorific value of the conventional fuel and of the wood used in the HAG",
+     "Efficiency of the existing conventional dryer and of the proposed HAG",
+     "Conventional fuel price per unit",
+     "Confirmation of drying cycle hours and number of dryers, to reconcile 12 h x 300 days with 150 batches x 72 h"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Efficient wood-fired hot air generator (combustion and heat-transfer upgrade) for the drying line",
+    "technology": "boiler_thermal",
+    "calculator_name": null,
+    "description": "If the drying HAG is an existing wood-fired unit of low efficiency, replacing it with a packaged efficient wood-fired hot-air or hot-water generator could cut wood use per batch. Precedents show wood-fired heaters at around 22% efficiency rising to about 70% with a packaged design, which would reduce the 756 t/yr wood figure. The saving depends on the existing HAG efficiency and the proposed efficiency, which the unit has not stated.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-80000kcal",
+      "text": "Energy Efficient Hot Water Generator (80000kCal/hr) replacing wood-fired thermic fluid heater in Solapur textile cluster\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.68 lakh, energy saved 40 tonnes / year, investment Rs 2.76 lakh, payback 1.64 years.\nInputs: existing wood consumption 104 tonne/annum; proposed wood consumption 64 tonne/annum; existing thermal efficiency 22 %; proposed thermal efficiency 70 %; existing fuel consumption 104 kg/hr; proposed fuel consumption 33 kg/hr; proposed capacity 80000 kCal/hr; existing max temperature 200 \u00b0C",
+      "source_id": "dpr-solapur-textile-cluster-dpr-80000kcal",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03132,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/dpr_80000kCal.pdf",
+      "source_pages": [
+       10,
+       24,
+       26,
+       27,
+       28,
+       30,
+       35,
+       37,
+       38
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-slp-txt3",
+      "text": "Energy efficient wood fired Hot Water Generator replacing wood-fired thermic fluid heater (Solapur textile cluster)\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.85 lakh, energy saved 74 Tonnes /year, investment Rs 3.56 lakh, payback 1.90 years.\nInputs: wood consumption existing 140 Tonnes/annum; wood consumption proposed 66 Tonnes/annum; operating hours per day 8 hours/day; operating days per year 240 Days/annum; wood cost 2500 rs/Tonne; co2 emission factor 1.4 tCO2 per tonne of wood; existing tfh capacity 300000 kCal/hr; proposed hwg capacity 100000 kCal/hr",
+      "source_id": "dpr-solapur-textile-cluster-slp-txt3",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03128,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/SLP_TXT3.pdf",
+      "source_pages": [
+       10,
+       26,
+       27,
+       29,
+       30,
+       33,
+       42
+      ]
+     },
+     {
+      "chunk_id": "manual-solapur-textile-cluster-01-replace-inefficient-boilers-and-thermic-",
+      "text": "Replace inefficient boilers and thermic fluid heaters with hot water generator\nCluster manual: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Existing: Wood-fired boilers and thermic fluid heaters with low efficiency (22.8% for sampled boiler). Proposed: Packaged natural-draft hot water generator, 1,00,000 kcal/hr, 70% efficiency.\nFigures are for one unit: annual savings Rs 1.68 lakh, investment Rs 2.00 lakh, payback 1.20 years.\nInputs: cluster units 600 units; units surveyed 51 units; annual production cluster 54000 tons; annual production surveyed units 6288 tonnes; production capacity per unit 150 kgs/day; operating hours per day 8 hours/day; operating days per week 6 days/week; electricity tariff subsidised 1.5 rs",
+      "source_id": "manual-solapur-textile-cluster-01-replace-inefficient-boilers-and-thermic-",
+      "source_type": "manual",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03078,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_textile_cluster/Solapur_textile_cluster.pdf",
+      "source_pages": [
+       40,
+       41,
+       42,
+       58,
+       59,
+       60,
+       65,
+       66,
+       71,
+       72
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Existing HAG or dryer heater efficiency, from a flue gas or fuel-input test",
+     "Wood calorific value and moisture content",
+     "Confirmed annual wood consumption of the existing HAG",
+     "Proposed unit efficiency and capacity from a vendor quote",
+     "Wood price per tonne (the unit states Rs 3,000/t as the average fuel cost)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data gaps: the unit has no energy bills, equipment list or tariff entries. The conventional drying fuel, its quantity and its efficiency are missing, so no savings figure can be calculated. The field 'sp_fuel_conventional' (3.94 kg/litre) has no clear physical meaning for the drying route and was not used. The 'wood_conventional_per_batch' figure (5,040 kg) matches the HAG rate (70 kg/hr x 72 h), so it is likely HAG wood. The timing data (12 h/day x 300 days versus 150 batches x 72 h) needs reconciling."
+  ]
+ },
+ "seconds": 29.23310075001791,
+ "cost_usd": 0.005781555
+}

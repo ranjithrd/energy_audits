@@ -1,0 +1,981 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-gujarat-dairy-cluster-dpr-on-solar-water-heating-system-10000-20lpd",
+  "cluster": "gujarat-dairy-cluster",
+  "technology": "solar_renewable",
+  "calculator_name": "solar_water_heating",
+  "baseline_fields": {
+   "ambient_water_temperature": 27.0,
+   "calorific_value": 10500.0,
+   "boiler_efficiency": 65.0,
+   "existing_fo_consumption": 1702260.0,
+   "existing_fo_consumption_daily": 4729.0,
+   "existing_electricity_consumption": 18469296.0,
+   "existing_ng_consumption": 7175208.0
+  },
+  "formula": "fuel_saving_per_day_kg = heat_energy_saved/(calorific_value*boiler_efficiency/100)\nannual_fuel_saving_kg = fuel_saving_per_day_kg*working_days\nannual_savings_rs = annual_fuel_saving_kg*fuel_cost\nannual_savings = annual_savings_rs/100000",
+  "annual_savings_value": 567000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 1187000.0,
+  "payback_years": 2.1,
+  "irr": 0.3265,
+  "npv": 990000.0,
+  "co2_savings_tonnes_per_year": 63.0,
+  "source_document": "Gujarat_dairy_cluster/DPR_on_Solar_Water_Heating_System_10000%20LPD.pdf",
+  "source_page": 11,
+  "measure_title": "Renewable Energy Harnessing (10000 LPD Solar Water Heater) Technology",
+  "energy_source": "fuel_oil",
+  "roi": 0.2637,
+  "dscr": 2.03,
+  "annual_energy_savings_value": 18900.0,
+  "annual_energy_savings_unit": "kg/yr",
+  "inputs": [
+   {
+    "name": "installed_capacity",
+    "value": 10000.0,
+    "unit": "LPD",
+    "role": "proposed",
+    "page": 41,
+    "quote": "Installed Capacity LPD 10000",
+    "value_max": null
+   },
+   {
+    "name": "hot_water_outlet_temperature",
+    "value": 70.0,
+    "unit": "\u00b0C",
+    "role": "proposed",
+    "page": 23,
+    "quote": "70 to 85\u00b0C",
+    "value_max": 85.0
+   },
+   {
+    "name": "ambient_water_temperature",
+    "value": 27.0,
+    "unit": "\u00b0C",
+    "role": "baseline",
+    "page": 23,
+    "quote": "(Considering ambient 27\u00b0C)",
+    "value_max": null
+   },
+   {
+    "name": "heat_energy_saved",
+    "value": 430000.0,
+    "unit": "Kcal/Day",
+    "role": "operating",
+    "page": 39,
+    "quote": "Heat energy saved by providing solar water heater (10000 Ltrs/Day ... Kcal/Day 430000",
+    "value_max": null
+   },
+   {
+    "name": "calorific_value",
+    "value": 10500.0,
+    "unit": "Kcal/Kg",
+    "role": "baseline",
+    "page": 39,
+    "quote": "Calorific Value of currently used fuel Kcal/Kg 10500",
+    "value_max": null
+   },
+   {
+    "name": "boiler_efficiency",
+    "value": 65.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 39,
+    "quote": "hot water generator eff. Of 65%",
+    "value_max": null
+   },
+   {
+    "name": "specific_gravity_fuel",
+    "value": 0.9,
+    "unit": "ratio",
+    "role": "other",
+    "page": 39,
+    "quote": "Specific Gravity Considered for Fuel 0.9",
+    "value_max": null
+   },
+   {
+    "name": "fuel_cost",
+    "value": 30.0,
+    "unit": "Rs/Kg",
+    "role": "price",
+    "page": 39,
+    "quote": "Cost of Fuel on day of computation Rs./Kg 30",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 300.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 41,
+    "quote": "No of working days Days 300",
+    "value_max": null
+   },
+   {
+    "name": "shifts_per_day",
+    "value": 1.0,
+    "unit": "shifts",
+    "role": "operating",
+    "page": 41,
+    "quote": "No of Shifts per day Shifts 1",
+    "value_max": null
+   },
+   {
+    "name": "existing_fo_consumption",
+    "value": 1702260.0,
+    "unit": "kg/yr",
+    "role": "baseline",
+    "page": 23,
+    "quote": "FO consumption is 1702260 Kg/Annum",
+    "value_max": null
+   },
+   {
+    "name": "existing_fo_consumption_daily",
+    "value": 4729.0,
+    "unit": "kg/day",
+    "role": "baseline",
+    "page": 23,
+    "quote": "Existing actual consumption if FO is 4729 kg/day",
+    "value_max": null
+   },
+   {
+    "name": "existing_electricity_consumption",
+    "value": 18469296.0,
+    "unit": "kWh/yr",
+    "role": "baseline",
+    "page": 23,
+    "quote": "Currently per annum 18469296 kWh are consumed",
+    "value_max": null
+   },
+   {
+    "name": "existing_ng_consumption",
+    "value": 7175208.0,
+    "unit": "Scm/yr",
+    "role": "baseline",
+    "page": 23,
+    "quote": "NG consumption is 7175208 Scm/Annum",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff",
+    "value": 6.12,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 22,
+    "quote": "total electricity Charges ... is Rs. 6.12 per kWh",
+    "value_max": null
+   },
+   {
+    "name": "Cost of Retrofit/Additional Plant & Machinery for Energy Saving",
+    "value": 10.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "Cost of Retrofit/Additional Plan & Machinery For Energy Saving ( Rs. in Lacs) 10.5",
+    "value_max": null
+   },
+   {
+    "name": "Detail Engineering, Design & related expenses",
+    "value": 0.3,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "Detail Engineering, Design & related expenses ( Rs. in Lacs) 0.3",
+    "value_max": null
+   },
+   {
+    "name": "Erection & Commissioning cost",
+    "value": 0.8,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "Erection & Commissioning cost ( Rs. in Lacs) 0.8",
+    "value_max": null
+   },
+   {
+    "name": "Cost of civil work",
+    "value": 0.15,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "Cost of civil work ( Rs. in Lacs) 0.15",
+    "value_max": null
+   },
+   {
+    "name": "Custom Clearance & Transportation Charges",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "Custom Clearance & Transportation Charges ( Rs. in Lacs) 0",
+    "value_max": null
+   },
+   {
+    "name": "Import duty",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "Import duty ( Rs. in Lacs) 0",
+    "value_max": null
+   },
+   {
+    "name": "Other charges (Including Contingency 10%)",
+    "value": 0.12,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "Other charges (Including Contingency 10%) ( Rs. in Lacs) 0.12",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 41,
+    "quote": "Interest Rate %age 10.00% SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 41,
+    "quote": "Loan Tenure Years 5.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 41,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 2.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 41,
+    "quote": "O & M Costs % on Plant & Equip 2.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 41,
+    "quote": "Annual Escalation %age 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 41,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 41,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 41,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "The Net present value of the investment at 10% works out to be 9.90 lakh",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 35,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "fuel_saving_per_day_kg",
+    "expression": "heat_energy_saved/(calorific_value*boiler_efficiency/100)",
+    "stated_result": 63.0,
+    "unit": "kg/Day",
+    "page": 39
+   },
+   {
+    "output": "annual_fuel_saving_kg",
+    "expression": "fuel_saving_per_day_kg*working_days",
+    "stated_result": 18900.0,
+    "unit": "kg/Annum",
+    "page": 39
+   },
+   {
+    "output": "annual_savings_rs",
+    "expression": "annual_fuel_saving_kg*fuel_cost",
+    "stated_result": 567000.0,
+    "unit": "Rs/Annum",
+    "page": 39
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_savings_rs/100000",
+    "stated_result": 5.67,
+    "unit": "lakh",
+    "page": 35
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "solar_water_heating",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "fuel_type": "furnace_oil",
+   "fuel_calorific_value_kcal": 10500.0,
+   "heater_efficiency_pct": 65.0,
+   "fuel_cost_per_unit": 30.0,
+   "litres_per_day": 10000.0,
+   "temperature_rise_c": 43.0,
+   "days_per_year": 300.0,
+   "solar_fraction_pct": 100.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-gujarat-dairy-cluster-dpr-on-solar-water-heating-system-10000-20lpd",
+  "sector": "dairy",
+  "cluster": "gujarat-dairy-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "ambient_water_temperature",
+    "value": 27.0,
+    "unit": "\u00b0C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "calorific_value",
+    "value": 10500.0,
+    "unit": "Kcal/Kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "boiler_efficiency",
+    "value": 65.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_days",
+    "value": 300.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "shifts_per_day",
+    "value": 1.0,
+    "unit": "shifts",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_fo_consumption",
+    "value": 1702260.0,
+    "unit": "kg/yr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_fo_consumption_daily",
+    "value": 4729.0,
+    "unit": "kg/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_electricity_consumption",
+    "value": 18469296.0,
+    "unit": "kWh/yr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_ng_consumption",
+    "value": 7175208.0,
+    "unit": "Scm/yr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_tariff",
+    "value": 6.12,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 6.12,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-gujarat-dairy-cluster-dpr-on-solar-water-heating-system-10000-20lpd",
+  "measures": [
+   {
+    "title": "Hot-water/steam boiler efficiency improvement (65% to 70%) with combustion trim",
+    "technology": "boiler_thermal",
+    "calculator_name": null,
+    "description": "The boiler burns furnace oil at 65% efficiency (unit:spot_readings[2].value). Raising it to 70% (benchmark in Surat 4 TPH and Solapur 600 kg/hr boiler DPRs, and the O2-trim case at 70%) cuts fuel per unit of heat by 1 - 65/70 = 7.14%. Fuel use is unit:spot_readings[5].value = 1,702,260 kg/yr, so the saving is 1,702,260 x 0.0714 = ~121,590 kg/yr of furnace oil (~1.28 Gcal/yr at the 10,500 kcal/kg from unit:spot_readings[1].value). Cost: the unit gives no fuel price, so the furnace oil rate of Rs 28/L from the Batala foundry DPR is borrowed, converted with 0.92 kg/L (Howrah DPR), giving Rs 30.43/kg. Annual saving ~Rs 37.0 lakh. Investment and payback are not stated because the boiler's rated capacity and steam rate are missing; they must be sized before a payback is quoted. Also confirm the existing 65% with a flue gas test.",
+    "annual_savings_value": 3700000.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-surat-textile-cluster-surat-4tph",
+      "text": "Energy Efficient Boiler (4 TPH) replacing conventional lignite-fired boiler, Surat textile cluster\nCluster: surat-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: coal (lignite).\nAnnual savings Rs 59.15 lakh, energy saved 2089.9 tonne, investment Rs 24.98 lakh, payback 0.42 years.\nInputs: boiler capacity 4000 kg/hr; steam generated 2000 kg/hr; feed water temperature 30 0C; existing fuel consumption 850 kg/hr; calorific value fuel 4000 kCal/kg; enthalpy of steam 663.1 kCal/kg; existing boiler efficiency 38.8 % age; new boiler efficiency 70 % age",
+      "source_id": "dpr-surat-textile-cluster-surat-4tph",
+      "source_type": "dpr",
+      "cluster": "surat-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03101,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Surat_Textile_Cluster/surat_4TPH.pdf",
+      "source_pages": [
+       10,
+       15,
+       16,
+       22,
+       23,
+       26,
+       29
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-600-a",
+      "text": "Replacement of conventional wood-fired boiler with energy efficient 600 kg/hr wood-fired boiler (Solapur textile cluster)\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 5.18 lakh, energy saved 207 Tonne/yr, investment Rs 5.91 lakh, payback 1.14 years.\nInputs: wood consumption existing 480 Tonne/annum; wood consumption proposed 273 Tonne/annum; operating hours 8 Hours; operating days 240 Days; wood cost 2500 `/tonne; boiler capacity proposed 600 kg/hr; fuel consumption proposed 34.2 kg/hr; thermal efficiency proposed 65 %",
+      "source_id": "dpr-solapur-textile-cluster-dpr-600-a",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03154,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/dpr_600_a.pdf",
+      "source_pages": [
+       10,
+       24,
+       27,
+       29,
+       30,
+       32,
+       34,
+       36
+      ]
+     },
+     {
+      "chunk_id": "manual-muzaffarnagar-paper-cluster-01-boiler-efficiency-improvement-flue-gas-o",
+      "text": "Boiler Efficiency Improvement (flue gas oxygen control)\nCluster manual: muzaffarnagar-paper-cluster. Family: boiler_thermal (calculator boiler_combustion). Existing: Boiler running with flue gas O2 about 13%, efficiency 61.1%. Proposed: Flue gas oxygen controller (O2 sensor with PID) with combustion control loop, O2 5-7%, efficiency 70%.\nFigures are for one unit: annual savings Rs 44.69 lakh, investment Rs 30.25 lakh, payback 0.68 years.\nInputs: number of units 29 units; installed capacity 542700 MTPA; total energy consumption 102645 MTOE; cumulative power generation capacity 68.3 MW; specific electricity consumption 550 kWh/MT; specific fuel consumption 10.13 GJ/MT; electricity tariff 3 Rs/kWh; coal price 2770 Rs/MT",
+      "source_id": "manual-muzaffarnagar-paper-cluster-01-boiler-efficiency-improvement-flue-gas-o",
+      "source_type": "manual",
+      "cluster": "muzaffarnagar-paper-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03021,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Muzaffarnagar_paper_cluster/Muzaffarnagar_Paper.pdf",
+      "source_pages": [
+       47,
+       48,
+       49,
+       90,
+       91,
+       97
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-80000kcal",
+      "text": "Energy Efficient Hot Water Generator (80000kCal/hr) replacing wood-fired thermic fluid heater in Solapur textile cluster\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.68 lakh, energy saved 40 tonnes / year, investment Rs 2.76 lakh, payback 1.64 years.\nInputs: existing wood consumption 104 tonne/annum; proposed wood consumption 64 tonne/annum; existing thermal efficiency 22 %; proposed thermal efficiency 70 %; existing fuel consumption 104 kg/hr; proposed fuel consumption 33 kg/hr; proposed capacity 80000 kCal/hr; existing max temperature 200 \u00b0C",
+      "source_id": "dpr-solapur-textile-cluster-dpr-80000kcal",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03037,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/dpr_80000kCal.pdf",
+      "source_pages": [
+       10,
+       24,
+       26,
+       27,
+       28,
+       30,
+       35,
+       37,
+       38
+      ]
+     },
+     {
+      "chunk_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-en-cost-reduction-with-insulation-improvemt-by-insulation-paint-coatgs-batala-jlndr-ludh-fdry-cluster",
+      "text": "Insulation Paint on the Outer Surface of Rotary Furnace\nCluster: batala-jalandhar-ludhiana-foundry-cluster. Family: insulation (calculator insulation_heat_loss). Energy source: furnace oil.\nAnnual savings Rs 20,029, energy saved 715 Lit/Year, investment Rs 21,000, payback 1.06 years.\nInputs: skin temp existing 120 0C; ambient temp 40 0C; surface area 5 M2; surface heat loss existing 4371 Kcal/Hr.; calorific value existing 10500 Kcal/lit; fuel wastage existing hr 0.44 kg/ hr; operating hours 2000 hrs; fuel rate 28 `/ Lit",
+      "source_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-en-cost-reduction-with-insulation-improvemt-by-insulation-paint-coatgs-batala-jlndr-ludh-fdry-cluster",
+      "source_type": "dpr",
+      "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+      "technology": "insulation",
+      "score": 0.02921,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/En_cost_reduction_with_insulation_improvemt_by_insulation_paint_coatgs_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+      "source_pages": [
+       18,
+       24,
+       25,
+       26,
+       27,
+       30,
+       32
+      ]
+     },
+     {
+      "chunk_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-air-pre-heater-and-flux-solution-heating-for-galvanizing-and-annealing-furnaces",
+      "text": "Air pre-heater and boiling flux solution heating for galvanizing and annealing furnaces\nCluster: howrah-galvinising-and-wire-drawing-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: furnace_oil_and_diesel.\nAnnual savings Rs 8.80 lakh, energy saved 5647 litre/yr, investment Rs 2.94 lakh, payback 0.33 years.\nInputs: fo consumption baseline 120480 l/yr; diesel consumption baseline 19200 l/yr; fo flow rate 41 l/hr; flue gas mass flow 21.72 kg/kg of fuel; flue gas temp existing 470 deg C; specific heat flue gas 0.24 kcal/kg/deg C; fo sp gravity 0.92 -; gcv fo 10500 kCal/kg",
+      "source_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-air-pre-heater-and-flux-solution-heating-for-galvanizing-and-annealing-furnaces",
+      "source_type": "dpr",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.02957,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_Air-Pre_Heater_and_Flux_Solution_Heating_for_Galvanizing_and_Annealing_Furnaces.pdf",
+      "source_pages": [
+       11,
+       22,
+       26,
+       28,
+       29,
+       32,
+       33,
+       34,
+       36,
+       38,
+       40,
+       43
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Solar water heating system (10,000 LPD) for dairy process hot water",
+    "technology": "solar_renewable",
+    "calculator_name": null,
+    "description": "Install a 10,000 LPD solar thermal system to heat process/cleaning water from the 27 C ambient (unit:spot_readings[0].value) to about 60 C, offsetting furnace-oil-fired hot water. Heat demand = 10,000 L/day x (60 - 27) C ~ 330,000 kcal/day, roughly 99 Gcal/yr over 300 working days (unit:spot_readings[3].value). The solar fraction, the hot-water draw profile and the existing oil use for hot water are not in the unit data, so no saving is quoted. Precedents in the Solapur textile cluster (2000 LPD) and the Tirupur cluster (1000 LPD) show solar hot water pays back in about 2-3 years at this scale. Size the collector area and storage once the daily hot-water draw and the share of boiler heat going to hot water are measured.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-2000lpd",
+      "text": "Solar Water Heating System (2000 LPD)\nCluster: solapur-textile-cluster. Family: solar_renewable (calculator solar_water_heating). Energy source: wood.\nAnnual savings Rs 1.26 lakh, energy saved 42 tonnes/year, investment Rs 3.47 lakh, payback 2.75 years.\nInputs: wood consumption existing 42 tonnes/annum; operating hours 8 hours; operating days 240 Days; operating days financial 250 Days; wood cost 3000 `/Tonne; chulha efficiency 5.04 %; wood calorific value 3200 kCal/kg; hot water generated burgul 350 litre",
+      "source_id": "dpr-solapur-textile-cluster-dpr-2000lpd",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "solar_renewable",
+      "score": 0.03101,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Solapur_Textile_Cluster/dpr_2000LPD.pdf",
+      "source_pages": [
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       31,
+       36
+      ]
+     },
+     {
+      "chunk_id": "manual-tirupur-textiles-cluster-09-solar-hot-water-system",
+      "text": "Solar hot water system\nCluster manual: tirupur-textiles-cluster. Family: solar_renewable (calculator solar_water_heating). Existing: Hot water generated by wood fired heating at 15% efficiency. Proposed: Solar hot water system, 1000 LPD.\nFigures are for one unit: annual savings Rs 75,000, investment Rs 1.61 lakh, payback 2.10 years.\nInputs: units total 3200 units; dyeing units 570 units; capacity utilization 80 %; cluster total energy 817965 toe; dyeing specific power 0.71 kWh/kg; dyeing specific fuel 4 kg/kg; compacting specific power 0.05 kWh/kg; power tariff 4.7 Rs/kWh",
+      "source_id": "manual-tirupur-textiles-cluster-09-solar-hot-water-system",
+      "source_type": "manual",
+      "cluster": "tirupur-textiles-cluster",
+      "technology": "solar_renewable",
+      "score": 0.03154,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Tirupur_textiles_cluster/Tirupur_Textile_Industries.pdf",
+      "source_pages": [
+       32,
+       41,
+       42,
+       47,
+       50
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-1000lpd",
+      "text": "Solar Water Heating System (1000 LPD) for dyeing and soaping in Solapur textile cluster\nCluster: solapur-textile-cluster. Family: solar_renewable (calculator solar_water_heating). Energy source: kerosene.\nAnnual savings Rs 61,000, energy saved 1500 litre/annum, investment Rs 1.61 lakh, payback 2.64 years.\nInputs: kerosene consumption existing 1500 litre/annum; operating hours 8 hours; operating days 240 days; kerosene cost 40.66 Rs/litre; stove efficiency 10 %; hot water quantity 400 litre; initial water temp 30 deg C; final water temp 80 deg C",
+      "source_id": "dpr-solapur-textile-cluster-dpr-1000lpd",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "solar_renewable",
+      "score": 0.03175,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Solapur_Textile_Cluster/dpr_1000LPD.pdf",
+      "source_pages": [
+       10,
+       18,
+       22,
+       23,
+       25,
+       27,
+       28,
+       30,
+       34
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured daily hot-water volume and delivery temperature (confirm the 10,000 LPD in the title)",
+     "Share of furnace oil / boiler heat currently used for hot water and CIP",
+     "Solar insolation and site roof/shading area",
+     "Existing boiler and water-heating fuel price (Rs/kg furnace oil)",
+     "Capital cost quote for collectors, storage and piping"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Economiser / air preheater waste heat recovery from boiler flue gas",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The boiler flue gas is vented without recovery (no flue gas temperature is recorded). Installing an economiser for feed water or a combustion air preheater to take the stack down to about 130 C, as in the Alleppey boiler case, recovers sensible heat and cuts furnace oil use further. The saving is not quantified: the flue gas temperature, flue gas flow, excess air and feed water temperature are missing. Quantify after a stack test.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-alleppey-coir-cluster-03-waste-heat-recovery-from-boiler-thermic-",
+      "text": "Waste heat recovery from boiler / thermic fluid heater flue gas\nCluster manual: alleppey-coir-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Flue gas vented at about 220 C without heat recovery. Proposed: Heat recovery system lowering flue gas to 130 C for feed water / combustion air preheating.\nFigures are for one unit: annual savings Rs 1.94 lakh, investment Rs 1.00 lakh, payback 0.50 years.\nInputs: number of units 451 industries; units proposed for audit 60 units; total energy consumption 8557 MTOE; electricity tariff 5 rs; firewood price 3 rs; firewood gcv 3800 kcal/kg; coconut husk price 2 rs; coconut husk gcv 4000 kcal/kg",
+      "source_id": "manual-alleppey-coir-cluster-03-waste-heat-recovery-from-boiler-thermic-",
+      "source_type": "manual",
+      "cluster": "alleppey-coir-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.02991,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Alleppey_coir_cluster/Alleppey_Coir_Industries.pdf",
+      "source_pages": [
+       41,
+       42,
+       53,
+       54,
+       55,
+       57,
+       58,
+       60
+      ]
+     },
+     {
+      "chunk_id": "manual-solapur-textile-cluster-03-installation-of-economizer-waste-heat-re",
+      "text": "Installation of economizer (waste heat recovery) in boilers and thermic fluid heaters\nCluster manual: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Wood-fired boilers and thermic fluid heaters discharging flue gas at 260-360 C without heat recovery. Proposed: Economizer for hot water generation / boiler feed water preheating.\nFigures are for one unit: annual savings Rs 42,500, investment Rs 75,000, payback 1.76 years.\nInputs: cluster units 600 units; units surveyed 51 units; annual production cluster 54000 tons; annual production surveyed units 6288 tonnes; production capacity per unit 150 kgs/day; operating hours per day 8 hours/day; operating days per week 6 days/week; electricity tariff subsidised 1.5 rs",
+      "source_id": "manual-solapur-textile-cluster-03-installation-of-economizer-waste-heat-re",
+      "source_type": "manual",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03226,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_textile_cluster/Solapur_textile_cluster.pdf",
+      "source_pages": [
+       45,
+       46,
+       47,
+       58,
+       59,
+       60,
+       65,
+       66,
+       71,
+       72
+      ]
+     },
+     {
+      "chunk_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-air-pre-heater-heat-pipe-heat-exchangers-for-galvanizing-and-annealing-furnaces",
+      "text": "Air Pre-heater using Heat Pipe Heat Exchangers (APHHPHE) for Galvanizing and Annealing Furnaces\nCluster: howrah-galvinising-and-wire-drawing-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: furnace oil.\nAnnual savings Rs 1.68 lakh, energy saved 4935 litre/yr, investment Rs 3.73 lakh, payback 2.22 years.\nInputs: furnace oil consumption 120480 litre/yr; flue gas temp inlet 300 deg C; flue gas temp outlet 190 deg C; air inlet temp 30 deg C; air outlet temp 140 deg C; furnace oil firing rate 42 litre/hr; zinc vat temperature 480 deg C; operating hours per day 12 hr/day",
+      "source_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-air-pre-heater-heat-pipe-heat-exchangers-for-galvanizing-and-annealing-furnaces",
+      "source_type": "dpr",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03154,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_Air_Pre-heater_Heat_Pipe_Heat_Exchangers_for_Galvanizing_and_Annealing_Furnaces.pdf",
+      "source_pages": [
+       11,
+       16,
+       21,
+       22,
+       23,
+       26,
+       27,
+       28,
+       30,
+       31,
+       34,
+       35,
+       37,
+       39
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas temperature at boiler outlet and stack, and flue gas flow or O2 level",
+     "Feed water temperature and flow to the boiler",
+     "Boiler rated steam capacity and steam pressure",
+     "Furnace oil price (Rs/L) and operating hours"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Insulation of steam, hot-water and condensate pipes, valves and tanks",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "Surface heat loss from the boiler house, hot-water distribution and storage is likely at a dairy plant, and the unit has no record of insulation status. Insulating bare pipes, valves and tanks reduces the heat that the furnace-oil boiler must supply. The saving is not quantified because pipe lengths, surface temperatures and the boiler heat distribution are not in the unit data. The Pali textile case shows a low-cost payback for pipe insulation.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-08-insulation-of-steam-and-uninsulated-fitt",
+      "text": "Insulation of steam and uninsulated fittings\nCluster manual: pali-textile-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Uninsulated valves, fittings and pipes. Proposed: Removable insulation pads and pipeline insulation.\nFigures are for one unit: annual savings Rs 27,918, investment Rs 11,467, payback 0.41 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-08-insulation-of-steam-and-uninsulated-fitt",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "insulation",
+      "score": 0.03202,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       99,
+       100,
+       110,
+       163
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Total length and diameter of bare steam/hot-water pipes, valves and tanks",
+     "Surface temperatures and ambient conditions",
+     "Boiler steam or hot water production hours"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Refrigeration (milk chilling) compressor replacement with high-COP unit and VFD on compressor and pumps",
+    "technology": "refrigeration",
+    "calculator_name": null,
+    "description": "Electricity use is 18,469,296 kWh/yr (unit:spot_readings[7].value), about Rs 11.3 crore/yr at Rs 6.12/kWh (unit:tariffs[0].energy_rate_per_kwh). Dairy electricity is mainly chilling, refrigeration compressors and process pumps. Replacing old compressors with high-COP units and fitting VFDs on compressor and pump motors cut kWh per kg of milk or per litre of cooling. The precedents show 15-25% savings. The unit has no equipment list, so the kWh saving is not quantified.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-bhimavaram-ice-making-cluster-new-refrigiration-compressor-60-hp-bhimavrm-imc",
+      "text": "Replacement of existing refrigeration compressor with new energy-efficient 60 HP compressor (BHIMAVARAM ICE MAKING CLUSTER)\nCluster: bhimavaram-ice-making-cluster. Family: refrigeration (calculator refrigeration_efficiency). Energy source: electricity.\nAnnual savings Rs 1.98 lakh, energy saved 52707 kWh/annum, investment Rs 3.52 lakh, payback 1.78 years.\nInputs: existing motor capacity 60 HP; existing rated refrigeration capacity 96.2 TR; existing ice making capacity 19.5 TPD; existing ice production 12 TPD; existing refrigeration effect 34.92 TR; existing power kw 38.89 kW; existing power per tr 1.11 kW/TR; existing cop 3.16 ---",
+      "source_id": "dpr-bhimavaram-ice-making-cluster-new-refrigiration-compressor-60-hp-bhimavrm-imc",
+      "source_type": "dpr",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "refrigeration",
+      "score": 0.0311,
+      "calculator_name": "refrigeration_efficiency",
+      "source_document": "Bhimavaram_ice_making_cluster/New_Refrigiration_compressor_60_HP_Bhimavrm_IMC.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       21,
+       24,
+       25,
+       28,
+       29,
+       30
+      ]
+     },
+     {
+      "chunk_id": "dpr-bhimavaram-ice-making-cluster-new-refrigiration-compressor-75-hp-bhimavrm-imc",
+      "text": "Replacement of existing refrigeration compressor (75 HP) with new energy-efficient refrigeration compressor, Bhimavaram ice making cluster\nCluster: bhimavaram-ice-making-cluster. Family: refrigeration (calculator refrigeration_efficiency). Energy source: electricity.\nAnnual savings Rs 2.34 lakh, energy saved 62284 kWh/annum, investment Rs 3.94 lakh, payback 1.68 years.\nInputs: motor capacity hp 75 HP; swept volume existing 398 m3/hr; rated refrigeration capacity existing 144.3 TR; present refrigeration effect existing 54.24 TR; power consumption existing kw 55.64 kW; power per ton existing 1.03 kW/TR; cop existing 3.43 ; ice production existing tpd 18 TPD",
+      "source_id": "dpr-bhimavaram-ice-making-cluster-new-refrigiration-compressor-75-hp-bhimavrm-imc",
+      "source_type": "dpr",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "refrigeration",
+      "score": 0.03126,
+      "calculator_name": "refrigeration_efficiency",
+      "source_document": "Bhimavaram_ice_making_cluster/New_Refrigiration_compressor_75_HP_Bhimavrm_IMC.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       20,
+       24,
+       25,
+       28,
+       29
+      ]
+     },
+     {
+      "chunk_id": "dpr-bhimavaram-ice-making-cluster-vfd-for-compresor-motor-150-hp-bhimavrm-imc",
+      "text": "Variable Frequency Drive for Compressor Motor 150 HP (Bhimavaram Ice Making Cluster)\nCluster: bhimavaram-ice-making-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 1.23 lakh, energy saved 32690 kWh/annum, investment Rs 3.10 lakh, payback 2.52 years.\nInputs: installed motor capacity 150 HP; rated motor rpm 1440 rpm; rated amps 190 A; required full load speed 1000 rpm; speed part load without vfd 884 rpm; power without vfd 103.7 kW; speed part load with vfd 400 rpm; power with vfd 57 kW",
+      "source_id": "dpr-bhimavaram-ice-making-cluster-vfd-for-compresor-motor-150-hp-bhimavrm-imc",
+      "source_type": "dpr",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "vfd",
+      "score": 0.03054,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Bhimavaram_ice_making_cluster/VFD_for_compresor_motor_150_HP_Bhimavrm_IMC.pdf",
+      "source_pages": [
+       11,
+       15,
+       16,
+       19,
+       22,
+       23,
+       26,
+       28
+      ]
+     },
+     {
+      "chunk_id": "dpr-surat-textile-cluster-surat-vfd",
+      "text": "Variable Frequency Drive for Jet Machine Pump (10 HP), Surat Textile Cluster\nCluster: surat-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 1.95 lakh, energy saved 34860 kWh/yr, investment Rs 1.62 lakh, payback 0.84 years.\nInputs: number of pumps 5 Nos.; operating hours per day 24 hour; rated power kw 7.5 kW; power consumption per pump kwh 5.5 kWh; daily electricity consumption 660 kWh; motor capacity hp 10 hp; tulsi syntex daily consumption 664 kWh/day; discharge per pump 50 cum/hr",
+      "source_id": "dpr-surat-textile-cluster-surat-vfd",
+      "source_type": "dpr",
+      "cluster": "surat-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03126,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Surat_Textile_Cluster/surat_VFD.pdf",
+      "source_pages": [
+       10,
+       16,
+       17,
+       22,
+       25,
+       26,
+       27,
+       29,
+       34
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Equipment list: compressors (kW, COP, age), chillers, pumps and motors with rated kW and operating hours",
+     "Measured kWh per year by end use (refrigeration, pumping, lighting, compressed air)",
+     "Milk handled per day and chilling load profile",
+     "Existing compressor specific power (kW/TR) and load factor"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Correction to the boiler measure: the heat saved is about 1,277 Gcal/yr (121,590 kg x 10,500 kcal/kg = 1.28 x 10^9 kcal), not 1.28 Gcal as written in its description. The Rs 37 lakh saving is unaffected, since it was computed from the kg figure.",
+   "Data conflicts and gaps: (1) unit:spot_readings[6].value gives 4,729 kg/day of furnace oil; over unit:spot_readings[3].value = 300 working days that is 1.42 M kg, not the 1,702,260 kg/yr in unit:spot_readings[5].value. The annual figure implies about 360 days, so confirm the operating days. (2) unit:spot_readings[8].value lists natural gas at 7,175,208 Scm/yr, but no gas price or use is given, and the boiler fuel is recorded as furnace oil. Confirm which fuel the boiler and the process heaters burn, since a gas-fired plant would change the boiler measure's fuel price and saving. (3) energy_bills and equipment are empty, so the unit's fuel price and the equipment-level breakdown are unverified. The Rs 30.43/kg oil price is borrowed from precedents."
+  ]
+ },
+ "seconds": 58.99596487497911,
+ "cost_usd": 0.010617670000000001
+}

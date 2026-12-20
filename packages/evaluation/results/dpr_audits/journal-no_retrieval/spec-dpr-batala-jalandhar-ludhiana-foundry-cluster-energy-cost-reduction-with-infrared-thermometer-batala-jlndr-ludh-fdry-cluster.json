@@ -1,0 +1,608 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-cost-reduction-with-infrared-thermometer-batala-jlndr-ludh-fdry-cluster",
+  "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+  "technology": "monitoring_control",
+  "calculator_name": "percentage_saving",
+  "baseline_fields": {
+   "raw_material_per_day": 8.32,
+   "electricity_consumption_existing": 5990.4,
+   "raw_material_rejection_per_day": 0.32,
+   "electricity_cost_per_day_existing": 29952.0,
+   "output_per_day": 8.0,
+   "annual_production": 2000.0,
+   "annual_production_cost_existing": 74.88,
+   "specific_electricity_arc_induction": 0.72
+  },
+  "formula": "annual_production_cost_existing = electricity_cost_per_day_existing * operating_days / 100000\nannual_production_cost_proposed = electricity_cost_per_day_proposed * operating_days / 100000\nannual_savings = (electricity_cost_per_day_existing - electricity_cost_per_day_proposed) * operating_days / 100000",
+  "annual_savings_value": 50000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 46000.0,
+  "payback_years": 0.92,
+  "irr": 0.8709,
+  "npv": 141000.0,
+  "co2_savings_tonnes_per_year": 8.1,
+  "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/Energy_cost_reduction_with_infrared_thermometer_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+  "source_page": 10,
+  "measure_title": "Installation of online infrared thermometer for melting furnaces in foundry units (Batala, Jalandhar, Ludhiana)",
+  "energy_source": "electricity",
+  "roi": 0.2856,
+  "dscr": 4.53,
+  "annual_energy_savings_value": 10000.0,
+  "annual_energy_savings_unit": "kWh/Year",
+  "inputs": [
+   {
+    "name": "raw_material_per_day",
+    "value": 8.32,
+    "unit": "Tonne / Day",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Raw Material Tonne / Day 8.32",
+    "value_max": null
+   },
+   {
+    "name": "electricity_consumption_existing",
+    "value": 5990.4,
+    "unit": "kWh/Day",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Electricity Consumption kWh/Day 5990.4",
+    "value_max": null
+   },
+   {
+    "name": "raw_material_rejection_per_day",
+    "value": 0.32,
+    "unit": "Kg/Day",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Raw Material rejection Kg/Day 0.32",
+    "value_max": null
+   },
+   {
+    "name": "electricity_cost_per_day_existing",
+    "value": 29952.0,
+    "unit": "`/ Day",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Cost per batch (Electricity @ ` 5/kWh) `/ Day 29952",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff",
+    "value": 5.0,
+    "unit": "`/kWh",
+    "role": "price",
+    "page": 18,
+    "quote": "Cost per batch (Electricity @ ` 5/kWh)",
+    "value_max": null
+   },
+   {
+    "name": "output_per_day",
+    "value": 8.0,
+    "unit": "Tonne / Day",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Output per batch Tonne / Day 8",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 250.0,
+    "unit": "Days",
+    "role": "operating",
+    "page": 18,
+    "quote": "No. of operating days Days 250",
+    "value_max": null
+   },
+   {
+    "name": "annual_production",
+    "value": 2000.0,
+    "unit": "Tonne/ year",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Annual Production Tonne/ year 2000",
+    "value_max": null
+   },
+   {
+    "name": "annual_production_cost_existing",
+    "value": 74.88,
+    "unit": "`( in lakh)/ year",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Annual Production Cost `( in lakh)/ year 74.88",
+    "value_max": null
+   },
+   {
+    "name": "electricity_consumption_proposed",
+    "value": 5948.8,
+    "unit": "kWh/Day",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Electricity Consumption kWh/Day 5990.4 5948.8",
+    "value_max": null
+   },
+   {
+    "name": "electricity_cost_per_day_proposed",
+    "value": 29752.0,
+    "unit": "`/ Day",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Cost per batch (Electricity @ ` 5/kWh) `/ Day 29952 29752",
+    "value_max": null
+   },
+   {
+    "name": "annual_production_cost_proposed",
+    "value": 74.38,
+    "unit": "`( in lakh)/ year",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Annual Production Cost `( in lakh)/ year 74.88 74.38",
+    "value_max": null
+   },
+   {
+    "name": "specific_electricity_arc_induction",
+    "value": 0.72,
+    "unit": "kWh",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Arc/ Induction Furnace Electricity 0.72 kWh",
+    "value_max": null
+   },
+   {
+    "name": "energy_reduction_per_tonne_molten",
+    "value": 5.0,
+    "unit": "kWh /ton of molten metal",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Reduction in energy consumption of about 5 kWh /ton of molten metal is achieved.",
+    "value_max": null
+   },
+   {
+    "name": "operating_shifts_hours",
+    "value": 1.0,
+    "unit": "No. / Hours",
+    "role": "operating",
+    "page": 29,
+    "quote": "No. of Shifts/ Hours 1/8",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_shift",
+    "value": 8.0,
+    "unit": "Hours",
+    "role": "operating",
+    "page": 29,
+    "quote": "No. of Shifts/ Hours 1/8",
+    "value_max": null
+   },
+   {
+    "name": "process_downtime",
+    "value": 5.0,
+    "unit": "Days",
+    "role": "other",
+    "page": 21,
+    "quote": "the process will be effected for a period of 5 days",
+    "value_max": null
+   },
+   {
+    "name": "equipment_life",
+    "value": 5.0,
+    "unit": "years",
+    "role": "other",
+    "page": 21,
+    "quote": "Life of the proposed Infrared Thermometer will be around 5 to 10 years",
+    "value_max": null
+   },
+   {
+    "name": "equipment_cost",
+    "value": 25000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Equipment cost 25000",
+    "value_max": null
+   },
+   {
+    "name": "taxes_12_5_pct",
+    "value": 3125.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Taxes @ 12.5% 3125",
+    "value_max": null
+   },
+   {
+    "name": "civil_works",
+    "value": 3000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Civil Works 3000",
+    "value_max": null
+   },
+   {
+    "name": "erection_commissioning",
+    "value": 5000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Erection & Commissioning 5000",
+    "value_max": null
+   },
+   {
+    "name": "other_cost",
+    "value": 10000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Other cost 10000",
+    "value_max": null
+   },
+   {
+    "name": "total_project_cost",
+    "value": 46125.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Total Cost 46125",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "Remaining 75% cost of the proposed project will be borrowed from bank",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Interest Rate %age 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 29,
+    "quote": "Loan Tenure Years 5.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 29,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "O & M Costs % on Plant & Equip 4.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Annual Escalation %age 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The Net present value of the investment at 10% works out to be 1.41 Lakhs.",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 24,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "annual_production_cost_existing",
+    "expression": "electricity_cost_per_day_existing * operating_days / 100000",
+    "stated_result": 74.88,
+    "unit": "lakh/year",
+    "page": 18
+   },
+   {
+    "output": "annual_production_cost_proposed",
+    "expression": "electricity_cost_per_day_proposed * operating_days / 100000",
+    "stated_result": 74.38,
+    "unit": "lakh/year",
+    "page": 22
+   },
+   {
+    "output": "annual_savings",
+    "expression": "(electricity_cost_per_day_existing - electricity_cost_per_day_proposed) * operating_days / 100000",
+    "stated_result": 0.5,
+    "unit": "lakh/year",
+    "page": 22
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 1497600.0,
+   "s1_annual_after": 1487200.0,
+   "s1_price_per_unit": 5.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-cost-reduction-with-infrared-thermometer-batala-jlndr-ludh-fdry-cluster",
+  "sector": "batala jalandhar ludhiana foundry",
+  "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "raw_material_per_day",
+    "value": 8.32,
+    "unit": "Tonne / Day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_consumption_existing",
+    "value": 5990.4,
+    "unit": "kWh/Day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "raw_material_rejection_per_day",
+    "value": 0.32,
+    "unit": "Kg/Day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_cost_per_day_existing",
+    "value": 29952.0,
+    "unit": "`/ Day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_tariff",
+    "value": 5.0,
+    "unit": "`/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "output_per_day",
+    "value": 8.0,
+    "unit": "Tonne / Day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 250.0,
+    "unit": "Days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_production",
+    "value": 2000.0,
+    "unit": "Tonne/ year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_production_cost_existing",
+    "value": 74.88,
+    "unit": "`( in lakh)/ year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "specific_electricity_arc_induction",
+    "value": 0.72,
+    "unit": "kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_shifts_hours",
+    "value": 1.0,
+    "unit": "No. / Hours",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_shift",
+    "value": 8.0,
+    "unit": "Hours",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: electricity_consumption_proposed",
+    "value": 5948.8,
+    "unit": "kWh/Day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: electricity_cost_per_day_proposed",
+    "value": 29752.0,
+    "unit": "`/ Day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: annual_production_cost_proposed",
+    "value": 74.38,
+    "unit": "`( in lakh)/ year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: process_downtime",
+    "value": 5.0,
+    "unit": "Days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: equipment_life",
+    "value": 5.0,
+    "unit": "years",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.0,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-cost-reduction-with-infrared-thermometer-batala-jlndr-ludh-fdry-cluster",
+  "measures": [
+   {
+    "title": "Replace arc melting with induction furnace (proposed spec)",
+    "technology": "induction_furnace",
+    "calculator_name": "consumption_change",
+    "description": "Proposed melting system draws 5,948.8 kWh/day against 5,990.4 kWh/day today, at 250 operating days a year. Saving is 41.6 kWh/day, or about 10,400 kWh/yr. The unit's proposed-spec readings give the new-equipment side. Investment, downtime (5 days) and equipment life (5 years) are noted but no investment figure is available, so no payback is computed.",
+    "annual_savings_value": 52000.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": 7.383999999999903,
+    "cited_cases": [],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "grid_electricity",
+      "s1_unit": "kWh",
+      "s1_annual_before": 1497600.0,
+      "s1_annual_after": 1487200.0,
+      "s1_price_per_unit": 5.0,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 52000.0,
+      "annual_energy_savings_kwh": 0.0
+     },
+     "trace": [
+      "grid_electricity: (1497600.0 - 1487200.0) kWh/yr x 5.0 per kWh = 52000.0 per year",
+      "annual_cost_savings = sum of streams = 52000.0 (negative streams are added costs)"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "s1_carrier": "constant:grid_electricity",
+     "s1_unit": "constant:kWh",
+     "s1_annual_before": "derived:{unit:spot_readings[1].value} * {unit:spot_readings[6].value}",
+     "s1_annual_after": "derived:{unit:spot_readings[12].value} * {unit:spot_readings[6].value}",
+     "s1_price_per_unit": "unit:spot_readings[4].value"
+    },
+    "missing_inputs": [
+     "Investment cost of the induction furnace (needed for payback, NPV and IRR via finance_metrics)",
+     "Vendor or design source for the proposed-spec consumption figure (5,948.8 kWh/day)",
+     "Confirmation that the 5-day process downtime cost is excluded from or included in the economics"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: the bills and equipment lists are empty, so the audit rests on spot readings. Electricity cost of 29,952/day x 250 days = 74.88 lakh/yr, which matches the stated annual production cost, so electricity is the whole production cost in the data. Raw material is 8.32 t/day against output of 8.0 t/day, so rejection should be about 0.32 t/day, not the 0.32 kg/day stated. Please confirm the units. The specific electricity figure of 0.72 kWh is unclear in basis (the implied figure is about 749 kWh per tonne of output). The 5-day process downtime is a one-off cost not in the calculator.",
+   "Operating pattern: one 8-hour shift, 250 days/yr (2,000 h/yr). The energy saving of 10,400 kWh/yr is only about 0.7% of the 1,497,600 kWh/yr baseline, so the measure has a small effect on total cost (52,000/yr at 5/kWh) and is not a major saving opportunity."
+  ]
+ },
+ "seconds": 30.60747699998319,
+ "cost_usd": 0.00465052
+}

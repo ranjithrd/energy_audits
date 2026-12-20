@@ -1,0 +1,747 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-ganjam-rice-mill-cluster-14-voltage-stablizer75kva-ganjam-rice-mill",
+  "cluster": "ganjam-rice-mill-cluster",
+  "technology": "voltage_optimisation",
+  "calculator_name": "percentage_saving",
+  "baseline_fields": {
+   "measured_voltage_existing": 360.0,
+   "measured_current_existing": 22.4,
+   "resistance": 16.07,
+   "power_factor": 0.67,
+   "power_loss_existing": 8.06,
+   "production_capacity_typical_unit": 2.0,
+   "sri_ganesh_electricity_consumption": 95.0,
+   "sri_ganesh_annual_rice_production": 6720.0,
+   "specific_energy_consumption": 14.1,
+   "sri_ganesh_hours_per_day": 14.0,
+   "sri_ganesh_days_per_year": 340.0,
+   "sri_ganesh_avg_monthly_consumption": 7916.0,
+   "sri_ganesh_actual_annual_consumption": 95000.0,
+   "ganesh_rice_mill_hours_per_day": 10.0,
+   "ganesh_rice_mill_days_per_year": 220.0,
+   "ganesh_rice_mill_actual_annual_consumption": 33000.0,
+   "ganesh_unit_voltage_measured": 360.0,
+   "ganesh_unit_current_measured": 30.5,
+   "ganesh_unit_resistance": 11.8,
+   "ganesh_unit_power_loss_existing": 10.98
+  },
+  "formula": "annual_energy_savings_kwh = net_loss_reduction_per_hr * operating_hours_per_day * operating_days_per_year\nannual_savings = annual_energy_savings_kwh * electricity_tariff / 100000\nsimple_payback = total_investment / annual_savings",
+  "annual_savings_value": 40000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 105000.0,
+  "payback_years": 2.63,
+  "irr": 0.2079,
+  "npv": 40000.0,
+  "co2_savings_tonnes_per_year": 7.0,
+  "source_document": "Ganjam_rice_mill_cluster/14_Voltage_stablizer75KVA_Ganjam_Rice_mill.pdf",
+  "source_page": 11,
+  "measure_title": "Voltage Stabilizer 75 KVA for Ganjam rice mill cluster",
+  "energy_source": "electricity",
+  "roi": 0.2468,
+  "dscr": 1.51,
+  "annual_energy_savings_value": 9503.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "measured_voltage_existing",
+    "value": 360.0,
+    "unit": "V",
+    "role": "baseline",
+    "page": 28,
+    "quote": "Voltage measured Volts (V1) Volt 360",
+    "value_max": null
+   },
+   {
+    "name": "measured_current_existing",
+    "value": 22.4,
+    "unit": "A",
+    "role": "baseline",
+    "page": 28,
+    "quote": "Current measured Amps (I 1) Amp 22.4",
+    "value_max": null
+   },
+   {
+    "name": "resistance",
+    "value": 16.07,
+    "unit": "ohm",
+    "role": "baseline",
+    "page": 28,
+    "quote": "Resistance R Ohm 16.07",
+    "value_max": null
+   },
+   {
+    "name": "power_factor",
+    "value": 0.67,
+    "unit": "--",
+    "role": "baseline",
+    "page": 28,
+    "quote": "Power factor -- 0.67",
+    "value_max": null
+   },
+   {
+    "name": "power_loss_existing",
+    "value": 8.06,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 28,
+    "quote": "Power loss kW (P1) kW 8.06",
+    "value_max": null
+   },
+   {
+    "name": "new_voltage",
+    "value": 415.0,
+    "unit": "V",
+    "role": "proposed",
+    "page": 28,
+    "quote": "New improved voltage (V2) Volt 415",
+    "value_max": null
+   },
+   {
+    "name": "new_current",
+    "value": 19.43,
+    "unit": "A",
+    "role": "proposed",
+    "page": 28,
+    "quote": "New current Amps ( I 2) Amp 19.43",
+    "value_max": null
+   },
+   {
+    "name": "power_loss_proposed",
+    "value": 6.07,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 28,
+    "quote": "power loss kW (P2) kW 6.07",
+    "value_max": null
+   },
+   {
+    "name": "net_loss_reduction_per_hr",
+    "value": 2.0,
+    "unit": "kWh",
+    "role": "operating",
+    "page": 28,
+    "quote": "Net power losses reduced per hour kWh 2.00",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 14.0,
+    "unit": "Hr",
+    "role": "operating",
+    "page": 28,
+    "quote": "Total operating hours Hr 14",
+    "value_max": null
+   },
+   {
+    "name": "operating_days_per_year",
+    "value": 340.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 28,
+    "quote": "Total operating days days 340",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff",
+    "value": 4.2,
+    "unit": "\u20b9/kWh",
+    "role": "price",
+    "page": 28,
+    "quote": "Cost of electricity ` /kWh 4.2",
+    "value_max": null
+   },
+   {
+    "name": "stabilizer_capacity",
+    "value": 75.0,
+    "unit": "KVA",
+    "role": "proposed",
+    "page": 30,
+    "quote": "Installed Capacity KVA 75",
+    "value_max": null
+   },
+   {
+    "name": "production_capacity_typical_unit",
+    "value": 2.0,
+    "unit": "TPH",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Production capacity (TPH) 2",
+    "value_max": null
+   },
+   {
+    "name": "sri_ganesh_electricity_consumption",
+    "value": 95.0,
+    "unit": "MWh/annum",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Electricity Consumption MWh/annum 95",
+    "value_max": null
+   },
+   {
+    "name": "sri_ganesh_annual_rice_production",
+    "value": 6720.0,
+    "unit": "tonne/annum",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Production (Rice) tonne/annum 6720",
+    "value_max": null
+   },
+   {
+    "name": "specific_energy_consumption",
+    "value": 14.1,
+    "unit": "kWh/ton of production",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Electricity kWh/ton of production 14.1",
+    "value_max": null
+   },
+   {
+    "name": "sri_ganesh_hours_per_day",
+    "value": 14.0,
+    "unit": "hours/day",
+    "role": "baseline",
+    "page": 17,
+    "quote": "No of (hours/day) 14",
+    "value_max": null
+   },
+   {
+    "name": "sri_ganesh_days_per_year",
+    "value": 340.0,
+    "unit": "days/annum",
+    "role": "baseline",
+    "page": 17,
+    "quote": "(days /annum) 340",
+    "value_max": null
+   },
+   {
+    "name": "sri_ganesh_avg_monthly_consumption",
+    "value": 7916.0,
+    "unit": "kWh/months",
+    "role": "baseline",
+    "page": 17,
+    "quote": "average electricity consumption (kWh/months) 7916",
+    "value_max": null
+   },
+   {
+    "name": "sri_ganesh_actual_annual_consumption",
+    "value": 95000.0,
+    "unit": "kWh/annum",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Actual power consumption (kWh/annum) 95,000",
+    "value_max": null
+   },
+   {
+    "name": "ganesh_rice_mill_hours_per_day",
+    "value": 10.0,
+    "unit": "hours/day",
+    "role": "baseline",
+    "page": 17,
+    "quote": "M/s Ganesh Rice Mill 1.5 10 220",
+    "value_max": null
+   },
+   {
+    "name": "ganesh_rice_mill_days_per_year",
+    "value": 220.0,
+    "unit": "days/annum",
+    "role": "baseline",
+    "page": 17,
+    "quote": "M/s Ganesh Rice Mill 1.5 10 220",
+    "value_max": null
+   },
+   {
+    "name": "ganesh_rice_mill_actual_annual_consumption",
+    "value": 33000.0,
+    "unit": "kWh/annum",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Actual power consumption (kWh/annum) 33,000",
+    "value_max": null
+   },
+   {
+    "name": "ganesh_unit_voltage_measured",
+    "value": 360.0,
+    "unit": "Volt",
+    "role": "baseline",
+    "page": 26,
+    "quote": "M/s Ganesh Rice Mill Voltage measured Volts (V1) 360",
+    "value_max": null
+   },
+   {
+    "name": "ganesh_unit_current_measured",
+    "value": 30.5,
+    "unit": "Amp",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Current measured Amps (I 1) Amp 30.5",
+    "value_max": null
+   },
+   {
+    "name": "ganesh_unit_resistance",
+    "value": 11.8,
+    "unit": "Ohm",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Resistance R Ohm 11.80",
+    "value_max": null
+   },
+   {
+    "name": "ganesh_unit_power_loss_existing",
+    "value": 10.98,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 26,
+    "quote": "power loss kW (P1) kW 10.98",
+    "value_max": null
+   },
+   {
+    "name": "ganesh_unit_new_current",
+    "value": 26.46,
+    "unit": "Amp",
+    "role": "proposed",
+    "page": 26,
+    "quote": "New current Amps ( I 2) Amp 26.46",
+    "value_max": null
+   },
+   {
+    "name": "ganesh_unit_power_loss_proposed",
+    "value": 8.26,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 26,
+    "quote": "power loss kW (P2 kW 8.26",
+    "value_max": null
+   },
+   {
+    "name": "ganesh_unit_net_loss_reduction_per_hr",
+    "value": 2.72,
+    "unit": "kWh",
+    "role": "operating",
+    "page": 26,
+    "quote": "Net power losses reduced per hr (P) kWh 2.72",
+    "value_max": null
+   },
+   {
+    "name": "Voltage stabilizer",
+    "value": 1.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Voltage stabilizer ` in lakh 1.00",
+    "value_max": null
+   },
+   {
+    "name": "Cabling, shaft, modifications, commissioning etc.",
+    "value": 0.05,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Cabling, Shaft , Modifications, Commissioning etc ` in lakh 0.05",
+    "value_max": null
+   },
+   {
+    "name": "Total investment",
+    "value": 1.05,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Total Investment ` in lakh 1.05",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "Interest Rate %age 10.00% SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 30,
+    "quote": "Loan Tenure years 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 30,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "O & M Costs % on Plant & Equip 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "Annual Escalation %age 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "St. line Depn. %age 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "IT Depreciation i.e. WDV %age 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "Income Tax rate %age 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The Net present value of the investment at 10.0% interest rate",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 24,
+    "quote": "net cash accruals ... increases to ` 1.00 lakh at the end of eighth year",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "annual_energy_savings_kwh",
+    "expression": "net_loss_reduction_per_hr * operating_hours_per_day * operating_days_per_year",
+    "stated_result": 9503.0,
+    "unit": "kWh/yr",
+    "page": 28
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_energy_savings_kwh * electricity_tariff / 100000",
+    "stated_result": 0.4,
+    "unit": "lakh",
+    "page": 28
+   },
+   {
+    "output": "simple_payback",
+    "expression": "total_investment / annual_savings",
+    "stated_result": 2.63,
+    "unit": "years",
+    "page": 25
+   }
+  ],
+  "flags": [
+   "extract: step simple_payback: could not evaluate (KeyError('total_investment'))"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 38365.6,
+   "s1_annual_after": 28893.2,
+   "s1_price_per_unit": 4.2
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-ganjam-rice-mill-cluster-14-voltage-stablizer75kva-ganjam-rice-mill",
+  "sector": "ganjam rice mill",
+  "cluster": "ganjam-rice-mill-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "measured_voltage_existing",
+    "value": 360.0,
+    "unit": "V",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "measured_current_existing",
+    "value": 22.4,
+    "unit": "A",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "resistance",
+    "value": 16.07,
+    "unit": "ohm",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "power_factor",
+    "value": 0.67,
+    "unit": "--",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "power_loss_existing",
+    "value": 8.06,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 14.0,
+    "unit": "Hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days_per_year",
+    "value": 340.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_tariff",
+    "value": 4.2,
+    "unit": "\u20b9/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "production_capacity_typical_unit",
+    "value": 2.0,
+    "unit": "TPH",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "sri_ganesh_electricity_consumption",
+    "value": 95.0,
+    "unit": "MWh/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "sri_ganesh_annual_rice_production",
+    "value": 6720.0,
+    "unit": "tonne/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "specific_energy_consumption",
+    "value": 14.1,
+    "unit": "kWh/ton of production",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "sri_ganesh_hours_per_day",
+    "value": 14.0,
+    "unit": "hours/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "sri_ganesh_days_per_year",
+    "value": 340.0,
+    "unit": "days/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "sri_ganesh_avg_monthly_consumption",
+    "value": 7916.0,
+    "unit": "kWh/months",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "sri_ganesh_actual_annual_consumption",
+    "value": 95000.0,
+    "unit": "kWh/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "ganesh_rice_mill_hours_per_day",
+    "value": 10.0,
+    "unit": "hours/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "ganesh_rice_mill_days_per_year",
+    "value": 220.0,
+    "unit": "days/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "ganesh_rice_mill_actual_annual_consumption",
+    "value": 33000.0,
+    "unit": "kWh/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "ganesh_unit_voltage_measured",
+    "value": 360.0,
+    "unit": "Volt",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "ganesh_unit_current_measured",
+    "value": 30.5,
+    "unit": "Amp",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "ganesh_unit_resistance",
+    "value": 11.8,
+    "unit": "Ohm",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "ganesh_unit_power_loss_existing",
+    "value": 10.98,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 4.2,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-ganjam-rice-mill-cluster-14-voltage-stablizer75kva-ganjam-rice-mill",
+  "measures": [
+   {
+    "title": "Voltage stabilisation / optimisation at the supply to the mill",
+    "technology": "voltage_optimisation",
+    "calculator_name": null,
+    "description": "The unit has a 75 kVA voltage stabiliser. Spot readings show supply at about 360 V (measured voltage 360 V, current 22.4 A, PF 0.67). Running motors at low voltage draws more current for the same output and raises losses. Regulating the supply to a nominal level should cut electrical input. No voltage_optimisation calculator is available and the unit has no metered before/after kWh, so no saving is quantified here. The reported \"power loss\" values (8.06 kW, 10.98 kW) equal V x I in kVA, not real losses, so they cannot be used as the saving base.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Metered kWh (or kVA demand) for at least 2 weeks with the stabiliser in service and bypassed, or before/after the stabiliser was installed",
+     "Voltage logger data (min/avg/max V) at the mill's incoming supply and at the motor terminals",
+     "Connected motor nameplate kW and load factor",
+     "Monthly electricity bills (kWh and kVA) for the last 12 months",
+     "Stabiliser rated efficiency and no-load loss from the vendor datasheet"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Power factor correction (capacitor bank) for the mill load",
+    "technology": "power_factor",
+    "calculator_name": null,
+    "description": "The measured power factor is 0.67, which is low. Adding shunt capacitors at the motor or panel bus would cut reactive current, reduce the kVA drawn, and lower I\u00b2R losses in cables and transformer. The tariff has no power factor incentive or penalty listed, so the financial benefit is only the electrical loss reduction and any kVA demand savings, not a billing credit. Not quantified because there are no energy bills and no kVAr or kVA demand data.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Monthly electricity bills with kWh, kVAh and maximum kVA demand",
+     "Measured kW, kVAr and PF at the main panel under normal running",
+     "Connected motor list with kW and running hours",
+     "Contract demand (kVA) and any penalty clauses in the tariff"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: the fields labelled power_loss_existing (8.06 kW) and ganesh_unit_power_loss_existing (10.98 kW) equal measured voltage x current (360 V x 22.4 A = 8.06 kVA; 360 V x 30.5 A = 10.98 kVA). They are apparent power, not losses, and were not used as a saving base. Also, the unit has no energy_bills entries; the 4.2 Rs/kWh tariff is the only cost input. The Sri Ganesh figures (95 MWh/yr, 14.1 kWh/t, 6,720 t/yr) are internally consistent, but the Ganesh rice mill row (33,000 kWh/yr) is a different figure and was not combined with them. The unit's own equipment list is empty, so no motor, drive, or process equipment could be checked."
+  ]
+ },
+ "seconds": 13.890619209036231,
+ "cost_usd": 0.0022890199999999997
+}

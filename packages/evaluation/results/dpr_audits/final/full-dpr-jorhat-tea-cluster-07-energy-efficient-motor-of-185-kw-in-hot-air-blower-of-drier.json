@@ -1,0 +1,762 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-jorhat-tea-cluster-07-energy-efficient-motor-of-185-kw-in-hot-air-blower-of-drier",
+  "cluster": "jorhat-tea-cluster",
+  "technology": "efficient_motor",
+  "calculator_name": "efficient_motor",
+  "baseline_fields": {
+   "motor_rated_kw": 18.5,
+   "existing_motor_efficiency": 86.5,
+   "existing_measured_kw": 12.69,
+   "existing_actual_load_kw": 14.31
+  },
+  "formula": "electricity_tariff_calc = 5.5*0.7+12*0.3\nexisting_energy_kwh = 14.31*3600\nelectricity_saving_kw = 14.31-13.17\nannual_energy_savings_calc = 1.142*12*300\nannual_monetary_saving_rs = 4110*7.45\nannual_savings_lakh = 30622/100000",
+  "annual_savings_value": 31000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 101000.0,
+  "payback_years": 3.26,
+  "irr": 0.1497,
+  "npv": 17000.0,
+  "co2_savings_tonnes_per_year": 4.23,
+  "source_document": "Jorhat_tea_cluster/07_Energy_efficient_motor_of_185_kw_in_hot_air_blower_of_drier.pdf",
+  "source_page": 11,
+  "measure_title": "Energy efficient motor (18.5 kW) in hot air blower of dryer, Jorhat Tea Cluster",
+  "energy_source": "electricity",
+  "roi": 0.236,
+  "dscr": 1.27,
+  "annual_energy_savings_value": 4110.0,
+  "annual_energy_savings_unit": "kWh/annum",
+  "inputs": [
+   {
+    "name": "motor_rated_kw",
+    "value": 18.5,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Motor Rated kW 18.5",
+    "value_max": null
+   },
+   {
+    "name": "existing_motor_efficiency",
+    "value": 86.5,
+    "unit": "%",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Efficiency Level 86.5%",
+    "value_max": null
+   },
+   {
+    "name": "existing_measured_kw",
+    "value": 12.69,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Dryer Blower Motor VFBD 18.5 12.69",
+    "value_max": null
+   },
+   {
+    "name": "existing_actual_load_kw",
+    "value": 14.31,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Total Actual on Load 18.5 14.31",
+    "value_max": null
+   },
+   {
+    "name": "working_hours_per_day",
+    "value": 12.0,
+    "unit": "Hrs/Day",
+    "role": "operating",
+    "page": 35,
+    "quote": "Working Hours for Dryer/ Day Hrs/Day 12",
+    "value_max": null
+   },
+   {
+    "name": "working_days_per_year",
+    "value": 300.0,
+    "unit": "Days/ Year",
+    "role": "operating",
+    "page": 35,
+    "quote": "Working Days/ Year Days/ Year 300",
+    "value_max": null
+   },
+   {
+    "name": "annual_operating_hours",
+    "value": 3600.0,
+    "unit": "hours per annum",
+    "role": "operating",
+    "page": 18,
+    "quote": "annual operation for 3600 hours per annum",
+    "value_max": null
+   },
+   {
+    "name": "proposed_motor_efficiency",
+    "value": 94.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Efficiency Level 94 %",
+    "value_max": null
+   },
+   {
+    "name": "proposed_motor_rated_kw",
+    "value": 18.5,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Capacity 18.5 kW",
+    "value_max": null
+   },
+   {
+    "name": "ee_motor_consumption_kw",
+    "value": 13.17,
+    "unit": "kW/ Hr",
+    "role": "proposed",
+    "page": 28,
+    "quote": "Expected electricity Consumption by dryer blower motor (At 94% Energy Efficient Motor Efficiency) kW/ Hr 13.17",
+    "value_max": null
+   },
+   {
+    "name": "grid_availability_share",
+    "value": 70.0,
+    "unit": "%",
+    "role": "price",
+    "page": 17,
+    "quote": "Grid Availability 70%",
+    "value_max": null
+   },
+   {
+    "name": "grid_tariff",
+    "value": 5.5,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 18,
+    "quote": "Average cost of grid power ` 5.5 per unit",
+    "value_max": null
+   },
+   {
+    "name": "dg_share",
+    "value": 30.0,
+    "unit": "%",
+    "role": "price",
+    "page": 18,
+    "quote": "DG Power 30%",
+    "value_max": null
+   },
+   {
+    "name": "dg_tariff",
+    "value": 12.0,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 18,
+    "quote": "Average cost of DG ` 12 per unit",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff",
+    "value": 7.45,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 28,
+    "quote": "Cost of Electricity `/ kWh 7.45",
+    "value_max": null
+   },
+   {
+    "name": "Cost of Retrofit/Additional Plant & Machinery for Energy Saving",
+    "value": 0.97,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Cost of Retrofit/Additional Plan & Machinery For Energy Saving ` (in Lacs) 0.97",
+    "value_max": null
+   },
+   {
+    "name": "Detail Engineering, Design & related expenses",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Detail Engineering, Design & related expenses ` (in Lacs) 0.00",
+    "value_max": null
+   },
+   {
+    "name": "Erection & Commissioning cost",
+    "value": 0.02,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Erection & Commissioning cost ` (in Lacs) 0.02",
+    "value_max": null
+   },
+   {
+    "name": "Cost of civil work",
+    "value": 0.01,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Cost of civil work ` (in Lacs) 0.01",
+    "value_max": null
+   },
+   {
+    "name": "Other charges (including contingency)",
+    "value": 0.01,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Other charges (Including Contingency) ` (in Lacs) 0.01",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 1.01,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Total cost ` (in Lacs) 1.01",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "financial institutes can extend loan of 75%",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "Interest Rate %age 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 37,
+    "quote": "Loan Tenure Years 5.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 37,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 2.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "O & M Costs % on Plant & Equip 2.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "Annual Escalation %age 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "St. line Depn. %age 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "IT Depreciation %age 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "Income Tax %age 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "The Net present value of the investment at 10% works out to be ` 0.17 lakh.",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 31,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 08 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "electricity_tariff_calc",
+    "expression": "5.5*0.7+12*0.3",
+    "stated_result": 7.45,
+    "unit": "rs/kWh",
+    "page": 18
+   },
+   {
+    "output": "existing_energy_kwh",
+    "expression": "14.31*3600",
+    "stated_result": 51516.0,
+    "unit": "kWh/Annum",
+    "page": 18
+   },
+   {
+    "output": "electricity_saving_kw",
+    "expression": "14.31-13.17",
+    "stated_result": 1.142,
+    "unit": "kW/ Hr",
+    "page": 28
+   },
+   {
+    "output": "annual_energy_savings_calc",
+    "expression": "1.142*12*300",
+    "stated_result": 4110.0,
+    "unit": "kWh/Annum",
+    "page": 28
+   },
+   {
+    "output": "annual_monetary_saving_rs",
+    "expression": "4110*7.45",
+    "stated_result": 30622.0,
+    "unit": "`/Annum",
+    "page": 28
+   },
+   {
+    "output": "annual_savings_lakh",
+    "expression": "30622/100000",
+    "stated_result": 0.31,
+    "unit": "lakh",
+    "page": 38
+   }
+  ],
+  "flags": [
+   "note: conflict rated_capacity_kw: 18.5 not on page 24"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 51516.0,
+   "s1_annual_after": 47412.0,
+   "s1_price_per_unit": 7.45
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-jorhat-tea-cluster-07-energy-efficient-motor-of-185-kw-in-hot-air-blower-of-drier",
+  "sector": "tea_processing",
+  "cluster": "jorhat-tea-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "motor, 18.5 kW",
+    "type": "motor",
+    "nameplate_kw": 18.5,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 3600.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "motor_rated_kw",
+    "value": 18.5,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_motor_efficiency",
+    "value": 86.5,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_measured_kw",
+    "value": 12.69,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_actual_load_kw",
+    "value": 14.31,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_hours_per_day",
+    "value": 12.0,
+    "unit": "Hrs/Day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_days_per_year",
+    "value": 300.0,
+    "unit": "Days/ Year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_operating_hours",
+    "value": 3600.0,
+    "unit": "hours per annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "grid_tariff",
+    "value": 5.5,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dg_tariff",
+    "value": 12.0,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_tariff",
+    "value": 7.45,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.5,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-jorhat-tea-cluster-07-energy-efficient-motor-of-185-kw-in-hot-air-blower-of-drier",
+  "measures": [
+   {
+    "title": "Replace 18.5 kW hot-air blower motor with energy-efficient motor",
+    "technology": "efficient_motor",
+    "calculator_name": "efficient_motor",
+    "description": "Replace the existing 18.5 kW motor (about 86.5% efficient, measured 12.69 kW, running about 59% load, 3,600 h/yr) with a high-efficiency motor at about 94%. Saving is 1.01 kW of shaft-equivalent loss at 3,600 h/yr at Rs 5.5/kWh. Investment and target efficiency are borrowed from precedents and need site confirmation.",
+    "annual_savings_value": 20047.5,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 42000.0,
+    "payback_years": 2.0950243172465393,
+    "irr": 0.45334012293552856,
+    "co2_savings_tonnes_per_year": 2.5879499999999998,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jodhpur-lime-kiln-cluster-05-en-cost-reduction-with-energy-efficient-motor-75hp-jodhpur-cluster",
+      "text": "Replacement of old 7.5 HP elevator motor with energy efficient motor\nCluster: jodhpur-lime-kiln-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 19,000, energy saved n/a, investment Rs 48,000, payback 2.50 years.\nInputs: rated power existing 7.5 kW; rated power proposed 5 kW; efficiency existing 85 %; efficiency proposed 94 %; running hours 16 Hrs/day; power saving 1 kW; monetary saving 19000 Rs/yr; actual power consumption 2.5 KW",
+      "source_id": "dpr-jodhpur-lime-kiln-cluster-05-en-cost-reduction-with-energy-efficient-motor-75hp-jodhpur-cluster",
+      "source_type": "dpr",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02838,
+      "calculator_name": "efficient_motor",
+      "source_document": "Jodhpur_lime_kiln_cluster/05_En_cost_reduction_with_energy_efficient_motor_75hp_Jodhpur_cluster.pdf",
+      "source_pages": [
+       22,
+       26,
+       27,
+       28,
+       30,
+       31,
+       32
+      ]
+     },
+     {
+      "chunk_id": "manual-warangal-rice-mills-cluster-17-energy-efficient-motor-eff1-for-cone-18-",
+      "text": "Energy efficient motor (EFF1) for cone (18.5 kW)\nCluster manual: warangal-rice-mills-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Rewound / under-loaded standard motor, 18.5 kW cone motor. Proposed: EFF1 energy efficient motor 18.5 kW.\nFigures are for one unit: annual savings Rs 17,272, investment Rs 42,000, payback 2.00 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg",
+      "source_id": "manual-warangal-rice-mills-cluster-17-energy-efficient-motor-eff1-for-cone-18-",
+      "source_type": "manual",
+      "cluster": "warangal-rice-mills-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02938,
+      "calculator_name": "efficient_motor",
+      "source_document": "Warangal_rice_mills_cluster/Warangal_Rice.pdf",
+      "source_pages": [
+       69,
+       70,
+       73
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "efficient_motor",
+     "inputs": {
+      "rated_kw": 18.5,
+      "load_factor_pct": 59.334324324324314,
+      "baseline_efficiency_pct": 86.5,
+      "target_efficiency_pct": 94.0,
+      "operating_hours_per_year": 3600.0,
+      "energy_rate_per_kwh": 5.5
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 3645.0,
+      "annual_cost_savings": 20047.5
+     },
+     "trace": [
+      "Assume unchanged mechanical load and annual hours; rated_kw is shaft output, and efficiencies represent operation at the specified load.",
+      "shaft_kw = rated_kw * load_factor_pct / 100 = 18.5 * 59.334324324324314 / 100 = 10.976849999999999 kW",
+      "saved_kw = shaft_kw * (100 / baseline_efficiency_pct - 100 / target_efficiency_pct) = 10.976849999999999 * (100 / 86.5 - 100 / 94.0) = 1.0125 kW",
+      "annual_energy_savings_kwh = saved_kw * operating_hours_per_year = 1.0125 * 3600.0 = 3645.0 kWh/year",
+      "annual_cost_savings = annual_energy_savings_kwh * energy_rate_per_kwh = 3645.0 * 5.5 = 20047.5 currency/year",
+      "Negative savings indicate increased electricity use and cost."
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 42000.0,
+      "annual_savings": 20047.5,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 64951.93295245357,
+      "payback_years": 2.0950243172465393,
+      "irr": 0.45334012293552856
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 42000.0 currency; annual_savings = 20047.5 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 106951.93295245357 - 42000.0 = 64951.93295245357 currency",
+      "payback_years = investment / annual_savings = 42000.0 / 20047.5 = 2.0950243172465393 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.45334012293552856 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "rated_kw": "unit:equipment[0].nameplate_kw",
+     "load_factor_pct": "derived:{unit:spot_readings[2].value} * {unit:spot_readings[1].value} / 100 / {unit:equipment[0].nameplate_kw} * 100",
+     "baseline_efficiency_pct": "unit:spot_readings[1].value",
+     "target_efficiency_pct": "case:dpr-jodhpur-lime-kiln-cluster-05-en-cost-reduction-with-energy-efficient-motor-75hp-jodhpur-cluster",
+     "operating_hours_per_year": "unit:equipment[0].operating_hours_per_year",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Target efficiency 94% borrowed from Jodhpur 7.5 kW DPR (not a 18.5 kW motor); confirm with motor nameplate/vendor datasheet",
+     "Investment Rs 42,000 borrowed from Warangal 18.5 kW EFF1 motor; obtain vendor quote",
+     "Load factor derived from measured 12.69 kW and 86.5% efficiency; confirm with a logged load profile"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Variable speed drive on hot-air blower to match dryer airflow",
+    "technology": "vfd",
+    "calculator_name": null,
+    "description": "The blower is likely run at fixed speed with damper or throttle control. A VFD matched to the dryer's required airflow could cut motor power well below the current 12.69 kW. Precedents show VFD savings on stenter and ID/FD fans. Quantifying needs the required airflow profile, which the calculator requires as a flow percentage.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pal-txt2",
+      "text": "Blower Speed Optimization in Stenters (VFD on stenter fans)\nCluster: pali-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 3.31 lakh, energy saved 72000 kWh/yr, investment Rs 2.60 lakh, payback 0.83 years.\nInputs: fan power high speed 4.2 kW; fan power slow speed 1.7 kW; fans slowed 4 fans; total operating hours per day 24 days; working days 300 days; electricity tariff 4.6 rs/kWh; fan motor rating 7.5 HP; fans per stenter 10 fans",
+      "source_id": "dpr-pali-textile-cluster-pal-txt2",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03279,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Pali_Textile_Cluster/PAL_TXT2.pdf",
+      "source_pages": [
+       11,
+       22,
+       37,
+       38,
+       44,
+       49
+      ]
+     },
+     {
+      "chunk_id": "dpr-surat-textile-cluster-surat-vfdblower",
+      "text": "Installation of Variable Frequency Drives on stenter machine blower motors\nCluster: surat-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 1.88 lakh, energy saved 33600 kWh/yr, investment Rs 2.03 lakh, payback 1.08 years.\nInputs: chambers 4 Nos.; blowers per stenter 8 Nos.; operating hours 24 hours; blower rated power 5.5 kW; damper control opening 40 %age; power consumption per blower sec 1 4 1 3.5 kWh; power consumption per blower 3.3 kWh; daily electricity consumption 633 kWh",
+      "source_id": "dpr-surat-textile-cluster-surat-vfdblower",
+      "source_type": "dpr",
+      "cluster": "surat-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03226,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Surat_Textile_Cluster/surat_VFDblower.pdf",
+      "source_pages": [
+       10,
+       16,
+       17,
+       22,
+       25,
+       26,
+       27,
+       29,
+       34
+      ]
+     },
+     {
+      "chunk_id": "manual-alleppey-coir-cluster-02-variable-frequency-drives-on-id-fd-fans-",
+      "text": "Variable frequency drives on ID/FD fans, oil pumps and blowers\nCluster manual: alleppey-coir-cluster. Family: vfd (calculator pump_fan_affinity). Existing: Mechanical dampers and throttling valves control fan/pump flow. Proposed: VFD on fan and pump motors.\nFigures are for one unit: annual savings Rs 6.23 lakh, investment Rs 3.68 lakh, payback 0.58 years.\nInputs: number of units 451 industries; units proposed for audit 60 units; total energy consumption 8557 MTOE; electricity tariff 5 rs; firewood price 3 rs; firewood gcv 3800 kcal/kg; coconut husk price 2 rs; coconut husk gcv 4000 kcal/kg",
+      "source_id": "manual-alleppey-coir-cluster-02-variable-frequency-drives-on-id-fd-fans-",
+      "source_type": "manual",
+      "cluster": "alleppey-coir-cluster",
+      "technology": "vfd",
+      "score": 0.03009,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Alleppey_coir_cluster/Alleppey_Coir_Industries.pdf",
+      "source_pages": [
+       38,
+       39,
+       40,
+       53,
+       55,
+       57,
+       58,
+       60
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Required airflow or dryer demand profile (% of full flow) across the 12 h day",
+     "Current damper or throttle opening and whether the blower runs at fixed speed",
+     "Logged motor kW over a full drying cycle",
+     "Vendor quote for VFD and installation cost"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Recover heat from dryer exhaust to preheat drying air",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The tea dryer exhausts hot humid air at high temperature. An air-to-air heat recovery exchanger or recuperator can preheat the fresh inlet air, cutting fuel (firewood, briquette or diesel) for the hot-air generator. Precedents show recovery from stenter and kiln exhaust with payback under about 2 years.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-23-stenter-waste-heat-recovery-from-exhaust",
+      "text": "Stenter waste heat recovery from exhaust (air to air and air to water)\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Stenter exhaust at 120 to 140 C discharged. Proposed: Heat recovery exchanger for fresh air or process water.\nFigures are for one unit: annual savings Rs 5.64 lakh, investment Rs 10.00 lakh, payback 1.77 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-23-stenter-waste-heat-recovery-from-exhaust",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03016,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       128,
+       129,
+       165
+      ]
+     },
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-08-preheating-of-combustion-air-by-kiln-smo",
+      "text": "Preheating of combustion air by kiln smoke air through recuperator (ceramic tiles)\nCluster manual: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Kiln flue gas at about 250 C discharged to atmosphere. Proposed: Recuperator (stainless steel) preheating combustion air.\nFigures are for one unit: annual savings Rs 2.00 lakh to Rs 40.00 lakh, investment Rs 2.50 lakh to Rs 24.00 lakh, payback 0.42 years to 2.50 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-08-preheating-of-combustion-air-by-kiln-smo",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.02881,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       60,
+       61,
+       76,
+       81
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Dryer exhaust flow rate (m3/h) and temperature at outlet and inlet",
+     "Current fuel type and annual consumption for the hot-air generator (firewood/briquette/diesel, kg or litre per year)",
+     "Fuel calorific value and unit price",
+     "Operating hours of the dryer per year (spot reading says 3,600 h)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: spot readings conflict. Actual load 14.31 kW is higher than measured input 12.69 kW, which is not possible for a motor at 86.5% efficiency; the 59% load factor used in the motor saving is derived from the 12.69 kW measurement and should be re-measured. Tariffs also conflict: grid 5.5, electricity 7.45 and DG 12.0 Rs/kWh. The motor saving used 5.5 Rs/kWh (the stated grid tariff); if the true marginal tariff is 7.45, the saving rises proportionally. No energy bills were provided, so the bill-scale check against the unit could not be done."
+  ]
+ },
+ "seconds": 42.64665104215965,
+ "cost_usd": 0.008362095000000002
+}

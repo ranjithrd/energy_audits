@@ -1,0 +1,1077 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-morbi-cermaic-cluster-mrv-crm3",
+  "cluster": "morbi-cermaic-cluster",
+  "technology": "efficient_motor",
+  "calculator_name": "efficient_motor",
+  "baseline_fields": {
+   "existing_electricity_kwh": 2108808.0,
+   "existing_electricity_range": 2108808.0,
+   "installed_connected_load_kw": 971.12,
+   "existing_motor_efficiency_pct": 70.0,
+   "specific_electricity_consumption_range": 1.37,
+   "rough_grinding_connected_load_kw": 96.56,
+   "rough_grinding_measured_load_kw": 46.2,
+   "rough_grinding_consumption_kwh": 199584.0,
+   "calibration1_connected_load_kw": 118.32,
+   "calibration1_measured_load_kw": 47.51,
+   "calibration1_consumption_kwh": 205258.0,
+   "calibration2_connected_load_kw": 118.32,
+   "calibration2_measured_load_kw": 33.28,
+   "calibration2_consumption_kwh": 143798.0,
+   "polishing1_connected_load_kw": 174.4,
+   "polishing1_measured_load_kw": 50.95,
+   "polishing1_consumption_kwh": 220118.0,
+   "polishing2_connected_load_kw": 174.4,
+   "polishing2_measured_load_kw": 100.4,
+   "polishing2_consumption_kwh": 433728.0,
+   "polishing3_connected_load_kw": 174.4,
+   "polishing3_measured_load_kw": 129.7,
+   "polishing3_consumption_kwh": 504274.0,
+   "sizing_connected_load_kw": 114.72,
+   "sizing_measured_load_kw": 93.06,
+   "sizing_consumption_kwh": 402048.0
+  },
+  "formula": "electricity_saving_kwh = existing_electricity_kwh - proposed_electricity_kwh\nexisting_energy_cost = existing_electricity_kwh * cost_of_electricity / 100000\nproposed_energy_cost = proposed_electricity_kwh * cost_of_electricity / 100000\nannual_savings = existing_energy_cost - proposed_energy_cost",
+  "annual_savings_value": 2037000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 2579000.0,
+  "payback_years": 1.26,
+  "irr": 0.5657,
+  "npv": 3698000.0,
+  "co2_savings_tonnes_per_year": 402.0,
+  "source_document": "Morbi_Cermaic_Cluster/MRV_CRM3.pdf",
+  "source_page": 10,
+  "measure_title": "Energy conservation in polishing section: replacement of existing polishing machine motors with energy efficient motors (Morbi ceramic cluster)",
+  "energy_source": "electricity",
+  "roi": 0.3344,
+  "dscr": 3.33,
+  "annual_energy_savings_value": 502.9,
+  "annual_energy_savings_unit": "MWh/year",
+  "inputs": [
+   {
+    "name": "existing_electricity_kwh",
+    "value": 2108808.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 33,
+    "quote": "Electricity Consumption in polishing section | kWh/year | 21,08,808",
+    "value_max": null
+   },
+   {
+    "name": "existing_electricity_range",
+    "value": 2108808.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 19,
+    "quote": "1 Electricity kWh/year 2108808 6580310",
+    "value_max": 6580310.0
+   },
+   {
+    "name": "proposed_electricity_kwh",
+    "value": 1605900.0,
+    "unit": "kWh/year",
+    "role": "proposed",
+    "page": 33,
+    "quote": "Electricity Consumption in polishing section | kWh/year | 16,05,900",
+    "value_max": null
+   },
+   {
+    "name": "electricity_saving_kwh",
+    "value": 502908.0,
+    "unit": "kWh/year",
+    "role": "other",
+    "page": 33,
+    "quote": "Electricity Saving in polishing section | kWh/year | 5,02,908",
+    "value_max": null
+   },
+   {
+    "name": "installed_connected_load_kw",
+    "value": 971.12,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Installed connected load of polishing section. | kW | 971.12 | 971.12",
+    "value_max": null
+   },
+   {
+    "name": "existing_motor_efficiency_pct",
+    "value": 70.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Present average operating efficiency of the polishing machine motors | %age | 70",
+    "value_max": null
+   },
+   {
+    "name": "proposed_motor_efficiency_pct",
+    "value": 86.4,
+    "unit": "%",
+    "role": "proposed",
+    "page": 32,
+    "quote": "Present average operating efficiency of the polishing machine motors | %age | 86.4",
+    "value_max": null
+   },
+   {
+    "name": "cost_of_electricity",
+    "value": 4.05,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 33,
+    "quote": "Cost of electricity | ` / kWh | 4.05",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 250.0,
+    "unit": "days/year",
+    "role": "operating",
+    "page": 33,
+    "quote": "Working days in a year | days | 250",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours",
+    "value": 24.0,
+    "unit": "hr/day",
+    "role": "operating",
+    "page": 25,
+    "quote": "Total operating hours | hr/days | 24",
+    "value_max": null
+   },
+   {
+    "name": "specific_electricity_consumption_range",
+    "value": 1.37,
+    "unit": "kWh/m2",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Polishing section | kWh/m2 | 1.37 | 2.28",
+    "value_max": 2.28
+   },
+   {
+    "name": "rough_grinding_connected_load_kw",
+    "value": 96.56,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 32,
+    "quote": "1 Rough Grinding 96.56 46.2 199,584 70,042",
+    "value_max": null
+   },
+   {
+    "name": "rough_grinding_measured_load_kw",
+    "value": 46.2,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 32,
+    "quote": "1 Rough Grinding 96.56 46.2 199,584 70,042",
+    "value_max": null
+   },
+   {
+    "name": "rough_grinding_consumption_kwh",
+    "value": 199584.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 32,
+    "quote": "1 Rough Grinding 96.56 46.2 199,584 70,042",
+    "value_max": null
+   },
+   {
+    "name": "calibration1_connected_load_kw",
+    "value": 118.32,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 32,
+    "quote": "2 Calibration 1 118.32 47.51 205,258 61,177",
+    "value_max": null
+   },
+   {
+    "name": "calibration1_measured_load_kw",
+    "value": 47.51,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 32,
+    "quote": "2 Calibration 1 118.32 47.51 205,258 61,177",
+    "value_max": null
+   },
+   {
+    "name": "calibration1_consumption_kwh",
+    "value": 205258.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 32,
+    "quote": "2 Calibration 1 118.32 47.51 205,258 61,177",
+    "value_max": null
+   },
+   {
+    "name": "calibration2_connected_load_kw",
+    "value": 118.32,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 32,
+    "quote": "3 Calibration 2 118.32 33.28 143,798 38,986",
+    "value_max": null
+   },
+   {
+    "name": "calibration2_measured_load_kw",
+    "value": 33.28,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 32,
+    "quote": "3 Calibration 2 118.32 33.28 143,798 38,986",
+    "value_max": null
+   },
+   {
+    "name": "calibration2_consumption_kwh",
+    "value": 143798.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 32,
+    "quote": "3 Calibration 2 118.32 33.28 143,798 38,986",
+    "value_max": null
+   },
+   {
+    "name": "polishing1_connected_load_kw",
+    "value": 174.4,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 32,
+    "quote": "4 Polishing 1 174.4 50.95 220,118 94,932",
+    "value_max": null
+   },
+   {
+    "name": "polishing1_measured_load_kw",
+    "value": 50.95,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 32,
+    "quote": "4 Polishing 1 174.4 50.95 220,118 94,932",
+    "value_max": null
+   },
+   {
+    "name": "polishing1_consumption_kwh",
+    "value": 220118.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 32,
+    "quote": "4 Polishing 1 174.4 50.95 220,118 94,932",
+    "value_max": null
+   },
+   {
+    "name": "polishing2_connected_load_kw",
+    "value": 174.4,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 32,
+    "quote": "5 Polishing 2 174.4 100.4 433,728 117,387",
+    "value_max": null
+   },
+   {
+    "name": "polishing2_measured_load_kw",
+    "value": 100.4,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 32,
+    "quote": "5 Polishing 2 174.4 100.4 433,728 117,387",
+    "value_max": null
+   },
+   {
+    "name": "polishing2_consumption_kwh",
+    "value": 433728.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 32,
+    "quote": "5 Polishing 2 174.4 100.4 433,728 117,387",
+    "value_max": null
+   },
+   {
+    "name": "polishing3_connected_load_kw",
+    "value": 174.4,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 32,
+    "quote": "6 Polishing 3 174.4 129.7 504,274 70,581",
+    "value_max": null
+   },
+   {
+    "name": "polishing3_measured_load_kw",
+    "value": 129.7,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 32,
+    "quote": "6 Polishing 3 174.4 129.7 504,274 70,581",
+    "value_max": null
+   },
+   {
+    "name": "polishing3_consumption_kwh",
+    "value": 504274.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 32,
+    "quote": "6 Polishing 3 174.4 129.7 504,274 70,581",
+    "value_max": null
+   },
+   {
+    "name": "sizing_connected_load_kw",
+    "value": 114.72,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 32,
+    "quote": "7 Sizing 114.72 93.06 402,048 49,803",
+    "value_max": null
+   },
+   {
+    "name": "sizing_measured_load_kw",
+    "value": 93.06,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 32,
+    "quote": "7 Sizing 114.72 93.06 402,048 49,803",
+    "value_max": null
+   },
+   {
+    "name": "sizing_consumption_kwh",
+    "value": 402048.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 32,
+    "quote": "7 Sizing 114.72 93.06 402,048 49,803",
+    "value_max": null
+   },
+   {
+    "name": "cost_of_motors",
+    "value": 20.21,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "1 Cost of motors | ` (in lakh) | 20.21",
+    "value_max": null
+   },
+   {
+    "name": "erection_and_commissioning",
+    "value": 1.01,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "2 Erection & Commissioning cost | ` (in lakh) | 1.01",
+    "value_max": null
+   },
+   {
+    "name": "interest_during_implementation",
+    "value": 0.53,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "3 Interest during implementation | ` (in lakh) | 0.53",
+    "value_max": null
+   },
+   {
+    "name": "taxes_vat",
+    "value": 1.01,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "4 Taxes( VAT) | ` (in lakh) | 1.01",
+    "value_max": null
+   },
+   {
+    "name": "other_misc_cost",
+    "value": 3.03,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "4 Other misc. cost | ` (in lakh) | 3.03",
+    "value_max": null
+   },
+   {
+    "name": "total_project_cost",
+    "value": 25.79,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "5 Total cost | ` (in lakh) | 25.79",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "The term loan is 75% of the total project cost, which is ` 19.34 lakh.",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The entrepreneur's contribution is 25% of total project cost, which is ` 6.45 lakh.",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "Interest Rate | %age | 10.00 | SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 35,
+    "quote": "Loan Tenure | years | 5 | Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 35,
+    "quote": "Moratorium Period | Months | 6 | Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "O & M Costs | % on Plant & Equip | 5.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 3.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "Annual Escalation | %age | 3.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "St. line Depn. | %age | 5.28 | Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "IT Depreciation | %age | 80.00 | Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "Income Tax | %age | 33.99 | Income Tax",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "electricity_saving_kwh",
+    "expression": "existing_electricity_kwh - proposed_electricity_kwh",
+    "stated_result": 502908.0,
+    "unit": "kWh/year",
+    "page": 33
+   },
+   {
+    "output": "existing_energy_cost",
+    "expression": "existing_electricity_kwh * cost_of_electricity / 100000",
+    "stated_result": 85.4,
+    "unit": "lakh",
+    "page": 33
+   },
+   {
+    "output": "proposed_energy_cost",
+    "expression": "proposed_electricity_kwh * cost_of_electricity / 100000",
+    "stated_result": 65.04,
+    "unit": "lakh",
+    "page": 33
+   },
+   {
+    "output": "annual_savings",
+    "expression": "existing_energy_cost - proposed_energy_cost",
+    "stated_result": 20.36,
+    "unit": "lakh",
+    "page": 33
+   }
+  ],
+  "flags": [
+   "report: DSCR recomputes to 1.20, 5.25, report states 3.33"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 2108808.0,
+   "s1_annual_after": 1605900.0,
+   "s1_price_per_unit": 4.05
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-morbi-cermaic-cluster-mrv-crm3",
+  "sector": "morbi cermaic",
+  "cluster": "morbi-cermaic-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "existing_electricity_kwh",
+    "value": 2108808.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_electricity_range",
+    "value": 2108808.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "installed_connected_load_kw",
+    "value": 971.12,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_motor_efficiency_pct",
+    "value": 70.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "cost_of_electricity",
+    "value": 4.05,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_days",
+    "value": 250.0,
+    "unit": "days/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours",
+    "value": 24.0,
+    "unit": "hr/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "specific_electricity_consumption_range",
+    "value": 1.37,
+    "unit": "kWh/m2",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "rough_grinding_connected_load_kw",
+    "value": 96.56,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "rough_grinding_measured_load_kw",
+    "value": 46.2,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "rough_grinding_consumption_kwh",
+    "value": 199584.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "calibration1_connected_load_kw",
+    "value": 118.32,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "calibration1_measured_load_kw",
+    "value": 47.51,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "calibration1_consumption_kwh",
+    "value": 205258.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "calibration2_connected_load_kw",
+    "value": 118.32,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "calibration2_measured_load_kw",
+    "value": 33.28,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "calibration2_consumption_kwh",
+    "value": 143798.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "polishing1_connected_load_kw",
+    "value": 174.4,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "polishing1_measured_load_kw",
+    "value": 50.95,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "polishing1_consumption_kwh",
+    "value": 220118.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "polishing2_connected_load_kw",
+    "value": 174.4,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "polishing2_measured_load_kw",
+    "value": 100.4,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "polishing2_consumption_kwh",
+    "value": 433728.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "polishing3_connected_load_kw",
+    "value": 174.4,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "polishing3_measured_load_kw",
+    "value": 129.7,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "polishing3_consumption_kwh",
+    "value": 504274.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "sizing_connected_load_kw",
+    "value": 114.72,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "sizing_measured_load_kw",
+    "value": 93.06,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "sizing_consumption_kwh",
+    "value": 402048.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_electricity_kwh",
+    "value": 1605900.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_motor_efficiency_pct",
+    "value": 86.4,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 4.05,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-morbi-cermaic-cluster-mrv-crm3",
+  "measures": [
+   {
+    "title": "Replace standard motors on grinding, calibration, polishing and sizing lines with high-efficiency motors",
+    "technology": "efficient_motor",
+    "calculator_name": "consumption_change",
+    "description": "Replace the existing ~70% efficient motors across the rough grinding, calibration, polishing and sizing lines with premium-efficiency motors (proposed 86.4%). Unit-stated proposed electricity is 1,605,900 kWh/yr against 2,108,808 kWh/yr baseline, a 502,908 kWh/yr saving at Rs 4.05/kWh. Baseline and proposed figures come from the unit's own readings and proposed spec. Investment is not yet known; no payback is stated. Motor-level loads (measured kW vs connected) suggest some motors are under-loaded, so right-sizing should be checked during the replacement.",
+    "annual_savings_value": 2036777.4,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": 357.06468,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+      "text": "Replacement of under loaded motors with suitable rating energy efficient motors in hydraulic press\nCluster manual: jamnagar-brass-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Under loaded (40-60%) conventional motors on hydraulic press. Proposed: Energy efficient motor (Eff1) of suitable rating.\nFigures are for one unit: annual savings Rs 42,000, investment Rs 1.50 lakh, payback 3.57 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03279,
+      "calculator_name": "efficient_motor",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       59,
+       60,
+       68
+      ]
+     },
+     {
+      "chunk_id": "manual-ganjam-rice-mill-cluster-06-replacement-of-old-rewound-motors-with-e",
+      "text": "Replacement of old rewound motors with energy efficient motors\nCluster manual: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Old and repeatedly rewound motors. Proposed: New energy efficient motors.\nFigures are cluster-wide or unstated: annual savings Rs 16.63 lakh, investment Rs 25.00 lakh, payback 1.50 years.\nInputs: number of units 250 rice mills; electricity price per kwh 4.2 rs; total electricity consumption 1.4515e+07 kWh/annum; typical unit electricity consumption 18571 kWh/annum; specific energy consumption cluster average 15.5 kWh/ton; specific energy consumption typical units 11 kWh/ton; capacity utilization 60 %; cluster motor power consumption 3.96e+06 kWh",
+      "source_id": "manual-ganjam-rice-mill-cluster-06-replacement-of-old-rewound-motors-with-e",
+      "source_type": "manual",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03008,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_Rice_Mills_cluster/ganjam-rice-mills.pdf",
+      "source_pages": [
+       28,
+       36,
+       37,
+       38,
+       39,
+       42,
+       69
+      ]
+     },
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+      "text": "Replacement of old rewound 40 HP common-shaft drive motor with energy efficient motor (Ganjam Rice Mill Cluster)\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 27,000, energy saved 6382 kWh/yr, investment Rs 73,000, payback 2.70 years.\nInputs: existing rated hp 40 HP; existing rated amps 52 A; existing speed 1440 rpm; existing efficiency 82.1 %; present power consumption 18.3 kW; proposed rated hp 40 HP; proposed rated amps 50 A; proposed speed 2955 rpm",
+      "source_id": "dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03031,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/02_Energy_efficient_motor_40_hp_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       21,
+       25,
+       26,
+       29,
+       31
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "electricity",
+      "s1_unit": "kWh",
+      "s1_annual_before": 2108808.0,
+      "s1_annual_after": 1605900.0,
+      "s1_price_per_unit": 4.05,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 2036777.4,
+      "annual_energy_savings_kwh": 502908.0
+     },
+     "trace": [
+      "electricity: (2108808.0 - 1605900.0) kWh/yr x 4.05 per kWh = 2036777.4 per year",
+      "annual_cost_savings = sum of streams = 2036777.4 (negative streams are added costs)"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "s1_carrier": "constant:none",
+     "s1_unit": "constant:none",
+     "s1_annual_before": "unit:spot_readings[0].value",
+     "s1_annual_after": "unit:spot_readings[29].value",
+     "s1_price_per_unit": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Investment cost for premium-efficiency motors across the lines (Rs), needed for finance_metrics payback",
+     "Measured load factor per motor (the saving is from the unit's proposed spec, not per-motor efficiency calculation)",
+     "Confirmation that the proposed 1,605,900 kWh/yr is a motor-only result (70% to 86.4% alone implies about 1.71 million kWh/yr)"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Variable frequency drives on under-loaded grinding and polishing motors",
+    "technology": "vfd",
+    "calculator_name": null,
+    "description": "Measured kW on several line motors is well below connected load: polishing1 51/174 kW (29%), polishing2 100/174 kW (58%), polishing3 130/174 kW (74%), calibration2 33/118 kW (28%), rough grinding 46/97 kW (48%), sizing 93/115 kW (81%). Under-loaded motors on variable-demand tile lines are candidates for VFD speed control, which can save energy beyond the motor efficiency gain. This is not quantified because the unit gives no flow or speed-demand profile for the lines, and a percentage saving cannot be borrowed for grinding and polishing duty.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-orissa-sponge-iron-cluster-18-variable-frequency-drives-on-variable-lo",
+      "text": "Variable frequency drives on variable-load motors (PH/CD bag filters, pumps, compressors, fans)\nCluster manual: orissa-sponge-iron-cluster. Family: vfd (calculator pump_fan_affinity). Existing: Motors running at part load without speed control. Proposed: VFD on variable-load motors.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: units studied 30 units; units cluster 107 units; production 1.37686e+06 TPA; turnover 1376 crore; employment 1800 No; electricity consumption 107 units 6177 lakh kWh/year; coal consumption 107 units 9.53561e+06 MT; electricity consumption 30 units 125.07 lakh kWh/year",
+      "source_id": "manual-orissa-sponge-iron-cluster-18-variable-frequency-drives-on-variable-lo",
+      "source_type": "manual",
+      "cluster": "orissa-sponge-iron-cluster",
+      "technology": "vfd",
+      "score": 0.03252,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Odisha_sponge_iron_cluster/ODISHA_SPONGE_IRON_CLUSTER.pdf",
+      "source_pages": [
+       41
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-vfd-doubling",
+      "text": "Variable Frequency Drive for Doubling Machine\nCluster: solapur-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 14,000, energy saved 5640 kWh/year, investment Rs 31,000, payback 2.21 years.\nInputs: installed capacity hp 7.5 HP; spindles 400 spindles; average production per machine 300 kg/day; shifts per day 2 shifts; present electricity consumption 47000 kWh/annum; baseline electricity consumption annex 36300 kWh/annum; operational hours per day 12 hours/day; operational days per annum 300 days/annum",
+      "source_id": "dpr-solapur-textile-cluster-vfd-doubling",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03048,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Solapur_Textile_Cluster/VFD_doubling.pdf",
+      "source_pages": [
+       10,
+       16,
+       18,
+       19,
+       22,
+       24,
+       25,
+       27,
+       33
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Hourly or shift-wise measured kW on each polishing, grinding, calibration and sizing motor over a production cycle",
+     "Motor rating and speed range, and whether the process allows speed reduction",
+     "Drive and installation cost per motor",
+     "Hours of operation per motor per year"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Rooftop solar PV to offset grid electricity",
+    "technology": "solar_renewable",
+    "calculator_name": null,
+    "description": "The plant runs 24 hr/day for 250 days at about 2.1 GWh/yr on a single grid tariff (Rs 4.05/kWh). Rooftop or captive solar PV could offset part of the daytime load. Precedents show solar PV at cluster level with a long payback, so this is an indicative option only; no PV size, roof area or yield data is given.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-howrah-galvinising-and-wire-drawing-cluster-16-solar-photovoltaic-cell",
+      "text": "Solar photovoltaic cell\nCluster manual: howrah-galvinising-and-wire-drawing-cluster. Family: solar_renewable (calculator solar_water_heating). Existing: n/a. Proposed: Solar photovoltaic cell installation.\nFigures are cluster-wide or unstated: annual savings Rs 1.65 lakh, investment Rs 2.62 lakh, payback 15.85 years.\nInputs: units galvanizing 50 units; units wire drawing 51 units; operating hours per day 10 hours/day; working days per year galvanizing 240 days; electricity price galvanizing 4.59 rs/kWh; electricity price wire drawing 4.98 rs/kWh; furnace oil price 29.75 rs/l; coal price 4.7 rs/kg",
+      "source_id": "manual-howrah-galvinising-and-wire-drawing-cluster-16-solar-photovoltaic-cell",
+      "source_type": "manual",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "solar_renewable",
+      "score": 0.032,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Howrah_galvanizing_and_wire_drawing_cluster/Howrah_Galvanizing_&_Wire_Drawing.pdf",
+      "source_pages": [
+       98
+      ]
+     },
+     {
+      "chunk_id": "manual-sundergarh-secondary-steel-cluster-09-installation-of-solar-photovoltaic-syste",
+      "text": "Installation of solar photovoltaic system in pellet plants\nCluster manual: sundergarh-secondary-steel-cluster. Family: solar_renewable (calculator solar_water_heating). Existing: grid electricity. Proposed: solar photovoltaic (SPV) system.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of industries 87 industries; total energy consumption 1.85 mtoe; total co2 emissions 8.46 mtCO2; dri sponge iron production 2.5 mt; pig iron production 0.9 mt; eif production 1 mt; srrm production 0.5 mt; ferro alloy production 0.014 mt",
+      "source_id": "manual-sundergarh-secondary-steel-cluster-09-installation-of-solar-photovoltaic-syste",
+      "source_type": "manual",
+      "cluster": "sundergarh-secondary-steel-cluster",
+      "technology": "solar_renewable",
+      "score": 0.03154,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Sundergarh_secondary_steel_cluster/Cluster%20Profile%20report%20-%20Sundergarh%20sec%20steel%20cluster.pdf",
+      "source_pages": [
+       29
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Available roof area and orientation",
+     "Sanctioned load and any net-metering or open-access arrangement with the discom",
+     "Daytime vs night load split from a shift-wise meter log",
+     "Installed cost of PV per kWp and expected yield"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Waste heat recovery from kiln and dryer exhaust for combustion air or dryer preheating",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Ceramic tile production uses thermal energy in dryers and kilns, which are typically vented hot. Precedents show recovering that exhaust heat for preheating reduces fuel use. The unit's fuel use, dryer and kiln exhaust temperatures and flows are not given, so this is indicative only. The corpus has no ceramic-specific precedent with temperature gain.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-east-and-west-godavari-refractories-cluster-11-waste-heat-recovery-system-200-tons-capacity-kiln-godavari-refr-cluster",
+      "text": "Waste Heat Recovery System for Preheating of Refractories (200 TPB down draft kiln)\nCluster: east-and-west-godavari-refractories-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: coal.\nAnnual savings Rs 56.19 lakh, energy saved 1302.39 Tons/annum, investment Rs 25.00 lakh, payback 0.44 years.\nInputs: kiln designed capacity 200 tons; kiln production per batch 180 tons; kiln efficiency 15 %; existing coal consumption annual 1500 tons/annum; existing electricity annual 17695 kWh/annum; specific coal consumption 0.94 kg of coal / kg of Product; coal per batch 280000 kgs/batch; excess air pct 35 %",
+      "source_id": "dpr-east-and-west-godavari-refractories-cluster-11-waste-heat-recovery-system-200-tons-capacity-kiln-godavari-refr-cluster",
+      "source_type": "dpr",
+      "cluster": "east-and-west-godavari-refractories-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.0315,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "East_and_West_Godavari_refractories_cluster/11_Waste_heat_recovery_system_200_tons_capacity_kiln_Godavari_Refr_cluster.pdf",
+      "source_pages": [
+       11,
+       15,
+       16,
+       17,
+       22,
+       23,
+       26,
+       28,
+       29
+      ]
+     },
+     {
+      "chunk_id": "manual-jorhat-tea-cluster-12-heat-pump-for-heat-recovery-from-dryer-e",
+      "text": "Heat pump for heat recovery from dryer exhaust\nCluster manual: jorhat-tea-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Dryer hot exhaust vented to atmosphere at 80-90 deg C. Proposed: Heat pump pre-heating inlet air to dryer heater.\nFigures are for one unit: annual savings n/a, investment Rs 4.62 lakh, payback 2.00 years.\nInputs: made tea production 100 million kgs; electricity unit cost total 7.45 rs; grid electricity unit cost 5.5 rs; grid availability 70 %; coal calorific value 4500 kcal/kg; coal price 4.5 rs; natural gas price 8.3 rs; hsd price 38 rs",
+      "source_id": "manual-jorhat-tea-cluster-12-heat-pump-for-heat-recovery-from-dryer-e",
+      "source_type": "manual",
+      "cluster": "jorhat-tea-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03279,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Jorhat_tea_cluster/Jorhat_Tea.pdf",
+      "source_pages": [
+       82,
+       92
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Annual fuel (gas or coal) used by dryers and kilns, with calorific value",
+     "Dryer and kiln exhaust flow (m3/hr) and temperature",
+     "Combustion air or fresh air inlet temperature and flow",
+     "Heater efficiency"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: energy_bills is empty and there is no fuel data, so only electricity can be checked. The seven zone consumptions (rough grinding, calibration 1 and 2, polishing 1 to 3, sizing) sum to exactly 2,108,808 kWh/yr, matching the total. existing_electricity_range duplicates existing_electricity_kwh and is not a separate reading. The proposed spec of 1,605,900 kWh/yr is a 24% cut, while 70% to 86.4% efficiency alone implies about 19% (about 1.71 million kWh/yr). The extra reduction probably includes drive or load changes; confirm before relying on the full figure."
+  ]
+ },
+ "seconds": 51.89354949980043,
+ "cost_usd": 0.01100355
+}

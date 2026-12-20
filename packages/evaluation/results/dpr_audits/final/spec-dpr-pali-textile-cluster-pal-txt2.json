@@ -1,0 +1,716 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-pali-textile-cluster-pal-txt2",
+  "cluster": "pali-textile-cluster",
+  "technology": "vfd",
+  "calculator_name": "pump_fan_affinity",
+  "baseline_fields": {
+   "fan_power_high_speed": 4.2,
+   "fan_motor_rating": 7.5,
+   "fans_per_stenter": 10.0,
+   "chambers_per_stenter": 5.0,
+   "stenter_connected_load": 90.0
+  },
+  "formula": "saving_per_hour = 4*(fan_power_high_speed-fan_power_slow_speed)\nannual_energy_savings = saving_per_hour*total_operating_hours_per_day*working_days\nannual_savings = annual_energy_savings*electricity_tariff/100000",
+  "annual_savings_value": 331000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 260000.0,
+  "payback_years": 0.8333333333333334,
+  "irr": 0.983,
+  "npv": 961000.0,
+  "co2_savings_tonnes_per_year": 64.0,
+  "source_document": "Pali_Textile_Cluster/PAL_TXT2.pdf",
+  "source_page": 11,
+  "measure_title": "Blower Speed Optimization in Stenters (VFD on stenter fans)",
+  "energy_source": "electricity",
+  "roi": 0.2971,
+  "dscr": 5.01,
+  "annual_energy_savings_value": 72000.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "fan_power_high_speed",
+    "value": 4.2,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 49,
+    "quote": "Power Consumed by Stenter Fans at high speed 4.2 kW",
+    "value_max": null
+   },
+   {
+    "name": "fan_power_slow_speed",
+    "value": 1.7,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 49,
+    "quote": "Power Consumed by Stenter Fans at slow speed 1.7* kW",
+    "value_max": null
+   },
+   {
+    "name": "fans_slowed",
+    "value": 4.0,
+    "unit": "fans",
+    "role": "operating",
+    "page": 49,
+    "quote": "Considering that fans in last two chambers i.e. 4th and 5th are run on slow speed =4(4.2-1.7)",
+    "value_max": null
+   },
+   {
+    "name": "total_operating_hours_per_day",
+    "value": 24.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 49,
+    "quote": "Total operating days 24",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 300.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 49,
+    "quote": "Number of working days 300",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff",
+    "value": 4.6,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 49,
+    "quote": "Cost of electricity ` 4.6/ kWh",
+    "value_max": null
+   },
+   {
+    "name": "fan_motor_rating",
+    "value": 7.5,
+    "unit": "HP",
+    "role": "baseline",
+    "page": 22,
+    "quote": "10 no. of fans provided for circulation of hot air having motor rating of 7.5 HP each",
+    "value_max": null
+   },
+   {
+    "name": "fans_per_stenter",
+    "value": 10.0,
+    "unit": "fans",
+    "role": "baseline",
+    "page": 22,
+    "quote": "10 no. of fans provided for circulation of hot air",
+    "value_max": null
+   },
+   {
+    "name": "chambers_per_stenter",
+    "value": 5.0,
+    "unit": "chambers",
+    "role": "baseline",
+    "page": 22,
+    "quote": "For a 5 Chamber Stenter, the connected load is approx 90 HP",
+    "value_max": null
+   },
+   {
+    "name": "stenter_connected_load",
+    "value": 90.0,
+    "unit": "HP",
+    "role": "baseline",
+    "page": 22,
+    "quote": "For a 5 Chamber Stenter, the connected load is approx 90 HP",
+    "value_max": null
+   },
+   {
+    "name": "equipment_cost",
+    "value": 2.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 37,
+    "quote": "Equipment cost ` (in Lakh) 2.50",
+    "value_max": null
+   },
+   {
+    "name": "erection_commissioning_cost",
+    "value": 0.1,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 37,
+    "quote": "Erection & Commissioning cost ` (in Lakh) 0.10",
+    "value_max": null
+   },
+   {
+    "name": "interest_during_implementation",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 37,
+    "quote": "Interest during implementation ` (in Lakh) 0.00",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "Remaining 75% cost of the proposed project will be taken from the bank",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 44,
+    "quote": "Interest Rate %age 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 44,
+    "quote": "Loan Tenure years 5",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 44,
+    "quote": "Moratorium Period Months 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 44,
+    "quote": "O & M Costs % on Plant & Equip 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 44,
+    "quote": "Annual Escalation %age 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 44,
+    "quote": "St. line Depn. %age 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 44,
+    "quote": "IT Depreciation %age 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 44,
+    "quote": "Income Tax %age 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "The Net present value of the investment at 10% works out to be",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 37,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "saving_per_hour",
+    "expression": "4*(fan_power_high_speed-fan_power_slow_speed)",
+    "stated_result": 10.0,
+    "unit": "kWh",
+    "page": 49
+   },
+   {
+    "output": "annual_energy_savings",
+    "expression": "saving_per_hour*total_operating_hours_per_day*working_days",
+    "stated_result": 72000.0,
+    "unit": "kWh",
+    "page": 49
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_energy_savings*electricity_tariff/100000",
+    "stated_result": 3.31,
+    "unit": "lakh",
+    "page": 49
+   }
+  ],
+  "flags": [
+   "note: conflict process_downtime: 1.0 not on page 34"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 120960.00000000001,
+   "s1_annual_after": 48960.0,
+   "s1_price_per_unit": 4.6
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-pali-textile-cluster-pal-txt2",
+  "sector": "textile_processing",
+  "cluster": "pali-textile-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "motor",
+    "type": "motor",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 7200.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "fan_power_high_speed",
+    "value": 4.2,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "total_operating_hours_per_day",
+    "value": 24.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_days",
+    "value": 300.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_tariff",
+    "value": 4.6,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "fan_motor_rating",
+    "value": 7.5,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "fans_per_stenter",
+    "value": 10.0,
+    "unit": "fans",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "chambers_per_stenter",
+    "value": 5.0,
+    "unit": "chambers",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "stenter_connected_load",
+    "value": 90.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: fan_power_slow_speed",
+    "value": 1.7,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: fans_slowed",
+    "value": 4.0,
+    "unit": "fans",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 4.6,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-pali-textile-cluster-pal-txt2",
+  "measures": [
+   {
+    "title": "Slow-speed operation of 4 of 10 stenter exhaust fans (VFD / speed reduction)",
+    "technology": "vfd",
+    "calculator_name": "consumption_change",
+    "description": "Each stenter has 10 exhaust fans of 7.5 HP rating running at 4.2 kW each at high speed for 7,200 h/yr. Slowing 4 fans to 1.7 kW each (proposed spec) saves 2.5 kW per fan, or 72,000 kWh/yr, at Rs 4.6/kWh. Investment is borrowed from the Surat stenter-blower VFD DPR (8 VFDs, Rs 2.03 lakh), which is an assumption to confirm against a vendor quote for the 4 fans.",
+    "annual_savings_value": 331199.9999999998,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 203000.0,
+    "payback_years": 0.6129227053140099,
+    "irr": 1.6308160923325785,
+    "co2_savings_tonnes_per_year": 51.119999999999976,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-surat-textile-cluster-surat-vfdblower",
+      "text": "Installation of Variable Frequency Drives on stenter machine blower motors\nCluster: surat-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 1.88 lakh, energy saved 33600 kWh/yr, investment Rs 2.03 lakh, payback 1.08 years.\nInputs: chambers 4 Nos.; blowers per stenter 8 Nos.; operating hours 24 hours; blower rated power 5.5 kW; damper control opening 40 %age; power consumption per blower sec 1 4 1 3.5 kWh; power consumption per blower 3.3 kWh; daily electricity consumption 633 kWh",
+      "source_id": "dpr-surat-textile-cluster-surat-vfdblower",
+      "source_type": "dpr",
+      "cluster": "surat-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03842,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Surat_Textile_Cluster/surat_VFDblower.pdf",
+      "source_pages": [
+       10,
+       16,
+       17,
+       22,
+       25,
+       26,
+       27,
+       29,
+       34
+      ]
+     },
+     {
+      "chunk_id": "manual-surat-textile-cluster-06-variable-frequency-drives-on-jet-machine",
+      "text": "Variable frequency drives on jet machine pumps and stenter fans\nCluster manual: surat-textile-cluster. Family: vfd (calculator pump_fan_affinity). Existing: Flow controlled by throttling valves and dampers; fixed speed motors. Proposed: VFD on jet machine circulation pumps (3 machines, 10 HP each as typical unit).\nFigures are for one unit: annual savings Rs 1.60 lakh, investment Rs 1.20 lakh, payback 0.83 years.\nInputs: units in cluster 400 units; average production capacity 280 lakh meters per day; electricity tariff 5.6 rs; natural gas price 11.5 rs; lignite price 2500 rs; imported coal price 3500 rs; biomass price 3500 rs; total electricity consumption 725.7 GWh",
+      "source_id": "manual-surat-textile-cluster-06-variable-frequency-drives-on-jet-machine",
+      "source_type": "manual",
+      "cluster": "surat-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03185,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Surat_textile_cluster/Surat_textile_cluster.pdf",
+      "source_pages": [
+       62,
+       63,
+       64,
+       84,
+       86,
+       87
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "electricity",
+      "s1_unit": "kWh",
+      "s1_annual_before": 302400.0,
+      "s1_annual_after": 230400.00000000003,
+      "s1_price_per_unit": 4.6,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 331199.9999999998,
+      "annual_energy_savings_kwh": 71999.99999999997
+     },
+     "trace": [
+      "electricity: (302400.0 - 230400.00000000003) kWh/yr x 4.6 per kWh = 331199.9999999998 per year",
+      "annual_cost_savings = sum of streams = 331199.9999999998 (negative streams are added costs)"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 203000.0,
+      "annual_savings": 331199.9999999998,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 1563927.5567453643,
+      "payback_years": 0.6129227053140099,
+      "irr": 1.6308160923325785
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 203000.0 currency; annual_savings = 331199.9999999998 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 1766927.5567453643 - 203000.0 = 1563927.5567453643 currency",
+      "payback_years = investment / annual_savings = 203000.0 / 331199.9999999998 = 0.6129227053140099 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 1.6308160923325785 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "s1_carrier": "constant:kWh",
+     "s1_unit": "constant:kWh",
+     "s1_annual_before": "derived:{unit:spot_readings[0].value} * {unit:spot_readings[5].value} * {unit:equipment[0].operating_hours_per_year}",
+     "s1_annual_after": "derived:({unit:spot_readings[5].value} - {unit:spot_readings[9].value}) * {unit:spot_readings[0].value} * {unit:equipment[0].operating_hours_per_year} + {unit:spot_readings[8].value} * {unit:spot_readings[9].value} * {unit:equipment[0].operating_hours_per_year}",
+     "s1_price_per_unit": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Investment for VFDs on 4 fans: borrowed Rs 2.03 lakh from dpr-surat-textile-cluster-surat-vfdblower (8 VFDs); confirm with vendor quote",
+     "Measured confirmation of slow-speed fan kW (1.7 kW is a proposed spec, not measured)",
+     "Operating hours of fans assumed at 7,200 h/yr from unit equipment data (24 h x 300 days)"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Replace conventional stenters with energy-efficient hot-air stenters",
+    "technology": "process_equipment",
+    "calculator_name": null,
+    "description": "The unit runs 90 HP of stenter connected load at 24 h/day. Precedents show that replacing conventional hot-air stenters with energy-efficient designs cut actual load by roughly 30-37% per machine. The unit's own proposed energy per output for a new stenter is not given, so no saving is quantified here. Savings would be large (hundreds of thousands of kWh/yr for a 90 HP line) but the investment is high, with payback around 2.5 years in precedents.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-surat-textile-cluster-surat-6chamber",
+      "text": "Replacement of conventional 6-chamber stenter with energy efficient Hot Air Stenter Machine (6 chamber), Surat textile cluster\nCluster: surat-textile-cluster. Family: process_equipment (calculator specific_energy_reduction). Energy source: electricity.\nAnnual savings Rs 22.58 lakh, energy saved 403200 kWh/yr, investment Rs 56.56 lakh, payback 2.50 years.\nInputs: connected load kw 156 kW; baseline power kw 130 kW; proposed power kw 82 kW; proposed connected load kw 117 kW; number of chambers 6 chambers; operating hours per day 24 hours; operating days per year 350 days; baseline capacity meters per day 80000 meters/day",
+      "source_id": "dpr-surat-textile-cluster-surat-6chamber",
+      "source_type": "dpr",
+      "cluster": "surat-textile-cluster",
+      "technology": "process_equipment",
+      "score": 0.03903,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Surat_Textile_Cluster/surat_6Chamber.pdf",
+      "source_pages": [
+       11,
+       17,
+       26,
+       27,
+       29,
+       31
+      ]
+     },
+     {
+      "chunk_id": "dpr-surat-textile-cluster-surat-7chamber",
+      "text": "Replacement of conventional 7-chamber stenter with energy efficient hot air stenter (Surat textile cluster)\nCluster: surat-textile-cluster. Family: process_equipment (calculator specific_energy_reduction). Energy source: electricity.\nAnnual savings Rs 23.11 lakh, energy saved 412608 kWh/yr, investment Rs 60.60 lakh, payback 2.60 years.\nInputs: existing connected load hp 230 HP; existing connected load kw 173 kW; existing actual load kw 140 kW; proposed connected load kw 136 kW; proposed actual load kw 90.88 kW; power reduction pct 36 %; operating hours per day 24 hours/day; operating days per year 350 days/yr",
+      "source_id": "dpr-surat-textile-cluster-surat-7chamber",
+      "source_type": "dpr",
+      "cluster": "surat-textile-cluster",
+      "technology": "process_equipment",
+      "score": 0.03903,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Surat_Textile_Cluster/surat_7Chamber.pdf",
+      "source_pages": [
+       11,
+       17,
+       20,
+       22,
+       25,
+       26,
+       28,
+       30
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Vendor proposed power (kW) and connected load of replacement stenter",
+     "Measured actual running load (kW) of existing stenter at production",
+     "Production output (meters/day) of existing and proposed stenter",
+     "Number of chambers and operating days"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Heat recovery from stenter exhaust to preheat process air or water",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Stenter exhaust air carries heat out of the chambers. Economizer-type recovery has been applied to thermic fluid heaters and boilers in the Solapur textile cluster. Whether it applies here depends on the stenter's exhaust temperature and flow, and the unit's heating fuel, which are not in the data. No saving is quantified.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-economizer-boiler",
+      "text": "Waste Heat Recovery Through Economizer from Boiler (Solapur Textile Cluster)\nCluster: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: wood.\nAnnual savings Rs 1.14 lakh, energy saved 38 tonnes/yr, investment Rs 1.56 lakh, payback 1.37 years.\nInputs: installed capacity 2 tonne per hour; steam generated existing 1800 Kg/day; boiler operating hours 8 hr; id fan motor 10 hp; feed water pump 7.5 hp; wood consumption existing 480 Tonne per year; production 216 Tonne per year; wood consumption daily case1 800 kg/day",
+      "source_id": "dpr-solapur-textile-cluster-economizer-boiler",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.0322,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_Textile_Cluster/economizer_boiler.pdf",
+      "source_pages": [
+       10,
+       15,
+       16,
+       21,
+       23,
+       24,
+       26,
+       27,
+       29,
+       31
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-fluid-heater",
+      "text": "Waste heat recovery through economizer (2500 LPD) on wood-fired thermic fluid heater, Solapur textile cluster\nCluster: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: wood.\nAnnual savings Rs 75,000, energy saved 30 tonnes/year, investment Rs 1.29 lakh, payback 1.70 years.\nInputs: wood saving 30 tonnes/annum; wood cost 2500 rs/tonne; operating hours 8 hours; operating days 240 days; calorific value wood 3200 kCal/kg; wood consumption existing 144 Ton per year; production yarn dyeing 288 Ton per year; installed capacity tfh 300000 kCal/hr",
+      "source_id": "dpr-solapur-textile-cluster-fluid-heater",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03253,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_Textile_Cluster/fluid_heater.pdf",
+      "source_pages": [
+       10,
+       16,
+       17,
+       23,
+       25,
+       28,
+       29,
+       31,
+       33,
+       34
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Stenter exhaust air temperature and volumetric flow (m3/hr)",
+     "Heating fuel type, calorific value and cost, and heater efficiency",
+     "Operating hours per year of the stenter heating system",
+     "Temperature gain achievable for the incoming air or water"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Efficient motors on stenter exhaust fan drives (7.5 HP)",
+    "technology": "efficient_motor",
+    "calculator_name": null,
+    "description": "The fan drives are 7.5 HP motors drawing about 4.2 kW each. Replacing them with high-efficiency motors would cut losses at the same shaft output. The unit's motor efficiency and the target efficiency are not given, so no figure is quantified. Precedent replacements of rewound motors in the Ganjam cluster show modest savings. This is an adjacent measure to the fan speed reduction above and would apply to the fans that keep running at full speed.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+      "text": "Replacement of old rewound 40 HP common-shaft drive motor with energy efficient motor (Ganjam Rice Mill Cluster)\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 27,000, energy saved 6382 kWh/yr, investment Rs 73,000, payback 2.70 years.\nInputs: existing rated hp 40 HP; existing rated amps 52 A; existing speed 1440 rpm; existing efficiency 82.1 %; present power consumption 18.3 kW; proposed rated hp 40 HP; proposed rated amps 50 A; proposed speed 2955 rpm",
+      "source_id": "dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02924,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/02_Energy_efficient_motor_40_hp_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       21,
+       25,
+       26,
+       29,
+       31
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Nameplate efficiency and measured input kW of existing 7.5 HP fan motors",
+     "Quoted efficiency of the replacement high-efficiency motor",
+     "Number of fan motors and their operating hours"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data gaps: energy_bills is empty, so the bill could not be checked against the savings. The unit's fan count and kW are taken from spot readings (10 fans/stenter, 4.2 kW each, 300 working days, 24 h/day, Rs 4.6/kWh). Only one stenter is described; with 90 HP connected load, the unit may have more than one. Scale the fan-speed measure by the number of stenters once confirmed. The 1.7 kW slow-speed figure is a proposed spec and should be checked by measurement."
+  ]
+ },
+ "seconds": 77.11478012497537,
+ "cost_usd": 0.012932264999999998
+}

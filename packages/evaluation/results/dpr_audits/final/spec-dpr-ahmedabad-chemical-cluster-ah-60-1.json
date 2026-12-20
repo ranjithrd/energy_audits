@@ -1,0 +1,697 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-ahmedabad-chemical-cluster-ah-60-1",
+  "cluster": "ahmedabad-chemical-cluster",
+  "technology": "process_equipment",
+  "calculator_name": "specific_energy_reduction",
+  "baseline_fields": {
+   "moisture_content_conventional": 65.0,
+   "drying_time_conventional": 72.0,
+   "wood_consumption_hag": 70.0,
+   "wood_conventional_per_batch": 5040.0,
+   "sp_fuel_conventional": 3.94
+  },
+  "formula": "sp_fuel_saving = sp_fuel_conventional - sp_fuel_proposed\nannual_litres = batch_capacity_proposed * annual_operating_batches\nwood_energy_saved_tonnes = sp_fuel_saving * annual_litres / 1000\nannual_savings = 543 * avg_fuel_cost / 100000",
+  "annual_savings_value": 1629000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 3729000.0,
+  "payback_years": 2.29,
+  "irr": 0.2635,
+  "npv": 2182000.0,
+  "co2_savings_tonnes_per_year": 501.0,
+  "source_document": "Ahmedabad_Chemical_Cluster/Ah_60_1.pdf",
+  "source_page": 11,
+  "measure_title": "Membrane Filter Press (60 Plates) replacing conventional recess filter press",
+  "energy_source": "wood",
+  "roi": 0.2557,
+  "dscr": 1.79,
+  "annual_energy_savings_value": 543.0,
+  "annual_energy_savings_unit": "tonnes/year",
+  "inputs": [
+   {
+    "name": "installed_plates",
+    "value": 60.0,
+    "unit": "plates",
+    "role": "proposed",
+    "page": 33,
+    "quote": "Installed Capacity | Plates | 60",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 300.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 33,
+    "quote": "No of working days | Days | 300",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours",
+    "value": 12.0,
+    "unit": "hrs",
+    "role": "operating",
+    "page": 33,
+    "quote": "No of Operating Hours | Hrs. | 12",
+    "value_max": null
+   },
+   {
+    "name": "moisture_content_conventional",
+    "value": 65.0,
+    "unit": "% age",
+    "role": "baseline",
+    "page": 29,
+    "quote": "Moisture content in wet cake discharged from recess filter press | % age | 65",
+    "value_max": null
+   },
+   {
+    "name": "moisture_content_membrane",
+    "value": 38.0,
+    "unit": "% age",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Moisture content in wet cake discharged from membrane filter press | % age | 38",
+    "value_max": null
+   },
+   {
+    "name": "drying_time_conventional",
+    "value": 72.0,
+    "unit": "hrs/batch",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Drying time in conventional filter press | hrs/batch | 72",
+    "value_max": null
+   },
+   {
+    "name": "drying_time_membrane",
+    "value": 49.0,
+    "unit": "hrs/batch",
+    "role": "proposed",
+    "page": 32,
+    "quote": "Drying time in new membrane filter press | hrs/batch | 49",
+    "value_max": null
+   },
+   {
+    "name": "wood_consumption_hag",
+    "value": 70.0,
+    "unit": "Kg/hr",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Wood consumption in HAG | Kg/hr | 70",
+    "value_max": null
+   },
+   {
+    "name": "wood_conventional_per_batch",
+    "value": 5040.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Wood consumption in conventional filter press | kg/batch | 5040",
+    "value_max": null
+   },
+   {
+    "name": "wood_hag_after_membrane_per_batch",
+    "value": 3430.0,
+    "unit": "kg/batch",
+    "role": "proposed",
+    "page": 32,
+    "quote": "Wood consumption in HAG after 48 plate (1280 liter) filter press installation | kg/batch | 3430",
+    "value_max": null
+   },
+   {
+    "name": "sp_fuel_conventional",
+    "value": 3.94,
+    "unit": "kg/litre",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Sp. fuel consumption for conventional filter press | kg/litre | 3.94",
+    "value_max": null
+   },
+   {
+    "name": "sp_fuel_proposed",
+    "value": 2.68,
+    "unit": "kg/litre",
+    "role": "proposed",
+    "page": 32,
+    "quote": "Sp. fuel consumption for proposed filter press (2880 litre/batch) | kg/litre | 2.68",
+    "value_max": null
+   },
+   {
+    "name": "batch_capacity_proposed",
+    "value": 2880.0,
+    "unit": "litre/batch",
+    "role": "proposed",
+    "page": 32,
+    "quote": "Sp. fuel consumption for proposed filter press (2880 litre/batch)",
+    "value_max": null
+   },
+   {
+    "name": "annual_operating_batches",
+    "value": 150.0,
+    "unit": "Nos.",
+    "role": "operating",
+    "page": 32,
+    "quote": "Annual operating batches | Nos. | 150",
+    "value_max": null
+   },
+   {
+    "name": "annual_production_capacity",
+    "value": 432000.0,
+    "unit": "litre/annum",
+    "role": "operating",
+    "page": 32,
+    "quote": "Annual production capacity | litre/annum | 432000",
+    "value_max": null
+   },
+   {
+    "name": "avg_fuel_cost",
+    "value": 3000.0,
+    "unit": "rs/tonne",
+    "role": "price",
+    "page": 32,
+    "quote": "Average fuel cost | `/tonne | 3000",
+    "value_max": null
+   },
+   {
+    "name": "equipment_cost",
+    "value": 33.6,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Equipment cost | ` (in Lakh) | 33.60",
+    "value_max": null
+   },
+   {
+    "name": "erection_commissioning_cost",
+    "value": 3.36,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Erection & Commissioning cost | ` (in Lakh) | 3.36",
+    "value_max": null
+   },
+   {
+    "name": "other_misc_contingency",
+    "value": 0.33,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Other misc. cost (contingency) | ` (in Lakh) | 0.33",
+    "value_max": null
+   },
+   {
+    "name": "total_cost",
+    "value": 37.29,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Total cost | ` (in Lakh) | 37.29",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "75% of the project cost would be available as term loan",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "promoter's contribution works out to 25% of the project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Interest Rate | % | 10.00 | SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 33,
+    "quote": "Loan Tenure | Years | 5 | Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 33,
+    "quote": "Moratorium Period | Months | 6 | Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "O& M Costs | %( on Plant & Equip) | 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Annual Escalation | % | 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "St. line Depreciation | % | 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "IT Depreciation | % | 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Income Tax | % | 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The Net present value of the investment on project is at @ 10.00% interest",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 27,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "sp_fuel_saving",
+    "expression": "sp_fuel_conventional - sp_fuel_proposed",
+    "stated_result": 1.26,
+    "unit": "kg/litre",
+    "page": 32
+   },
+   {
+    "output": "annual_litres",
+    "expression": "batch_capacity_proposed * annual_operating_batches",
+    "stated_result": 432000.0,
+    "unit": "litre/annum",
+    "page": 32
+   },
+   {
+    "output": "wood_energy_saved_tonnes",
+    "expression": "sp_fuel_saving * annual_litres / 1000",
+    "stated_result": 543.0,
+    "unit": "tonnes/annum",
+    "page": 32
+   },
+   {
+    "output": "annual_savings",
+    "expression": "543 * avg_fuel_cost / 100000",
+    "stated_result": 16.29,
+    "unit": "lakh",
+    "page": 32
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "specific_energy_reduction",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "energy_unit": "kg wood",
+   "output_unit": "litre",
+   "baseline_energy_per_output": 3.94,
+   "proposed_energy_per_output": 2.68,
+   "annual_output": 432000.0,
+   "energy_cost_per_unit": 3.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-ahmedabad-chemical-cluster-ah-60-1",
+  "sector": "ahmedabad chemical",
+  "cluster": "ahmedabad-chemical-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "working_days",
+    "value": 300.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours",
+    "value": 12.0,
+    "unit": "hrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "moisture_content_conventional",
+    "value": 65.0,
+    "unit": "% age",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "drying_time_conventional",
+    "value": 72.0,
+    "unit": "hrs/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "wood_consumption_hag",
+    "value": 70.0,
+    "unit": "Kg/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "wood_conventional_per_batch",
+    "value": 5040.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "sp_fuel_conventional",
+    "value": 3.94,
+    "unit": "kg/litre",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_operating_batches",
+    "value": 150.0,
+    "unit": "Nos.",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_production_capacity",
+    "value": 432000.0,
+    "unit": "litre/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "avg_fuel_cost",
+    "value": 3000.0,
+    "unit": "rs/tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: installed_plates",
+    "value": 60.0,
+    "unit": "plates",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: moisture_content_membrane",
+    "value": 38.0,
+    "unit": "% age",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: drying_time_membrane",
+    "value": 49.0,
+    "unit": "hrs/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: wood_hag_after_membrane_per_batch",
+    "value": 3430.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: sp_fuel_proposed",
+    "value": 2.68,
+    "unit": "kg/litre",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: batch_capacity_proposed",
+    "value": 2880.0,
+    "unit": "litre/batch",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-ahmedabad-chemical-cluster-ah-60-1",
+  "measures": [
+   {
+    "title": "Membrane-assisted dewatering before wood-fired drying",
+    "technology": "process_equipment",
+    "calculator_name": "consumption_change",
+    "description": "Install membrane (plate) dewatering on the feed so that the batch enters drying at 38% moisture instead of 65%. Drying time falls from 72 to 49 hrs per batch, and wood per batch falls from 5,040 kg to 3,430 kg. The unit runs 150 batches/yr, so wood falls from 756 t to 514.5 t, a saving of about 241.5 t/yr. Batch capacity rises to 2,880 L, which matches the stated annual capacity of 432,000 L/yr. Savings are priced at Rs 3,000/t from the unit's avg_fuel_cost. Investment for the 60-plate membrane system has not been provided, so no payback is stated.",
+    "annual_savings_value": 724500.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "wood",
+      "s1_unit": "kg",
+      "s1_annual_before": 756000.0,
+      "s1_annual_after": 514500.0,
+      "s1_price_per_unit": 3.0,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 724500.0,
+      "annual_energy_savings_kwh": 0.0
+     },
+     "trace": [
+      "wood: (756000.0 - 514500.0) kg/yr x 3.0 per kg = 724500.0 per year",
+      "annual_cost_savings = sum of streams = 724500.0 (negative streams are added costs)"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "s1_carrier": "constant:wood",
+     "s1_unit": "constant:kg",
+     "s1_annual_before": "derived:{unit:spot_readings[5].value} * {unit:spot_readings[7].value}",
+     "s1_annual_after": "derived:{unit:spot_readings[13].value} * {unit:spot_readings[7].value}",
+     "s1_price_per_unit": "derived:{unit:spot_readings[9].value} / 1000"
+    },
+    "missing_inputs": [
+     "Installed cost of the 60-plate membrane dewatering system (needed for payback and NPV)",
+     "Confirmation that the proposed 3,430 kg/batch wood figure is measured, not design-stated",
+     "Confirmation of wood price (Rs 3,000/t) and whether the wood is purchased or self-sourced",
+     "Biomass (wood) CO2 emission factor and source, needed for co2_savings"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Flue-gas heat recovery to preheat drying or combustion air on the wood-fired dryer",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The wood-fired hot-air dryer exhausts flue gas at elevated temperature. An air preheater or recuperator can return part of that heat to combustion or drying air, which cuts wood use on each of the 150 batches per year. Savings cannot be quantified here because the unit gives no flue-gas temperature, flow or heater efficiency, and no temperature gain. Precedents show payback of about 1 to 2 years for this class of recovery.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "text": "Waste heat recovery from flue gas by air pre-heater (3 TPH, chapter and summary row)\nCluster manual: warangal-rice-mills-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Boiler flue gas exhausted at 170 C to chimney. Proposed: Air pre-heater recovering flue gas heat for combustion air.\nFigures are for one unit: annual savings Rs 97,237, investment Rs 2.00 lakh, payback 2.00 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg",
+      "source_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "source_type": "manual",
+      "cluster": "warangal-rice-mills-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03202,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Warangal_rice_mills_cluster/Warangal_Rice.pdf",
+      "source_pages": [
+       63,
+       64,
+       65,
+       73
+      ]
+     },
+     {
+      "chunk_id": "dpr-morbi-cermaic-cluster-mrv-crm13",
+      "text": "Waste heat recovery in roller kiln using a recuperator to preheat combustion air (Morbi ceramic cluster)\nCluster: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: natural_gas.\nAnnual savings Rs 10.44 lakh, energy saved 69620 SCM/yr, investment Rs 8.46 lakh, payback 0.80 years.\nInputs: flue gas flow rate 3365 m3/hr; combustion air flow rate 2968 m3/hr; inlet combustion air temperature existing 40 \u00b0C; inlet combustion air temperature proposed 180 \u00b0C; outlet flue gas temperature existing 249 \u00b0C; outlet flue gas temperature proposed 125 \u00b0C; recuperator heat transfer area 32 m2; overall heat transfer coefficient 52 KCal/m2-hr-0C",
+      "source_id": "dpr-morbi-cermaic-cluster-mrv-crm13",
+      "source_type": "dpr",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03151,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Cermaic_Cluster/MRV_CRM13.pdf",
+      "source_pages": [
+       10,
+       20,
+       22,
+       25,
+       26,
+       27,
+       32,
+       36
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas outlet temperature and flow (m3/hr) at the wood-fired dryer stack",
+     "Inlet ambient or drying air temperature and the target preheat temperature",
+     "Heater (furnace) efficiency and wood calorific value (kcal/kg)",
+     "Operating hours per year on the dryer (150 batches x 72 hrs baseline)",
+     "Installation cost estimate for the recuperator or air preheater"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Gasifier or briquette fuel switch for the batch dryer heat source",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "The dryer consumes wood at Rs 3,000/t. Precedents show that a gasifier or briquette heat source can deliver the same heat at lower fuel cost, or with better efficiency. Gasifier precedents report payback of about 1 to 2.6 years. This cannot be quantified because the unit gives no heater efficiency, no fuel calorific value and no fuel price for alternative fuel, so the fuel_switch calculator cannot run.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-09-wood-gasifier-aluminium-600kg-jagadhri-cluster",
+      "text": "Wood Gasifier for Aluminium Melting (600 kg)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: furnace_oil (replaced by wood chips; electricity added).\nAnnual savings Rs 9.74 lakh, energy saved 75 kilolitre/year, investment Rs 16.38 lakh, payback 1.68 years.\nInputs: fo base consumption 75 kilolitre/year; grid electricity base 80 MWh/annum; wood consumption typical unit 300 tonne/annum; production typical unit 600 tons; pit furnace efficiency dharam 12.5 %; batch size kg 600 kg/batch; fo per batch 75 liter/batch; fo price per litre 25 `/liter",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-09-wood-gasifier-aluminium-600kg-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.02626,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/09_Wood_gasifier_aluminium_600kg_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       16,
+       18,
+       21,
+       24,
+       26,
+       27,
+       32,
+       33,
+       35,
+       36
+      ]
+     },
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-14-wood-gasifier-for-oil-fired-brass-melting-furnace-jagadhri-cluster",
+      "text": "Wood gasifier replacing furnace oil in brass melting pit furnace (600 kg/batch)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: furnace oil (replaced by wood chips).\nAnnual savings Rs 6.28 lakh, energy saved 62.4 tonne/annum, investment Rs 16.38 lakh, payback 2.61 years.\nInputs: pit furnace capacity 600 kg/batch; brass melted per batch 600 kg/batch; furnace oil per batch 65 kg/batch; melting temperature 970 \u00b0C; pit furnace efficiency 10.81 % age; furnace oil calorific value 10500 kCal/kg; heat output baseline 72888 kCal/Batch; heat input baseline 674265 kCal/Batch",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-14-wood-gasifier-for-oil-fired-brass-melting-furnace-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.02837,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/14_wood_gasifier_for_oil_fired_Brass_melting_furnace_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       19,
+       22,
+       25,
+       27,
+       28,
+       31,
+       33,
+       34,
+       36
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Current dryer heater efficiency (%) and wood calorific value (kcal/kg)",
+     "Alternative fuel options (briquette, agri-residue, gasifier wood chips) with price per unit and calorific value",
+     "Installation cost estimate for the gasifier or briquette burner"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data gaps: the unit has no energy_bills or tariffs, and no equipment list beyond the spot readings. Wood cost is taken from avg_fuel_cost (Rs 3,000/t), and the wood saving is priced from that figure only. The proposed membrane spec (60 plates, 2,880 L/batch) comes from the vendor spec. Investment is not given, so no payback or CO2 figure has been computed. Wood is a biomass fuel, so a CO2 factor is needed before co2_savings can run."
+  ]
+ },
+ "seconds": 42.45556254219264,
+ "cost_usd": 0.007503125
+}

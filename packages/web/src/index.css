@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@font-face { font-family: "Nacelle"; font-weight: 300; src: local("Nacelle Light"), url("/fonts/Nacelle-Light.otf") format("opentype"); font-display: swap; }
+@font-face { font-family: "Nacelle"; font-weight: 400; src: local("Nacelle"), url("/fonts/Nacelle-Regular.otf") format("opentype"); font-display: swap; }
+@font-face { font-family: "Nacelle"; font-weight: 600; src: local("Nacelle SemiBold"), url("/fonts/Nacelle-SemiBold.otf") format("opentype"); font-display: swap; }
+@font-face { font-family: "Nacelle"; font-weight: 700; src: local("Nacelle Bold"), url("/fonts/Nacelle-Bold.otf") format("opentype"); font-display: swap; }
+
+/* Swiss: paper, ink, one signal red, hairline rules. */
+@theme {
+  --font-sans: "Nacelle", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+  --color-paper: #f7f6f2;
+  --color-ink: #111111;
+  --color-muted: #6b6b66;
+  --color-rule: #d9d7d0;
+  --color-signal: #e2231a;
+  --color-calc: #111111;
+  --color-est: #b4690e;
+  --color-ind: #8a8a85;
+}
+
+html, body, #root { height: 100%; }
+body { @apply bg-paper text-ink font-sans antialiased; font-feature-settings: "tnum" 1; }
+
+.label { @apply text-[11px] uppercase tracking-[0.12em] text-ink font-semibold; }
+.rule { @apply border-rule; }
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise 0.35s ease-out both; }
+@keyframes pulse-dot { 0%, 100% { opacity: 0.25 } 50% { opacity: 1 } }
+.pulse-dot { animation: pulse-dot 1.2s ease-in-out infinite; }

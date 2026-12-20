@@ -1,0 +1,892 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-east-and-west-godavari-refractories-cluster-09-tunnel-kiln-50-tpd-gadavari-refract-cluster",
+  "cluster": "east-and-west-godavari-refractories-cluster",
+  "technology": "kiln_process_change",
+  "calculator_name": "specific_energy_reduction",
+  "baseline_fields": {
+   "dd_designed_capacity": 200.0,
+   "dd_production_per_batch": 180.0,
+   "dd_coal_per_batch": 280.0,
+   "coal_calorific_value": 4200.0,
+   "dd_kiln_efficiency": 15.0,
+   "dd_coal_annual_typical_unit": 1500.0,
+   "dd_electricity_annual_typical_unit": 17695.0
+  },
+  "formula": "coal_saving_per_batch = dd_coal_per_batch - tk_coal_per_batch\nannual_coal_saving = coal_saving_per_batch * batches_per_year\ncoal_cost_saving_per_batch = coal_saving_per_batch * coal_price / 100000\nmonetary_benefit_per_batch = coal_cost_saving_per_batch - electricity_cost_per_batch\nannual_savings = monetary_benefit_per_batch * batches_per_year",
+  "annual_savings_value": 9065000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 26050000.0,
+  "payback_years": 2.87,
+  "irr": 0.2045,
+  "npv": 11236000.0,
+  "co2_savings_tonnes_per_year": 3757.0,
+  "source_document": "East_and_West_Godavari_refractories_cluster/09_Tunnel_Kiln_50_TPD_Gadavari_Refract_cluster.pdf",
+  "source_page": 11,
+  "measure_title": "Installation of 50 TPD Tunnel Kiln in place of Down Draft (DD) kilns, East & West Godavari Refractories Cluster",
+  "energy_source": "coal",
+  "roi": 0.21,
+  "dscr": 1.6,
+  "annual_energy_savings_value": 2088.0,
+  "annual_energy_savings_unit": "tons/annum",
+  "inputs": [
+   {
+    "name": "tunnel_kiln_capacity",
+    "value": 50.0,
+    "unit": "TPD",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Capacity TPD 50",
+    "value_max": null
+   },
+   {
+    "name": "dd_designed_capacity",
+    "value": 200.0,
+    "unit": "tons/batch",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Designed capacity :200 Tons",
+    "value_max": null
+   },
+   {
+    "name": "dd_production_per_batch",
+    "value": 180.0,
+    "unit": "tons/batch",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Production : 180 tons",
+    "value_max": null
+   },
+   {
+    "name": "dd_coal_per_batch",
+    "value": 280.0,
+    "unit": "tons/batch",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Coal consumption : 280 tons",
+    "value_max": null
+   },
+   {
+    "name": "dd_batch_duration",
+    "value": 15.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 17,
+    "quote": "Duration of the batch : 15-18 days",
+    "value_max": 18.0
+   },
+   {
+    "name": "dd_excess_air",
+    "value": 30.0,
+    "unit": "%",
+    "role": "operating",
+    "page": 17,
+    "quote": "Excess air measured : 30%",
+    "value_max": null
+   },
+   {
+    "name": "coal_calorific_value",
+    "value": 4200.0,
+    "unit": "kcal/kg",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Calorific value of coal : 4200 kcal/kg",
+    "value_max": null
+   },
+   {
+    "name": "dd_kiln_efficiency",
+    "value": 15.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Padma Sree Refractories 1500 17695 15",
+    "value_max": null
+   },
+   {
+    "name": "dd_coal_annual_typical_unit",
+    "value": 1500.0,
+    "unit": "Tons",
+    "role": "baseline",
+    "page": 15,
+    "quote": "Coal (Tons) 1500 17695 800",
+    "value_max": null
+   },
+   {
+    "name": "dd_electricity_annual_typical_unit",
+    "value": 17695.0,
+    "unit": "kWh",
+    "role": "baseline",
+    "page": 15,
+    "quote": "Electricity (kWh) ... 17695",
+    "value_max": null
+   },
+   {
+    "name": "tk_coal_per_batch",
+    "value": 140.82,
+    "unit": "tons/batch",
+    "role": "proposed",
+    "page": 30,
+    "quote": "Fuel consumption for same production Tons/batch 140.82",
+    "value_max": null
+   },
+   {
+    "name": "tk_efficiency",
+    "value": 35.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 30,
+    "quote": "Efficiency of tunnel kiln %age 35.00%",
+    "value_max": null
+   },
+   {
+    "name": "tk_coal_per_day",
+    "value": 39.12,
+    "unit": "ton/day",
+    "role": "proposed",
+    "page": 30,
+    "quote": "Coal required in tunnel kiln ton/day 39.12",
+    "value_max": null
+   },
+   {
+    "name": "heat_required_per_kg",
+    "value": 1150.0,
+    "unit": "kcal/kg",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Energy Consumption Kcal/kg of product 1150",
+    "value_max": null
+   },
+   {
+    "name": "tk_process_time_ambient_to_1200C",
+    "value": 24.0,
+    "unit": "Hrs",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Process time-Ambient to 1200C Hrs 24",
+    "value_max": null
+   },
+   {
+    "name": "batches_per_year",
+    "value": 15.0,
+    "unit": "batches/year",
+    "role": "operating",
+    "page": 30,
+    "quote": "No. of batches batches/year 15",
+    "value_max": null
+   },
+   {
+    "name": "coal_price",
+    "value": 4500.0,
+    "unit": "Rs./Ton",
+    "role": "price",
+    "page": 30,
+    "quote": "Cost of coal Rs./Ton 4500",
+    "value_max": null
+   },
+   {
+    "name": "electricity_cost_per_batch",
+    "value": 0.22,
+    "unit": "lakh/batch",
+    "role": "price",
+    "page": 24,
+    "quote": "total cost electricity consumption is ` 0.22 lakh/batch.",
+    "value_max": null
+   },
+   {
+    "name": "equipment_life",
+    "value": 20.0,
+    "unit": "years",
+    "role": "other",
+    "page": 23,
+    "quote": "The life of the Tunnel kiln is considered at 20 years.",
+    "value_max": null
+   },
+   {
+    "name": "Equipment cost (tunnel kiln incl. taxes)",
+    "value": 255.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Equipment cost ` (in Lakh) 255.50",
+    "value_max": null
+   },
+   {
+    "name": "Other misc. cost",
+    "value": 5.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Other misc. cost ` (in Lakh) 5.0",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 260.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Total cost ` (in Lakh) 260.50",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 14,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "Interest Rate % 10.00",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 7.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 31,
+    "quote": "Loan Tenure Years 7 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 31,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "O& M Costs %( on Plant & Equip) 4.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "Annual Escalation % 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "St. line Depreciation % 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "IT Depreciation % 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "Income Tax % 33.99 Income Tax Act 2008-09",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The Net present value of the investment at 10.0% interest rate",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 10.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 32,
+    "quote": "Particulars / Years 1 2 3 4 5 6 7 8 9 10",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "coal_saving_per_batch",
+    "expression": "dd_coal_per_batch - tk_coal_per_batch",
+    "stated_result": 139.18,
+    "unit": "tons/batch",
+    "page": 30
+   },
+   {
+    "output": "annual_coal_saving",
+    "expression": "coal_saving_per_batch * batches_per_year",
+    "stated_result": 2088.0,
+    "unit": "tons/annum",
+    "page": 24
+   },
+   {
+    "output": "coal_cost_saving_per_batch",
+    "expression": "coal_saving_per_batch * coal_price / 100000",
+    "stated_result": null,
+    "unit": "lakh/batch",
+    "page": 30
+   },
+   {
+    "output": "monetary_benefit_per_batch",
+    "expression": "coal_cost_saving_per_batch - electricity_cost_per_batch",
+    "stated_result": 6.04,
+    "unit": "lakh/batch",
+    "page": 30
+   },
+   {
+    "output": "annual_savings",
+    "expression": "monetary_benefit_per_batch * batches_per_year",
+    "stated_result": 90.65,
+    "unit": "lakh/annum",
+    "page": 30
+   }
+  ],
+  "flags": [
+   "note: conflict process_downtime: 0.0 not on page 11",
+   "note: conflict loan_tenure: 7.0 not on page 14"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "coal",
+   "s1_unit": "tons",
+   "s1_annual_before": 4200.0,
+   "s1_annual_after": 2112.2999999999997,
+   "s1_price_per_unit": 4500.0,
+   "s2_carrier": "electricity_cost",
+   "s2_unit": "lakh",
+   "s2_annual_before": 0.0,
+   "s2_annual_after": 3.3,
+   "s2_price_per_unit": 100000.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-east-and-west-godavari-refractories-cluster-09-tunnel-kiln-50-tpd-gadavari-refract-cluster",
+  "sector": "east and west godavari refractories",
+  "cluster": "east-and-west-godavari-refractories-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "dd_designed_capacity",
+    "value": 200.0,
+    "unit": "tons/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dd_production_per_batch",
+    "value": 180.0,
+    "unit": "tons/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dd_coal_per_batch",
+    "value": 280.0,
+    "unit": "tons/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dd_batch_duration",
+    "value": 15.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dd_excess_air",
+    "value": 30.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coal_calorific_value",
+    "value": 4200.0,
+    "unit": "kcal/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dd_kiln_efficiency",
+    "value": 15.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dd_coal_annual_typical_unit",
+    "value": 1500.0,
+    "unit": "Tons",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dd_electricity_annual_typical_unit",
+    "value": 17695.0,
+    "unit": "kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "batches_per_year",
+    "value": 15.0,
+    "unit": "batches/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coal_price",
+    "value": 4500.0,
+    "unit": "Rs./Ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_cost_per_batch",
+    "value": 0.22,
+    "unit": "lakh/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: tunnel_kiln_capacity",
+    "value": 50.0,
+    "unit": "TPD",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: tk_coal_per_batch",
+    "value": 140.82,
+    "unit": "tons/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: tk_efficiency",
+    "value": 35.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: tk_coal_per_day",
+    "value": 39.12,
+    "unit": "ton/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: heat_required_per_kg",
+    "value": 1150.0,
+    "unit": "kcal/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: tk_process_time_ambient_to_1200C",
+    "value": 24.0,
+    "unit": "Hrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: equipment_life",
+    "value": 20.0,
+    "unit": "years",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-east-and-west-godavari-refractories-cluster-09-tunnel-kiln-50-tpd-gadavari-refract-cluster",
+  "measures": [
+   {
+    "title": "Replace down-draught batch kiln with 50 TPD tunnel kiln (proposed spec)",
+    "technology": "kiln_process_change",
+    "calculator_name": "specific_energy_reduction",
+    "description": "Replace the existing batch kiln (15-day batch, ~280 t coal per 180 t batch, ~15% kiln efficiency, 30% excess air) with a 50 TPD tunnel kiln per the proposed spec (140.82 t coal per batch, 35% efficiency, 1150 kcal/kg heat requirement, 24 h ambient-to-1200C cycle). Saving is computed on the unit's typical annual output (1500 t coal bill / existing 1.556 t coal per t product = ~964 t product/yr) at Rs 4500/t coal. Figure is the coal-cost saving only; electricity change not included. The spot-reading batch coal figure (~4,200 t/yr) does not match the 1,500 t annual coal bill, so the output basis was anchored to the bill; confirm the actual annual output and coal use.",
+    "annual_savings_value": 3355232.142857143,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-13-low-thermal-mass-kiln-cars-in-tunnel-kil",
+      "text": "Low thermal mass kiln cars in tunnel kiln (sanitary wares)\nCluster manual: morbi-cermaic-cluster. Family: kiln_process_change (calculator specific_energy_reduction). Existing: Heavy refractory brick kiln cars. Proposed: Low thermal mass cars (weight reduced by 23-24%).\nFigures are for one unit: annual savings Rs 5.50 lakh to Rs 6.80 lakh, investment Rs 16.00 lakh to Rs 20.00 lakh, payback 0.58 years to 2.67 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-13-low-thermal-mass-kiln-cars-in-tunnel-kil",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "kiln_process_change",
+      "score": 0.03125,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       64,
+       76,
+       85
+      ]
+     },
+     {
+      "chunk_id": "dpr-morbi-cermaic-cluster-mrv-crm10",
+      "text": "Use of Low Thermal Mass Cars in Tunnel Kiln\nCluster: morbi-cermaic-cluster. Family: kiln_process_change (calculator specific_energy_reduction). Energy source: natural_gas.\nAnnual savings Rs 7.51 lakh, energy saved 50076 SCM/year, investment Rs 21.96 lakh, payback 2.92 years.\nInputs: kiln car weight existing 465 kg; kiln car weight proposed 358 kg; gas consumption car existing 680 SCM/day; gas consumption car proposed 524 SCM/day; working days 321 days/year; gross calorific value 8800 kCal/SCM; specific heat combustion air 0.22 kCal/kg0C; heat gain car existing 5.98455e+06 kCal/day",
+      "source_id": "dpr-morbi-cermaic-cluster-mrv-crm10",
+      "source_type": "dpr",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "kiln_process_change",
+      "score": 0.03227,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Morbi_Cermaic_Cluster/MRV_CRM10.pdf",
+      "source_pages": [
+       10,
+       22,
+       23,
+       24,
+       25,
+       27,
+       29,
+       30
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "specific_energy_reduction",
+     "inputs": {
+      "energy_unit": "tonne coal",
+      "output_unit": "tonne product",
+      "baseline_energy_per_output": 1.5555555555555556,
+      "proposed_energy_per_output": 0.7823333333333333,
+      "annual_output": 964.2857142857142,
+      "energy_cost_per_unit": 4500.0
+     },
+     "outputs": {
+      "annual_energy_savings": 745.6071428571429,
+      "annual_cost_savings": 3355232.142857143
+     },
+     "trace": [
+      "saving_per_tonne product = 1.5555555555555556 - 0.7823333333333333 = 0.7732222222222223 tonne coal",
+      "annual_energy_savings = 0.7732222222222223 * annual_output 964.2857142857142 = 745.6071428571429 tonne coal/year",
+      "annual_cost_savings = 745.6071428571429 * 4500.0 = 3355232.142857143 currency/year"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "energy_unit": "constant:tonne coal",
+     "output_unit": "constant:tonne product",
+     "baseline_energy_per_output": "derived:{unit:spot_readings[2].value} / {unit:spot_readings[1].value}",
+     "proposed_energy_per_output": "derived:{unit:spot_readings[13].value} / {unit:spot_readings[1].value}",
+     "annual_output": "derived:{unit:spot_readings[7].value} / ({unit:spot_readings[2].value} / {unit:spot_readings[1].value})",
+     "energy_cost_per_unit": "unit:spot_readings[10].value"
+    },
+    "missing_inputs": [
+     "Investment cost for 50 TPD tunnel kiln (no precedent corpus case found for a full tunnel kiln investment; finance_metrics not run)",
+     "Confirmed annual production (t/yr) and annual coal consumption; spot batch data (280 t coal/180 t batch, 15 batches/yr) implies ~4,200 t coal/yr vs 1,500 t bill",
+     "Confirmation that the proposed-spec 35% efficiency is achievable at this site",
+     "CO2 factor for coal not sourced, so no co2_savings run"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Recover tunnel/kiln cooling-zone hot air for combustion air or charge preheat",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Cooling-zone exhaust air at about 115-130 C is normally vented. Ducting it to the combustion air blower or into a small preheat chamber for the kiln charge recovers sensible heat. Precedents in Morbi tunnel kilns show payback under about 1.2 years. Not quantified: the unit gives no air flow, temperature gain or cooling-zone data for the waste_heat_recovery calculator.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-15-use-of-hot-air-of-tunnel-kiln-cooling-zo",
+      "text": "Use of hot air of tunnel kiln cooling zone as combustion air\nCluster manual: morbi-cermaic-cluster. Family: kiln_process_change (calculator specific_energy_reduction). Existing: Hot cooling zone air (115-130 C) exhausted to atmosphere. Proposed: Suction of combustion air blower extended to final cooling zone.\nFigures are for one unit: annual savings Rs 80,000 to Rs 4.00 lakh, investment Rs 50,000 to Rs 60,000, payback 0.17 years to 1.00 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-15-use-of-hot-air-of-tunnel-kiln-cooling-zo",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "kiln_process_change",
+      "score": 0.03175,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       65,
+       77,
+       86
+      ]
+     },
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-16-use-of-hot-air-of-final-cooling-zone-of-",
+      "text": "Use of hot air of final cooling zone of tunnel kiln for preheating input material\nCluster manual: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Hot air from final cooling zone (113-130 C) exhausted to atmosphere. Proposed: Small chamber where cooling zone hot air preheats kiln input material.\nFigures are for one unit: annual savings Rs 3.50 lakh to Rs 5.81 lakh, investment Rs 3.50 lakh to Rs 6.50 lakh, payback 0.58 years to 1.17 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-16-use-of-hot-air-of-final-cooling-zone-of-",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03279,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       65,
+       66,
+       77,
+       86
+      ]
+     },
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-14-recuperator-in-tunnel-kiln-preheating-co",
+      "text": "Recuperator in tunnel kiln preheating combustion air with smoke air (sanitary wares)\nCluster manual: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Tunnel kiln smoke air exhausted to atmosphere. Proposed: Recuperator preheating combustion air.\nFigures are for one unit: annual savings Rs 50,000 to Rs 4.50 lakh, investment Rs 89,000 to Rs 5.30 lakh, payback 0.58 years to 1.17 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-14-recuperator-in-tunnel-kiln-preheating-co",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03128,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       64,
+       77,
+       85
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Cooling-zone exhaust air flow (m3/hr or kg/hr)",
+     "Cooling-zone exhaust temperature and target combustion-air or charge temperature",
+     "Operating hours per year of kiln",
+     "Fuel calorific value and cost per unit for the fuel displaced"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Recuperator on kiln flue gas to preheat combustion air",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Flue gas leaves the kiln at high temperature. A recuperator on the flue stream can preheat the combustion air and cut the fuel needed per tonne. Precedents in ceramic tunnel and roller kilns report payback of about 0.6 to 1.2 years. The unit has no flue gas flow, temperature or heat-transfer-area data, so the saving is not quantified.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-14-recuperator-in-tunnel-kiln-preheating-co",
+      "text": "Recuperator in tunnel kiln preheating combustion air with smoke air (sanitary wares)\nCluster manual: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Tunnel kiln smoke air exhausted to atmosphere. Proposed: Recuperator preheating combustion air.\nFigures are for one unit: annual savings Rs 50,000 to Rs 4.50 lakh, investment Rs 89,000 to Rs 5.30 lakh, payback 0.58 years to 1.17 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-14-recuperator-in-tunnel-kiln-preheating-co",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03128,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       64,
+       77,
+       85
+      ]
+     },
+     {
+      "chunk_id": "dpr-morbi-cermaic-cluster-mrv-crm13",
+      "text": "Waste heat recovery in roller kiln using a recuperator to preheat combustion air (Morbi ceramic cluster)\nCluster: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: natural_gas.\nAnnual savings Rs 10.44 lakh, energy saved 69620 SCM/yr, investment Rs 8.46 lakh, payback 0.80 years.\nInputs: flue gas flow rate 3365 m3/hr; combustion air flow rate 2968 m3/hr; inlet combustion air temperature existing 40 \u00b0C; inlet combustion air temperature proposed 180 \u00b0C; outlet flue gas temperature existing 249 \u00b0C; outlet flue gas temperature proposed 125 \u00b0C; recuperator heat transfer area 32 m2; overall heat transfer coefficient 52 KCal/m2-hr-0C",
+      "source_id": "dpr-morbi-cermaic-cluster-mrv-crm13",
+      "source_type": "dpr",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.032,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Cermaic_Cluster/MRV_CRM13.pdf",
+      "source_pages": [
+       10,
+       20,
+       22,
+       25,
+       26,
+       27,
+       32,
+       36
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas flow (m3/hr) and exit temperature at kiln stack",
+     "Combustion air flow and ambient temperature",
+     "Recuperator heat transfer area and overall heat transfer coefficient (or vendor quote)",
+     "Kiln fuel type, calorific value and cost per unit"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Improve kiln wall and roof insulation (heat loss reduction)",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "Kiln shell and hot-face losses on batch and tunnel kilns are significant. Precedents report that insulation upgrades on lime and ceramic kilns cut fuel use by about 2-3% with paybacks under about 1.7 years. Applicable to the existing kiln and the proposed tunnel kiln's refractory design. Not quantified: the unit gives no surface area, surface temperatures or insulation data.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-05-improvement-in-kiln-insulation",
+      "text": "Improvement in kiln insulation\nCluster manual: morbi-cermaic-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Kiln surface heat loss due to poor insulation (20.28% of heat supplied). Proposed: Improved kiln, spray dryer and hot surface insulation.\nFigures are for one unit: annual savings Rs 60,000 to Rs 15.00 lakh, investment Rs 2.00 lakh to Rs 30.00 lakh, payback 1.67 years to 3.00 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-05-improvement-in-kiln-insulation",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "insulation",
+      "score": 0.03872,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       59,
+       75,
+       80
+      ]
+     },
+     {
+      "chunk_id": "dpr-jodhpur-lime-kiln-cluster-09-en-cost-saving-by-kiln-insulation-improvement-for-30tpd-capacity-kiln-jodhpur-cluster",
+      "text": "Energy efficiency improvement by kiln insulation (30 TPD quicklime kiln), Jodhpur Limestone SME Cluster\nCluster: jodhpur-lime-kiln-cluster. Family: insulation (calculator insulation_heat_loss). Energy source: coal.\nAnnual savings Rs 5.50 lakh, energy saved 84 MT/yr, investment Rs 2.40 lakh, payback 0.33 years.\nInputs: baseline fuel consumption 2400 MT/yr; proposed fuel consumption 2300 MT/yr; energy saving potential pct 3.5 %; pet coke price 7000 Rs/MT; kiln internal diameter 1850 mm; kiln outer diameter 2950 mm; kiln production 30 MT/Day; firing zone temperature 1200 \u00b0C",
+      "source_id": "dpr-jodhpur-lime-kiln-cluster-09-en-cost-saving-by-kiln-insulation-improvement-for-30tpd-capacity-kiln-jodhpur-cluster",
+      "source_type": "dpr",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "insulation",
+      "score": 0.03128,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Jodhpur_lime_kiln_cluster/09_En_cost_saving_by_kiln_insulation_improvement_for_30tpd_capacity_kiln_Jodhpur_cluster.pdf",
+      "source_pages": [
+       11,
+       12,
+       16,
+       24,
+       26,
+       27,
+       30,
+       32
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Kiln external surface area and surface temperature profile",
+     "Ambient temperature",
+     "Existing refractory and insulation thickness and conductivity",
+     "Operating hours per year and fuel cost per unit"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Reduce kiln excess air from 30% toward 15-20% with combustion control",
+    "technology": "boiler_thermal",
+    "calculator_name": null,
+    "description": "The existing kiln runs at 30% excess air. Lowering excess air through an O2 trim or damper control reduces flue-gas loss and coal per batch. Precedent: an O2 controller that cut flue O2 from about 13% to 5-7% raised efficiency from 61% to 70%. Not quantified for the kiln: the boiler_combustion calculator is for boilers, and the kiln's flue O2, flue temperature and stack loss are not given.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-muzaffarnagar-paper-cluster-01-boiler-efficiency-improvement-flue-gas-o",
+      "text": "Boiler Efficiency Improvement (flue gas oxygen control)\nCluster manual: muzaffarnagar-paper-cluster. Family: boiler_thermal (calculator boiler_combustion). Existing: Boiler running with flue gas O2 about 13%, efficiency 61.1%. Proposed: Flue gas oxygen controller (O2 sensor with PID) with combustion control loop, O2 5-7%, efficiency 70%.\nFigures are for one unit: annual savings Rs 44.69 lakh, investment Rs 30.25 lakh, payback 0.68 years.\nInputs: number of units 29 units; installed capacity 542700 MTPA; total energy consumption 102645 MTOE; cumulative power generation capacity 68.3 MW; specific electricity consumption 550 kWh/MT; specific fuel consumption 10.13 GJ/MT; electricity tariff 3 Rs/kWh; coal price 2770 Rs/MT",
+      "source_id": "manual-muzaffarnagar-paper-cluster-01-boiler-efficiency-improvement-flue-gas-o",
+      "source_type": "manual",
+      "cluster": "muzaffarnagar-paper-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03279,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Muzaffarnagar_paper_cluster/Muzaffarnagar_Paper.pdf",
+      "source_pages": [
+       47,
+       48,
+       49,
+       90,
+       91,
+       97
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Kiln flue gas O2 and flue gas temperature (flue gas analysis)",
+     "Stack loss or flue gas flow",
+     "Coal calorific value (given: 4200 kcal/kg) and coal cost per tonne (given: Rs 4500/t)",
+     "Target excess air achievable for the kiln design"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: the unit has no energy bills, equipment list or tariff entries. Spot readings conflict: batch-based coal (280 t/batch x 15 batches = ~4,200 t/yr) versus the stated typical annual coal of 1,500 t. The quantified saving uses the 1,500 t bill basis. Electricity is 17,695 kWh/yr (~Rs 0.22 lakh/batch) with no equipment data, so no electrical measure was quantified; a motor/fan audit would need the kiln fan and blower kW and hours. Precedent cases used for the kiln measure are cluster manuals/DPRs from Morbi ceramics and are not kiln-specific."
+  ]
+ },
+ "seconds": 133.13475774996914,
+ "cost_usd": 0.021608589999999997
+}

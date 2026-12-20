@@ -1,0 +1,879 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-divided-blast-cupola-furnace-batala-jlndr-ludh-fdry-cluster",
+  "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+  "technology": "kiln_process_change",
+  "calculator_name": "specific_energy_reduction",
+  "baseline_fields": {
+   "coal_consumption_existing": 500.0,
+   "raw_material_rejection_existing": 140.0,
+   "cost_per_batch_existing": 7500.0,
+   "annual_production_cost_existing": 18.75,
+   "raw_material_existing": 2.14,
+   "annual_production": 500.0
+  },
+  "formula": "coal_saving_cost = coal_savings_tonne * coal_price / 100000\nrejected_material_saving_cost = rejected_material_saving * batches_per_year / 100000\nannual_savings = coal_saving_cost + rejected_material_saving_cost\nsimple_payback = investment / annual_savings",
+  "annual_savings_value": 395000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 664000.0,
+  "payback_years": 1.68,
+  "irr": 0.4175,
+  "npv": 792000.0,
+  "co2_savings_tonnes_per_year": 25.0,
+  "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/Divided_blast_cupola_furnace_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+  "source_page": 11,
+  "measure_title": "Replacement of conventional cupola furnace with Divided Blast Cupola Furnace (DBC)",
+  "energy_source": "coal",
+  "roi": 0.2701,
+  "dscr": 2.45,
+  "annual_energy_savings_value": 25.0,
+  "annual_energy_savings_unit": "tonne/yr",
+  "inputs": [
+   {
+    "name": "coal_consumption_existing",
+    "value": 500.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Coal Consumption (` 15/Kg) Kg/batch 500 400",
+    "value_max": null
+   },
+   {
+    "name": "coal_consumption_proposed",
+    "value": 400.0,
+    "unit": "kg/batch",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Coal Consumption (` 15/Kg) Kg/batch 500 400",
+    "value_max": null
+   },
+   {
+    "name": "coal_price",
+    "value": 15000.0,
+    "unit": "Rs/tonne",
+    "role": "price",
+    "page": 33,
+    "quote": "Cost of Coal `/Tonne 15000",
+    "value_max": null
+   },
+   {
+    "name": "batches_per_year",
+    "value": 250.0,
+    "unit": "batches/year",
+    "role": "operating",
+    "page": 33,
+    "quote": "No. of batches Batches/ year 250",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 250.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 33,
+    "quote": "No. of Operating Days Days 250",
+    "value_max": null
+   },
+   {
+    "name": "shifts_hours",
+    "value": 1.0,
+    "unit": "shift/8 hours",
+    "role": "operating",
+    "page": 33,
+    "quote": "No. of Shifts/ Hours No. / Hours 1/8",
+    "value_max": null
+   },
+   {
+    "name": "raw_material_rejection_existing",
+    "value": 140.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Raw Material rejection Kg/batch 140 100",
+    "value_max": null
+   },
+   {
+    "name": "raw_material_rejection_proposed",
+    "value": 100.0,
+    "unit": "kg/batch",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Raw Material rejection Kg/batch 140 100",
+    "value_max": null
+   },
+   {
+    "name": "rejected_material_saving",
+    "value": 80.0,
+    "unit": "Rs/batch",
+    "role": "price",
+    "page": 26,
+    "quote": "Energy Cost Savings on rejected Raw Material (@ `2/kg) `/ Batch -- 80",
+    "value_max": null
+   },
+   {
+    "name": "cost_per_batch_existing",
+    "value": 7500.0,
+    "unit": "Rs/batch",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Cost per batch `/ batch 7500 5920",
+    "value_max": null
+   },
+   {
+    "name": "cost_per_batch_proposed",
+    "value": 5920.0,
+    "unit": "Rs/batch",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Cost per batch `/ batch 7500 5920",
+    "value_max": null
+   },
+   {
+    "name": "annual_production_cost_existing",
+    "value": 18.75,
+    "unit": "lakh/year",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Annual Production Cost `( in lakh)/ year 18.75 14.80",
+    "value_max": null
+   },
+   {
+    "name": "annual_production_cost_proposed",
+    "value": 14.8,
+    "unit": "lakh/year",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Annual Production Cost `( in lakh)/ year 18.75 14.80",
+    "value_max": null
+   },
+   {
+    "name": "raw_material_existing",
+    "value": 2.14,
+    "unit": "tonne/batch",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Raw Material Tonne / batch 2.14 2.10",
+    "value_max": null
+   },
+   {
+    "name": "raw_material_proposed",
+    "value": 2.1,
+    "unit": "tonne/batch",
+    "role": "proposed",
+    "page": 27,
+    "quote": "Raw Material Tonne / batch 2.14 2.10",
+    "value_max": null
+   },
+   {
+    "name": "annual_production",
+    "value": 500.0,
+    "unit": "tonne/year",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Annual Production Tonne/ year 500",
+    "value_max": null
+   },
+   {
+    "name": "melting_capacity",
+    "value": 2.5,
+    "unit": "tonne/hour",
+    "role": "proposed",
+    "page": 24,
+    "quote": "Melting Capacity (Tonne/ Hour) 2.5",
+    "value_max": null
+   },
+   {
+    "name": "internal_diameter",
+    "value": 21.0,
+    "unit": "inches",
+    "role": "proposed",
+    "page": 24,
+    "quote": "Internal diameter (Inches) 21\u201d",
+    "value_max": null
+   },
+   {
+    "name": "coke_to_metal_ratio",
+    "value": 13.88,
+    "unit": "ratio (1:13.88)",
+    "role": "proposed",
+    "page": 24,
+    "quote": "Coke to metal ratio 1:13.88",
+    "value_max": null
+   },
+   {
+    "name": "installed_capacity",
+    "value": 2.0,
+    "unit": "TPB",
+    "role": "proposed",
+    "page": 33,
+    "quote": "Installed Capacity TPB 2",
+    "value_max": null
+   },
+   {
+    "name": "plant_machinery_cost",
+    "value": 6.44,
+    "unit": "lakh",
+    "role": "other",
+    "page": 33,
+    "quote": "Plant & Machinery ` (in lakh) 6.44",
+    "value_max": null
+   },
+   {
+    "name": "Equipment cost",
+    "value": 6.1,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Equipment cost 6.10",
+    "value_max": null
+   },
+   {
+    "name": "Taxes @ 5.5%",
+    "value": 0.34,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Taxes @ 5.5% 0.34",
+    "value_max": null
+   },
+   {
+    "name": "Other cost",
+    "value": 0.1,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Other cost 0.10",
+    "value_max": null
+   },
+   {
+    "name": "Misc",
+    "value": 0.1,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Misc 0.10",
+    "value_max": null
+   },
+   {
+    "name": "Total Cost",
+    "value": 6.64,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Total Cost 6.64",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Remaining 75% cost of the proposed project will be borrowed from bank",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Interest on term loan is estimated at 10 %.",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 33,
+    "quote": "Loan Tenure Years 5.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 33,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "O & M Costs % on Plant & Equip 4.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Annual Escalation %age 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "The Net present value of the investment at 10% works out to be 7.92 Lakhs.",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 28,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "coal_saving_cost",
+    "expression": "coal_savings_tonne * coal_price / 100000",
+    "stated_result": 3.75,
+    "unit": "lakh",
+    "page": 33
+   },
+   {
+    "output": "rejected_material_saving_cost",
+    "expression": "rejected_material_saving * batches_per_year / 100000",
+    "stated_result": 0.2,
+    "unit": "lakh",
+    "page": 33
+   },
+   {
+    "output": "annual_savings",
+    "expression": "coal_saving_cost + rejected_material_saving_cost",
+    "stated_result": 3.95,
+    "unit": "lakh",
+    "page": 27
+   },
+   {
+    "output": "simple_payback",
+    "expression": "investment / annual_savings",
+    "stated_result": 1.68,
+    "unit": "years",
+    "page": 29
+   }
+  ],
+  "flags": [
+   "note: conflict co2_reduction: 25.0 not on page 11",
+   "extract: step coal_saving_cost: could not evaluate (KeyError('coal_savings_tonne'))",
+   "extract: step annual_savings: could not evaluate (KeyError('coal_saving_cost'))"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "coal",
+   "s1_unit": "kg",
+   "s1_annual_before": 125000.0,
+   "s1_annual_after": 100000.0,
+   "s1_price_per_unit": 15.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-batala-jalandhar-ludhiana-foundry-cluster-divided-blast-cupola-furnace-batala-jlndr-ludh-fdry-cluster",
+  "sector": "batala jalandhar ludhiana foundry",
+  "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "coal_consumption_existing",
+    "value": 500.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coal_price",
+    "value": 15000.0,
+    "unit": "Rs/tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "batches_per_year",
+    "value": 250.0,
+    "unit": "batches/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 250.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "shifts_hours",
+    "value": 1.0,
+    "unit": "shift/8 hours",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "raw_material_rejection_existing",
+    "value": 140.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "cost_per_batch_existing",
+    "value": 7500.0,
+    "unit": "Rs/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_production_cost_existing",
+    "value": 18.75,
+    "unit": "lakh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "raw_material_existing",
+    "value": 2.14,
+    "unit": "tonne/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_production",
+    "value": 500.0,
+    "unit": "tonne/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: coal_consumption_proposed",
+    "value": 400.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: raw_material_rejection_proposed",
+    "value": 100.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: cost_per_batch_proposed",
+    "value": 5920.0,
+    "unit": "Rs/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: annual_production_cost_proposed",
+    "value": 14.8,
+    "unit": "lakh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: raw_material_proposed",
+    "value": 2.1,
+    "unit": "tonne/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: melting_capacity",
+    "value": 2.5,
+    "unit": "tonne/hour",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: internal_diameter",
+    "value": 21.0,
+    "unit": "inches",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: coke_to_metal_ratio",
+    "value": 13.88,
+    "unit": "ratio (1:13.88)",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: installed_capacity",
+    "value": 2.0,
+    "unit": "TPB",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: plant_machinery_cost",
+    "value": 6.44,
+    "unit": "lakh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-batala-jalandhar-ludhiana-foundry-cluster-divided-blast-cupola-furnace-batala-jlndr-ludh-fdry-cluster",
+  "measures": [
+   {
+    "title": "Divided blast cupola: reduce coal per batch (500 to 400 kg/batch)",
+    "technology": "furnace_efficiency",
+    "calculator_name": "consumption_change",
+    "description": "Replace the existing cupola with a divided blast cupola (21-inch ID, 2.5 t/h, 2 TPB installed) that melts with 400 kg coal/batch versus 500 kg today, over 250 batches/yr. Coal saving is 25 t/yr at Rs 15/kg. Plant machinery cost Rs 6.44 lakh (proposed spec). Savings are on coal only; the proposed spec's wider cost drop (Rs 7,500 to Rs 5,920/batch) also includes the rejection reduction, which is kept separate below to avoid double counting. No cupola precedent found in the corpus; the figures rest on the unit's own proposed spec.",
+    "annual_savings_value": 375000.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 644000.0,
+    "payback_years": 1.7173333333333334,
+    "irr": 0.5662164678990839,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "coal",
+      "s1_unit": "kg",
+      "s1_annual_before": 125000.0,
+      "s1_annual_after": 100000.0,
+      "s1_price_per_unit": 15.0,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 375000.0,
+      "annual_energy_savings_kwh": 0.0
+     },
+     "trace": [
+      "coal: (125000.0 - 100000.0) kg/yr x 15.0 per kg = 375000.0 per year",
+      "annual_cost_savings = sum of streams = 375000.0 (negative streams are added costs)"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 644000.0,
+      "annual_savings": 375000.0,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 1356597.3242135032,
+      "payback_years": 1.7173333333333334,
+      "irr": 0.5662164678990839
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 644000.0 currency; annual_savings = 375000.0 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 2000597.3242135032 - 644000.0 = 1356597.3242135032 currency",
+      "payback_years = investment / annual_savings = 644000.0 / 375000.0 = 1.7173333333333334 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.5662164678990839 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "s1_carrier": "constant:coal",
+     "s1_unit": "constant:kg",
+     "s1_annual_before": "derived:{unit:spot_readings[0].value} * {unit:spot_readings[2].value}",
+     "s1_annual_after": "derived:{unit:spot_readings[10].value} * {unit:spot_readings[2].value}",
+     "s1_price_per_unit": "derived:{unit:spot_readings[1].value} / 1000"
+    },
+    "missing_inputs": [
+     "Vendor-confirmed investment for the divided blast cupola (only the Rs 6.44 lakh plant-machinery figure is stated; civil and installation costs may be extra)",
+     "Measured coal consumption per batch after the retrofit (400 kg/batch is a proposed spec, not a trial)",
+     "Coal calorific value and tariff/bills (no energy bills provided)"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Cupola raw material (metal) rejection reduction 140 to 100 kg/batch",
+    "technology": "housekeeping_management",
+    "calculator_name": null,
+    "description": "The proposed spec cuts rejected charge from 140 to 100 kg/batch, which is 40 kg/batch or about 10 t/yr of metal over 250 batches, plus a lower per-batch cost. This is a yield gain, so its value depends on metal and scrap prices, which the unit has not supplied. It overlaps with the coal measure in the cost line, so count it only once.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-tirupur-textiles-cluster-18-good-operational-and-housekeeping-practi",
+      "text": "Good operational and housekeeping practices in utilities\nCluster manual: tirupur-textiles-cluster. Family: housekeeping_management (calculator percentage_saving). Existing: Outdated operational practices in utilities without monitoring. Proposed: Batch time monitoring, air-fuel ratio control, automatic dosing, digital temperature controllers, compressed air pressure set point.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: units total 3200 units; dyeing units 570 units; capacity utilization 80 %; cluster total energy 817965 toe; dyeing specific power 0.71 kWh/kg; dyeing specific fuel 4 kg/kg; compacting specific power 0.05 kWh/kg; power tariff 4.7 Rs/kWh",
+      "source_id": "manual-tirupur-textiles-cluster-18-good-operational-and-housekeeping-practi",
+      "source_type": "manual",
+      "cluster": "tirupur-textiles-cluster",
+      "technology": "housekeeping_management",
+      "score": 0.032,
+      "calculator_name": "percentage_saving",
+      "source_document": "Tirupur_textiles_cluster/Tirupur_Textile_Industries.pdf",
+      "source_pages": [
+       30
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Metal (charge) purchase price and scrap/rejection recovery value per tonne",
+     "Breakdown of the Rs 7,500/batch cost into coal, charge metal, labour and power",
+     "Monthly rejection log by batch to confirm the 140 kg/batch baseline"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Preheat cupola blast air with waste heat from top gases or flue",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Recover heat from cupola off-gas or flue to preheat combustion/blast air. Precedents show recuperators paying back in about 0.4 to 2.5 years on kiln flue gas. The cupola's exit gas temperature and blast air flow are not given, so the saving cannot be calculated yet.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-08-preheating-of-combustion-air-by-kiln-smo",
+      "text": "Preheating of combustion air by kiln smoke air through recuperator (ceramic tiles)\nCluster manual: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Kiln flue gas at about 250 C discharged to atmosphere. Proposed: Recuperator (stainless steel) preheating combustion air.\nFigures are for one unit: annual savings Rs 2.00 lakh to Rs 40.00 lakh, investment Rs 2.50 lakh to Rs 24.00 lakh, payback 0.42 years to 2.50 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-08-preheating-of-combustion-air-by-kiln-smo",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.0315,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       60,
+       61,
+       76,
+       81
+      ]
+     },
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-07-waste-heat-recovery-for-coke-fired-pit-furnace-600kg-jagadhri-cluster",
+      "text": "Waste Heat Recovery System for Coke Fired Pit Furnaces (Brass Melting)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: coke.\nAnnual savings Rs 1.58 lakh, energy saved 7.2 tonne/year, investment Rs 50,000, payback 0.32 years.\nInputs: coke consumption annual 96 tonne/annum; coke sec typical unit 0.133 tonne/ tonne of production; average production 720 tonne; pit furnace sec avg 0.13 SEC cluster average; pit furnace capacity 600 kg/batch; brass melted per batch 600 kg/batch; furnace oil per batch table 80 kg/batch; melting temperature measured 1021 oC",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-07-waste-heat-recovery-for-coke-fired-pit-furnace-600kg-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.02951,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/07_Waste_heat_recovery_for_coke_fired_pit_furnace_600kg_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       17,
+       18,
+       19,
+       25,
+       26,
+       28,
+       31,
+       32,
+       34
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Cupola flue / top-gas temperature (\u00b0C) and blast air flow (m3/hr or kg/hr)",
+     "Coal calorific value (kcal/kg) and heater efficiency",
+     "Operating hours per year (250 batches of ~8 hour shift)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Cupola shell and refractory insulation upgrade",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "Improve the refractory lining and shell insulation of the cupola to cut radiation and shell heat loss. A Jamnagar brass-cluster precedent reports a short payback for refractory and insulation upgrades on coal-fired melting furnaces. Area, surface temperature and lining data are needed to size it.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-05-improving-the-insulation-of-coal-fired-b",
+      "text": "Improving the insulation of coal fired brass melting furnace\nCluster manual: jamnagar-brass-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Coal fired pit melting furnace with existing insulation. Proposed: Suitable refractory lining and insulation system for melting furnace.\nFigures are for one unit: annual savings Rs 1.02 lakh, investment Rs 30,000, payback 0.30 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-05-improving-the-insulation-of-coal-fired-b",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "insulation",
+      "score": 0.03454,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       51,
+       52,
+       68
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Cupola shell surface area (m2) and measured shell surface temperature (\u00b0C)",
+     "Existing lining thickness and material",
+     "Ambient temperature and operating hours per year"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Replace coal-fired cupola melting with electric induction melting",
+    "technology": "induction_furnace",
+    "calculator_name": null,
+    "description": "Melt charge in an induction furnace instead of coal cupola. Jagadhri precedents show induction furnaces replacing coke-fired pit furnaces with payback around 1.2 to 1.7 years, using specific_energy_reduction. This is a larger process change and needs an electricity tariff and a kWh/batch figure, which the unit has not provided.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-04-induction-furnace-for-brass-500kg-jagadhri-cluster",
+      "text": "Induction Furnace for Brass Melting (500 kg Capacity)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: induction_furnace (calculator specific_energy_reduction). Energy source: coke.\nAnnual savings Rs 10.19 lakh, energy saved 120 tonne/year, investment Rs 17.05 lakh, payback 1.67 years.\nInputs: coke consumption base case 120 tonne/year; electricity proposed kwh 262500 kWh/year; pit furnace batch kg 600 kg/batch; coke per batch kg 80 kg/batch; coke price 22 `/kg; induction batch kg 500 kg/batch; induction kwh per batch 175 kWh/batch; electricity price 4.5 `/kWh",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-04-induction-furnace-for-brass-500kg-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "induction_furnace",
+      "score": 0.03279,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/04_Induction_furnace_for_brass_500kg_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       17,
+       19,
+       25,
+       26,
+       28,
+       29,
+       31,
+       34,
+       37,
+       38
+      ]
+     },
+     {
+      "chunk_id": "manual-jagadhri-brass-and-aluminium-cluster-07-induction-furnaces-for-brass-and-copper-",
+      "text": "Induction furnaces for brass and copper melting\nCluster manual: jagadhri-brass-and-aluminium-cluster. Family: induction_furnace (calculator specific_energy_reduction). Existing: Coke fired pit furnace. Proposed: Induction furnace (250 kW).\nFigures are for one unit: annual savings Rs 14.16 lakh, investment Rs 18.60 lakh, payback 1.30 years.\nInputs: number of units 175 units; operating hours per day 12 hours/day; operating days per year 300 days/annum; electricity price 4.5 rs; furnace oil price 30 rs; imported coke price 19000 rs; wood price 2500 rs; cluster electricity consumption 25 GWh",
+      "source_id": "manual-jagadhri-brass-and-aluminium-cluster-07-induction-furnaces-for-brass-and-copper-",
+      "source_type": "manual",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "induction_furnace",
+      "score": 0.03226,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Jagadhri_Brass_and_Aluminium_Cluster/Jagadhri_Brass_and_Aluminium_Cluster.pdf",
+      "source_pages": [
+       46,
+       47,
+       49,
+       52,
+       68
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Electricity tariff (Rs/kWh) and contract demand",
+     "Induction furnace kWh per tonne of melt (vendor figure)",
+     "Coal cupola kWh-equivalent consumption and metal output per year",
+     "Investment quote for induction furnace and power supply"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data gaps: energy_bills and tariffs are empty, and equipment is empty. The coal saving rests on spot readings and the proposed spec, not on measured bills. The unit's stated annual production cost (Rs 18.75 lakh/yr) is consistent with 125 t/yr of coal at Rs 15/kg. CO2 was not calculated: the co2_savings calculator needs a sourced coal emission factor, and none was available in the corpus. The 6.44 lakh investment covers plant machinery only."
+  ]
+ },
+ "seconds": 72.80035041598603,
+ "cost_usd": 0.011665819999999999
+}

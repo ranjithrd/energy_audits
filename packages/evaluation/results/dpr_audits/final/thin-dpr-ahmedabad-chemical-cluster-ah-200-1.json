@@ -1,0 +1,577 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-ahmedabad-chemical-cluster-ah-200-1",
+  "cluster": "ahmedabad-chemical-cluster",
+  "technology": "solar_renewable",
+  "calculator_name": "solar_water_heating",
+  "baseline_fields": {
+   "tray_count": 200.0,
+   "wet_feed_weight": 800.0,
+   "moisture_content_inlet": 0.43,
+   "drying_time_conventional": 48.0,
+   "hag_wood_consumption_rate": 36.0,
+   "efficiency_existing": 5.9,
+   "specific_fuel_existing": 1728.0
+  },
+  "formula": "wood_saving_per_batch = specific_fuel_existing - specific_fuel_new*hag_operation_hours\nannual_wood_saving_tonnes = wood_saving_per_batch*batches_per_year/1000\nelectricity_cost_annual = electricity_increase*electricity_price\nannual_savings = (annual_wood_saving_tonnes*wood_cost - electricity_cost_annual)/100000",
+  "annual_savings_value": 604000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 1346000.0,
+  "payback_years": 2.22,
+  "irr": 0.2762,
+  "npv": 853000.0,
+  "co2_savings_tonnes_per_year": 206.0,
+  "source_document": "Ahmedabad_Chemical_Cluster/Ah_200_1.pdf",
+  "source_page": 11,
+  "measure_title": "Hybrid Solar Tray Dryer \u2013 200 Trays (Ahmedabad Chemical Cluster)",
+  "energy_source": "wood",
+  "roi": 0.2572,
+  "dscr": 1.83,
+  "annual_energy_savings_value": 226.1,
+  "annual_energy_savings_unit": "tonnes/year",
+  "inputs": [
+   {
+    "name": "tray_count",
+    "value": 200.0,
+    "unit": "nos",
+    "role": "baseline",
+    "page": 26,
+    "quote": "No. of trays 200",
+    "value_max": null
+   },
+   {
+    "name": "fan_count",
+    "value": 4.0,
+    "unit": "nos",
+    "role": "proposed",
+    "page": 26,
+    "quote": "No. of fans 4",
+    "value_max": null
+   },
+   {
+    "name": "fan_motor_rating",
+    "value": 1.0,
+    "unit": "HP",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Motor ratings of fans 1 H.P",
+    "value_max": null
+   },
+   {
+    "name": "heat_input_to_dryer",
+    "value": 30000.0,
+    "unit": "kCal/hr",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Heat input to dryer kCal/hr 30,000",
+    "value_max": null
+   },
+   {
+    "name": "wet_feed_weight",
+    "value": 800.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 35,
+    "quote": "wt. of feed material @ 4kg/tray kg/batch 800",
+    "value_max": null
+   },
+   {
+    "name": "moisture_content_inlet",
+    "value": 0.43,
+    "unit": "kg moisture/kg bone dry product",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Moisture content in feed @inlet 0.43",
+    "value_max": null
+   },
+   {
+    "name": "moisture_content_outlet",
+    "value": 0.03,
+    "unit": "kg moisture/kg bone dry product",
+    "role": "proposed",
+    "page": 35,
+    "quote": "Moisture content in feed @outlet 0.03",
+    "value_max": null
+   },
+   {
+    "name": "drying_time_conventional",
+    "value": 48.0,
+    "unit": "hrs/batch",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Drying time in conventional tray dryer 48",
+    "value_max": null
+   },
+   {
+    "name": "drying_time_efficient",
+    "value": 30.0,
+    "unit": "hrs/batch",
+    "role": "proposed",
+    "page": 35,
+    "quote": "Drying time in energy efficient tray dryer 30",
+    "value_max": null
+   },
+   {
+    "name": "hag_wood_consumption_rate",
+    "value": 36.0,
+    "unit": "kg/hr",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Wood consumption in HAG Kg/hr 36",
+    "value_max": null
+   },
+   {
+    "name": "efficiency_existing",
+    "value": 5.9,
+    "unit": "%",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Efficiency of the existing system % age 5.9",
+    "value_max": null
+   },
+   {
+    "name": "specific_fuel_existing",
+    "value": 1728.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 38,
+    "quote": "Specific fuel consumption in existing tray dryers (200 tray) Kg/batch 1728",
+    "value_max": null
+   },
+   {
+    "name": "efficiency_new",
+    "value": 9.5,
+    "unit": "%",
+    "role": "proposed",
+    "page": 38,
+    "quote": "Efficiency of new tray dryers % age 9.5",
+    "value_max": null
+   },
+   {
+    "name": "specific_fuel_new",
+    "value": 22.36,
+    "unit": "kg/hr",
+    "role": "proposed",
+    "page": 38,
+    "quote": "Specific fuel consumption in new energy efficient tray dryers kg/hr 22.36",
+    "value_max": null
+   },
+   {
+    "name": "solar_operation_hours",
+    "value": 14.0,
+    "unit": "hrs/batch",
+    "role": "operating",
+    "page": 38,
+    "quote": "Total solar dryer operation time in one batch Hrs 14",
+    "value_max": null
+   },
+   {
+    "name": "hag_operation_hours",
+    "value": 16.0,
+    "unit": "hrs/batch",
+    "role": "operating",
+    "page": 38,
+    "quote": "Total hot air generator operation time in one batch Hrs 16",
+    "value_max": null
+   },
+   {
+    "name": "wood_saving_per_batch",
+    "value": 1370.27,
+    "unit": "kg/batch",
+    "role": "operating",
+    "page": 38,
+    "quote": "Wood saving due to use of Hybrid Solar Tray Dryer Kg/batch 1370.27",
+    "value_max": null
+   },
+   {
+    "name": "batches_per_year",
+    "value": 165.0,
+    "unit": "batches",
+    "role": "operating",
+    "page": 38,
+    "quote": "Total nos. of batch in a year Batches 165",
+    "value_max": null
+   },
+   {
+    "name": "total_connected_load",
+    "value": 4.0,
+    "unit": "HP",
+    "role": "other",
+    "page": 38,
+    "quote": "Total connected load HP 4",
+    "value_max": null
+   },
+   {
+    "name": "electricity_increase",
+    "value": 14770.8,
+    "unit": "kWh/year",
+    "role": "other",
+    "page": 28,
+    "quote": "increase electricity consumption of about 14770.80 kWh per year",
+    "value_max": null
+   },
+   {
+    "name": "wood_cost",
+    "value": 3000.0,
+    "unit": "rs/tonne",
+    "role": "price",
+    "page": 38,
+    "quote": "Cost of wood /tonne 3000",
+    "value_max": null
+   },
+   {
+    "name": "electricity_price",
+    "value": 5.0,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 38,
+    "quote": "Cost of electricity /kWh 5",
+    "value_max": null
+   },
+   {
+    "name": "electricity_cost_annual",
+    "value": 73854.0,
+    "unit": "rs/year",
+    "role": "price",
+    "page": 39,
+    "quote": "Electricity cost /Annum 73854",
+    "value_max": null
+   },
+   {
+    "name": "equipment_cost",
+    "value": 12.13,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Equipment cost ` (in Lakh) 12.13",
+    "value_max": null
+   },
+   {
+    "name": "erection_commissioning_cost",
+    "value": 1.21,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Erection & Commissioning cost ` (in Lakh) 1.21",
+    "value_max": null
+   },
+   {
+    "name": "other_misc_cost",
+    "value": 0.12,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Other misc. cost ` (in Lakh) 0.12",
+    "value_max": null
+   },
+   {
+    "name": "total_project_cost",
+    "value": 13.46,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Total cost ` (in Lakh) 13.46",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "75% of the project cost would be available as term loan",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "promoter's contribution works out to 25% of the project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 32,
+    "quote": "Interest on term loan is estimated at 10%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 39,
+    "quote": "Loan Tenure Years 5",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 39,
+    "quote": "Moratorium Period Months 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "O& M Costs %( on Plant & Equip) 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Annual Escalation % 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "St. line Depreciation % 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "IT Depreciation % 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Income Tax % 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 32,
+    "quote": "The Net present value of the investment on project is at @10.00% interest",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 32,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "wood_saving_per_batch",
+    "expression": "specific_fuel_existing - specific_fuel_new*hag_operation_hours",
+    "stated_result": 1370.27,
+    "unit": "kg/batch",
+    "page": 38
+   },
+   {
+    "output": "annual_wood_saving_tonnes",
+    "expression": "wood_saving_per_batch*batches_per_year/1000",
+    "stated_result": 226.1,
+    "unit": "tonnes/year",
+    "page": 38
+   },
+   {
+    "output": "electricity_cost_annual",
+    "expression": "electricity_increase*electricity_price",
+    "stated_result": 73854.0,
+    "unit": "rs/year",
+    "page": 39
+   },
+   {
+    "output": "annual_savings",
+    "expression": "(annual_wood_saving_tonnes*wood_cost - electricity_cost_annual)/100000",
+    "stated_result": 6.04,
+    "unit": "lakh",
+    "page": 38
+   }
+  ],
+  "flags": [
+   "note: conflict electricity_increase: 14770.8 not on page 16",
+   "note: conflict annual_wood_saving: 226.1 not on page 16",
+   "note: conflict annual_wood_saving: 224.0 not on page 17"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "wood",
+   "s1_unit": "kg",
+   "s1_annual_before": 285120.0,
+   "s1_annual_after": 59030.4,
+   "s1_price_per_unit": 3.0,
+   "s2_carrier": "electricity",
+   "s2_unit": "kWh",
+   "s2_annual_before": 0.0,
+   "s2_annual_after": 14770.8,
+   "s2_price_per_unit": 5.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "thin",
+ "unit": {
+  "unit_name": "Unit from dpr-ahmedabad-chemical-cluster-ah-200-1",
+  "sector": "ahmedabad chemical",
+  "cluster": "ahmedabad-chemical-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "hag_wood_consumption_rate",
+    "value": 36.0,
+    "unit": "kg/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "wood_cost",
+    "value": 3000.0,
+    "unit": "rs/tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_price",
+    "value": 5.0,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-ahmedabad-chemical-cluster-ah-200-1",
+  "measures": [
+   {
+    "title": "Replace wood-fired hot air generator with an efficient wood-fired hot generator",
+    "technology": "boiler_thermal",
+    "calculator_name": null,
+    "description": "The unit runs a wood-fired hot air generator (hag) at about 36 kg/hr of wood (spot reading, wood at Rs 3000/t). Open-type wood heaters of this kind typically run at low thermal efficiency, around 22% in the Solapur precedent. Precedents replaced wood-fired thermic fluid heaters and boilers with packaged, insulated, better-combusting wood generators reaching about 70% efficiency, cutting wood use by roughly 40 to 60% at the same heat output. The same approach applies to the hag. Quantification needs the unit's operating hours, the hag's measured efficiency, and the proposed unit's rated efficiency and consumption.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-80000kcal",
+      "text": "Energy Efficient Hot Water Generator (80000kCal/hr) replacing wood-fired thermic fluid heater in Solapur textile cluster\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.68 lakh, energy saved 40 tonnes / year, investment Rs 2.76 lakh, payback 1.64 years.\nInputs: existing wood consumption 104 tonne/annum; proposed wood consumption 64 tonne/annum; existing thermal efficiency 22 %; proposed thermal efficiency 70 %; existing fuel consumption 104 kg/hr; proposed fuel consumption 33 kg/hr; proposed capacity 80000 kCal/hr; existing max temperature 200 \u00b0C",
+      "source_id": "dpr-solapur-textile-cluster-dpr-80000kcal",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03151,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/dpr_80000kCal.pdf",
+      "source_pages": [
+       10,
+       24,
+       26,
+       27,
+       28,
+       30,
+       35,
+       37,
+       38
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-slp-txt3",
+      "text": "Energy efficient wood fired Hot Water Generator replacing wood-fired thermic fluid heater (Solapur textile cluster)\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.85 lakh, energy saved 74 Tonnes /year, investment Rs 3.56 lakh, payback 1.90 years.\nInputs: wood consumption existing 140 Tonnes/annum; wood consumption proposed 66 Tonnes/annum; operating hours per day 8 hours/day; operating days per year 240 Days/annum; wood cost 2500 rs/Tonne; co2 emission factor 1.4 tCO2 per tonne of wood; existing tfh capacity 300000 kCal/hr; proposed hwg capacity 100000 kCal/hr",
+      "source_id": "dpr-solapur-textile-cluster-slp-txt3",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03279,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/SLP_TXT3.pdf",
+      "source_pages": [
+       10,
+       26,
+       27,
+       29,
+       30,
+       33,
+       42
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-400-a",
+      "text": "Replacement of conventional wood-fired boiler with 400 kg/hr energy efficient wood-fired boiler (Solapur textile cluster)\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.14 lakh, energy saved 38 tonne/annum, investment Rs 3.22 lakh, payback 2.82 years.\nInputs: wood consumption existing 72 tonne/annum; wood consumption proposed 34 tonne/annum; operational hours 6 hours; operational days 240 days; wood cost 2500 rs/tonne; wood cost annex3 3000 rs/tonne; wood cost annex5 3000 rs/tonne; calorific value wood 3200 kCal/kg",
+      "source_id": "dpr-solapur-textile-cluster-dpr-400-a",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.02748,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/dpr_400_a.pdf",
+      "source_pages": [
+       10,
+       24,
+       25,
+       27,
+       28,
+       29,
+       30,
+       32,
+       35,
+       37
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Annual operating hours and days of the hag (the 36 kg/hr rate is given but not hours per year)",
+     "Wood calorific value (kcal/kg) and measured hag thermal efficiency (flue gas and stack temperatures, or a heat balance)",
+     "Hot air outlet temperature and flow required by the process",
+     "Vendor quote for the proposed efficient wood generator: rated kcal/hr, rated efficiency, wood consumption at rated load, investment",
+     "Wood purchase records (tonnes per year) to confirm the 36 kg/hr rate and the Rs 3000/t price",
+     "Electricity bill and tariff, since the 5 Rs/kWh spot price suggests the new unit's fan and pump power would add to the bill"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data gap: the unit provides no energy bills, tariffs (only a 5 Rs/kWh spot price), equipment list, operating hours, or calorific value of the fuel. Only three spot readings were supplied: hag wood rate 36 kg/hr, wood cost Rs 3000/t, electricity Rs 5/kWh. No measure could be quantified from the unit's own data, so the audit is limited to one indicative opportunity. Obtaining the bills, equipment nameplate list and operating hours would allow the boiler_combustion calculator to be run on the hag and a full measure list to be built."
+  ]
+ },
+ "seconds": 20.311583291972056,
+ "cost_usd": 0.00278926
+}

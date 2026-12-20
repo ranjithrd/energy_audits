@@ -1,0 +1,892 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-surat-textile-cluster-surat-800kw",
+  "cluster": "surat-textile-cluster",
+  "technology": "waste_heat_recovery",
+  "calculator_name": "waste_heat_recovery",
+  "baseline_fields": {
+   "lower_calorific_value_ng": 8500.0,
+   "steam_to_coal_ratio": 7.0,
+   "coal_savings_rate": 62.0,
+   "contract_maximum_demand": 650.0,
+   "boiler_capacity_rachna": 6.0,
+   "coal_consumption_typical_unit": 6048.0,
+   "grid_electricity_consumption_typical_unit": 3357.0,
+   "natural_gas_consumption_typical_unit": 1.38
+  },
+  "formula": "electricity_generated_kwh = ng_generator_capacity*plant_load_factor/100*operating_hours_per_day*operating_days_per_year\nelectricity_benefit_lakh = electricity_generated_kwh*monetary_benefit_per_unit/100000\ncoal_savings_tonnes = coal_savings_rate*operating_hours_per_day*operating_days_per_year/1000\ncoal_benefit_lakh = coal_savings_tonnes*1000*coal_cost/100000\nannual_savings = electricity_benefit_lakh+coal_benefit_lakh",
+  "annual_savings_value": 7565000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 21330000.0,
+  "payback_years": 2.82,
+  "irr": 0.2229,
+  "npv": 11835000.0,
+  "co2_savings_tonnes_per_year": 1103.0,
+  "source_document": "Surat_Textile_Cluster/surat_800kW.pdf",
+  "source_page": 10,
+  "measure_title": "Natural Gas Generator based Co-generation system (800 kW) with waste heat recovery boiler",
+  "energy_source": "natural gas (replaces grid electricity and coal-fired boiler steam)",
+  "roi": 0.2074,
+  "dscr": 1.89,
+  "annual_energy_savings_value": 2520000.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "ng_generator_capacity",
+    "value": 800.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 36,
+    "quote": "Capacity of NG Generator kW 800",
+    "value_max": null
+   },
+   {
+    "name": "plant_load_factor",
+    "value": 75.0,
+    "unit": "%",
+    "role": "operating",
+    "page": 36,
+    "quote": "Plant Load factor %age 75%",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "Hours/day",
+    "role": "operating",
+    "page": 36,
+    "quote": "No. of hours of operation Hours/day 12",
+    "value_max": null
+   },
+   {
+    "name": "operating_days_per_year",
+    "value": 350.0,
+    "unit": "Days/annum",
+    "role": "operating",
+    "page": 36,
+    "quote": "No. of days of operation Days/annum 350",
+    "value_max": null
+   },
+   {
+    "name": "lower_calorific_value_ng",
+    "value": 8500.0,
+    "unit": "kCal/SCM",
+    "role": "baseline",
+    "page": 36,
+    "quote": "Lower calorific value of NG kCal/SCM 8500",
+    "value_max": null
+   },
+   {
+    "name": "gas_engine_efficiency",
+    "value": 42.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 36,
+    "quote": "Efficiency of gas engine %age 42",
+    "value_max": null
+   },
+   {
+    "name": "gas_consumption_per_kwh",
+    "value": 0.24,
+    "unit": "SCM/kWh",
+    "role": "operating",
+    "page": 36,
+    "quote": "Gas Consumption SCM/kWh 0.24",
+    "value_max": null
+   },
+   {
+    "name": "cost_of_gas",
+    "value": 12.32,
+    "unit": "Rs/SCM",
+    "role": "price",
+    "page": 36,
+    "quote": "Cost of gas `/SCM 12.32",
+    "value_max": null
+   },
+   {
+    "name": "own_generation_electricity_unit_cost",
+    "value": 2.96,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 36,
+    "quote": "Electricity Unit Cost `/kWh 2.96",
+    "value_max": null
+   },
+   {
+    "name": "grid_electricity_cost",
+    "value": 5.6,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 36,
+    "quote": "Grid Electricity Cost `/kWh 5.6",
+    "value_max": null
+   },
+   {
+    "name": "monetary_benefit_per_unit",
+    "value": 2.64,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 36,
+    "quote": "Monetary benefit per unit `/kWh 2.64",
+    "value_max": null
+   },
+   {
+    "name": "steam_generation",
+    "value": 431.0,
+    "unit": "kg/hr",
+    "role": "proposed",
+    "page": 36,
+    "quote": "Quantity of steam generation kg/hr 431",
+    "value_max": null
+   },
+   {
+    "name": "steam_to_coal_ratio",
+    "value": 7.0,
+    "unit": "Ratio",
+    "role": "baseline",
+    "page": 36,
+    "quote": "Steam to coal ratio Ratio 7",
+    "value_max": null
+   },
+   {
+    "name": "coal_savings_rate",
+    "value": 62.0,
+    "unit": "kg/hr",
+    "role": "baseline",
+    "page": 36,
+    "quote": "Coal savings kg/hr 62",
+    "value_max": null
+   },
+   {
+    "name": "coal_cost",
+    "value": 3.5,
+    "unit": "Rs/kg",
+    "role": "price",
+    "page": 36,
+    "quote": "Coal Cost `/kg 3.5",
+    "value_max": null
+   },
+   {
+    "name": "whrb_capacity",
+    "value": 718.0,
+    "unit": "kg/hr",
+    "role": "proposed",
+    "page": 19,
+    "quote": "the capacity of WHRB is 718 kg/hr",
+    "value_max": null
+   },
+   {
+    "name": "contract_maximum_demand",
+    "value": 650.0,
+    "unit": "kVA",
+    "role": "baseline",
+    "page": 34,
+    "quote": "Contract Maximum Demand kVA 650",
+    "value_max": null
+   },
+   {
+    "name": "boiler_capacity_rachna",
+    "value": 6.0,
+    "unit": "TPH",
+    "role": "baseline",
+    "page": 34,
+    "quote": "Capacity of the Boiler TPH 6",
+    "value_max": null
+   },
+   {
+    "name": "coal_consumption_typical_unit",
+    "value": 6048.0,
+    "unit": "Tonne/annum",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Coal/lignite Consumption Tonne/annum 6048",
+    "value_max": null
+   },
+   {
+    "name": "grid_electricity_consumption_typical_unit",
+    "value": 3357.0,
+    "unit": "MWh/annum",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Grid Electricity consumption MWh/annum 3357",
+    "value_max": null
+   },
+   {
+    "name": "natural_gas_consumption_typical_unit",
+    "value": 1.38,
+    "unit": "Million SCM/annum",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Natural gas consumption Million SCM/annum 1.38",
+    "value_max": null
+   },
+   {
+    "name": "Plant equipment and machinery and electrical works",
+    "value": 131.3,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Plant equipment and machinery and electrical works 131.30",
+    "value_max": null
+   },
+   {
+    "name": "Service charge towards design and engineering for electromechanical works and cabling & switches",
+    "value": 73.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Service Charge Towards design and engineering ... 73.00",
+    "value_max": null
+   },
+   {
+    "name": "Erection & commissioning",
+    "value": 9.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Erection & Commissioning 9.00",
+    "value_max": null
+   },
+   {
+    "name": "Interest during implementation",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Interest during implementation (preliminary & pre- operative expenses) 0.00",
+    "value_max": null
+   },
+   {
+    "name": "Total project cost",
+    "value": 213.3,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Total 213.30",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "The term loan is 75% of the total project",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Interest Rate % 10.00% SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 7.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 39,
+    "quote": "Loan Tenure years 7 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 39,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 2.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "O & M Costs % on Plant & Equip 2.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Annual Escalation % 4.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "St. line Depn. %age 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 8.24,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "IT Depreciation %age 8.24",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Income Tax %age 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 32,
+    "quote": "The Net present value of the investment at 10% interest rate works out to be ` 118.35 lakh",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 10.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 32,
+    "quote": "increases to ` 301.70 lakh at the end of tenth year.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "electricity_generated_kwh",
+    "expression": "ng_generator_capacity*plant_load_factor/100*operating_hours_per_day*operating_days_per_year",
+    "stated_result": 2520000.0,
+    "unit": "kWh/annum",
+    "page": 36
+   },
+   {
+    "output": "electricity_benefit_lakh",
+    "expression": "electricity_generated_kwh*monetary_benefit_per_unit/100000",
+    "stated_result": 66.52,
+    "unit": "lakh/annum",
+    "page": 36
+   },
+   {
+    "output": "coal_savings_tonnes",
+    "expression": "coal_savings_rate*operating_hours_per_day*operating_days_per_year/1000",
+    "stated_result": 258.0,
+    "unit": "tonne/annum",
+    "page": 29
+   },
+   {
+    "output": "coal_benefit_lakh",
+    "expression": "coal_savings_tonnes*1000*coal_cost/100000",
+    "stated_result": 9.05,
+    "unit": "lakh/annum",
+    "page": 36
+   },
+   {
+    "output": "annual_savings",
+    "expression": "electricity_benefit_lakh+coal_benefit_lakh",
+    "stated_result": 75.65,
+    "unit": "lakh/annum",
+    "page": 36
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 3357000.0,
+   "s1_annual_after": 837000.0,
+   "s1_price_per_unit": 5.6,
+   "s2_carrier": "natural gas",
+   "s2_unit": "SCM",
+   "s2_annual_before": 0.0,
+   "s2_annual_after": 604800.0,
+   "s2_price_per_unit": 12.32,
+   "s3_carrier": "coal",
+   "s3_unit": "tonne",
+   "s3_annual_before": 6048.0,
+   "s3_annual_after": 5789.4,
+   "s3_price_per_unit": 3500.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "ask",
+ "unit": {
+  "unit_name": "Unit from dpr-surat-textile-cluster-surat-800kw",
+  "sector": "surat textile",
+  "cluster": "surat-textile-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "thermal system",
+    "type": "thermal_system",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4200.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "grid_electricity_cost",
+    "value": 5.6,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coal_cost",
+    "value": 3.5,
+    "unit": "Rs/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "contract_maximum_demand",
+    "value": 650.0,
+    "unit": "kVA",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "boiler_capacity_rachna",
+    "value": 6.0,
+    "unit": "TPH",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.6,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [
+  {
+   "parameter": "steam_to_coal_ratio",
+   "value": 7.0,
+   "unit": "Ratio",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "questions": [
+  "What is the annual coal consumption of the thermal system/boiler (tonnes/year) or average coal firing rate (kg/hr)?",
+  "What is the coal calorific value (kCal/kg) and the existing boiler thermal efficiency (%)?",
+  "What is the steam (or hot fluid) generation rate and operating pressure/temperature of the 6 TPH boiler? Is it a steam boiler, thermic fluid heater or hot water generator?",
+  "What is the flue gas temperature at the stack (deg C) and the excess air or O2 %?",
+  "What is the annual electricity consumption (kWh) and the grid tariff/energy bills for the last 12 months?",
+  "Are the steam/hot-fluid pipes, valves and boiler/dust collector surfaces insulated, and what is the surface temperature or number of uninsulated valves/flanges?",
+  "What is the gross calorific value of the coal (kCal/kg) as fired?",
+  "What is the measured existing thermal efficiency of the boiler (%) and the flue gas temperature at the stack (deg C)?",
+  "Is the boiler a steam boiler, thermic fluid heater or hot water generator, and what is its steam/fluid generation rate (kg/hr) and operating pressure?",
+  "Are steam and hot-fluid pipes, valves and boiler surfaces insulated, and how many valves/flanges are uninsulated?"
+ ],
+ "answers": [
+  {
+   "parameter": "coal_consumption_typical_unit",
+   "value": 6048.0,
+   "unit": "Tonne/annum",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "grid_electricity_consumption_typical_unit",
+   "value": 3357.0,
+   "unit": "MWh/annum",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "report": {
+  "unit_name": "Unit from dpr-surat-textile-cluster-surat-800kw",
+  "measures": [
+   {
+    "title": "Boiler efficiency upgrade / combustion optimisation for the 6 TPH coal boiler",
+    "technology": "boiler_thermal",
+    "calculator_name": null,
+    "description": "The 6 TPH coal-fired thermal system (6,048 t/yr coal, 4,200 h/yr) is likely to run well below the efficiency of a modern unit. Precedents show efficiency upgrades from about 22-33% to 65-70% on small wood-fired units. Measures: tune combustion (excess air, O2), reduce blowdown and stack losses, and assess a higher-efficiency replacement. Savings cannot be quantified yet because the unit gives no measured efficiency, calorific value or flue-gas temperature. A test run of the boiler would fix it.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-200-a",
+      "text": "Replacement of conventional wood-fired boiler with 200 kg/hr energy efficient boiler\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 80,000, energy saved 32 tonnes/annum, investment Rs 2.97 lakh, payback 3.70 years.\nInputs: wood consumption existing 72 tonnes/annum; wood consumption proposed 40 tonnes/annum; wood saving 32 tonnes/annum; wood cost 2500 rs/tonne; operational hours 8 hours; operational days 240 days; existing boiler efficiency 32.6 %; existing steam pressure 5 kg/cm2",
+      "source_id": "dpr-solapur-textile-cluster-dpr-200-a",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03644,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/dpr_200_a.pdf",
+      "source_pages": [
+       10,
+       24,
+       27,
+       28,
+       29,
+       30,
+       32,
+       34,
+       36
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-600-a",
+      "text": "Replacement of conventional wood-fired boiler with energy efficient 600 kg/hr wood-fired boiler (Solapur textile cluster)\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 5.18 lakh, energy saved 207 Tonne/yr, investment Rs 5.91 lakh, payback 1.14 years.\nInputs: wood consumption existing 480 Tonne/annum; wood consumption proposed 273 Tonne/annum; operating hours 8 Hours; operating days 240 Days; wood cost 2500 `/tonne; boiler capacity proposed 600 kg/hr; fuel consumption proposed 34.2 kg/hr; thermal efficiency proposed 65 %",
+      "source_id": "dpr-solapur-textile-cluster-dpr-600-a",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.0381,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/dpr_600_a.pdf",
+      "source_pages": [
+       10,
+       24,
+       27,
+       29,
+       30,
+       32,
+       34,
+       36
+      ]
+     },
+     {
+      "chunk_id": "manual-solapur-textile-cluster-01-replace-inefficient-boilers-and-thermic-",
+      "text": "Replace inefficient boilers and thermic fluid heaters with hot water generator\nCluster manual: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Existing: Wood-fired boilers and thermic fluid heaters with low efficiency (22.8% for sampled boiler). Proposed: Packaged natural-draft hot water generator, 1,00,000 kcal/hr, 70% efficiency.\nFigures are for one unit: annual savings Rs 1.68 lakh, investment Rs 2.00 lakh, payback 1.20 years.\nInputs: cluster units 600 units; units surveyed 51 units; annual production cluster 54000 tons; annual production surveyed units 6288 tonnes; production capacity per unit 150 kgs/day; operating hours per day 8 hours/day; operating days per week 6 days/week; electricity tariff subsidised 1.5 rs",
+      "source_id": "manual-solapur-textile-cluster-01-replace-inefficient-boilers-and-thermic-",
+      "source_type": "manual",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03508,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_textile_cluster/Solapur_textile_cluster.pdf",
+      "source_pages": [
+       40,
+       41,
+       42,
+       58,
+       59,
+       60,
+       65,
+       66,
+       71,
+       72
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Coal gross calorific value (kCal/kg)",
+     "Measured boiler thermal efficiency (%) and steam or fluid generation rate (kg/hr)",
+     "Stack flue gas temperature (deg C) and O2 or excess air (%)",
+     "Boiler operating pressure and type (steam, thermic fluid or hot water)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Economiser / air preheater waste heat recovery on the coal boiler flue gas",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Flue gas from a coal boiler or thermic fluid heater commonly leaves at 260-360 deg C. An economiser for feedwater preheating or an air preheater can recover that heat to cut coal use. Precedents from Solapur and Pali textile clusters show short paybacks. Savings depend on the flue gas temperature, the feedwater or air flow, and the hours, none of which the unit gives.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-solapur-textile-cluster-03-installation-of-economizer-waste-heat-re",
+      "text": "Installation of economizer (waste heat recovery) in boilers and thermic fluid heaters\nCluster manual: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Wood-fired boilers and thermic fluid heaters discharging flue gas at 260-360 C without heat recovery. Proposed: Economizer for hot water generation / boiler feed water preheating.\nFigures are for one unit: annual savings Rs 42,500, investment Rs 75,000, payback 1.76 years.\nInputs: cluster units 600 units; units surveyed 51 units; annual production cluster 54000 tons; annual production surveyed units 6288 tonnes; production capacity per unit 150 kgs/day; operating hours per day 8 hours/day; operating days per week 6 days/week; electricity tariff subsidised 1.5 rs",
+      "source_id": "manual-solapur-textile-cluster-03-installation-of-economizer-waste-heat-re",
+      "source_type": "manual",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03644,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_textile_cluster/Solapur_textile_cluster.pdf",
+      "source_pages": [
+       45,
+       46,
+       47,
+       58,
+       59,
+       60,
+       65,
+       66,
+       71,
+       72
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-economizer-boiler",
+      "text": "Waste Heat Recovery Through Economizer from Boiler (Solapur Textile Cluster)\nCluster: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: wood.\nAnnual savings Rs 1.14 lakh, energy saved 38 tonnes/yr, investment Rs 1.56 lakh, payback 1.37 years.\nInputs: installed capacity 2 tonne per hour; steam generated existing 1800 Kg/day; boiler operating hours 8 hr; id fan motor 10 hp; feed water pump 7.5 hp; wood consumption existing 480 Tonne per year; production 216 Tonne per year; wood consumption daily case1 800 kg/day",
+      "source_id": "dpr-solapur-textile-cluster-economizer-boiler",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03254,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_Textile_Cluster/economizer_boiler.pdf",
+      "source_pages": [
+       10,
+       15,
+       16,
+       21,
+       23,
+       24,
+       26,
+       27,
+       29,
+       31
+      ]
+     },
+     {
+      "chunk_id": "manual-pali-textile-cluster-05-air-preheater-and-waste-heat-recovery-in",
+      "text": "Air preheater and waste heat recovery in boiler\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Air preheater removed during RPC conversion; high flue gas temperature. Proposed: Air preheater / economiser for waste heat recovery.\nFigures are for one unit: annual savings Rs 3.26 lakh, investment Rs 3.00 lakh, payback 0.92 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-05-air-preheater-and-waste-heat-recovery-in",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03754,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       101,
+       163
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas temperature at boiler outlet (deg C)",
+     "Feedwater flow (kg/hr) and inlet temperature (deg C), or combustion air flow",
+     "Coal calorific value and boiler efficiency (for the heat-recovery fraction)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Insulation of steam, hot-fluid pipelines, valves and boiler surfaces",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "Uninsulated or damaged insulation on steam and hot-fluid pipelines, valves, flanges, the thermic fluid pump and the boiler casing wastes heat. Precedents from Pali textile and Gujarat dairy clusters show economical-thickness insulation paying back in about 0.4-1.8 years. The unit does not state the surface area, temperature or number of uninsulated valves, so the saving cannot be calculated.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-08-insulation-of-steam-and-uninsulated-fitt",
+      "text": "Insulation of steam and uninsulated fittings\nCluster manual: pali-textile-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Uninsulated valves, fittings and pipes. Proposed: Removable insulation pads and pipeline insulation.\nFigures are for one unit: annual savings Rs 27,918, investment Rs 11,467, payback 0.41 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-08-insulation-of-steam-and-uninsulated-fitt",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "insulation",
+      "score": 0.037,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       99,
+       100,
+       110,
+       163
+      ]
+     },
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pal-txt9",
+      "text": "Provision of Insulation in Stenter Motor Operated Valves (Pali Textile Cluster)\nCluster: pali-textile-cluster. Family: insulation (calculator insulation_heat_loss). Energy source: residual_pet_coke.\nAnnual savings Rs 74,000, energy saved 9.95 MT RPC/yr, investment Rs 1.37 lakh, payback 1.83 years.\nInputs: heat loss per valve kcal hr 378 kCal/hr; valves count 18 valves; operating days 350 days; operating hours per day 24 hours/day; thermopac efficiency pct 70 %; rpc cv kcal kg 8200 kCal/Kg; rpc price rs per mt 7500 rs; jacket unit cost rs 6250 rs",
+      "source_id": "dpr-pali-textile-cluster-pal-txt9",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "insulation",
+      "score": 0.03404,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Pali_Textile_Cluster/PAL_TXT9.pdf",
+      "source_pages": [
+       11,
+       22,
+       24,
+       25,
+       33,
+       34,
+       38,
+       43
+      ]
+     },
+     {
+      "chunk_id": "manual-gujarat-dairy-cluster-02-improvement-of-steam-and-hot-water-pipe-",
+      "text": "Improvement of steam and hot water pipe line insulation\nCluster manual: gujarat-dairy-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Damaged or inadequate insulation on steam and hot water pipelines, fittings and pump casings. Proposed: Economical-thickness insulation and repair of steam and hot water pipelines.\nFigures are for one unit: annual savings Rs 18,000, investment Rs 28,000, payback 1.56 years.\nInputs: number of units audited 22 units; annual electricity consumption 3.54468e+07 kWh/year; annual total energy consumption 391369 GJ/year; average specific energy consumption 15.7 kWh/Ton; electricity tariff lt 5.05 Rs./kWh; electricity tariff ht 5.65 Rs./kWh; wood price 2 Rs./kg; fo price 28 Rs./kg",
+      "source_id": "manual-gujarat-dairy-cluster-02-improvement-of-steam-and-hot-water-pipe-",
+      "source_type": "manual",
+      "cluster": "gujarat-dairy-cluster",
+      "technology": "insulation",
+      "score": 0.03202,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Gujarat_dairy_cluster/Gujarat_Dairy.pdf",
+      "source_pages": [
+       46,
+       47,
+       88
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Length and diameter of uninsulated steam or hot-fluid pipelines (m)",
+     "Number of uninsulated valves, flanges and fittings",
+     "Surface temperature of pipes and boiler casing (deg C)",
+     "Heating-fuel price and calorific value"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "VFD on fan and pump motors with throttled flow",
+    "technology": "vfd",
+    "calculator_name": null,
+    "description": "The unit's 3,357 MWh/yr electricity use likely includes fan and pump motors (FD/ID fans, thermic fluid pump, process pumps) that run throttled or at full speed. Precedents from Pali and Solapur textile clusters show VFDs cutting motor energy with paybacks under 2 years. The unit gives no motor ratings, flow or hours, so the saving cannot be calculated.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-vfd-idfan",
+      "text": "Variable Frequency Drives for FD & ID Fans (Solapur Textile Cluster)\nCluster: solapur-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 20,000, energy saved 8250 kWh/yr, investment Rs 32,000, payback 1.90 years.\nInputs: present id fan consumption 33000 kWh/annum; operating hours 12 hours/day; operating days 300 days/annum; vfd power saving pct 25 %; electricity tariff 2.42 rs/kWh; flow utilization pct 50 %; motor rating kw 2.2 kW; motor rating hp 3 HP",
+      "source_id": "dpr-solapur-textile-cluster-vfd-idfan",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03727,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Solapur_Textile_Cluster/VFD_IDfan.pdf",
+      "source_pages": [
+       10,
+       12,
+       16,
+       21,
+       22,
+       23,
+       25,
+       26,
+       28,
+       33
+      ]
+     },
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pali-thermopac",
+      "text": "Provision of VFD in Thermic Fluid Pump of Thermopac\nCluster: pali-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 3.57 lakh, energy saved 77578 kWh/yr, investment Rs 1.75 lakh, payback 0.50 years.\nInputs: pump rated power 20 kW; pump drawn power range 16 kW; pump power drawn 23 kW; rated flow 120 m3/hr; proposed flow 96 m3/hr; flow ratio 1.25 ratio; present electricity consumption 165600 kWh/year; pump saving affinity law 80812 kWh/year",
+      "source_id": "dpr-pali-textile-cluster-pali-thermopac",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03458,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Pali_Textile_Cluster/pali_thermopac.pdf",
+      "source_pages": [
+       11,
+       28,
+       31,
+       33,
+       34,
+       39,
+       44
+      ]
+     },
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pal-txt2",
+      "text": "Blower Speed Optimization in Stenters (VFD on stenter fans)\nCluster: pali-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 3.31 lakh, energy saved 72000 kWh/yr, investment Rs 2.60 lakh, payback 0.83 years.\nInputs: fan power high speed 4.2 kW; fan power slow speed 1.7 kW; fans slowed 4 fans; total operating hours per day 24 days; working days 300 days; electricity tariff 4.6 rs/kWh; fan motor rating 7.5 HP; fans per stenter 10 fans",
+      "source_id": "dpr-pali-textile-cluster-pal-txt2",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03785,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Pali_Textile_Cluster/PAL_TXT2.pdf",
+      "source_pages": [
+       11,
+       22,
+       37,
+       38,
+       44,
+       49
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Motor ratings (kW) and measured power for each fan and pump",
+     "Operating hours per year for each motor",
+     "Flow utilisation or damper and valve position (% of full flow)",
+     "Breakdown of the 3,357 MWh/yr electricity by load"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: the unit has no energy bills, and the spot-reading coal cost (Rs 3.5/kg) and grid tariff (Rs 5.6/kWh) are the only priced inputs. The auditor supplied coal use (6,048 t/yr) and grid electricity (3,357 MWh/yr). Coal calorific value, boiler efficiency and flue-gas data are missing. A boiler_combustion run using a wood-fired precedent's efficiency pair (32.6% to 65%) gave an implausibly large saving for a 6 TPH coal boiler, so no number from it is reported. Confirm the boiler efficiency by a test run before any quantified claim. [dpr-solapur-textile-cluster-dpr-200-a, dpr-solapur-textile-cluster-dpr-600-a]"
+  ]
+ },
+ "seconds": 39.34019087487832,
+ "cost_usd": 0.00639226
+}

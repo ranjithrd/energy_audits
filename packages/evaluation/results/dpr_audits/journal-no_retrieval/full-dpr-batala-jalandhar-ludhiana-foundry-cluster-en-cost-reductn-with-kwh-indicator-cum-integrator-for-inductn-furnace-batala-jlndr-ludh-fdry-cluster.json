@@ -1,0 +1,555 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-en-cost-reductn-with-kwh-indicator-cum-integrator-for-inductn-furnace-batala-jlndr-ludh-fdry-cluster",
+  "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+  "technology": "monitoring_control",
+  "calculator_name": "percentage_saving",
+  "baseline_fields": {
+   "sec_existing": 580.0,
+   "annual_electricity_existing": 208800.0,
+   "lowest_sec_achieved": 650.0,
+   "variation_sec_per_ton_low": 50.0,
+   "arc_induction_electricity_per_kg": 0.72
+  },
+  "formula": "total_cost_rs = equipment_cost + other_taxes + misc_cost\nenergy_savings_kwh = (sec_existing - sec_proposed) * annual_production\nannual_cost_savings_rs = energy_savings_kwh * electricity_rate\nannual_savings = annual_cost_savings_rs / 100000\npayback = investment / annual_savings",
+  "annual_savings_value": 36000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 38000.0,
+  "payback_years": 1.05,
+  "irr": 0.7503,
+  "npv": 97000.0,
+  "co2_savings_tonnes_per_year": 5.83,
+  "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/En_cost_reductn_with_kwh_indicator_cum_integrator_for_inductn_furnace_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+  "source_page": 11,
+  "measure_title": "Installation of kWh Indicator cum Integrator for Induction Furnace",
+  "energy_source": "electricity",
+  "roi": 0.2832,
+  "dscr": 3.97,
+  "annual_energy_savings_value": 7200.0,
+  "annual_energy_savings_unit": "kWh/Year",
+  "inputs": [
+   {
+    "name": "operating_days",
+    "value": 250.0,
+    "unit": "Days",
+    "role": "operating",
+    "page": 18,
+    "quote": "No. of operating days Days 250",
+    "value_max": null
+   },
+   {
+    "name": "sec_existing",
+    "value": 580.0,
+    "unit": "kWh/tonne",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Electricity Required per tonne for melting kWh/tonne 580",
+    "value_max": null
+   },
+   {
+    "name": "sec_proposed",
+    "value": 560.0,
+    "unit": "kWh/tonne",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Electricity Required per tonne for melting kWh/tonne 580 560",
+    "value_max": null
+   },
+   {
+    "name": "annual_production",
+    "value": 360.0,
+    "unit": "Tonne",
+    "role": "operating",
+    "page": 18,
+    "quote": "Annual Production Tonne 360",
+    "value_max": null
+   },
+   {
+    "name": "annual_electricity_existing",
+    "value": 208800.0,
+    "unit": "kWh/Year",
+    "role": "baseline",
+    "page": 22,
+    "quote": "Annual electricity Consumption kWh/Year 208800 201600",
+    "value_max": null
+   },
+   {
+    "name": "annual_electricity_proposed",
+    "value": 201600.0,
+    "unit": "kWh/Year",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Annual electricity Consumption kWh/Year 208800 201600",
+    "value_max": null
+   },
+   {
+    "name": "electricity_rate",
+    "value": 5.0,
+    "unit": "`/kWh",
+    "role": "price",
+    "page": 18,
+    "quote": "Rate of Electricity `/ kWh 5",
+    "value_max": null
+   },
+   {
+    "name": "lowest_sec_achieved",
+    "value": 650.0,
+    "unit": "units/ton",
+    "role": "baseline",
+    "page": 17,
+    "quote": "The lowest specific power consumption achieved is 650 units/ton of molten metal.",
+    "value_max": null
+   },
+   {
+    "name": "variation_sec_per_ton_low",
+    "value": 50.0,
+    "unit": "units/ton",
+    "role": "baseline",
+    "page": 17,
+    "quote": "The variation in per ton of metal melted is between 50 to 80 units.",
+    "value_max": null
+   },
+   {
+    "name": "arc_induction_electricity_per_kg",
+    "value": 0.72,
+    "unit": "kWh",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Arc / Induction Furnace Electricity 0.72 kWh 3.6",
+    "value_max": null
+   },
+   {
+    "name": "equipment_cost",
+    "value": 30000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Equipment cost (Annexure 7, Cost, Optional -2) 30000",
+    "value_max": null
+   },
+   {
+    "name": "other_taxes",
+    "value": 3752.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Other cost (Taxes) 3752",
+    "value_max": null
+   },
+   {
+    "name": "misc_cost",
+    "value": 4000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Misc 4000",
+    "value_max": null
+   },
+   {
+    "name": "loan_share",
+    "value": 75.0,
+    "unit": "%",
+    "role": "other",
+    "page": 24,
+    "quote": "Remaining 75% cost of the proposed project will be borrowed from bank",
+    "value_max": null
+   },
+   {
+    "name": "entrepreneur_share",
+    "value": 25.0,
+    "unit": "%",
+    "role": "other",
+    "page": 24,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "Equipment cost (kWh indicator)",
+    "value": 30000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Equipment cost (Annexure 7, Cost, Optional -2) 30000",
+    "value_max": null
+   },
+   {
+    "name": "Taxes (excise duty, cess, CST)",
+    "value": 3752.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Other cost (Taxes) 3752",
+    "value_max": null
+   },
+   {
+    "name": "Misc / contingency",
+    "value": 4000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Misc 4000",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 37752.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Total Cost 37752",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "Remaining 75% cost of the proposed project will be borrowed from bank",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Interest Rate 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 29,
+    "quote": "Loan Tenure Years 5.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 29,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "O & M Costs % on Plant & Equip 4.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Annual Escalation %age 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The Net present value of the investment at 10% works out to be 0.97 Lakhs.",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 24,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "total_cost_rs",
+    "expression": "equipment_cost + other_taxes + misc_cost",
+    "stated_result": 37752.0,
+    "unit": "rs",
+    "page": 24
+   },
+   {
+    "output": "energy_savings_kwh",
+    "expression": "(sec_existing - sec_proposed) * annual_production",
+    "stated_result": 7200.0,
+    "unit": "kWh/Year",
+    "page": 23
+   },
+   {
+    "output": "annual_cost_savings_rs",
+    "expression": "energy_savings_kwh * electricity_rate",
+    "stated_result": 36000.0,
+    "unit": "rs",
+    "page": 22
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_cost_savings_rs / 100000",
+    "stated_result": 0.36,
+    "unit": "lakh",
+    "page": 11
+   },
+   {
+    "output": "payback",
+    "expression": "investment / annual_savings",
+    "stated_result": 1.05,
+    "unit": "years",
+    "page": 25
+   }
+  ],
+  "flags": [
+   "report: IRR from cash flows is 74.0%, report states 75.03%"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "specific_energy_reduction",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "energy_unit": "kWh",
+   "output_unit": "tonne",
+   "baseline_energy_per_output": 580.0,
+   "proposed_energy_per_output": 560.0,
+   "annual_output": 360.0,
+   "energy_cost_per_unit": 5.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-batala-jalandhar-ludhiana-foundry-cluster-en-cost-reductn-with-kwh-indicator-cum-integrator-for-inductn-furnace-batala-jlndr-ludh-fdry-cluster",
+  "sector": "batala jalandhar ludhiana foundry",
+  "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "operating_days",
+    "value": 250.0,
+    "unit": "Days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "sec_existing",
+    "value": 580.0,
+    "unit": "kWh/tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_production",
+    "value": 360.0,
+    "unit": "Tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_electricity_existing",
+    "value": 208800.0,
+    "unit": "kWh/Year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_rate",
+    "value": 5.0,
+    "unit": "`/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "lowest_sec_achieved",
+    "value": 650.0,
+    "unit": "units/ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "variation_sec_per_ton_low",
+    "value": 50.0,
+    "unit": "units/ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "arc_induction_electricity_per_kg",
+    "value": 0.72,
+    "unit": "kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.0,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-batala-jalandhar-ludhiana-foundry-cluster-en-cost-reductn-with-kwh-indicator-cum-integrator-for-inductn-furnace-batala-jlndr-ludh-fdry-cluster",
+  "measures": [
+   {
+    "title": "Induction furnace SEC reduction (melting efficiency upgrade)",
+    "technology": "induction_furnace",
+    "calculator_name": null,
+    "description": "Melting electricity is about 208,800 kWh/yr (360 t x 580 kWh/t) at \u20b95/kWh, roughly \u20b910.4 lakh/yr. Reducing specific energy consumption through furnace efficiency measures (improved coil/lining practice, charge preparation, reduced idle and holding time, power-quality and matching of the furnace transformer) would lower this. The reported lowest achieved SEC (650 units/t) is above the current 580 kWh/t and is inconsistent with it, so no achievable target can be taken from the unit's data yet.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Vendor or measured proposed SEC (kWh per tonne) for the upgraded or replacement induction furnace, to run specific_energy_reduction",
+     "Confirmation of the achievable baseline SEC (the 650 units/t figure conflicts with 580 kWh/t)",
+     "Furnace rating (kW), tonnage per heat, heats per day and holding/idle hours",
+     "Furnace electricity bills or meter readings for 12 months",
+     "Investment quote for the upgrade, for finance_metrics"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Energy monitoring and kWh integration on induction furnace (kWh indicator and integrator)",
+    "technology": "monitoring_control",
+    "calculator_name": null,
+    "description": "The unit's own DPR covers a kWh indicator cum integrator for the induction furnace. Installing per-heat energy metering lets the furnace's SEC be tracked against the 580 kWh/t baseline and idle/holding losses to be found. The saving itself depends on the measured SEC change and is not quantified here.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Furnace metering points and existing meter type",
+     "Per-heat tonnage and energy logs for a baseline period",
+     "Cost of the kWh indicator/integrator installation"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Power factor correction at furnace supply",
+    "technology": "power_factor",
+    "calculator_name": null,
+    "description": "Induction furnaces draw reactive power, and the tariff shows no power-factor incentive. Improving power factor with capacitor banks or a tuned filter may reduce kVA demand charges and transformer losses. No power-factor reading or demand bill is available, so the saving cannot be calculated.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured power factor at the furnace/main supply (kW and kVAr readings)",
+     "Maximum demand (kVA) and any demand or PF penalty on the electricity bill",
+     "Furnace transformer rating and capacitor bank details"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Furnace and charge housekeeping (melt-cycle discipline)",
+    "technology": "housekeeping_management",
+    "calculator_name": null,
+    "description": "Routine practices such as keeping the furnace lid and coil area closed, preheating and drying charge material, avoiding idle power-on time, and scheduling heats to avoid holding losses reduce the kWh per tonne without capital expenditure. Savings would be a percentage of the 208,800 kWh/yr melting load, but no precedent percentage is available in this audit, so the saving is not quantified.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Idle/holding hours per shift and power draw during idle",
+     "Charge moisture and preheating practice",
+     "Records of tonnage per heat to link to the kWh/t trend"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflict: spot_readings 'lowest_sec_achieved' = 650 units/ton is higher than the existing SEC of 580 kWh/tonne, so it cannot be a lower achievable benchmark. 'variation_sec_per_ton_low' = 50 is also unlabelled. Existing annual electricity (208,800 kWh) equals 360 t x 580 kWh/t, so the baseline is internally consistent. The achievable SEC target therefore needs confirmation before any induction-furnace saving is quantified. The unit also has no energy_bills, equipment list or proposed-system spec.",
+   "Unit data is limited to the spot readings and one tariff (energy rate \u20b95/kWh, no power-factor incentive, no time-of-day slabs). Operating days 250 and annual production 360 t are used as the basis. Arc/induction electricity of 0.72 kWh per kg is reported as a separate reading, and its furnace type and metering basis should be confirmed."
+  ]
+ },
+ "seconds": 19.456364375073463,
+ "cost_usd": 0.0030146699999999997
+}

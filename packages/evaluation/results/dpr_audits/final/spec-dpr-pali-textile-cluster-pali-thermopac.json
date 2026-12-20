@@ -1,0 +1,644 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-pali-textile-cluster-pali-thermopac",
+  "cluster": "pali-textile-cluster",
+  "technology": "vfd",
+  "calculator_name": "pump_fan_affinity",
+  "baseline_fields": {
+   "pump_rated_power": 20.0,
+   "pump_drawn_power_range": 16.0,
+   "pump_power_drawn": 23.0,
+   "rated_flow": 120.0,
+   "present_electricity_consumption": 165600.0
+  },
+  "formula": "net_electricity_saving_kwh = pump_saving_affinity_law - self_consumption_kwh\nannual_savings = net_electricity_saving_kwh * electricity_cost / 100000",
+  "annual_savings_value": 357000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 175000.0,
+  "payback_years": 0.5,
+  "irr": 1.5214,
+  "npv": 1118000.0,
+  "co2_savings_tonnes_per_year": 65.0,
+  "source_document": "Pali_Textile_Cluster/pali_thermopac.pdf",
+  "source_page": 11,
+  "measure_title": "Provision of VFD in Thermic Fluid Pump of Thermopac",
+  "energy_source": "electricity",
+  "roi": 0.241,
+  "dscr": 7.96,
+  "annual_energy_savings_value": 77578.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "pump_rated_power",
+    "value": 20.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 28,
+    "quote": "rated power of 20 / 30 kW",
+    "value_max": 30.0
+   },
+   {
+    "name": "pump_drawn_power_range",
+    "value": 16.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 28,
+    "quote": "drawn power of 16/23 kW",
+    "value_max": 23.0
+   },
+   {
+    "name": "pump_power_drawn",
+    "value": 23.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 44,
+    "quote": "Power drawn by thermic fluid pump | kW | 23",
+    "value_max": null
+   },
+   {
+    "name": "rated_flow",
+    "value": 120.0,
+    "unit": "m3/hr",
+    "role": "baseline",
+    "page": 44,
+    "quote": "Flow of pump before installation of VFD (Rated Flow) | M3/hr | 120.00",
+    "value_max": null
+   },
+   {
+    "name": "proposed_flow",
+    "value": 96.0,
+    "unit": "m3/hr",
+    "role": "proposed",
+    "page": 44,
+    "quote": "Flow of pump after installation of VFD (proposed flow) | M3/hr | 96.00",
+    "value_max": null
+   },
+   {
+    "name": "flow_ratio",
+    "value": 1.25,
+    "unit": "ratio",
+    "role": "other",
+    "page": 44,
+    "quote": "Ratio of rated flow (present flow) to proposed Flow | ratio | 1.25",
+    "value_max": null
+   },
+   {
+    "name": "present_electricity_consumption",
+    "value": 165600.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 44,
+    "quote": "Present power consumption | kWh/year | 1,65,600",
+    "value_max": null
+   },
+   {
+    "name": "pump_saving_affinity_law",
+    "value": 80812.0,
+    "unit": "kWh/year",
+    "role": "other",
+    "page": 44,
+    "quote": "Saving in Power of Thermic Fluid Pump based on Affinity Law | kWh/year | 80812",
+    "value_max": null
+   },
+   {
+    "name": "self_consumption_pct",
+    "value": 4.0,
+    "unit": "%",
+    "role": "other",
+    "page": 44,
+    "quote": "Self electricity Consumption | %age | 4",
+    "value_max": null
+   },
+   {
+    "name": "self_consumption_kwh",
+    "value": 3232.0,
+    "unit": "kWh/year",
+    "role": "other",
+    "page": 44,
+    "quote": "Self electricity Consumption | kWh/year | 3232",
+    "value_max": null
+   },
+   {
+    "name": "electricity_consumption_after_vfd",
+    "value": 84787.0,
+    "unit": "kWh/year",
+    "role": "proposed",
+    "page": 31,
+    "quote": "Electricity consumption after installation of VFD | kWh/year | 84,787",
+    "value_max": null
+   },
+   {
+    "name": "electricity_cost",
+    "value": 4.6,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 31,
+    "quote": "Cost of electricity | `/kWh | 4.60",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 300.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 39,
+    "quote": "No of working days | Days | 300",
+    "value_max": null
+   },
+   {
+    "name": "shifts_per_day",
+    "value": 3.0,
+    "unit": "shifts",
+    "role": "operating",
+    "page": 39,
+    "quote": "No of Shifts per day | Shifts | 3",
+    "value_max": null
+   },
+   {
+    "name": "equipment_cost",
+    "value": 1.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 33,
+    "quote": "Equipment cost | ` (in Lakh) | 1.5",
+    "value_max": null
+   },
+   {
+    "name": "erection_commissioning_cost",
+    "value": 0.25,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 33,
+    "quote": "Erection & Commissioning cost | ` (in Lakh) | 0.25",
+    "value_max": null
+   },
+   {
+    "name": "total_cost",
+    "value": 1.75,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 33,
+    "quote": "Total cost | ` (in Lakh) | 1.75",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Remaining 75% cost of the proposed project will be taken from the bank",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Interest Rate | %age | 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 39,
+    "quote": "Loan Tenure | years | 5",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 39,
+    "quote": "Moratorium Period | Months | 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "O & M Costs | % on Plant & Equip | 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Annual Escalation | %age | 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "St. line Depn. | %age | 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "IT Depreciation | %age | 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Income Tax | %age | 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "The Net present value of the investment at 10% works out to be",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 33,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "net_electricity_saving_kwh",
+    "expression": "pump_saving_affinity_law - self_consumption_kwh",
+    "stated_result": 77578.0,
+    "unit": "kWh/yr",
+    "page": 44
+   },
+   {
+    "output": "annual_savings",
+    "expression": "net_electricity_saving_kwh * electricity_cost / 100000",
+    "stated_result": 3.57,
+    "unit": "lakh",
+    "page": 44
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "pump_fan_affinity",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "motor_kw": 23.0,
+   "current_flow_pct": 100.0,
+   "required_flow_pct": 80.0,
+   "operating_hours_per_year": 7200.0,
+   "energy_rate_per_kwh": 4.6
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-pali-textile-cluster-pali-thermopac",
+  "sector": "textile_processing",
+  "cluster": "pali-textile-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "pump_rated_power",
+    "value": 20.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "pump_drawn_power_range",
+    "value": 16.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "pump_power_drawn",
+    "value": 23.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "rated_flow",
+    "value": 120.0,
+    "unit": "m3/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "present_electricity_consumption",
+    "value": 165600.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_cost",
+    "value": 4.6,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_days",
+    "value": 300.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "shifts_per_day",
+    "value": 3.0,
+    "unit": "shifts",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_flow",
+    "value": 96.0,
+    "unit": "m3/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: flow_ratio",
+    "value": 1.25,
+    "unit": "ratio",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: self_consumption_pct",
+    "value": 4.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: self_consumption_kwh",
+    "value": 3232.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: electricity_consumption_after_vfd",
+    "value": 84787.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 4.6,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-pali-textile-cluster-pali-thermopac",
+  "measures": [
+   {
+    "title": "VFD on process circulation pump (flow reduced 120 to 96 m\u00b3/h)",
+    "technology": "vfd",
+    "calculator_name": "consumption_change",
+    "description": "Fit a VFD to the 20 kW centrifugal pump (23 kW measured draw, 24 h/day across 3 shifts, 300 days) so that flow matches the 96 m\u00b3/h required, not the 120 m\u00b3/h rated flow. Unit spot readings give the proposed after-state of 84,787 kWh/yr plus 3,232 kWh/yr of VFD self-consumption. Baseline 165,600 kWh/yr. Net saving 77,581 kWh/yr at Rs 4.6/kWh.",
+    "annual_savings_value": 356872.6,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 162000.0,
+    "payback_years": 0.4539435081314733,
+    "irr": 2.202718286150701,
+    "co2_savings_tonnes_per_year": 55.08250999999999,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-surat-textile-cluster-surat-vfd",
+      "text": "Variable Frequency Drive for Jet Machine Pump (10 HP), Surat Textile Cluster\nCluster: surat-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 1.95 lakh, energy saved 34860 kWh/yr, investment Rs 1.62 lakh, payback 0.84 years.\nInputs: number of pumps 5 Nos.; operating hours per day 24 hour; rated power kw 7.5 kW; power consumption per pump kwh 5.5 kWh; daily electricity consumption 660 kWh; motor capacity hp 10 hp; tulsi syntex daily consumption 664 kWh/day; discharge per pump 50 cum/hr",
+      "source_id": "dpr-surat-textile-cluster-surat-vfd",
+      "source_type": "dpr",
+      "cluster": "surat-textile-cluster",
+      "technology": "vfd",
+      "score": 0.0364,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Surat_Textile_Cluster/surat_VFD.pdf",
+      "source_pages": [
+       10,
+       16,
+       17,
+       22,
+       25,
+       26,
+       27,
+       29,
+       34
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "electricity",
+      "s1_unit": "kWh",
+      "s1_annual_before": 165600.0,
+      "s1_annual_after": 88019.0,
+      "s1_price_per_unit": 4.6,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 356872.6,
+      "annual_energy_savings_kwh": 77581.0
+     },
+     "trace": [
+      "electricity: (165600.0 - 88019.0) kWh/yr x 4.6 per kWh = 356872.6 per year",
+      "annual_cost_savings = sum of streams = 356872.6 (negative streams are added costs)"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 162000.0,
+      "annual_savings": 356872.6,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 1741888.9830536426,
+      "payback_years": 0.4539435081314733,
+      "irr": 2.202718286150701
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 162000.0 currency; annual_savings = 356872.6 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 1903888.9830536426 - 162000.0 = 1741888.9830536426 currency",
+      "payback_years = investment / annual_savings = 162000.0 / 356872.6 = 0.4539435081314733 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 2.202718286150701 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "s1_carrier": "constant:electricity",
+     "s1_unit": "constant:kWh",
+     "s1_annual_before": "unit:spot_readings[4].value",
+     "s1_annual_after": "derived:{unit:spot_readings[12].value} + {unit:spot_readings[11].value}",
+     "s1_price_per_unit": "unit:spot_readings[5].value"
+    },
+    "missing_inputs": [
+     "Investment of Rs 1.62 lakh is borrowed from the Surat 10 HP jet-pump VFD DPR; it must be re-quoted for a 20 kW pump",
+     "Confirm the 23 kW measured draw against the 20 kW nameplate (drawn power exceeds rated)",
+     "Confirm the 96 m3/h flow target and the VFD self-consumption of 3,232 kWh/yr"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Economiser waste-heat recovery on thermopac (thermic fluid heater) flue gas",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The unit runs a thermic fluid heater (thermopac). Precedents show flue gas leaving at 260-360 \u00b0C with no recovery, and an economiser to pre-heat water or feed water can cut wood or fuel use. The unit has no fuel bills, fuel type, flue-gas temperature or water temperature gain, so the saving cannot be calculated.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-fluid-heater",
+      "text": "Waste heat recovery through economizer (2500 LPD) on wood-fired thermic fluid heater, Solapur textile cluster\nCluster: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: wood.\nAnnual savings Rs 75,000, energy saved 30 tonnes/year, investment Rs 1.29 lakh, payback 1.70 years.\nInputs: wood saving 30 tonnes/annum; wood cost 2500 rs/tonne; operating hours 8 hours; operating days 240 days; calorific value wood 3200 kCal/kg; wood consumption existing 144 Ton per year; production yarn dyeing 288 Ton per year; installed capacity tfh 300000 kCal/hr",
+      "source_id": "dpr-solapur-textile-cluster-fluid-heater",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.0384,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_Textile_Cluster/fluid_heater.pdf",
+      "source_pages": [
+       10,
+       16,
+       17,
+       23,
+       25,
+       28,
+       29,
+       31,
+       33,
+       34
+      ]
+     },
+     {
+      "chunk_id": "manual-solapur-textile-cluster-03-installation-of-economizer-waste-heat-re",
+      "text": "Installation of economizer (waste heat recovery) in boilers and thermic fluid heaters\nCluster manual: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Wood-fired boilers and thermic fluid heaters discharging flue gas at 260-360 C without heat recovery. Proposed: Economizer for hot water generation / boiler feed water preheating.\nFigures are for one unit: annual savings Rs 42,500, investment Rs 75,000, payback 1.76 years.\nInputs: cluster units 600 units; units surveyed 51 units; annual production cluster 54000 tons; annual production surveyed units 6288 tonnes; production capacity per unit 150 kgs/day; operating hours per day 8 hours/day; operating days per week 6 days/week; electricity tariff subsidised 1.5 rs",
+      "source_id": "manual-solapur-textile-cluster-03-installation-of-economizer-waste-heat-re",
+      "source_type": "manual",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03903,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_textile_cluster/Solapur_textile_cluster.pdf",
+      "source_pages": [
+       45,
+       46,
+       47,
+       58,
+       59,
+       60,
+       65,
+       66,
+       71,
+       72
+      ]
+     },
+     {
+      "chunk_id": "manual-alleppey-coir-cluster-03-waste-heat-recovery-from-boiler-thermic-",
+      "text": "Waste heat recovery from boiler / thermic fluid heater flue gas\nCluster manual: alleppey-coir-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Flue gas vented at about 220 C without heat recovery. Proposed: Heat recovery system lowering flue gas to 130 C for feed water / combustion air preheating.\nFigures are for one unit: annual savings Rs 1.94 lakh, investment Rs 1.00 lakh, payback 0.50 years.\nInputs: number of units 451 industries; units proposed for audit 60 units; total energy consumption 8557 MTOE; electricity tariff 5 rs; firewood price 3 rs; firewood gcv 3800 kcal/kg; coconut husk price 2 rs; coconut husk gcv 4000 kcal/kg",
+      "source_id": "manual-alleppey-coir-cluster-03-waste-heat-recovery-from-boiler-thermic-",
+      "source_type": "manual",
+      "cluster": "alleppey-coir-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03227,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Alleppey_coir_cluster/Alleppey_Coir_Industries.pdf",
+      "source_pages": [
+       41,
+       42,
+       53,
+       54,
+       55,
+       57,
+       58,
+       60
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Thermopac fuel type and annual fuel consumption (kg or litre/yr) and unit cost",
+     "Thermopac rated capacity (kcal/hr) and measured efficiency",
+     "Flue gas temperature at the stack, before and after the proposed economiser",
+     "Water or feed-water inlet and outlet temperature and daily hot-water volume",
+     "Operating hours and days per year of the thermopac"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: the pump's measured draw (23 kW) exceeds its 20 kW rated power, and a separate 16 kW 'drawn power range' reading also appears. Confirm which reading is the operating point before the VFD is sized. The energy_bills and equipment lists are empty, so the unit's electricity and fuel bills could not be checked against the calculated savings. The baseline 165,600 kWh/yr matches 23 kW \u00d7 24 h \u00d7 300 days."
+  ]
+ },
+ "seconds": 50.85201195906848,
+ "cost_usd": 0.009127345
+}

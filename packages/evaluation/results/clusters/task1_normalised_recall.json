@@ -1,0 +1,38 @@
+{
+ "agent": {
+  "clusters": 19,
+  "recall@3": 0.482,
+  "normalised_recall@3": 0.711,
+  "ci_low": 0.61,
+  "ci_high": 0.81
+ },
+ "trained_classifier": {
+  "clusters": 19,
+  "recall@3": 0.512,
+  "normalised_recall@3": 0.746,
+  "ci_low": 0.65,
+  "ci_high": 0.84
+ },
+ "closed_book_llm": {
+  "clusters": 19,
+  "recall@3": 0.4,
+  "normalised_recall@3": 0.605,
+  "ci_low": 0.48,
+  "ci_high": 0.73
+ },
+ "nearest_cluster_copy": {
+  "clusters": 19,
+  "recall@3": 0.391,
+  "normalised_recall@3": 0.553,
+  "ci_low": 0.44,
+  "ci_high": 0.68
+ },
+ "most_popular": {
+  "clusters": 19,
+  "recall@3": 0.286,
+  "normalised_recall@3": 0.447,
+  "ci_low": 0.33,
+  "ci_high": 0.55
+ },
+ "_note": "normalised recall@3 = hits in top 3 / min(3, |relevant|), mean over 19 leave-one-cluster-out clusters, bootstrap 95% CI (evaluation.metrics.bootstrap_ci). A perfect system scores 1.0 normalised and 0.691 raw. Agent ranking = measure technologies in report order from 20261108-101113/agent_reports (reproduces raw 0.482); baselines from 20261108-114027-baselines task1_rows. Computed 2026-11-12, no spend."
+}

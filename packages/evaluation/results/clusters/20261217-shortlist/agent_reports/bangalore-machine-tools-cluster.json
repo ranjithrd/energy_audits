@@ -1,0 +1,465 @@
+{
+ "unit": {
+  "unit_name": "Typical unit, bangalore-machine-tools-cluster",
+  "sector": "bangalore machine tools",
+  "cluster": "bangalore-machine-tools-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "motor, 9.3 kW",
+    "type": "motor",
+    "nameplate_kw": 9.3,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4065.0
+   },
+   {
+    "name": "motor, 15.17 kW",
+    "type": "motor",
+    "nameplate_kw": 15.17,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4065.0
+   },
+   {
+    "name": "compressor, 16.8 kW",
+    "type": "compressor",
+    "nameplate_kw": 16.8,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4200.0
+   }
+  ],
+  "operating_hours_per_year": 4065.0,
+  "spot_readings": [
+   {
+    "parameter": "existing_efficiency_pct",
+    "value": 80.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "price_avg_energy_cost_conventional",
+    "value": 4874.05,
+    "unit": "Rs/Tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "price_avg_energy_cost_cnc",
+    "value": 3899.25,
+    "unit": "Rs/Tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_motor_efficiency",
+    "value": 78.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_volumetric_efficiency",
+    "value": 68.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.0,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "report": {
+  "unit_name": "Typical unit, bangalore-machine-tools-cluster",
+  "measures": [
+   {
+    "title": "Replace 15.17 kW motor with IE3-class high-efficiency motor",
+    "technology": "efficient_motor",
+    "calculator_name": "efficient_motor",
+    "description": "Replace the existing 15.17 kW motor (measured efficiency 78%, spot reading) with a high-efficiency motor at 91% efficiency, running at 39% load for 4,065 h/yr at Rs 5/kWh. The 91% target comes from the Batala 11 kW rotary-furnace motor case. The 39% load comes from the Howrah cluster motor cases, including a 15 kW case. Neither is this unit's data. Replace both with the IE3 datasheet value for a ~15 kW motor and the measured load before approval. The Morbi case is no longer used.",
+    "annual_savings_value": 22023.58928571429,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-efficient-motor-in-rotary-furnace-15-hp-batala-jlndr-ludh-fdry-cluster",
+      "text": "Energy Efficient Motor in Rotary Furnace (15 HP)\nCluster: batala-jalandhar-ludhiana-foundry-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 30,000, energy saved 5984 kWh/annum, investment Rs 60,000, payback 2.01 years.\nInputs: rated capacity 15 HP; existing power consumption 11 kW; existing efficiency 80 %; annual power consumption baseline 49500 kWh; operating hours per day 15 hrs; annual operating days 300 days; rated output 11 kW; proposed efficiency 91 %",
+      "source_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-efficient-motor-in-rotary-furnace-15-hp-batala-jlndr-ludh-fdry-cluster",
+      "source_type": "dpr",
+      "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02792,
+      "calculator_name": "efficient_motor",
+      "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/Energy_efficient_motor_in_rotary_furnace_15_HP_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+      "source_pages": [
+       11,
+       18,
+       20,
+       24,
+       25,
+       28,
+       29
+      ]
+     },
+     {
+      "chunk_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-energy-efficient-motor-22-kw",
+      "text": "Energy Efficient Motor (22 kW EEF1) replacing a 37.5 kW standard motor in a wire drawing unit, Howrah cluster\nCluster: howrah-galvinising-and-wire-drawing-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 49,000, energy saved 7522 kWh/yr, investment Rs 54,000, payback 1.10 years.\nInputs: rated motor kw 37.5 kW; rated motor hp 50 HP; actual power 14.68 kW; loading 39 %; present efficiency 78.95 %; expected eem efficiency 92.6 %; hours per year 2860 hr/yr; suggested power 12.05 kW",
+      "source_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-energy-efficient-motor-22-kw",
+      "source_type": "dpr",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02951,
+      "calculator_name": "efficient_motor",
+      "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_Energy_Efficient_Motor_22_kW.pdf",
+      "source_pages": [
+       11,
+       31,
+       32,
+       33,
+       35,
+       37,
+       39
+      ]
+     },
+     {
+      "chunk_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-energy-efficient-motor-15-kw",
+      "text": "Energy Efficient Motor (15 kW EFF 1), Howrah Galvanizing and Wire Drawing Cluster\nCluster: howrah-galvinising-and-wire-drawing-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 25,000, energy saved 4802 kWh/yr, investment Rs 42,000, payback 1.68 years.\nInputs: rated power kw 30 kW; present efficiency pct 77.14 %; loading pct 39 %; measured power kw 11.65 kW; measured current a 26.8 Amp; measured voltage v 369 Volt; power factor 0.68 -; operating hours per day 12 Hr",
+      "source_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-energy-efficient-motor-15-kw",
+      "source_type": "dpr",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02837,
+      "calculator_name": "efficient_motor",
+      "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_Energy_Efficient_Motor_15_kW.pdf",
+      "source_pages": [
+       11,
+       25,
+       32,
+       33,
+       35,
+       37,
+       39
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "efficient_motor",
+     "inputs": {
+      "rated_kw": 15.17,
+      "load_factor_pct": 39.0,
+      "baseline_efficiency_pct": 78.0,
+      "target_efficiency_pct": 91.0,
+      "operating_hours_per_year": 4065.0,
+      "energy_rate_per_kwh": 5.0
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 4404.717857142858,
+      "annual_cost_savings": 22023.58928571429
+     },
+     "trace": [
+      "Assume unchanged mechanical load and annual hours; rated_kw is shaft output, and efficiencies represent operation at the specified load.",
+      "shaft_kw = rated_kw * load_factor_pct / 100 = 15.17 * 39.0 / 100 = 5.916300000000001 kW",
+      "saved_kw = shaft_kw * (100 / baseline_efficiency_pct - 100 / target_efficiency_pct) = 5.916300000000001 * (100 / 78.0 - 100 / 91.0) = 1.0835714285714286 kW",
+      "annual_energy_savings_kwh = saved_kw * operating_hours_per_year = 1.0835714285714286 * 4065.0 = 4404.717857142858 kWh/year",
+      "annual_cost_savings = annual_energy_savings_kwh * energy_rate_per_kwh = 4404.717857142858 * 5.0 = 22023.58928571429 currency/year",
+      "Negative savings indicate increased electricity use and cost."
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "rated_kw": "unit:equipment[1].nameplate_kw",
+     "load_factor_pct": "case:dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-energy-efficient-motor-22-kw",
+     "baseline_efficiency_pct": "unit:spot_readings[3].value",
+     "target_efficiency_pct": "case:dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-efficient-motor-in-rotary-furnace-15-hp-batala-jlndr-ludh-fdry-cluster",
+     "operating_hours_per_year": "unit:equipment[1].operating_hours_per_year",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Measured operating load of the 15.17 kW motor (borrowed 39% from Howrah cases)",
+     "IE3 datasheet efficiency for a ~15 kW motor at the operating load (borrowed 91% from Batala 11 kW case)",
+     "Investment cost for a 15.17 kW high-efficiency motor and installation (not supplied; finance_metrics not run)",
+     "Energy bill for this motor's supply to verify the tariff (Rs 5/kWh taken from tariff)"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Replace 9.3 kW motor with IE3-class high-efficiency motor",
+    "technology": "efficient_motor",
+    "calculator_name": "efficient_motor",
+    "description": "Replace the existing 9.3 kW motor (measured efficiency 78%, spot reading) with a high-efficiency motor at 91% efficiency, running at 39% load for 4,065 h/yr at Rs 5/kWh. The 91% target comes from the Batala 11 kW rotary-furnace motor case (80% to 91%). The 39% load comes from the Howrah cluster motor cases. Neither is this unit's data. Replace both with the IE3 datasheet value at the measured load before approval. The Morbi case, which had a 70% baseline and a 971 kW load, is no longer used.",
+    "annual_savings_value": 13501.607142857141,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-efficient-motor-in-rotary-furnace-15-hp-batala-jlndr-ludh-fdry-cluster",
+      "text": "Energy Efficient Motor in Rotary Furnace (15 HP)\nCluster: batala-jalandhar-ludhiana-foundry-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 30,000, energy saved 5984 kWh/annum, investment Rs 60,000, payback 2.01 years.\nInputs: rated capacity 15 HP; existing power consumption 11 kW; existing efficiency 80 %; annual power consumption baseline 49500 kWh; operating hours per day 15 hrs; annual operating days 300 days; rated output 11 kW; proposed efficiency 91 %",
+      "source_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-efficient-motor-in-rotary-furnace-15-hp-batala-jlndr-ludh-fdry-cluster",
+      "source_type": "dpr",
+      "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02792,
+      "calculator_name": "efficient_motor",
+      "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/Energy_efficient_motor_in_rotary_furnace_15_HP_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+      "source_pages": [
+       11,
+       18,
+       20,
+       24,
+       25,
+       28,
+       29
+      ]
+     },
+     {
+      "chunk_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-energy-efficient-motor-22-kw",
+      "text": "Energy Efficient Motor (22 kW EEF1) replacing a 37.5 kW standard motor in a wire drawing unit, Howrah cluster\nCluster: howrah-galvinising-and-wire-drawing-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 49,000, energy saved 7522 kWh/yr, investment Rs 54,000, payback 1.10 years.\nInputs: rated motor kw 37.5 kW; rated motor hp 50 HP; actual power 14.68 kW; loading 39 %; present efficiency 78.95 %; expected eem efficiency 92.6 %; hours per year 2860 hr/yr; suggested power 12.05 kW",
+      "source_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-energy-efficient-motor-22-kw",
+      "source_type": "dpr",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02951,
+      "calculator_name": "efficient_motor",
+      "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_Energy_Efficient_Motor_22_kW.pdf",
+      "source_pages": [
+       11,
+       31,
+       32,
+       33,
+       35,
+       37,
+       39
+      ]
+     },
+     {
+      "chunk_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-energy-efficient-motor-15-kw",
+      "text": "Energy Efficient Motor (15 kW EFF 1), Howrah Galvanizing and Wire Drawing Cluster\nCluster: howrah-galvinising-and-wire-drawing-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 25,000, energy saved 4802 kWh/yr, investment Rs 42,000, payback 1.68 years.\nInputs: rated power kw 30 kW; present efficiency pct 77.14 %; loading pct 39 %; measured power kw 11.65 kW; measured current a 26.8 Amp; measured voltage v 369 Volt; power factor 0.68 -; operating hours per day 12 Hr",
+      "source_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-energy-efficient-motor-15-kw",
+      "source_type": "dpr",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02837,
+      "calculator_name": "efficient_motor",
+      "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_Energy_Efficient_Motor_15_kW.pdf",
+      "source_pages": [
+       11,
+       25,
+       32,
+       33,
+       35,
+       37,
+       39
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "efficient_motor",
+     "inputs": {
+      "rated_kw": 9.3,
+      "load_factor_pct": 39.0,
+      "baseline_efficiency_pct": 78.0,
+      "target_efficiency_pct": 91.0,
+      "operating_hours_per_year": 4065.0,
+      "energy_rate_per_kwh": 5.0
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 2700.3214285714284,
+      "annual_cost_savings": 13501.607142857141
+     },
+     "trace": [
+      "Assume unchanged mechanical load and annual hours; rated_kw is shaft output, and efficiencies represent operation at the specified load.",
+      "shaft_kw = rated_kw * load_factor_pct / 100 = 9.3 * 39.0 / 100 = 3.6270000000000002 kW",
+      "saved_kw = shaft_kw * (100 / baseline_efficiency_pct - 100 / target_efficiency_pct) = 3.6270000000000002 * (100 / 78.0 - 100 / 91.0) = 0.6642857142857143 kW",
+      "annual_energy_savings_kwh = saved_kw * operating_hours_per_year = 0.6642857142857143 * 4065.0 = 2700.3214285714284 kWh/year",
+      "annual_cost_savings = annual_energy_savings_kwh * energy_rate_per_kwh = 2700.3214285714284 * 5.0 = 13501.607142857141 currency/year",
+      "Negative savings indicate increased electricity use and cost."
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "rated_kw": "unit:equipment[0].nameplate_kw",
+     "load_factor_pct": "case:dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-energy-efficient-motor-22-kw",
+     "baseline_efficiency_pct": "unit:spot_readings[3].value",
+     "target_efficiency_pct": "case:dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-efficient-motor-in-rotary-furnace-15-hp-batala-jlndr-ludh-fdry-cluster",
+     "operating_hours_per_year": "unit:equipment[0].operating_hours_per_year",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Measured operating load of the 9.3 kW motor (borrowed 39% from Howrah 22 kW case)",
+     "IE3 datasheet efficiency for a ~9.3 kW motor at the operating load (borrowed 91% from Batala 11 kW case)",
+     "Investment cost for a 9.3 kW high-efficiency motor and installation (not supplied; finance_metrics not run)",
+     "Energy bill for this motor's supply to verify the tariff (Rs 5/kWh taken from tariff)"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Replace reciprocating compressor with energy-efficient screw compressor or add VFD control",
+    "technology": "compressed_air",
+    "calculator_name": null,
+    "description": "The 16.8 kW compressor runs about 4,200 h/yr with a measured volumetric efficiency of 68%, which points to intake, valve or leakage losses and an oversized or poorly controlled machine. Precedents show replacing older reciprocating units with an energy-efficient screw compressor cut electricity use by roughly 12 kW from 42 kW for a 4-compressor plant. A VFD or load/unload control could also cut unloaded running energy. The unit gives no proposed compressor spec or load profile, so this cannot be quantified yet.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-by-replacemt-of-reciprocatg-comprsr-with-screw-comprsr",
+      "text": "Energy cost reduction by replacement of reciprocating compressors with energy-efficient screw compressor (Alwar Oil Mill Cluster)\nCluster: alwar-oil-mills-cluster. Family: compressed_air (calculator compressed_air_vfd). Energy source: electricity.\nAnnual savings Rs 4.56 lakh, energy saved n/a, investment Rs 7.50 lakh, payback 1.80 years.\nInputs: compressors existing count 4 nos; existing total cfm 200 CFM; existing power kw 42 kW; proposed rated cfm 203 CFM at 7.5 bar; proposed power kw 30 kW; power saving kw 12 kW; running hours 24 hrs/day; operating days 330 days/yr",
+      "source_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-by-replacemt-of-reciprocatg-comprsr-with-screw-comprsr",
+      "source_type": "dpr",
+      "cluster": "alwar-oil-mills-cluster",
+      "technology": "compressed_air",
+      "score": 0.03226,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Alwar_oil_mills_cluster/Energy_cost_reduction_by_replacemt_of_reciprocatg_comprsr_with_screw_comprsr.pdf",
+      "source_pages": [
+       9,
+       11,
+       22,
+       23,
+       26
+      ]
+     },
+     {
+      "chunk_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-by-replacement-of-reciprocatg-compresrs-with-screw-comprsr",
+      "text": "Energy cost reduction by replacement of old reciprocating compressors with energy efficient screw compressor (Alwar Oil Mill Cluster)\nCluster: alwar-oil-mills-cluster. Family: compressed_air (calculator compressed_air_vfd). Energy source: electricity.\nAnnual savings Rs 2.28 lakh, energy saved 47520 kWh/yr, investment Rs 5.25 lakh, payback 2.30 years.\nInputs: number of old compressors 4 count; rated cfm each old compressor 25 CFM; total cfm old 100 CFM; power old kw 24 kW; number of screw compressors 1 count; rated cfm screw 116 CFM; power new kw 18 kW; operating hours per day 24 Hrs/day",
+      "source_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-by-replacement-of-reciprocatg-compresrs-with-screw-comprsr",
+      "source_type": "dpr",
+      "cluster": "alwar-oil-mills-cluster",
+      "technology": "compressed_air",
+      "score": 0.03279,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Alwar_oil_mills_cluster/Energy_cost_reduction_by_replacement_of_reciprocatg_compresrs_with_screw_comprsr.pdf",
+      "source_pages": [
+       9,
+       21,
+       22,
+       24,
+       25
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Proposed compressor rated kW and FAD (CFM at bar) from vendor quote",
+     "Measured compressor input kW under load and unload (logger for 1 week)",
+     "Measured load factor or loaded/unloaded hours",
+     "Investment quote for the replacement or VFD retrofit",
+     "Compressor discharge pressure and pressure setting"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Compressed air leak survey and intake/valve maintenance to recover 68% volumetric efficiency",
+    "technology": "housekeeping_management",
+    "calculator_name": null,
+    "description": "The compressor's measured volumetric efficiency of 68% is low, which suggests air leakage, clogged intake filters, or worn valves. Fixing these and reducing the system pressure setting to the minimum the process needs would cut the kW the compressor draws for the same air output. Precedent Sundergarh cluster measures list pressure-setting reduction and leak control as standard savings, but gave no quantified figures.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-sundergarh-secondary-steel-cluster-08-reduction-of-pressure-setting-in-air-com",
+      "text": "Reduction of pressure setting in air compressor (pellet and DRI plants)\nCluster manual: sundergarh-secondary-steel-cluster. Family: compressed_air (calculator compressed_air_vfd). Existing: air compressor at existing pressure setting. Proposed: reduced pressure setting in air compressor.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of industries 87 industries; total energy consumption 1.85 mtoe; total co2 emissions 8.46 mtCO2; dri sponge iron production 2.5 mt; pig iron production 0.9 mt; eif production 1 mt; srrm production 0.5 mt; ferro alloy production 0.014 mt",
+      "source_id": "manual-sundergarh-secondary-steel-cluster-08-reduction-of-pressure-setting-in-air-com",
+      "source_type": "manual",
+      "cluster": "sundergarh-secondary-steel-cluster",
+      "technology": "compressed_air",
+      "score": 0.03078,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Sundergarh_secondary_steel_cluster/Cluster%20Profile%20report%20-%20Sundergarh%20sec%20steel%20cluster.pdf",
+      "source_pages": [
+       29,
+       38
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Leak test result (% of FAD lost to leaks, or pressurisation test)",
+     "Measured discharge pressure and required process pressure",
+     "Compressor input kW before and after maintenance",
+     "Intake filter and valve condition record"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "The unit gives no energy bills (energy_bills is empty), so the savings cannot be checked against actual fuel or electricity spend. Electricity is priced at the state discom rate of Rs 5.0/kWh. The spot-reading prices (Rs/tonne for conventional and CNC energy cost) are not used because no output tonnage is given. Measured kW and load factor are missing for all three machines, and the 9.3 and 15.17 kW motors are scaled from nameplate rating.",
+   "Review response: the Morbi polishing case (70% baseline, 971 kW installed load, 86.4% target) was removed as the source for both motor measures. Both now use 91% target efficiency (Batala 11 kW case) and 39% load (Howrah cluster cases). Those are still borrowed values, not this unit's data or an IE3 datasheet. The auditor's request for a datasheet and measured load could not be met from the unit's data, so the savings in runs 3 and 4 are indicative until those are measured. The 9.3 kW motor saving falls from Rs 11,780/yr to Rs 13,502/yr and the 15.17 kW motor saving rises from Rs 19,216/yr to Rs 22,024/yr. Both figures depend on the borrowed values. [dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-efficient-motor-in-rotary-furnace-15-hp-batala-jlndr-ludh-fdry-cluster, dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-energy-efficient-motor-22-kw, dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-energy-efficient-motor-15-kw]",
+   "Correction to the previous review note: it quoted savings rupee figures directly. Those should not be relied on. Savings figures for these motor measures come only from the calculator runs attached to the measures, and the measure entries are the authoritative figures. The motor measures remain indicative until the operating load and the IE3 datasheet efficiency are measured for each motor. [dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-efficient-motor-in-rotary-furnace-15-hp-batala-jlndr-ludh-fdry-cluster, dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-energy-efficient-motor-22-kw]",
+   "Reviewer flagged (the agent then revised): Replace 9.3 kW motor with IE3-class high-efficiency motor: The load factor (50%) and target efficiency (86.4%) are borrowed from case dpr-morbi-cermaic-cluster-mrv-crm6, a polishing-machine retrofit with a 70% existing efficiency and about 971 kW installed load. The unit has no load measurement, and this unit's 9.3 kW motor has a 78% baseline, so the case's 8.4-point gain does not transfer. Efficiency at 50% load also differs from the full-load rating that a 9.3 kW IE3 motor would be quoted at. The saving (about 2,356 kWh/yr, Rs 11,780/yr) therefore rests on a case value from a different equipment size and type. Fix: Take the target efficiency from the manufacturer's IE3 datasheet for a motor of about 9.3 kW at the operating load, and state the load basis for both efficiencies. Measure or justify the operating load factor for this motor, since the unit's data gives none. Recompute the saving and cite the datasheet rather than the Morbi case, or label the result as a sensitivity range.",
+   "Reviewer flagged (the agent then revised): Replace 15.17 kW motor with IE3-class high-efficiency motor: Same issue as the 9.3 kW measure: the 50% load factor and 86.4% target efficiency come from the Morbi polishing case (70% existing efficiency, about 971 kW installed load), not from this unit's data or a 15 kW motor datasheet. The saving (about 3,843 kWh/yr, Rs 19,216/yr) is therefore not supported for this motor size. Fix: Replace the case-sourced target efficiency and load factor with an IE3 datasheet value for a motor of about 15 kW and a measured or justified operating load for this motor. Recompute the saving, and cite the datasheet or the measurement."
+  ]
+ },
+ "shortlist": [
+  "efficient_motor",
+  "compressed_air",
+  "housekeeping_management",
+  "productivity_cnc",
+  "vfd",
+  "process_equipment",
+  "monitoring_control",
+  "lighting",
+  "power_factor",
+  "transmission_drive",
+  "voltage_optimisation",
+  "refrigeration",
+  "fan_blower",
+  "pump",
+  "demand_control",
+  "insulation",
+  "waste_heat_recovery",
+  "boiler_thermal",
+  "furnace_efficiency",
+  "induction_furnace",
+  "kiln_process_change",
+  "fuel_handling",
+  "fuel_switch_gasifier",
+  "biogas_methane",
+  "cogeneration_power",
+  "dg_set",
+  "solar_renewable"
+ ]
+}

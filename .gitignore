@@ -1,0 +1,51 @@
+# Personal / local-only
+CLAUDE.local.md
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# uv / venv
+.venv/
+venv/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Large / generated data (keep sample_data, ignore anything downloaded or scraped)
+data_raw/
+*.pdf
+
+# Streamlit
+.streamlit/secrets.toml
+
+# evaluation harness output (regenerate with: uv run python cli.py evaluate --out results/)
+results/
+# ...except the committed evaluation results the paper's numbers come from
+!packages/evaluation/results/
+
+# retrieval index (rebuild with: uv run python cli.py build-index)
+packages/retrieval/data/index
+
+# web app audit sessions (cli.py api)
+.audits/
+
+# web app
+node_modules/
+packages/web/dist/

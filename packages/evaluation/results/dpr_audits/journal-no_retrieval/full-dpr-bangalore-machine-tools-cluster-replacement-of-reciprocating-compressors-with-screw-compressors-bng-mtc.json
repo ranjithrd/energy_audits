@@ -1,0 +1,498 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-bangalore-machine-tools-cluster-replacement-of-reciprocating-compressors-with-screw-compressors-bng-mtc",
+  "cluster": "bangalore-machine-tools-cluster",
+  "technology": "compressed_air",
+  "calculator_name": "compressed_air_vfd",
+  "baseline_fields": {
+   "existing_power_kw": 16.8,
+   "existing_sec_kw_per_cfm": 0.307,
+   "actual_air_requirement": 55.0,
+   "existing_annual_kwh": 70917.0,
+   "existing_designed_fad": 40.0,
+   "existing_actual_fad": 27.3,
+   "existing_volumetric_efficiency": 68.0,
+   "existing_operating_pressure": 8.5
+  },
+  "formula": "annual_operating_hours = operating_hours_per_day * working_days\nreduction_kwh = existing_annual_kwh - proposed_annual_kwh\nannual_savings = reduction_kwh * tariff",
+  "annual_savings_value": 143000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 263000.0,
+  "payback_years": 1.84,
+  "irr": 0.3584,
+  "npv": 251000.0,
+  "co2_savings_tonnes_per_year": 20.6,
+  "source_document": "Bangalore_machine_tools_cluster/Replacement_of_reciprocating_compressors_with_screw_compressors_BNG_MTC.pdf",
+  "source_page": 11,
+  "measure_title": "Installation of Energy Efficient Screw Compressor (15 HP Capacity) replacing reciprocating air compressor",
+  "energy_source": "electricity",
+  "roi": 0.2648,
+  "dscr": 2.12,
+  "annual_energy_savings_value": 28567.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "existing_power_kw",
+    "value": 16.8,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 33,
+    "quote": "Active Power Consumption Specific kW 16.8",
+    "value_max": null
+   },
+   {
+    "name": "existing_sec_kw_per_cfm",
+    "value": 0.307,
+    "unit": "kW/CFM",
+    "role": "baseline",
+    "page": 33,
+    "quote": "Energy Consumption kW/CFM 0.307",
+    "value_max": null
+   },
+   {
+    "name": "actual_air_requirement",
+    "value": 55.0,
+    "unit": "CFM",
+    "role": "baseline",
+    "page": 33,
+    "quote": "Actual Air Requirement CFM 55",
+    "value_max": null
+   },
+   {
+    "name": "existing_annual_kwh",
+    "value": 70917.0,
+    "unit": "kWh/annum",
+    "role": "baseline",
+    "page": 34,
+    "quote": "Annual Electrical Consumption kWh/annum 70917",
+    "value_max": null
+   },
+   {
+    "name": "existing_designed_fad",
+    "value": 40.0,
+    "unit": "CFM",
+    "role": "baseline",
+    "page": 22,
+    "quote": "Designed FAD 40 CFM",
+    "value_max": null
+   },
+   {
+    "name": "existing_actual_fad",
+    "value": 27.3,
+    "unit": "CFM",
+    "role": "baseline",
+    "page": 22,
+    "quote": "Actual FAD 27.3 CFM",
+    "value_max": null
+   },
+   {
+    "name": "existing_volumetric_efficiency",
+    "value": 68.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 22,
+    "quote": "Volumetric Efficiency 68 %",
+    "value_max": null
+   },
+   {
+    "name": "existing_operating_pressure",
+    "value": 8.5,
+    "unit": "kg/cm2 (g)",
+    "role": "baseline",
+    "page": 22,
+    "quote": "Operating Pressure 8.5 kg/cm2 (g)",
+    "value_max": null
+   },
+   {
+    "name": "proposed_power_kw",
+    "value": 11.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Active Power Consumption kW 11",
+    "value_max": null
+   },
+   {
+    "name": "proposed_sec_kw_per_cfm",
+    "value": 0.183,
+    "unit": "kW/CFM",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Specific Energy Consumption kW/CFM 0.183",
+    "value_max": null
+   },
+   {
+    "name": "proposed_annual_kwh",
+    "value": 42350.0,
+    "unit": "kWh/annum",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Annual Electrical Consumption kWh/annum 42350",
+    "value_max": null
+   },
+   {
+    "name": "proposed_fad_max",
+    "value": 60.0,
+    "unit": "CFM",
+    "role": "proposed",
+    "page": 28,
+    "quote": "FAD (Maximum) 60 CFM (Variable Controller)",
+    "value_max": null
+   },
+   {
+    "name": "installed_capacity_hp",
+    "value": 15.0,
+    "unit": "HP",
+    "role": "other",
+    "page": 42,
+    "quote": "Installed Capacity HP 15",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 350.0,
+    "unit": "Days",
+    "role": "operating",
+    "page": 42,
+    "quote": "No of working days Days 350",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "Hrs./day",
+    "role": "operating",
+    "page": 42,
+    "quote": "No of operating hours per day Hrs./day 12",
+    "value_max": null
+   },
+   {
+    "name": "tariff",
+    "value": 5.0,
+    "unit": "`/kWh",
+    "role": "price",
+    "page": 34,
+    "quote": "Rate of Electricity `/kWh 5",
+    "value_max": null
+   },
+   {
+    "name": "Cost of 55 CFM screw compressor",
+    "value": 212000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 35,
+    "quote": "Cost of 55 CFM screw compressor ` 2,12,000",
+    "value_max": null
+   },
+   {
+    "name": "VFD retrofitment",
+    "value": 25000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 35,
+    "quote": "VFD Retro fitment ` 25,000",
+    "value_max": null
+   },
+   {
+    "name": "Electrical & utility expenses and other charges",
+    "value": 26400.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 35,
+    "quote": "Electrical & Utility Expanses & other Charges ` 26,400/-",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "promoter contribution works out to 25% of the project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 42,
+    "quote": "Interest Rate %age 10.00 SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 42,
+    "quote": "Loan Tenure years 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 42,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 42,
+    "quote": "O & M Costs % on Plant & Equip 5.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 42,
+    "quote": "Annual Escalation %age 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 42,
+    "quote": "St. line Depn. %age 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 42,
+    "quote": "IT Depreciation %age 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 42,
+    "quote": "Income Tax %age 33.99",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "annual_operating_hours",
+    "expression": "operating_hours_per_day * working_days",
+    "stated_result": 4200.0,
+    "unit": "hours/annum",
+    "page": 34
+   },
+   {
+    "output": "reduction_kwh",
+    "expression": "existing_annual_kwh - proposed_annual_kwh",
+    "stated_result": 28567.0,
+    "unit": "kWh/annum",
+    "page": 34
+   },
+   {
+    "output": "annual_savings",
+    "expression": "reduction_kwh * tariff",
+    "stated_result": 142835.0,
+    "unit": "rs/year",
+    "page": 34
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 70917.0,
+   "s1_annual_after": 42350.0,
+   "s1_price_per_unit": 5.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-bangalore-machine-tools-cluster-replacement-of-reciprocating-compressors-with-screw-compressors-bng-mtc",
+  "sector": "bangalore machine tools",
+  "cluster": "bangalore-machine-tools-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "compressor, 16.8 kW",
+    "type": "compressor",
+    "nameplate_kw": 16.8,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4200.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "existing_power_kw",
+    "value": 16.8,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_sec_kw_per_cfm",
+    "value": 0.307,
+    "unit": "kW/CFM",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "actual_air_requirement",
+    "value": 55.0,
+    "unit": "CFM",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_annual_kwh",
+    "value": 70917.0,
+    "unit": "kWh/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_designed_fad",
+    "value": 40.0,
+    "unit": "CFM",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_actual_fad",
+    "value": 27.3,
+    "unit": "CFM",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_volumetric_efficiency",
+    "value": 68.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_operating_pressure",
+    "value": 8.5,
+    "unit": "kg/cm2 (g)",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_days",
+    "value": 350.0,
+    "unit": "Days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "Hrs./day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "tariff",
+    "value": 5.0,
+    "unit": "`/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.0,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-bangalore-machine-tools-cluster-replacement-of-reciprocating-compressors-with-screw-compressors-bng-mtc",
+  "measures": [
+   {
+    "title": "Replace reciprocating compressor with a screw compressor (or VFD screw)",
+    "technology": "compressed_air",
+    "calculator_name": null,
+    "description": "The single 16.8 kW reciprocating compressor runs about 4,200 h/yr and has a specific power of 0.307 kW/CFM at a measured FAD of 27.3 CFM against 40 CFM designed. Volumetric efficiency is 68%. Reciprocating units lose efficiency with wear and at part load, so a screw compressor (fixed or VFD) sized to the real air requirement is the main energy opportunity. The saving cannot be quantified yet because no proposed machine specification (kW or kW/CFM at the required pressure and flow) was supplied.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Vendor quote or design specification for the proposed screw compressor: rated kW, FAD (CFM) and specific power (kW/CFM) at 8.5 kg/cm2(g)",
+     "Investment cost of the replacement, including installation and commissioning",
+     "Measured load/unload profile or logged kW over a typical shift, to give the real load factor",
+     "Confirmed air requirement (CFM) and required delivery pressure, since the stated 55 CFM exceeds the measured 27.3 CFM FAD",
+     "Whether the proposed unit includes VFD control, and the existing motor's rated kW and efficiency"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Compressed air leak survey, pressure reduction and compressor overhaul",
+    "technology": "compressed_air",
+    "calculator_name": null,
+    "description": "Measured FAD (27.3 CFM) is about 68% of the 40 CFM design, and the 8.5 kg/cm2(g) operating pressure may be above the process need. Before or alongside any replacement, fix the reciprocating compressor (valves, rings, intake filter, belt tension), check for leaks across the distribution line, and reduce the discharge pressure to the minimum the end uses need. Each 1 kg/cm2 reduction in pressure typically cuts compressor power, and leaks waste energy in proportion to run hours. The saving cannot be quantified yet because no leak-survey or pressure-trial data was given.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Ultrasonic leak survey results or a measured leak rate (CFM) from a timed load/unload test",
+     "Pressure needed at the furthest point of use (kg/cm2(g)) and a pressure-reduction trial reading",
+     "Metered compressor kW at loaded and unloaded states, and the unloaded running time share",
+     "Age and service history of the compressor and the date of the last valve/piston overhaul"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data check: the unit's stated actual air requirement (55 CFM) exceeds the measured actual free air delivery (27.3 CFM), so the compressor cannot currently meet demand at its measured FAD. Confirm the air requirement and whether the compressor is running at full load or is short of capacity. Energy bills are empty, so savings cannot be checked against a bill. Annual kWh (70,917) is consistent with 16.8 kW x 4,200 h (70,560). The 4,200 h/yr matches 12 h/day x 350 days."
+  ]
+ },
+ "seconds": 12.028832333162427,
+ "cost_usd": 0.0020675249999999997
+}

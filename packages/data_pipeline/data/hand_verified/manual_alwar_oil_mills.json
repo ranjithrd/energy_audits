@@ -1,0 +1,29 @@
+{
+  "source": "manuals/Alwar_oil_mills_cluster/Alwar_Oil%20Mill.pdf",
+  "verified_by": "Claude reading the PDF text before seeing any extraction; not yet checked by a person",
+  "units": "annual_savings and investment in lakh, payback in months; all are cluster totals",
+  "total_savings": 95.76,
+  "total_investment": 189.8,
+  "measures": [
+    {"key": "eco ventilator", "annual_savings": 10.91, "investment": 2.34, "payback": 3, "in_summary_table": true},
+    {"key": "motor", "annual_savings": [69.65, 70.0], "investment": 172, "payback": [30, 29], "in_summary_table": true},
+    {"key": "t5", "annual_savings": 1.9, "investment": 3.0, "payback": [19, 18], "in_summary_table": true},
+    {"key": "translucent", "annual_savings": 0.8, "investment": 0.6, "payback": 9, "in_summary_table": true},
+    {"key": "voltage", "annual_savings": 0.21, "investment": 0.21, "payback": 12, "in_summary_table": true},
+    {"key": "250", "annual_savings": 0.5, "investment": 0.8, "payback": 19, "in_summary_table": true},
+    {"key": "150", "annual_savings": 0.75, "investment": 1.7, "payback": 27, "in_summary_table": true},
+    {"key": "apfc|power factor", "annual_savings": 10.2, "investment": 9.1, "payback": 11, "in_summary_table": true},
+    {"key": "halogen|500", "annual_savings": 0.29, "investment": 0.032, "payback": 2, "in_summary_table": true},
+    {"key": "idle", "annual_savings": [0.384, 0.38], "investment": [null, 0], "payback": null, "in_summary_table": true},
+    {"key": "exhaust pipe|insulat", "annual_savings": 0.168, "investment": 0.03, "payback": [2, 3], "in_summary_table": true},
+    {"key": "100 w|incandescent|11 w", "annual_savings": 0.151, "investment": 0.018, "payback": 2, "in_summary_table": false}
+  ],
+  "conflicts": {
+    "motor_savings": [69.65, 70.0],
+    "dg_insulation_payback_months": [2, 3]
+  },
+  "report_errors_found_by_recomputing": {
+    "dg_idle_investment": "chapter says the cost is nil; summary table prints '-'",
+    "cfl_measure_missing_from_summary": "100 W to 11 W CFL is costed in chapter 3 but absent from tables 5.1.1 and 5.1.3"
+  }
+}

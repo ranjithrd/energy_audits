@@ -1,0 +1,691 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-jagadhri-brass-and-aluminium-cluster-01-bogies-brass-anneling-funace36kw-jagadhri-cluster",
+  "cluster": "jagadhri-brass-and-aluminium-cluster",
+  "technology": "furnace_efficiency",
+  "calculator_name": "boiler_combustion",
+  "baseline_fields": {
+   "brass_annealed_per_batch_kg": 2000.0,
+   "wood_per_batch_kg": 368.0,
+   "furnace_efficiency_existing": 11.1,
+   "annual_wood_consumption_base": 220.8,
+   "wood_calorific_value": 3200.0,
+   "wood_consumption_typical_unit": 240.0
+  },
+  "formula": "wood_cost_per_batch = wood_per_batch_kg * wood_cost_per_kg\nelectricity_cost_per_batch = electricity_per_batch_kwh * electricity_price\nmonetary_savings_per_batch = wood_cost_per_batch - electricity_cost_per_batch\nmonetary_savings_per_tonne = monetary_savings_per_batch / (brass_annealed_per_batch_kg / 1000)\nannual_production_tonnes = batches_per_day * working_days * brass_annealed_per_batch_kg / 1000\nannual_savings = monetary_savings_per_tonne * annual_production_tonnes / 100000",
+  "annual_savings_value": 346000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 675000.0,
+  "payback_years": 1.95,
+  "irr": 0.3389,
+  "npv": 593000.0,
+  "co2_savings_tonnes_per_year": 245.74,
+  "source_document": "Jagadhri_brass_and_aluminium_cluster/01_Bogies_Brass_anneling_funace36kW_Jagadhri_cluster.pdf",
+  "source_page": 11,
+  "measure_title": "Bogies Brass Annealing Furnace (36 kW) for Jagadhri Brass & Aluminium Cluster",
+  "energy_source": "wood (existing) replaced by electricity (proposed)",
+  "roi": 0.2636,
+  "dscr": 2.06,
+  "annual_energy_savings_value": 220.8,
+  "annual_energy_savings_unit": "tonne/year",
+  "inputs": [
+   {
+    "name": "brass_annealed_per_batch_kg",
+    "value": 2000.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Quantity of Brass annealed kg/ batch 2000",
+    "value_max": null
+   },
+   {
+    "name": "wood_per_batch_kg",
+    "value": 368.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Average wood consumption kg/ batch 368",
+    "value_max": null
+   },
+   {
+    "name": "furnace_efficiency_existing",
+    "value": 11.1,
+    "unit": "%",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Efficiency of the pit furnace % age 11.1",
+    "value_max": null
+   },
+   {
+    "name": "annealing_temperature",
+    "value": 600.0,
+    "unit": "\u00b0C",
+    "role": "operating",
+    "page": 18,
+    "quote": "Temperature maintained 0C 600",
+    "value_max": null
+   },
+   {
+    "name": "annual_wood_consumption_base",
+    "value": 220.8,
+    "unit": "tonne/year",
+    "role": "baseline",
+    "page": 11,
+    "quote": "Annual Wood Consumption in base case Tonne / year 220.8",
+    "value_max": null
+   },
+   {
+    "name": "wood_cost_per_kg",
+    "value": 4.5,
+    "unit": "`/kg",
+    "role": "price",
+    "page": 32,
+    "quote": "Cost of wood ` /kg 4.5",
+    "value_max": null
+   },
+   {
+    "name": "wood_calorific_value",
+    "value": 3200.0,
+    "unit": "kcal/kg",
+    "role": "baseline",
+    "page": 29,
+    "quote": "Calorific value of fire wood kcal/kg 3,200",
+    "value_max": null
+   },
+   {
+    "name": "electricity_per_batch_kwh",
+    "value": 240.0,
+    "unit": "kWh/batch",
+    "role": "proposed",
+    "page": 32,
+    "quote": "Electricity consumption for bogie furnace (6 hrs/batch) kWh/batch 240",
+    "value_max": null
+   },
+   {
+    "name": "electricity_price",
+    "value": 4.5,
+    "unit": "`/batch",
+    "role": "price",
+    "page": 32,
+    "quote": "Cost of electricity `/batch 4.5",
+    "value_max": null
+   },
+   {
+    "name": "electricity_consumption_proposed",
+    "value": 144000.0,
+    "unit": "kWh/year",
+    "role": "proposed",
+    "page": 11,
+    "quote": "Electricity Consumption in proposed case kWh/ Year 144000",
+    "value_max": null
+   },
+   {
+    "name": "batches_per_day",
+    "value": 2.0,
+    "unit": "no.",
+    "role": "operating",
+    "page": 32,
+    "quote": "No. batches per day no. 2",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 300.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 32,
+    "quote": "No. of days of operation per annum days 300",
+    "value_max": null
+   },
+   {
+    "name": "batch_hours",
+    "value": 6.0,
+    "unit": "hours/batch",
+    "role": "operating",
+    "page": 23,
+    "quote": "The normal batch time is 6 hours.",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "hours/day",
+    "role": "operating",
+    "page": 34,
+    "quote": "No of Operating hours Hours / Day 12",
+    "value_max": null
+   },
+   {
+    "name": "total_production_per_year",
+    "value": 1200.0,
+    "unit": "tons",
+    "role": "operating",
+    "page": 32,
+    "quote": "Total Production per annum tons 1200",
+    "value_max": null
+   },
+   {
+    "name": "monetary_savings_per_tonne",
+    "value": 288.0,
+    "unit": "`/tonne",
+    "role": "price",
+    "page": 32,
+    "quote": "Monetary savings due to bogie Furnace per tonne `/tonne 288",
+    "value_max": null
+   },
+   {
+    "name": "installed_capacity",
+    "value": 36.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Installed Capacity kW 36",
+    "value_max": null
+   },
+   {
+    "name": "connected_load",
+    "value": 36.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 21,
+    "quote": "Connected Load 36 kW",
+    "value_max": null
+   },
+   {
+    "name": "max_working_temperature",
+    "value": 550.0,
+    "unit": "\u00b0C",
+    "role": "operating",
+    "page": 21,
+    "quote": "Max. working temperature 550 oC",
+    "value_max": null
+   },
+   {
+    "name": "specific_heat_brass",
+    "value": 0.092,
+    "unit": "kCal/kg \u00b0C",
+    "role": "other",
+    "page": 29,
+    "quote": "specific heat of brass kCal/kg oC 0.092",
+    "value_max": null
+   },
+   {
+    "name": "wood_consumption_typical_unit",
+    "value": 240.0,
+    "unit": "tonne/annum",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Wood consumption tonne/annum 240",
+    "value_max": null
+   },
+   {
+    "name": "Bogie furnace - Brass annealing",
+    "value": 6.25,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Bogie furnace - Brass annealing ` in lakh 6.25",
+    "value_max": null
+   },
+   {
+    "name": "Civil works, cabling, panel, controls, erection and commissioning",
+    "value": 0.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Civil Works, cabling, panel, controls etc and Erection & Commissioning ` in lakh 0.50",
+    "value_max": null
+   },
+   {
+    "name": "Investment without IDC",
+    "value": 6.75,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Investment without IDC ` in lakh 6.75",
+    "value_max": null
+   },
+   {
+    "name": "Interest During Implementation",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Interest During Implementation ` in lakh 0.00",
+    "value_max": null
+   },
+   {
+    "name": "Total Investment",
+    "value": 6.75,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Total Investment ` in lakh 6.75",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "The term loan is 75% of the total project, which works out at ` 5.06 lakh.",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "The entrepreneur's contribution is 25% of total project cost, which works out at ` 1.69 lakh.",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "Interest Rate %age 10.00% SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 34,
+    "quote": "Loan Tenure years 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 34,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "% on Plant & Equip",
+    "role": "financial",
+    "page": 34,
+    "quote": "O & M Costs % on Plant & Equip 4.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "Annual Escalation %age 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The Net present value of the investment at 10.0% interest rate",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "wood_cost_per_batch",
+    "expression": "wood_per_batch_kg * wood_cost_per_kg",
+    "stated_result": 1656.0,
+    "unit": "`/batch",
+    "page": 32
+   },
+   {
+    "output": "electricity_cost_per_batch",
+    "expression": "electricity_per_batch_kwh * electricity_price",
+    "stated_result": 1080.0,
+    "unit": "`/batch",
+    "page": 32
+   },
+   {
+    "output": "monetary_savings_per_batch",
+    "expression": "wood_cost_per_batch - electricity_cost_per_batch",
+    "stated_result": 576.0,
+    "unit": "`/batch",
+    "page": 32
+   },
+   {
+    "output": "monetary_savings_per_tonne",
+    "expression": "monetary_savings_per_batch / (brass_annealed_per_batch_kg / 1000)",
+    "stated_result": 288.0,
+    "unit": "`/tonne",
+    "page": 32
+   },
+   {
+    "output": "annual_production_tonnes",
+    "expression": "batches_per_day * working_days * brass_annealed_per_batch_kg / 1000",
+    "stated_result": 1200.0,
+    "unit": "tons",
+    "page": 32
+   },
+   {
+    "output": "annual_savings",
+    "expression": "monetary_savings_per_tonne * annual_production_tonnes / 100000",
+    "stated_result": 3.46,
+    "unit": "lakh",
+    "page": 32
+   }
+  ],
+  "flags": [
+   "report: cost items sum to 1.35e+06, investment is 675000"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "wood",
+   "s1_unit": "kg",
+   "s1_annual_before": 220800.0,
+   "s1_annual_after": 0.0,
+   "s1_price_per_unit": 4.5,
+   "s2_carrier": "electricity",
+   "s2_unit": "kWh",
+   "s2_annual_before": 0.0,
+   "s2_annual_after": 144000.0,
+   "s2_price_per_unit": 4.5
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-jagadhri-brass-and-aluminium-cluster-01-bogies-brass-anneling-funace36kw-jagadhri-cluster",
+  "sector": "jagadhri brass and aluminium",
+  "cluster": "jagadhri-brass-and-aluminium-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "furnace",
+    "type": "furnace",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 3600.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "brass_annealed_per_batch_kg",
+    "value": 2000.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "wood_per_batch_kg",
+    "value": 368.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "furnace_efficiency_existing",
+    "value": 11.1,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annealing_temperature",
+    "value": 600.0,
+    "unit": "\u00b0C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_wood_consumption_base",
+    "value": 220.8,
+    "unit": "tonne/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "wood_cost_per_kg",
+    "value": 4.5,
+    "unit": "`/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "wood_calorific_value",
+    "value": 3200.0,
+    "unit": "kcal/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "batches_per_day",
+    "value": 2.0,
+    "unit": "no.",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_days",
+    "value": 300.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "batch_hours",
+    "value": 6.0,
+    "unit": "hours/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "hours/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "total_production_per_year",
+    "value": 1200.0,
+    "unit": "tons",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "max_working_temperature",
+    "value": 550.0,
+    "unit": "\u00b0C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "wood_consumption_typical_unit",
+    "value": 240.0,
+    "unit": "tonne/annum",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-jagadhri-brass-and-aluminium-cluster-01-bogies-brass-anneling-funace36kw-jagadhri-cluster",
+  "measures": [
+   {
+    "title": "Furnace combustion and firing efficiency improvement (existing 11.1%)",
+    "technology": "furnace_efficiency",
+    "calculator_name": null,
+    "description": "The batch annealing furnace is fired with wood at a measured efficiency of 11.1%, which is very low for this duty. The main gains are better combustion control (excess-air reduction, correct grate and air distribution, flue damper settings) and tighter batch practice (full loading, fewer door openings and cold starts). Each point of efficiency gained cuts wood use roughly in proportion, on about 220.8 t/yr of wood at 3200 kcal/kg. A target efficiency has not been set, so no saving is quantified.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas O2, CO and stack temperature measured during a batch",
+     "Achievable target efficiency for this furnace type (from a furnace survey or vendor guarantee)",
+     "Measured wood consumption per batch (to confirm the 368 kg/batch figure)",
+     "Charge weight and load pattern per batch"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Flue gas waste heat recovery for combustion air or charge preheat",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Flue gases leaving a wood-fired annealing furnace at 600 C or more carry most of the unused heat. Recovering part of it through a recuperator or air preheater, to warm combustion air or the charge, lowers wood use per batch. The saving depends on flue gas flow and temperature, which the unit has not recorded.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas mass flow (kg/hr or m3/hr) and exit temperature",
+     "Combustion air flow and ambient temperature",
+     "Temperature gain achievable on the air or charge stream",
+     "Operating hours (3600 h/yr is recorded)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Furnace insulation and refractory upgrade",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "Heat leaves the furnace shell and door openings at 550-600 C. Upgrading the refractory or ceramic fibre lining, sealing door and roof gaps, and insulating exposed hot faces reduces the heat wood must supply. The saving has not been quantified because the surface areas and temperatures have not been measured.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Exposed hot surface area of the furnace shell, roof and doors (m2)",
+     "Measured surface temperatures and ambient temperature",
+     "Existing lining material and thickness",
+     "Furnace heat supply efficiency"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Fuel switch from wood to briquettes or gas",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "Wood at 4.5/kg with a 3200 kcal/kg calorific value and 11.1% efficiency is the costliest and least efficient part of this operation. Switching to biomass briquettes, LPG or PNG, or fitting a gasifier, could give the same heat at lower fuel cost and better control. The saving depends on the new fuel's price, calorific value and the efficiency it achieves in this furnace, none of which the unit has provided.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Local price of briquettes, LPG or PNG per unit",
+     "Calorific value and expected efficiency of the new fuel in this furnace",
+     "Capital cost of burner or gasifier conversion",
+     "Availability of the new fuel at the unit's location"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Batch scheduling and furnace housekeeping",
+    "technology": "housekeeping_management",
+    "calculator_name": null,
+    "description": "The furnace runs 2 batches per day of 6 hours each over 300 days. Practical measures include fuller batch loading (about 2000 kg per batch is the recorded load), keeping the furnace hot between batches rather than cooling it, reducing door-open time, checking that the 600 C anneal is not overshot, and logging wood use per batch so that losses can be tracked. Each of these lowers wood per tonne of brass. No saving is quantified because the unit has no measured idle, cool-down or overshoot data.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured furnace idle or cool-down time between batches",
+     "Temperature profile for one batch (to find overshoot above 600 C)",
+     "Per-batch wood log over at least one month",
+     "Load weight variation across batches"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data check: the unit's wood use of 220.8 t/yr is consistent with 2 batches/day x 300 days x 368 kg/batch (220,800 kg). The stated typical figure of 240 t/annum is about 9% higher; the base figure is used here. Wood at 4.5/kg implies roughly 9.9 lakh/yr of fuel cost, but the energy_bills and tariffs fields are empty, so this is not checked against a bill.",
+   "Data check: the stated maximum working temperature (550 C) is below the 600 C annealing temperature in the same record. One of the two is wrong, or the furnace cannot reach annealing temperature. Confirm both values with a measurement before any furnace measure is sized."
+  ]
+ },
+ "seconds": 19.175675166305155,
+ "cost_usd": 0.0030080249999999997
+}

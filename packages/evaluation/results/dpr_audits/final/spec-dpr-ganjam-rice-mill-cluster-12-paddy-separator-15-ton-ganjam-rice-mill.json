@@ -1,0 +1,702 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-ganjam-rice-mill-cluster-12-paddy-separator-15-ton-ganjam-rice-mill",
+  "cluster": "ganjam-rice-mill-cluster",
+  "technology": "process_equipment",
+  "calculator_name": "specific_energy_reduction",
+  "baseline_fields": {
+   "existing_power_kw": 2.2,
+   "existing_rated_hp": 3.0,
+   "existing_speed_rpm": 1400.0,
+   "measured_voltage": 396.0,
+   "measured_current": 4.2,
+   "janatha_annual_electricity_mwh": 180.0,
+   "janatha_production_table_1_1": 9000.0,
+   "janatha_production_table_1_5": 9900.0
+  },
+  "formula": "existing_energy_kwh = existing_power_kw * operating_hours * operating_days\npower_savings_kw = existing_power_kw - proposed_power_kwh\nannual_energy_savings_kwh = power_savings_kw * operating_hours * operating_days\nannual_savings = annual_energy_savings_kwh * tariff_rs_per_kwh / 100000",
+  "annual_savings_value": 20000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 60000.0,
+  "payback_years": 3.0,
+  "irr": 0.1622,
+  "npv": 13000.0,
+  "co2_savings_tonnes_per_year": 4.0,
+  "source_document": "Ganjam_rice_mill_cluster/12_Paddy_Separator_15_ton_Ganjam_Rice_mill.pdf",
+  "source_page": 11,
+  "measure_title": "Replacement of old separator (1.5 TPH) with new improved-design separator",
+  "energy_source": "electricity",
+  "roi": 0.2389,
+  "dscr": 1.35,
+  "annual_energy_savings_value": 4673.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "existing_power_kw",
+    "value": 2.2,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Actual Power Consumption kW 2.20",
+    "value_max": null
+   },
+   {
+    "name": "existing_rated_hp",
+    "value": 3.0,
+    "unit": "HP",
+    "role": "baseline",
+    "page": 29,
+    "quote": "Present rated capacity of separator HP 3",
+    "value_max": null
+   },
+   {
+    "name": "existing_speed_rpm",
+    "value": 1400.0,
+    "unit": "RPM",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Speed RPM 1400",
+    "value_max": null
+   },
+   {
+    "name": "measured_voltage",
+    "value": 396.0,
+    "unit": "Volt",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Measured Voltage Volt 396",
+    "value_max": null
+   },
+   {
+    "name": "measured_current",
+    "value": 4.2,
+    "unit": "Amp",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Measured Amps Amp 4.2",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours",
+    "value": 22.0,
+    "unit": "hours",
+    "role": "operating",
+    "page": 29,
+    "quote": "Total operating hours Hours 22",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 300.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 29,
+    "quote": "Total operating days Days 300",
+    "value_max": null
+   },
+   {
+    "name": "proposed_power_kwh",
+    "value": 1.49,
+    "unit": "kWh",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Electricity consumption in new separator kWh 1.49",
+    "value_max": null
+   },
+   {
+    "name": "proposed_power_required_kw",
+    "value": 1.5,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Power required 1.5 kW",
+    "value_max": null
+   },
+   {
+    "name": "proposed_rated_hp",
+    "value": 2.0,
+    "unit": "HP",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Rated capacity of proposed separator HP 2",
+    "value_max": null
+   },
+   {
+    "name": "proposed_motor_hp",
+    "value": 2.0,
+    "unit": "HP",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Motor capacity 2 HP",
+    "value_max": null
+   },
+   {
+    "name": "proposed_capacity_tph",
+    "value": 1.25,
+    "unit": "TPH",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Capacity 1.25-1.75 TPH",
+    "value_max": 1.75
+   },
+   {
+    "name": "tariff_rs_per_kwh",
+    "value": 4.2,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 29,
+    "quote": "Cost of electricity ` /kWh 4.2",
+    "value_max": null
+   },
+   {
+    "name": "janatha_annual_electricity_mwh",
+    "value": 180.0,
+    "unit": "MWh/annum",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Electricity Consumption MWh/annum 180",
+    "value_max": null
+   },
+   {
+    "name": "janatha_production_table_1_1",
+    "value": 9000.0,
+    "unit": "tonne/annum",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Production (Rice) tonne/annum 9000",
+    "value_max": null
+   },
+   {
+    "name": "janatha_production_table_1_5",
+    "value": 9900.0,
+    "unit": "tonne/annum",
+    "role": "baseline",
+    "page": 18,
+    "quote": "M/s Janatha Rice Mill 22 300 9900",
+    "value_max": null
+   },
+   {
+    "name": "equipment_cost",
+    "value": 0.5,
+    "unit": "lakh",
+    "role": "other",
+    "page": 25,
+    "quote": "Separator ` in lakh 0.50",
+    "value_max": null
+   },
+   {
+    "name": "cabling_modification_cost",
+    "value": 0.1,
+    "unit": "lakh",
+    "role": "other",
+    "page": 25,
+    "quote": "Cabling, Shaft , Modifications, Commissioning etc ` in lakh 0.10",
+    "value_max": null
+   },
+   {
+    "name": "old_equipment_resale_value",
+    "value": 0.35,
+    "unit": "lakh",
+    "role": "other",
+    "page": 25,
+    "quote": "resale value of ` 0.35 lakh for old equipment",
+    "value_max": null
+   },
+   {
+    "name": "new_equipment_discount",
+    "value": 0.1,
+    "unit": "lakh",
+    "role": "other",
+    "page": 25,
+    "quote": "discount of ` 0.10 lakh on new separator",
+    "value_max": null
+   },
+   {
+    "name": "equipment_life",
+    "value": 15.0,
+    "unit": "years",
+    "role": "other",
+    "page": 22,
+    "quote": "The life of the separator is considered at 15 years",
+    "value_max": null
+   },
+   {
+    "name": "Separator",
+    "value": 0.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Separator ` in lakh 0.50",
+    "value_max": null
+   },
+   {
+    "name": "Cabling, Shaft, Modifications, Commissioning etc",
+    "value": 0.1,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Cabling, Shaft , Modifications, Commissioning etc ` in lakh 0.10",
+    "value_max": null
+   },
+   {
+    "name": "Total Investment",
+    "value": 0.6,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Total Investment ` in lakh 0.60",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "Interest Rate %age 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 30,
+    "quote": "Loan Tenure years 5",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 30,
+    "quote": "Moratorium Period Months 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "O & M Costs % on Plant & Equip 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "Annual Escalation %age 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "St. line Depn. %age 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "IT Depreciation %age 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "Income Tax %age 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "The Net present value of the investment at 10.0% interest rate",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 11,
+    "quote": "net cash accruals ... increases to ` 0.44 lakh at the end of eighth year",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "existing_energy_kwh",
+    "expression": "existing_power_kw * operating_hours * operating_days",
+    "stated_result": 14520.0,
+    "unit": "kWh",
+    "page": 18
+   },
+   {
+    "output": "power_savings_kw",
+    "expression": "existing_power_kw - proposed_power_kwh",
+    "stated_result": 0.71,
+    "unit": "kWh",
+    "page": 29
+   },
+   {
+    "output": "annual_energy_savings_kwh",
+    "expression": "power_savings_kw * operating_hours * operating_days",
+    "stated_result": 4673.0,
+    "unit": "kWh",
+    "page": 29
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_energy_savings_kwh * tariff_rs_per_kwh / 100000",
+    "stated_result": 0.2,
+    "unit": "lakh",
+    "page": 29
+   }
+  ],
+  "flags": [
+   "note: conflict process_down_time: 1.0 not on page 22"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 14520.000000000002,
+   "s1_annual_after": 9834.0,
+   "s1_price_per_unit": 4.2
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-ganjam-rice-mill-cluster-12-paddy-separator-15-ton-ganjam-rice-mill",
+  "sector": "ganjam rice mill",
+  "cluster": "ganjam-rice-mill-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "process machine, 2.2 kW",
+    "type": "process_machine",
+    "nameplate_kw": 2.2,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": null
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "existing_power_kw",
+    "value": 2.2,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_rated_hp",
+    "value": 3.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_speed_rpm",
+    "value": 1400.0,
+    "unit": "RPM",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "measured_voltage",
+    "value": 396.0,
+    "unit": "Volt",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "measured_current",
+    "value": 4.2,
+    "unit": "Amp",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours",
+    "value": 22.0,
+    "unit": "hours",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 300.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "tariff_rs_per_kwh",
+    "value": 4.2,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "janatha_annual_electricity_mwh",
+    "value": 180.0,
+    "unit": "MWh/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "janatha_production_table_1_1",
+    "value": 9000.0,
+    "unit": "tonne/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_power_kwh",
+    "value": 1.49,
+    "unit": "kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_power_required_kw",
+    "value": 1.5,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_rated_hp",
+    "value": 2.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_motor_hp",
+    "value": 2.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_capacity_tph",
+    "value": 1.25,
+    "unit": "TPH",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: janatha_production_table_1_5",
+    "value": 9900.0,
+    "unit": "tonne/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: equipment_cost",
+    "value": 0.5,
+    "unit": "lakh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: cabling_modification_cost",
+    "value": 0.1,
+    "unit": "lakh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: old_equipment_resale_value",
+    "value": 0.35,
+    "unit": "lakh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: new_equipment_discount",
+    "value": 0.1,
+    "unit": "lakh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: equipment_life",
+    "value": 15.0,
+    "unit": "years",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 4.2,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-ganjam-rice-mill-cluster-12-paddy-separator-15-ton-ganjam-rice-mill",
+  "measures": [
+   {
+    "title": "Replace 2.2 kW paddy separator drive with 1.5 kW (2 HP) efficient unit",
+    "technology": "process_equipment",
+    "calculator_name": "consumption_change",
+    "description": "Replace the existing 2.2 kW (3 HP, 1400 rpm) paddy separator with a 2 HP unit drawing about 1.49 kWh per operating hour at 1.25 TPH. Running 22 h/day for 300 days, electricity falls from about 14,520 to 9,834 kWh/yr, saving about 4,686 kWh/yr. Investment is equipment (Rs 0.5 lakh) plus cabling (Rs 0.1 lakh) less old-equipment resale (Rs 0.35 lakh). Proposed-spec throughput is 9,900 t/yr against 9,000 t/yr today, which is an output gain and is not counted in the savings.",
+    "annual_savings_value": 19681.2,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 25000.0,
+    "payback_years": 1.2702477491209885,
+    "irr": 0.7794156456511762,
+    "co2_savings_tonnes_per_year": 3.32706,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-energy-efficient-expeller",
+      "text": "Energy efficient expeller replacing old expellers in Alwar oil mill cluster\nCluster: alwar-oil-mills-cluster. Family: process_equipment (calculator specific_energy_reduction). Energy source: electricity.\nAnnual savings Rs 1.06 lakh, energy saved n/a, investment Rs 3.55 lakh, payback 3.40 years.\nInputs: rated power old 50 hp; actual power old 34 kW; rated power new 40 hp; proposed power max 26.5 kW; hp reduction 10 hp; energy saving kw 7.4 kW; running hours per day 10 hrs/day; operating days 300 days/yr",
+      "source_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-energy-efficient-expeller",
+      "source_type": "dpr",
+      "cluster": "alwar-oil-mills-cluster",
+      "technology": "process_equipment",
+      "score": 0.03751,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Alwar_oil_mills_cluster/Energy_cost_reduction_with_energy_efficient_expeller.pdf",
+      "source_pages": [
+       9,
+       12,
+       15,
+       16,
+       18,
+       21,
+       22,
+       24,
+       25
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "electricity",
+      "s1_unit": "kWh",
+      "s1_annual_before": 14520.0,
+      "s1_annual_after": 9834.0,
+      "s1_price_per_unit": 4.2,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 19681.2,
+      "annual_energy_savings_kwh": 4686.0
+     },
+     "trace": [
+      "electricity: (14520.0 - 9834.0) kWh/yr x 4.2 per kWh = 19681.2 per year",
+      "annual_cost_savings = sum of streams = 19681.2 (negative streams are added costs)"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 25000.0,
+      "annual_savings": 19681.2,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 79997.74948616198,
+      "payback_years": 1.2702477491209885,
+      "irr": 0.7794156456511762
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 25000.0 currency; annual_savings = 19681.2 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 104997.74948616198 - 25000.0 = 79997.74948616198 currency",
+      "payback_years = investment / annual_savings = 25000.0 / 19681.2 = 1.2702477491209885 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.7794156456511762 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "s1_carrier": "constant:kcal_per_kwh",
+     "s1_unit": "constant:kcal_per_kwh",
+     "s1_annual_before": "derived:{unit:spot_readings[0].value} * {unit:spot_readings[7].value} * 0 + {unit:spot_readings[0].value} * {unit:spot_readings[6].value} * {unit:spot_readings[5].value}",
+     "s1_annual_after": "derived:{unit:spot_readings[10].value} * {unit:spot_readings[6].value} * {unit:spot_readings[5].value}",
+     "s1_price_per_unit": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Equipment discount (spot reading 'new_equipment_discount' 0.1 lakh) not netted from investment: confirm whether it reduces the Rs 0.5 lakh price",
+     "Finance run uses the standard 8-year project life (constant), not the 15-year equipment life stated in the spot readings",
+     "Measured current 4.2 A at 396 V was used only as a cross-check; power factor not measured",
+     "Operating hours (22 h/day) and 300 days taken from spot readings; confirm against logbook"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data gap: the unit states 180 MWh/yr of annual electricity, but the only listed equipment is one 2.2 kW process machine, which accounts for about 14.5 MWh/yr (about 8%). The remaining load is unmapped, so no whole-plant measure can be sized. Obtain the sub-metered or itemised motor list for the rest of the mill. The energy bill list is empty, so the Rs 4.2/kWh tariff is taken from the spot reading and the discom tariff entry. [manual-warangal-rice-mills-cluster-17-energy-efficient-motor-eff1-for-cone-18-]",
+   "Rated-to-measured check: the existing motor is rated 3 HP (about 2.24 kW) and draws 2.2 kW measured at 396 V and 4.2 A, so it runs at close to full load. The proposed 2 HP / 1.5 kW unit is sized to the 1.25 TPH capacity. Confirm the proposed unit can deliver the required separation throughput before commissioning.",
+   "Efficient-motor retrofit on the same 3 HP drive is not proposed separately. The paddy-separator replacement (2 HP, 1.5 kW proposed spec) already captures the efficiency and right-sizing gain on that drive, so a second motor measure would double count the same kWh. Precedent efficient-motor measures from Warangal and Alwar apply to much larger motors (18.5 kW and above) and do not transfer to this 2.2 kW machine. [manual-warangal-rice-mills-cluster-16-energy-efficient-motor-eff1-for-whitener]"
+  ]
+ },
+ "seconds": 50.84872654196806,
+ "cost_usd": 0.008666450000000001
+}

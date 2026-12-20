@@ -1,0 +1,50 @@
+{
+  "source": "Orissa_sponge_iron_cluster/Fuel_economizer_50tpd_Orissa.pdf",
+  "verified_by": "Claude reading the PDF text before seeing any extraction; not yet checked by a person",
+  "headline": {"investment": 14000000, "annual_savings": 4643000, "npv": 1374000, "payback_years": 3.5, "irr_pct": 13.57, "roi_pct": 28.62, "dscr": 1.44},
+  "parameters": {
+    "present_coal_tons": 18500,
+    "coal_saving_pct": 5,
+    "coal_price_rs_ton": 3000,
+    "iron_ore_tph": 3.75,
+    "coal_cv_kcal_kg": 3000,
+    "flue_gas_nm3_hr": 12000,
+    "gas_density": 1.164,
+    "gas_specific_heat": 0.31,
+    "flue_temp_c": 950,
+    "ore_initial_temp_c": 30,
+    "ore_required_temp_c": 700,
+    "ore_specific_heat": 0.22,
+    "heat_to_ore_kcal_hr": 552750,
+    "coal_saved_kg_hr": 184.25,
+    "hours_per_day": 24,
+    "days_per_year": 350
+  },
+  "cost_items": {"equipment": 125, "erection": 15},
+  "assumptions": {"interest_pct": 10, "loan_tenure_years": 5, "moratorium_months": 6, "om_cost": [2, 2.8], "om_escalation_pct": 2, "depreciation_book_pct": 5.28, "depreciation_it_pct": 80, "tax_pct": 33.99, "discount_rate_pct": 10, "analysis_years": 6},
+  "yearly": {
+    "1": {"total_saving": 46.43, "om_cost": 2.80, "interest": 10.50, "principal": 9.55, "book_depreciation": 7.39, "tax": 0, "pat": 25.74, "net_cash_inflow": 43.63},
+    "2": {"total_saving": 46.43, "om_cost": 2.80, "interest": 9.55, "principal": 19.09, "book_depreciation": 7.39, "tax": 3.97, "pat": 22.72, "net_cash_inflow": 39.66},
+    "3": {"total_saving": 46.43, "om_cost": 2.80, "interest": 7.64, "principal": 19.09, "book_depreciation": 7.39, "tax": 10.71, "pat": 17.89, "net_cash_inflow": 32.92},
+    "4": {"total_saving": 46.43, "om_cost": 2.80, "interest": 5.73, "principal": 19.09, "book_depreciation": 7.39, "tax": 12.58, "pat": 17.93, "net_cash_inflow": 31.05},
+    "5": {"total_saving": 46.43, "om_cost": 2.80, "interest": 3.82, "principal": 19.09, "book_depreciation": 7.39, "tax": 13.47, "pat": 18.95, "net_cash_inflow": 30.16},
+    "6": {"total_saving": 46.43, "om_cost": 2.80, "interest": 1.91, "principal": 19.09, "book_depreciation": 7.39, "tax": 14.17, "pat": 20.16, "net_cash_inflow": 29.46}
+  },
+  "sensitivity": {
+    "pessimistic": {"irr_pct": 11.66, "npv": 6.35, "roi_pct": 27.80, "dscr": 1.37},
+    "base": {"irr_pct": 13.57, "npv": 13.74, "roi_pct": 28.62, "dscr": 1.44},
+    "optimistic": {"irr_pct": 15.44, "npv": 21.13, "roi_pct": 29.35, "dscr": 1.50}
+  },
+  "conflicts": {
+    "investment": [140, 125],
+    "payback_months_vs_annexure_years": [42, 2.69]
+  },
+  "report_errors_found_by_recomputing": {
+    "payback": "140 / 46.43 is 36 months; the report prints 42 months",
+    "unit_label": "table 3.1 labels 1548 as 'Total electrical energy savings kWh/annum'; it is tons of coal",
+    "five_pct_rule": "5% of 18,500 tons is 925, but the saving is 1,548 tons from the annexure working",
+    "om_escalation": "assumptions state 2% escalation; the O&M row stays flat at 2.80",
+    "wdv_row": "tax table labels WDV closing balances as 'WDV depreciation'",
+    "co2": "no CO2 figure is stated, so co2_tonnes_per_year must be null"
+  }
+}

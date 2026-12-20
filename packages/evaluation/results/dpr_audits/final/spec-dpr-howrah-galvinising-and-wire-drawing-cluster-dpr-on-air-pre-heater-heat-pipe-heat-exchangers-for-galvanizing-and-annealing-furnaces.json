@@ -1,0 +1,919 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-air-pre-heater-heat-pipe-heat-exchangers-for-galvanizing-and-annealing-furnaces",
+  "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+  "technology": "waste_heat_recovery",
+  "calculator_name": "waste_heat_recovery",
+  "baseline_fields": {
+   "furnace_oil_consumption": 120480.0,
+   "flue_gas_temp_inlet": 300.0,
+   "air_inlet_temp": 30.0,
+   "furnace_oil_firing_rate": 42.0,
+   "zinc_vat_temperature": 480.0,
+   "furnace_efficiency_direct": 10.4,
+   "furnace_efficiency_indirect": 19.6
+  },
+  "formula": "heat_savings_kcal_hr = air_mass_flow_kg_hr * cp_combustion_air * (air_outlet_temp_annex - air_inlet_temp)\nheat_available_kcal_hr = flue_gas_mass_kg_hr * cp_flue_gas * (flue_gas_temp_inlet - flue_gas_temp_outlet_annex)\nfo_savings_kg_hr = heat_savings_kcal_hr / gcv_fo_kcal_kg\nannual_fo_savings_kg = fo_savings_kg_hr * annual_operating_hours\nannual_fo_savings_litre = annual_fo_savings_kg / fo_sp_gravity\nannual_cost_savings_rs = annual_fo_savings_litre * fo_price\nannual_savings = annual_cost_savings_rs / 100000",
+  "annual_savings_value": 168000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 373000.0,
+  "payback_years": 2.22,
+  "irr": 0.2767,
+  "npv": 237000.0,
+  "co2_savings_tonnes_per_year": 16.0,
+  "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_Air_Pre-heater_Heat_Pipe_Heat_Exchangers_for_Galvanizing_and_Annealing_Furnaces.pdf",
+  "source_page": 11,
+  "measure_title": "Air Pre-heater using Heat Pipe Heat Exchangers (APHHPHE) for Galvanizing and Annealing Furnaces",
+  "energy_source": "furnace oil",
+  "roi": 0.2574,
+  "dscr": 1.84,
+  "annual_energy_savings_value": 4935.0,
+  "annual_energy_savings_unit": "litre/yr",
+  "inputs": [
+   {
+    "name": "furnace_oil_consumption",
+    "value": 120480.0,
+    "unit": "litre/yr",
+    "role": "baseline",
+    "page": 21,
+    "quote": "Furnace Oil litre/yr 120480",
+    "value_max": null
+   },
+   {
+    "name": "flue_gas_temp_inlet",
+    "value": 300.0,
+    "unit": "deg C",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Typical temperature of flue gas going into APH 300 deg C",
+    "value_max": null
+   },
+   {
+    "name": "flue_gas_temp_outlet",
+    "value": 190.0,
+    "unit": "deg C",
+    "role": "proposed",
+    "page": 27,
+    "quote": "Typical temperature of flue gas coming out of APH 190 deg C",
+    "value_max": null
+   },
+   {
+    "name": "air_inlet_temp",
+    "value": 30.0,
+    "unit": "deg C",
+    "role": "baseline",
+    "page": 27,
+    "quote": "Temperature of fresh air at the APH inlet 30 deg C",
+    "value_max": null
+   },
+   {
+    "name": "air_outlet_temp",
+    "value": 140.0,
+    "unit": "deg C",
+    "role": "proposed",
+    "page": 27,
+    "quote": "Temperature of combustion air at the APH outlet 140 deg C",
+    "value_max": null
+   },
+   {
+    "name": "furnace_oil_firing_rate",
+    "value": 42.0,
+    "unit": "litre/hr",
+    "role": "baseline",
+    "page": 27,
+    "quote": "Average F.O. consumption 42 liter/hr",
+    "value_max": null
+   },
+   {
+    "name": "zinc_vat_temperature",
+    "value": 480.0,
+    "unit": "deg C",
+    "role": "baseline",
+    "page": 22,
+    "quote": "Temperature of molten zinc 480 deg C",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "hr/day",
+    "role": "operating",
+    "page": 23,
+    "quote": "about 12 hours per day X 240 days per year",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 240.0,
+    "unit": "days/yr",
+    "role": "operating",
+    "page": 23,
+    "quote": "12 hours per day X 240 days per year = 2880 hours per year",
+    "value_max": null
+   },
+   {
+    "name": "annual_operating_hours",
+    "value": 2880.0,
+    "unit": "hrs/yr",
+    "role": "operating",
+    "page": 37,
+    "quote": "Annual operating hours 2880",
+    "value_max": null
+   },
+   {
+    "name": "air_mass_flow_kg_hr",
+    "value": 833.0,
+    "unit": "kg/hr",
+    "role": "operating",
+    "page": 27,
+    "quote": "Air mass flow rate kg/hr 833",
+    "value_max": null
+   },
+   {
+    "name": "air_outlet_temp_annex",
+    "value": 120.0,
+    "unit": "deg C",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Temperature of the combustion air at APH outlet 120 deg C",
+    "value_max": null
+   },
+   {
+    "name": "cp_combustion_air",
+    "value": 0.24,
+    "unit": "kCal/kg/deg C",
+    "role": "other",
+    "page": 37,
+    "quote": "Specific heat of combustion air kCal/kg/deg C 0.24",
+    "value_max": null
+   },
+   {
+    "name": "flue_gas_mass_kg_hr",
+    "value": 872.0,
+    "unit": "kg/hr",
+    "role": "operating",
+    "page": 37,
+    "quote": "Flue gas mass flow rate kg/hr 872",
+    "value_max": null
+   },
+   {
+    "name": "flue_gas_temp_outlet_annex",
+    "value": 200.0,
+    "unit": "deg C",
+    "role": "proposed",
+    "page": 37,
+    "quote": "Temperature of the flue gas at APH outlet 200 deg C",
+    "value_max": null
+   },
+   {
+    "name": "cp_flue_gas",
+    "value": 0.23,
+    "unit": "kCal/kg/deg C",
+    "role": "other",
+    "page": 37,
+    "quote": "Specific heat of flue gas kCal/kg/deg C 0.23",
+    "value_max": null
+   },
+   {
+    "name": "gcv_fo_kcal_kg",
+    "value": 10500.0,
+    "unit": "kCal/kg",
+    "role": "other",
+    "page": 34,
+    "quote": "GCV of furnace oil kCal/kg 10500",
+    "value_max": null
+   },
+   {
+    "name": "fo_sp_gravity",
+    "value": 0.93,
+    "unit": "-",
+    "role": "other",
+    "page": 34,
+    "quote": "Specific gravity of furnace oil 0.93",
+    "value_max": null
+   },
+   {
+    "name": "fo_price",
+    "value": 34.0,
+    "unit": "rs/litre",
+    "role": "price",
+    "page": 22,
+    "quote": "Cost of furnace oil ` /litre 34",
+    "value_max": null
+   },
+   {
+    "name": "fuel_consumed_kg_hr",
+    "value": 39.0,
+    "unit": "kg/hr",
+    "role": "operating",
+    "page": 37,
+    "quote": "Fuel consumed kg/hr 39",
+    "value_max": null
+   },
+   {
+    "name": "annual_production",
+    "value": 2399.0,
+    "unit": "Ton/yr",
+    "role": "other",
+    "page": 28,
+    "quote": "production capacity of about 2399 Ton/yr",
+    "value_max": null
+   },
+   {
+    "name": "furnace_efficiency_direct",
+    "value": 10.4,
+    "unit": "%",
+    "role": "baseline",
+    "page": 34,
+    "quote": "Efficiency % age 10.40",
+    "value_max": null
+   },
+   {
+    "name": "furnace_efficiency_indirect",
+    "value": 19.6,
+    "unit": "%",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Furnace Efficiency % age 19.6",
+    "value_max": null
+   },
+   {
+    "name": "co2_factor",
+    "value": 3.24,
+    "unit": "ton CO2 per ton FO",
+    "role": "other",
+    "page": 30,
+    "quote": "3.24 ton of CO2 would be reduced for a reduction of 1 ton of FO consumption",
+    "value_max": null
+   },
+   {
+    "name": "equipment_life",
+    "value": 7.0,
+    "unit": "years",
+    "role": "other",
+    "page": 28,
+    "quote": "Life of the equipment is about seven years",
+    "value_max": null
+   },
+   {
+    "name": "cost_of_aph",
+    "value": 2.91,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Cost of APH ` in lakh 2.91",
+    "value_max": null
+   },
+   {
+    "name": "installation_cost",
+    "value": 0.4,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Cost of Installation ` in lakh 0.4",
+    "value_max": null
+   },
+   {
+    "name": "taxes_and_misc_cost",
+    "value": 0.42,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Taxes & other misc. cost ` in lakh 0.42",
+    "value_max": null
+   },
+   {
+    "name": "total_cost",
+    "value": 3.73,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Total cost ` in lakh 3.73",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "Loan amount would be 75% of the project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "The entrepreneur shall have to pay 25% of the total amount",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Interest Rate %/yr 10 SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 28,
+    "quote": "Loan Tenure yr 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 28,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "O & M Costs % on Plant & Equip 4 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Annual Escalation % age 5 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "St. line Depn. % age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Depreciation in the first year % age 80 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Income Tax % age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 31,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "heat_savings_kcal_hr",
+    "expression": "air_mass_flow_kg_hr * cp_combustion_air * (air_outlet_temp_annex - air_inlet_temp)",
+    "stated_result": 17993.0,
+    "unit": "kCal/hr",
+    "page": 26
+   },
+   {
+    "output": "heat_available_kcal_hr",
+    "expression": "flue_gas_mass_kg_hr * cp_flue_gas * (flue_gas_temp_inlet - flue_gas_temp_outlet_annex)",
+    "stated_result": 20056.0,
+    "unit": "kCal/hr",
+    "page": 26
+   },
+   {
+    "output": "fo_savings_kg_hr",
+    "expression": "heat_savings_kcal_hr / gcv_fo_kcal_kg",
+    "stated_result": 1.71,
+    "unit": "kg/hr",
+    "page": 26
+   },
+   {
+    "output": "annual_fo_savings_kg",
+    "expression": "fo_savings_kg_hr * annual_operating_hours",
+    "stated_result": 4590.0,
+    "unit": "kg/yr",
+    "page": 26
+   },
+   {
+    "output": "annual_fo_savings_litre",
+    "expression": "annual_fo_savings_kg / fo_sp_gravity",
+    "stated_result": 4935.0,
+    "unit": "litre/yr",
+    "page": 26
+   },
+   {
+    "output": "annual_cost_savings_rs",
+    "expression": "annual_fo_savings_litre * fo_price",
+    "stated_result": 167790.0,
+    "unit": "rs/yr",
+    "page": 26
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_cost_savings_rs / 100000",
+    "stated_result": 1.68,
+    "unit": "lakh",
+    "page": 26
+   }
+  ],
+  "flags": [
+   "note: conflict flue_gas_temp_outlet: 190.0 not on page 16",
+   "note: conflict flue_gas_temp_outlet: 200.0 not on page 26",
+   "note: conflict air_outlet_temp: 140.0 not on page 16",
+   "note: conflict loan_amount: 2.8 not on page 20",
+   "note: conflict loan_amount: 3.73 not on page 20",
+   "note: conflict equity_contribution: 0.93 not on page 20",
+   "note: conflict equity_contribution: 3.73 not on page 20",
+   "note: conflict fo_specific_gravity: 0.93 not on page 23",
+   "note: conflict fo_specific_gravity: 0.92 not on page 23",
+   "note: conflict fo_specific_gravity: 0.93 not on page 26",
+   "note: conflict annual_fo_consumption_kg: 112046.0 not on page 10",
+   "note: conflict annual_fo_consumption_kg: 110842.0 not on page 23",
+   "note: conflict specific_heat_flue_gas: 0.24 not on page 10",
+   "note: conflict specific_heat_flue_gas: 0.23 not on page 26",
+   "note: conflict loan_repayment_period: 5.0 not on page 20",
+   "note: conflict loan_repayment_period: 66.0 not on page 28",
+   "report: step annual_fo_savings_kg: working gives 4924.8, report prints 4590.0"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "furnace oil",
+   "s1_unit": "litre",
+   "s1_annual_before": 120480.0,
+   "s1_annual_after": 115173.36774193548,
+   "s1_price_per_unit": 34.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-air-pre-heater-heat-pipe-heat-exchangers-for-galvanizing-and-annealing-furnaces",
+  "sector": "galvanizing_wire_drawing",
+  "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "thermal system",
+    "type": "thermal_system",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 2880.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "furnace_oil_consumption",
+    "value": 120480.0,
+    "unit": "litre/yr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "flue_gas_temp_inlet",
+    "value": 300.0,
+    "unit": "deg C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "air_inlet_temp",
+    "value": 30.0,
+    "unit": "deg C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "furnace_oil_firing_rate",
+    "value": 42.0,
+    "unit": "litre/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "zinc_vat_temperature",
+    "value": 480.0,
+    "unit": "deg C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "hr/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 240.0,
+    "unit": "days/yr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_operating_hours",
+    "value": 2880.0,
+    "unit": "hrs/yr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "air_mass_flow_kg_hr",
+    "value": 833.0,
+    "unit": "kg/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "flue_gas_mass_kg_hr",
+    "value": 872.0,
+    "unit": "kg/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "fuel_consumed_kg_hr",
+    "value": 39.0,
+    "unit": "kg/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "furnace_efficiency_direct",
+    "value": 10.4,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "furnace_efficiency_indirect",
+    "value": 19.6,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: flue_gas_temp_outlet",
+    "value": 190.0,
+    "unit": "deg C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: air_outlet_temp",
+    "value": 140.0,
+    "unit": "deg C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: air_outlet_temp_annex",
+    "value": 120.0,
+    "unit": "deg C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: cp_combustion_air",
+    "value": 0.24,
+    "unit": "kCal/kg/deg C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: flue_gas_temp_outlet_annex",
+    "value": 200.0,
+    "unit": "deg C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: cp_flue_gas",
+    "value": 0.23,
+    "unit": "kCal/kg/deg C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: gcv_fo_kcal_kg",
+    "value": 10500.0,
+    "unit": "kCal/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: fo_sp_gravity",
+    "value": 0.93,
+    "unit": "-",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: fo_price",
+    "value": 34.0,
+    "unit": "rs/litre",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: annual_production",
+    "value": 2399.0,
+    "unit": "Ton/yr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: co2_factor",
+    "value": 3.24,
+    "unit": "ton CO2 per ton FO",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: equipment_life",
+    "value": 7.0,
+    "unit": "years",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-air-pre-heater-heat-pipe-heat-exchangers-for-galvanizing-and-annealing-furnaces",
+  "measures": [
+   {
+    "title": "Air preheater / heat pipe heat exchanger on flue gas for galvanising furnace combustion air",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Install a heat pipe air preheater on the furnace flue gas (inlet ~300 C) to heat combustion air from ~30 C to ~140 C and cut flue exit to ~190 C, per the proposed spec. The air-side heat gain is about 22,300 kcal/hr over 2,880 h/yr. The fuel saving is not quantified: the calculator result is inconsistent with the unit's furnace oil bill because the furnace efficiency readings conflict (10.4% direct vs 19.6% indirect). A separate annex stream (air to 120 C, flue to 200 C) is noted as a possible second exchanger, also unquantified. Quantify once efficiency is verified and the proposed flows and bill are confirmed.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-morbi-cermaic-cluster-mrv-crm13",
+      "text": "Waste heat recovery in roller kiln using a recuperator to preheat combustion air (Morbi ceramic cluster)\nCluster: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: natural_gas.\nAnnual savings Rs 10.44 lakh, energy saved 69620 SCM/yr, investment Rs 8.46 lakh, payback 0.80 years.\nInputs: flue gas flow rate 3365 m3/hr; combustion air flow rate 2968 m3/hr; inlet combustion air temperature existing 40 \u00b0C; inlet combustion air temperature proposed 180 \u00b0C; outlet flue gas temperature existing 249 \u00b0C; outlet flue gas temperature proposed 125 \u00b0C; recuperator heat transfer area 32 m2; overall heat transfer coefficient 52 KCal/m2-hr-0C",
+      "source_id": "dpr-morbi-cermaic-cluster-mrv-crm13",
+      "source_type": "dpr",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03083,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Cermaic_Cluster/MRV_CRM13.pdf",
+      "source_pages": [
+       10,
+       20,
+       22,
+       25,
+       26,
+       27,
+       32,
+       36
+      ]
+     },
+     {
+      "chunk_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "text": "Waste heat recovery from flue gas by air pre-heater (3 TPH, chapter and summary row)\nCluster manual: warangal-rice-mills-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Boiler flue gas exhausted at 170 C to chimney. Proposed: Air pre-heater recovering flue gas heat for combustion air.\nFigures are for one unit: annual savings Rs 97,237, investment Rs 2.00 lakh, payback 2.00 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg",
+      "source_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "source_type": "manual",
+      "cluster": "warangal-rice-mills-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.0303,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Warangal_rice_mills_cluster/Warangal_Rice.pdf",
+      "source_pages": [
+       63,
+       64,
+       65,
+       73
+      ]
+     },
+     {
+      "chunk_id": "manual-pali-textile-cluster-05-air-preheater-and-waste-heat-recovery-in",
+      "text": "Air preheater and waste heat recovery in boiler\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Air preheater removed during RPC conversion; high flue gas temperature. Proposed: Air preheater / economiser for waste heat recovery.\nFigures are for one unit: annual savings Rs 3.26 lakh, investment Rs 3.00 lakh, payback 0.92 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-05-air-preheater-and-waste-heat-recovery-in",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03178,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       101,
+       163
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Verified furnace thermal efficiency (reconcile 10.4% direct vs 19.6% indirect)",
+     "Measured flue gas and combustion air mass or volume flows at the air preheater",
+     "Annual furnace oil bill (litres/yr) and price (Rs/litre), which the unit currently gives only as a proposed spec",
+     "Measured air and flue gas inlet/outlet temperatures under load",
+     "Heat pipe exchanger quoted investment and expected life"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Insulation of galvanising zinc vat and furnace outer walls",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "The zinc vat runs at 480 C and the furnace shell loses heat through its surfaces. Improving the refractory and outer insulation, or applying insulating coatings, cuts radiation and convection losses and so reduces furnace oil use. Not quantified: the unit gives no surface area, skin temperature, or insulation specification.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-en-cost-reduction-with-insulation-improvemt-by-insulation-paint-coatgs-batala-jlndr-ludh-fdry-cluster",
+      "text": "Insulation Paint on the Outer Surface of Rotary Furnace\nCluster: batala-jalandhar-ludhiana-foundry-cluster. Family: insulation (calculator insulation_heat_loss). Energy source: furnace oil.\nAnnual savings Rs 20,029, energy saved 715 Lit/Year, investment Rs 21,000, payback 1.06 years.\nInputs: skin temp existing 120 0C; ambient temp 40 0C; surface area 5 M2; surface heat loss existing 4371 Kcal/Hr.; calorific value existing 10500 Kcal/lit; fuel wastage existing hr 0.44 kg/ hr; operating hours 2000 hrs; fuel rate 28 `/ Lit",
+      "source_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-en-cost-reduction-with-insulation-improvemt-by-insulation-paint-coatgs-batala-jlndr-ludh-fdry-cluster",
+      "source_type": "dpr",
+      "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+      "technology": "insulation",
+      "score": 0.03252,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/En_cost_reduction_with_insulation_improvemt_by_insulation_paint_coatgs_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+      "source_pages": [
+       18,
+       24,
+       25,
+       26,
+       27,
+       30,
+       32
+      ]
+     },
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-03-improving-the-insulation-of-reheating-fu",
+      "text": "Improving the insulation of reheating furnaces\nCluster manual: jamnagar-brass-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Reheating furnace with inferior firebrick lining and single insulation layer. Proposed: Zone-wise refractory and insulation lining (hot face insulation, Hysil sheet, ceramic blanket).\nFigures are for one unit: annual savings Rs 52,000, investment Rs 75,000, payback 1.40 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-03-improving-the-insulation-of-reheating-fu",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "insulation",
+      "score": 0.0308,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       47,
+       48,
+       49,
+       67
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Exposed surface area of the zinc vat and furnace walls (m2)",
+     "Measured outer skin temperature and ambient temperature",
+     "Existing refractory/insulation thickness and material",
+     "Furnace oil price and annual bill"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Switch galvanising/annealing furnace firing from furnace oil to a cheaper fuel (gas or biomass gasifier)",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "Furnace oil at 120,480 L/yr is the single fuel. Precedents show oil-fired furnaces moved to wood gasifier or natural gas firing with payback in the 1 to 3 year range. Whether this is worthwhile depends on the local price of the alternative fuel, which the unit does not state, and on the fuel's calorific value and the new system's efficiency. Not quantified.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-10-wood-gasifier-aluminium-800kg-jagadhri-cluster",
+      "text": "Wood Gasifier for Aluminium Melting (800 kg)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: furnace oil replaced by wood (biomass); electricity increases.\nAnnual savings Rs 17.69 lakh, energy saved 132 kilolitre/year, investment Rs 16.70 lakh, payback 0.94 years.\nInputs: batch capacity kg 800 kg/batch; fo per batch 110 litre/batch; fo consumption base annual 132 kilolitre/year; pit furnace efficiency 11.4 %; melting temperature 690 oC; grid electricity baseline 133 MWh/annum; typical unit wood consumption 750 tonne/annum; production tonnes per year 960 tonne/annum",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-10-wood-gasifier-aluminium-800kg-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03102,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/10_Wood_gasifier_aluminium_800kg_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       16,
+       18,
+       21,
+       24,
+       26,
+       27,
+       29,
+       32,
+       33,
+       35,
+       36
+      ]
+     },
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-14-wood-gasifier-for-oil-fired-brass-melting-furnace-jagadhri-cluster",
+      "text": "Wood gasifier replacing furnace oil in brass melting pit furnace (600 kg/batch)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: furnace oil (replaced by wood chips).\nAnnual savings Rs 6.28 lakh, energy saved 62.4 tonne/annum, investment Rs 16.38 lakh, payback 2.61 years.\nInputs: pit furnace capacity 600 kg/batch; brass melted per batch 600 kg/batch; furnace oil per batch 65 kg/batch; melting temperature 970 \u00b0C; pit furnace efficiency 10.81 % age; furnace oil calorific value 10500 kCal/kg; heat output baseline 72888 kCal/Batch; heat input baseline 674265 kCal/Batch",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-14-wood-gasifier-for-oil-fired-brass-melting-furnace-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03279,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/14_wood_gasifier_for_oil_fired_Brass_melting_furnace_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       19,
+       22,
+       25,
+       27,
+       28,
+       31,
+       33,
+       34,
+       36
+      ]
+     },
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-16-energy-efficient-gas-fired-reheating-fur",
+      "text": "Energy efficient gas fired reheating furnace (fuel switching in reheating)\nCluster manual: jamnagar-brass-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: Conventional oil fired reheating furnace system. Proposed: Energy efficient gas fired reheating furnace.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-16-energy-efficient-gas-fired-reheating-fur",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03151,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       65
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Alternative fuel price (natural gas Rs/SCM or biomass Rs/kg) and calorific value",
+     "Confirmed furnace oil bill and price",
+     "Furnace thermal efficiency (reconcile 10.4% vs 19.6%)",
+     "Current furnace capacity and annual production"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflict: furnace efficiency is given as 10.4% (direct) and 19.6% (indirect), and the recovered-heat fuel saving divides by the 10.4% figure. The calculator result (~62,364 L/yr, ~52% of the 120,480 L/yr bill) is out of proportion with the bill, so it is not reported as a savings figure. The air-side heat gain (833 kg/hr x 0.24 x 110 C x 2880 h) is consistent with the flue-side proposed spec (872 kg/hr x 0.23 x 110 C). Verify furnace efficiency, measured flue and air flows, and the furnace oil bill before quantifying. No energy bill or tariff was supplied. [dpr-morbi-cermaic-cluster-mrv-crm13, manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air]"
+  ]
+ },
+ "seconds": 110.82893091603182,
+ "cost_usd": 0.016427365000000003
+}

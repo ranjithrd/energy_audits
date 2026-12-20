@@ -1,0 +1,757 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-ganjam-rice-mill-cluster-10-paddy-cleaner-15ton-ganjam-rice-mill",
+  "cluster": "ganjam-rice-mill-cluster",
+  "technology": "process_equipment",
+  "calculator_name": "specific_energy_reduction",
+  "baseline_fields": {
+   "rated_hp": 7.5,
+   "existing_power_kw": 4.1,
+   "processing_capacity_tph": 1.5,
+   "existing_annual_kwh": 9840.0,
+   "measured_voltage": 394.0,
+   "measured_current": 6.0,
+   "frequency": 50.0,
+   "typical_unit_annual_consumption": 67.0,
+   "annual_production": 3600.0,
+   "specific_energy_consumption": 18.61
+  },
+  "formula": "existing_annual_kwh_calc = existing_power_kw*operating_hours_per_day*operating_days\npower_reduction_kw_calc = existing_power_kw-new_power_kw\npower_saving_calc = power_reduction_kw_calc*operating_hours_per_day*operating_days\nannual_savings = power_saving_kwh*tariff_rs_per_kwh/100000",
+  "annual_savings_value": 26000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 75000.0,
+  "payback_years": 2.88,
+  "irr": 0.1762,
+  "npv": 20000.0,
+  "co2_savings_tonnes_per_year": 6.0,
+  "source_document": "Ganjam_rice_mill_cluster/10_Paddy_cleaner_15ton_Ganjam_Rice_mill.pdf",
+  "source_page": 11,
+  "measure_title": "Replacement of old paddy cleaner with new improved design paddy cleaner (1.5 TPH), Ganjam Rice Mill Cluster",
+  "energy_source": "electricity",
+  "roi": 0.2405,
+  "dscr": 1.39,
+  "annual_energy_savings_value": 6259.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "rated_hp",
+    "value": 7.5,
+    "unit": "HP",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Rated HP ... 7.5",
+    "value_max": null
+   },
+   {
+    "name": "existing_power_kw",
+    "value": 4.1,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Power consumption, kW 4.1",
+    "value_max": null
+   },
+   {
+    "name": "processing_capacity_tph",
+    "value": 1.5,
+    "unit": "TPH",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Processing capacity, TPH 1.5",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 8.0,
+    "unit": "hr",
+    "role": "operating",
+    "page": 18,
+    "quote": "operated for 8 hours in a day for 300 days",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 300.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 18,
+    "quote": "for 300 days",
+    "value_max": null
+   },
+   {
+    "name": "existing_annual_kwh",
+    "value": 9840.0,
+    "unit": "kWh",
+    "role": "baseline",
+    "page": 18,
+    "quote": "annual power consumption of the paddy cleaner is 9840 kWh",
+    "value_max": null
+   },
+   {
+    "name": "measured_voltage",
+    "value": 394.0,
+    "unit": "Volt",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Measured Voltage Volt 394",
+    "value_max": null
+   },
+   {
+    "name": "measured_current",
+    "value": 6.0,
+    "unit": "Amp",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Measured Amps Amp 6.00",
+    "value_max": null
+   },
+   {
+    "name": "frequency",
+    "value": 50.0,
+    "unit": "Hz",
+    "role": "baseline",
+    "page": 18,
+    "quote": "frequency Hz 50",
+    "value_max": null
+   },
+   {
+    "name": "typical_unit_annual_consumption",
+    "value": 67.0,
+    "unit": "MWh/annum",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Electricity Consumption MWh/annum 67",
+    "value_max": null
+   },
+   {
+    "name": "annual_production",
+    "value": 3600.0,
+    "unit": "tonne/annum",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Production (Rice) tonne/annum 3600",
+    "value_max": null
+   },
+   {
+    "name": "specific_energy_consumption",
+    "value": 18.61,
+    "unit": "kWh/ton of production",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Electricity kWh/ton of production 18.61",
+    "value_max": null
+   },
+   {
+    "name": "proposed_power_kw",
+    "value": 1.1,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Power required 1.1 kW",
+    "value_max": null
+   },
+   {
+    "name": "proposed_voltage",
+    "value": 415.0,
+    "unit": "V",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Voltage 415 V/50 Hz",
+    "value_max": null
+   },
+   {
+    "name": "proposed_capacity_tph",
+    "value": 1.5,
+    "unit": "TPH",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Capacity 1.5 TPH",
+    "value_max": null
+   },
+   {
+    "name": "proposed_motor_hp",
+    "value": 2.0,
+    "unit": "HP",
+    "role": "proposed",
+    "page": 21,
+    "quote": "Motor capacity 2 HP",
+    "value_max": null
+   },
+   {
+    "name": "proposed_rpm",
+    "value": 1500.0,
+    "unit": "RPM",
+    "role": "proposed",
+    "page": 21,
+    "quote": "RPM 1500",
+    "value_max": null
+   },
+   {
+    "name": "proposed_aspiration",
+    "value": 22.0,
+    "unit": "cum/min",
+    "role": "proposed",
+    "page": 21,
+    "quote": "Aspiration required 22 cum/min",
+    "value_max": null
+   },
+   {
+    "name": "new_power_kw",
+    "value": 1.49,
+    "unit": "kWh",
+    "role": "proposed",
+    "page": 28,
+    "quote": "Electricity consumption in new system kWh 1.49",
+    "value_max": null
+   },
+   {
+    "name": "power_reduction_kw",
+    "value": 2.61,
+    "unit": "kWh",
+    "role": "other",
+    "page": 28,
+    "quote": "Electricity saving kWh 2.61",
+    "value_max": null
+   },
+   {
+    "name": "power_saving_kwh",
+    "value": 6259.0,
+    "unit": "kWh",
+    "role": "other",
+    "page": 28,
+    "quote": "Power savings per annum kWh 6259",
+    "value_max": null
+   },
+   {
+    "name": "tariff_rs_per_kwh",
+    "value": 4.2,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 28,
+    "quote": "Cost of electricity Rs /kWh 4.2",
+    "value_max": null
+   },
+   {
+    "name": "co2_reduction",
+    "value": 6.0,
+    "unit": "tons/annum",
+    "role": "other",
+    "page": 24,
+    "quote": "emission reductions are estimated at 6 tons of CO2 per annum",
+    "value_max": null
+   },
+   {
+    "name": "Paddy cleaner equipment",
+    "value": 0.7,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Paddy Cleaner ` in lakh 0.70",
+    "value_max": null
+   },
+   {
+    "name": "Cabling, shaft, modifications, commissioning",
+    "value": 0.05,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Cabling, Shaft , Modifications, Commissioning etc ` in lakh 0.05",
+    "value_max": null
+   },
+   {
+    "name": "Total investment",
+    "value": 0.75,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Total Investment ` in lakh 0.75",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Interest Rate %age 10.00% SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 29,
+    "quote": "Loan Tenure years 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 29,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "O & M Costs % on Plant & Equip 4.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Annual Escalation %age 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "IT Depreciation i.e. WDV %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Income Tax rate %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "The Net present value of the investment at 10.0% interest rate",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 29,
+    "quote": "increases to ` 0.59 lakh at the end of eighth year",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "existing_annual_kwh_calc",
+    "expression": "existing_power_kw*operating_hours_per_day*operating_days",
+    "stated_result": 9840.0,
+    "unit": "kWh",
+    "page": 18
+   },
+   {
+    "output": "power_reduction_kw_calc",
+    "expression": "existing_power_kw-new_power_kw",
+    "stated_result": 2.61,
+    "unit": "kWh",
+    "page": 28
+   },
+   {
+    "output": "power_saving_calc",
+    "expression": "power_reduction_kw_calc*operating_hours_per_day*operating_days",
+    "stated_result": 6259.0,
+    "unit": "kWh",
+    "page": 28
+   },
+   {
+    "output": "annual_savings",
+    "expression": "power_saving_kwh*tariff_rs_per_kwh/100000",
+    "stated_result": 0.26,
+    "unit": "lakh",
+    "page": 28
+   }
+  ],
+  "flags": [
+   "note: conflict process_down_time: 1.0 not on page 22"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 9840.0,
+   "s1_annual_after": 3576.0,
+   "s1_price_per_unit": 4.2
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-ganjam-rice-mill-cluster-10-paddy-cleaner-15ton-ganjam-rice-mill",
+  "sector": "ganjam rice mill",
+  "cluster": "ganjam-rice-mill-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "process machine, 4.1 kW",
+    "type": "process_machine",
+    "nameplate_kw": 4.1,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 2400.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "rated_hp",
+    "value": 7.5,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_power_kw",
+    "value": 4.1,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 8.0,
+    "unit": "hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 300.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_annual_kwh",
+    "value": 9840.0,
+    "unit": "kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "measured_voltage",
+    "value": 394.0,
+    "unit": "Volt",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "measured_current",
+    "value": 6.0,
+    "unit": "Amp",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "frequency",
+    "value": 50.0,
+    "unit": "Hz",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "typical_unit_annual_consumption",
+    "value": 67.0,
+    "unit": "MWh/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_production",
+    "value": 3600.0,
+    "unit": "tonne/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "specific_energy_consumption",
+    "value": 18.61,
+    "unit": "kWh/ton of production",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "tariff_rs_per_kwh",
+    "value": 4.2,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: processing_capacity_tph",
+    "value": 1.5,
+    "unit": "TPH",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_power_kw",
+    "value": 1.1,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_voltage",
+    "value": 415.0,
+    "unit": "V",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_capacity_tph",
+    "value": 1.5,
+    "unit": "TPH",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_motor_hp",
+    "value": 2.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_rpm",
+    "value": 1500.0,
+    "unit": "RPM",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_aspiration",
+    "value": 22.0,
+    "unit": "cum/min",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: new_power_kw",
+    "value": 1.49,
+    "unit": "kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 4.2,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-ganjam-rice-mill-cluster-10-paddy-cleaner-15ton-ganjam-rice-mill",
+  "measures": [
+   {
+    "title": "Replace 7.5 HP paddy cleaner drive with 2 HP / 1.1 kW high-efficiency cleaner",
+    "technology": "process_equipment",
+    "calculator_name": "consumption_change",
+    "description": "Replace the existing paddy cleaner (7.5 HP rated, measured 4.1 kW input, 2,400 h/yr) with the proposed 1.5 TPH cleaner on a 2 HP (1.1 kW) motor, drawing 1.49 kW at the same 2,400 h. Annual electricity falls from 9,840 kWh to 3,576 kWh, a saving of 6,264 kWh/yr at the Rs 4.2/kWh discom tariff. Investment is not in the unit data or the corpus and must be obtained from a vendor quote before payback can be stated.",
+    "annual_savings_value": 26308.800000000003,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": 4.447439999999999,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-vellore-rice-mills-cluster-04-plastic-buckets-for-elevators",
+      "text": "Plastic buckets for elevators\nCluster manual: vellore-rice-mills-cluster. Family: process_equipment (calculator specific_energy_reduction). Existing: Iron / MS elevator buckets (heavy). Proposed: Plastic buckets for elevators.\nFigures are cluster-wide or unstated: annual savings Rs 42.00 lakh, investment Rs 47.00 lakh, payback 1.10 years.\nInputs: number of units 340 units; units below 15 tpd 125 units; units above 15 tpd 215 units; energy cost share of processing cost 4 %; typical unit paddy processing 4950 tons; wood price 2500 rs; gn husk price 3500 rs; rice husk price 2500 rs",
+      "source_id": "manual-vellore-rice-mills-cluster-04-plastic-buckets-for-elevators",
+      "source_type": "manual",
+      "cluster": "vellore-rice-mills-cluster",
+      "technology": "process_equipment",
+      "score": 0.037,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Vellore_rice_mills_cluster/Vellore_Rice_Millling.pdf",
+      "source_pages": [
+       36,
+       37,
+       44,
+       45,
+       47,
+       68,
+       69
+      ]
+     },
+     {
+      "chunk_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-energy-efficient-expeller",
+      "text": "Energy efficient expeller replacing old expellers in Alwar oil mill cluster\nCluster: alwar-oil-mills-cluster. Family: process_equipment (calculator specific_energy_reduction). Energy source: electricity.\nAnnual savings Rs 1.06 lakh, energy saved n/a, investment Rs 3.55 lakh, payback 3.40 years.\nInputs: rated power old 50 hp; actual power old 34 kW; rated power new 40 hp; proposed power max 26.5 kW; hp reduction 10 hp; energy saving kw 7.4 kW; running hours per day 10 hrs/day; operating days 300 days/yr",
+      "source_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-energy-efficient-expeller",
+      "source_type": "dpr",
+      "cluster": "alwar-oil-mills-cluster",
+      "technology": "process_equipment",
+      "score": 0.0378,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Alwar_oil_mills_cluster/Energy_cost_reduction_with_energy_efficient_expeller.pdf",
+      "source_pages": [
+       9,
+       12,
+       15,
+       16,
+       18,
+       21,
+       22,
+       24,
+       25
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "electricity",
+      "s1_unit": "kWh",
+      "s1_annual_before": 9840.0,
+      "s1_annual_after": 3576.0,
+      "s1_price_per_unit": 4.2,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 26308.800000000003,
+      "annual_energy_savings_kwh": 6264.0
+     },
+     "trace": [
+      "electricity: (9840.0 - 3576.0) kWh/yr x 4.2 per kWh = 26308.800000000003 per year",
+      "annual_cost_savings = sum of streams = 26308.800000000003 (negative streams are added costs)"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "s1_carrier": "constant:discount_rate_pct",
+     "s1_unit": "unit:spot_readings[4].unit",
+     "s1_annual_before": "unit:spot_readings[4].value",
+     "s1_annual_after": "derived:{unit:spot_readings[19].value} * {unit:equipment[0].operating_hours_per_year}",
+     "s1_price_per_unit": "unit:spot_readings[11].value"
+    },
+    "missing_inputs": [
+     "investment cost of the 1.5 TPH / 2 HP paddy cleaner (vendor quote needed for payback)",
+     "confirmation of proposed new_power_kw 1.49 kW under load (spec reading only)"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Aspiration fan efficiency upgrade on paddy cleaner (eco ventilator / FRP blades)",
+    "technology": "fan_blower",
+    "calculator_name": null,
+    "description": "The proposed cleaner specifies 22 cum/min aspiration airflow. If the aspiration fan is a conventional blade design, replacing it with an efficient ventilator or aerodynamic fan could cut its share of the 4.1 kW input. Precedents show eco-ventilator replacement of exhaust fans with fast paybacks. The saving cannot be computed here because the fan's own kW, the airflow and the blade design are not in the unit data.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-eco-ventilator-in-place-of-exhaust-fans-alwar-om-cluster",
+      "text": "Installation of Eco Ventilator in place of exhaust fan in Oil Mills\nCluster: alwar-oil-mills-cluster. Family: fan_blower (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 25,000, energy saved 5250 kWh/yr, investment Rs 10,400, payback 0.50 years.\nInputs: fan power kw 0.75 kW; running hours 7000 hrs/year; tariff rs per kwh 4.8 Rs/kWh; efficiency pct 85 %; eco ventilators per fan 2 nos; outer diameter inch 28 Inch; turbine vanes 42 Nos; Equipment cost 0.0832 lakh",
+      "source_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-eco-ventilator-in-place-of-exhaust-fans-alwar-om-cluster",
+      "source_type": "dpr",
+      "cluster": "alwar-oil-mills-cluster",
+      "technology": "fan_blower",
+      "score": 0.03227,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Alwar_oil_mills_cluster/Energy_cost_reduction_with_eco_ventilator_in_place_of_exhaust_fans_Alwar_OM_cluster.pdf",
+      "source_pages": [
+       9,
+       10,
+       18,
+       21,
+       22,
+       24,
+       25
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "measured input kW of the aspiration fan (separate from the cleaner motor)",
+     "existing fan type, blade design and rated airflow (cum/min)",
+     "proposed fan efficiency or vendor quote for the efficient ventilator",
+     "operating hours (already 2,400 h/yr)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data check: the spot reading 'typical_unit_annual_consumption' of 67 MWh/yr does not match the measured 9,840 kWh/yr (4.1 kW x 2,400 h). It is likely a cluster or different-scale figure and was not used. The measured annual figure, the 8 h x 300 d schedule and the 3,600 t/yr output (1.5 TPH x 2,400 h) are mutually consistent. The energy bills list is empty, so the Rs 4.2/kWh tariff comes from the spot reading only. The 18.61 kWh/t specific consumption also agrees with 9,840 kWh / 3,600 t x 1000 / 1000.",
+   "Correction to the prior data-check note: the stated specific energy consumption of 18.61 kWh/t equals 67 MWh / 3,600 t, so it inherits the 67 MWh figure. It does not agree with the measured 9,840 kWh/yr, which gives about 2.73 kWh/t. The two readings differ by roughly seven times. The 9,840 kWh/yr measured figure (4.1 kW x 2,400 h) was used for the saving. The 67 MWh and 18.61 kWh/t readings should be verified against a utility meter before the report is finalised."
+  ]
+ },
+ "seconds": 48.41714325011708,
+ "cost_usd": 0.007855905
+}

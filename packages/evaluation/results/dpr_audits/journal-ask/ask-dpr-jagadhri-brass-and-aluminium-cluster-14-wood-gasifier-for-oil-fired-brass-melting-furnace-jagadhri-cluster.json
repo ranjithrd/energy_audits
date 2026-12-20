@@ -1,0 +1,865 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-jagadhri-brass-and-aluminium-cluster-14-wood-gasifier-for-oil-fired-brass-melting-furnace-jagadhri-cluster",
+  "cluster": "jagadhri-brass-and-aluminium-cluster",
+  "technology": "fuel_switch_gasifier",
+  "calculator_name": "fuel_switch",
+  "baseline_fields": {
+   "pit_furnace_capacity": 600.0,
+   "brass_melted_per_batch": 600.0,
+   "furnace_oil_per_batch": 65.0,
+   "melting_temperature": 970.0,
+   "pit_furnace_efficiency": 10.81,
+   "furnace_oil_calorific_value": 10500.0,
+   "heat_output_baseline": 72888.0,
+   "heat_input_baseline": 674265.0
+  },
+  "formula": "fuel_cost_per_batch = furnace_oil_per_batch*furnace_oil_price\nwood_cost_per_batch = wood_consumption_per_batch*wood_price\ngasifier_oil_cost_per_batch = gasifier_furnace_oil_per_batch*furnace_oil_price\ntotal_energy_cost_gasifier = wood_cost_per_batch+electricity_cost_per_batch+manpower_cost_per_batch+gasifier_oil_cost_per_batch\nmonetary_savings_per_batch = fuel_cost_per_batch-total_energy_cost_gasifier\nmonetary_savings_per_tonne = monetary_savings_per_batch/(pit_furnace_capacity/1000)\nannual_savings = batches_per_day*operating_days*monetary_savings_per_batch/100000",
+  "annual_savings_value": 628000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 1638000.0,
+  "payback_years": 2.61,
+  "irr": 0.2095,
+  "npv": 627000.0,
+  "co2_savings_tonnes_per_year": 0.0,
+  "source_document": "Jagadhri_brass_and_aluminium_cluster/14_wood_gasifier_for_oil_fired_Brass_melting_furnace_Jagadhri_cluster.pdf",
+  "source_page": 11,
+  "measure_title": "Wood gasifier replacing furnace oil in brass melting pit furnace (600 kg/batch)",
+  "energy_source": "furnace oil (replaced by wood chips)",
+  "roi": 0.2474,
+  "dscr": 1.54,
+  "annual_energy_savings_value": 62.4,
+  "annual_energy_savings_unit": "tonne/annum",
+  "inputs": [
+   {
+    "name": "pit_furnace_capacity",
+    "value": 600.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Capacity of the pit furnace kg/ batch 600",
+    "value_max": null
+   },
+   {
+    "name": "brass_melted_per_batch",
+    "value": 600.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Quantity of Brass melted kg/ batch 600",
+    "value_max": null
+   },
+   {
+    "name": "furnace_oil_per_batch",
+    "value": 65.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Average Oil consumption kg/batch 65",
+    "value_max": null
+   },
+   {
+    "name": "melting_temperature",
+    "value": 970.0,
+    "unit": "\u00b0C",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Melting temperature measured 970",
+    "value_max": null
+   },
+   {
+    "name": "pit_furnace_efficiency",
+    "value": 10.81,
+    "unit": "% age",
+    "role": "baseline",
+    "page": 31,
+    "quote": "Efficiency of Brass Melting Furnace % age 10.81",
+    "value_max": null
+   },
+   {
+    "name": "furnace_oil_calorific_value",
+    "value": 10500.0,
+    "unit": "kCal/kg",
+    "role": "baseline",
+    "page": 31,
+    "quote": "Calorific Value of Furnace Oil kCal/kg 10500",
+    "value_max": null
+   },
+   {
+    "name": "heat_output_baseline",
+    "value": 72888.0,
+    "unit": "kCal/Batch",
+    "role": "baseline",
+    "page": 31,
+    "quote": "Heat Output kCal/Batch 72888",
+    "value_max": null
+   },
+   {
+    "name": "heat_input_baseline",
+    "value": 674265.0,
+    "unit": "kCal/Batch",
+    "role": "baseline",
+    "page": 31,
+    "quote": "Heat Input kCal/Batch 674265",
+    "value_max": null
+   },
+   {
+    "name": "furnace_oil_price",
+    "value": 25.0,
+    "unit": "`/kg",
+    "role": "price",
+    "page": 33,
+    "quote": "Cost of furnace oil `/kg 25",
+    "value_max": null
+   },
+   {
+    "name": "batches_per_day",
+    "value": 4.0,
+    "unit": "batch/day",
+    "role": "operating",
+    "page": 33,
+    "quote": "No. of batches per day batch/day 4",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 240.0,
+    "unit": "days/annum",
+    "role": "operating",
+    "page": 33,
+    "quote": "No. of days of operation per annum days/annum 240",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours",
+    "value": 12.0,
+    "unit": "Hours",
+    "role": "operating",
+    "page": 36,
+    "quote": "No of operating hours Hours 12",
+    "value_max": null
+   },
+   {
+    "name": "annual_production",
+    "value": 576.0,
+    "unit": "tonne",
+    "role": "operating",
+    "page": 36,
+    "quote": "Annual production tonne 576",
+    "value_max": null
+   },
+   {
+    "name": "wood_consumption_per_batch",
+    "value": 225.0,
+    "unit": "kg/batch",
+    "role": "proposed",
+    "page": 33,
+    "quote": "Wood consumption in gasifier kg/batch 225",
+    "value_max": null
+   },
+   {
+    "name": "wood_price",
+    "value": 3.0,
+    "unit": "`/kg",
+    "role": "price",
+    "page": 33,
+    "quote": "Cost of wood `/kg 3",
+    "value_max": null
+   },
+   {
+    "name": "wood_calorific_value",
+    "value": 3500.0,
+    "unit": "kCal/kg",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Calorific Value of Wood for Gasifier kCal/kg 3500",
+    "value_max": null
+   },
+   {
+    "name": "wood_conversion_factor",
+    "value": 0.86,
+    "unit": "ratio",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Conversion Factor 0.86",
+    "value_max": null
+   },
+   {
+    "name": "heat_input_proposed",
+    "value": 677250.0,
+    "unit": "kCal/batch",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Heat Input kCal/batch 677250",
+    "value_max": null
+   },
+   {
+    "name": "gasifier_furnace_oil_per_batch",
+    "value": 7.0,
+    "unit": "kg/batch",
+    "role": "proposed",
+    "page": 33,
+    "quote": "Furnace oil consumption kg/batch 7",
+    "value_max": null
+   },
+   {
+    "name": "electricity_cost_per_batch",
+    "value": 41.0,
+    "unit": "`/batch",
+    "role": "other",
+    "page": 33,
+    "quote": "Electricity cost `/batch 41",
+    "value_max": null
+   },
+   {
+    "name": "manpower_cost_per_batch",
+    "value": 80.0,
+    "unit": "`/batch",
+    "role": "other",
+    "page": 33,
+    "quote": "Man power cost `/batch 80",
+    "value_max": null
+   },
+   {
+    "name": "gasifier_rated_output",
+    "value": 200.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Rated output 200 kW (Can replace up to 50 L/Hr of FO)",
+    "value_max": null
+   },
+   {
+    "name": "gasifier_max_fuel_consumption",
+    "value": 175.0,
+    "unit": "Kg/Hour",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Fuel Consumption 175 Kg/Hour (Corresponds to Max. rated output)",
+    "value_max": null
+   },
+   {
+    "name": "wood_moisture_content",
+    "value": 15.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Moisture content of fuel 15%",
+    "value_max": null
+   },
+   {
+    "name": "gasifier_auxiliary_power",
+    "value": 6.0,
+    "unit": "HP",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Auxiliary Power 6 HP",
+    "value_max": null
+   },
+   {
+    "name": "energy_saving_pct_oil_replaced",
+    "value": 62.4,
+    "unit": "tonne/annum",
+    "role": "other",
+    "page": 25,
+    "quote": "62.4 tonne of furnace oil will be replaced by 216 tonne of wood annually",
+    "value_max": null
+   },
+   {
+    "name": "Wood Gasifier - Oil fired Brass Melting",
+    "value": 14.38,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Wood Gasifier - Oil fired Brass Melting ` in lakh 14.38",
+    "value_max": null
+   },
+   {
+    "name": "Civil Works, Erection and Commissioning",
+    "value": 2.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Civil Works, Erection and Commissioning ` in lakh 2.00",
+    "value_max": null
+   },
+   {
+    "name": "Investment without IDC",
+    "value": 16.38,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Investment without IDC ` in lakh 16.38",
+    "value_max": null
+   },
+   {
+    "name": "Interest During Implementation",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Interest During Implementation ` in lakh 0.00",
+    "value_max": null
+   },
+   {
+    "name": "Total Investment",
+    "value": 16.38,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Total Investment ` in lakh 16.38",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 36,
+    "quote": "Interest Rate %age 10.00% SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 36,
+    "quote": "Loan Tenure years 5.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 36,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 36,
+    "quote": "O & M Costs % on Plant & Equip 4.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 36,
+    "quote": "Annual Escalation %age 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 36,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 36,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 36,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "The Net present value of the investment at 10.0% interest rate works out to be ` 6.27 lakh.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "fuel_cost_per_batch",
+    "expression": "furnace_oil_per_batch*furnace_oil_price",
+    "stated_result": 1625.0,
+    "unit": "`/batch",
+    "page": 33
+   },
+   {
+    "output": "wood_cost_per_batch",
+    "expression": "wood_consumption_per_batch*wood_price",
+    "stated_result": 675.0,
+    "unit": "`/batch",
+    "page": 33
+   },
+   {
+    "output": "gasifier_oil_cost_per_batch",
+    "expression": "gasifier_furnace_oil_per_batch*furnace_oil_price",
+    "stated_result": 175.0,
+    "unit": "`/batch",
+    "page": 33
+   },
+   {
+    "output": "total_energy_cost_gasifier",
+    "expression": "wood_cost_per_batch+electricity_cost_per_batch+manpower_cost_per_batch+gasifier_oil_cost_per_batch",
+    "stated_result": 971.0,
+    "unit": "`/batch",
+    "page": 33
+   },
+   {
+    "output": "monetary_savings_per_batch",
+    "expression": "fuel_cost_per_batch-total_energy_cost_gasifier",
+    "stated_result": 654.0,
+    "unit": "`/batch",
+    "page": 33
+   },
+   {
+    "output": "monetary_savings_per_tonne",
+    "expression": "monetary_savings_per_batch/(pit_furnace_capacity/1000)",
+    "stated_result": 1090.0,
+    "unit": "`/tonne",
+    "page": 33
+   },
+   {
+    "output": "annual_savings",
+    "expression": "batches_per_day*operating_days*monetary_savings_per_batch/100000",
+    "stated_result": 6.28,
+    "unit": "lakh/year",
+    "page": 33
+   }
+  ],
+  "flags": [
+   "report: cost items sum to 3.276e+06, investment is 1.638e+06"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "furnace oil",
+   "s1_unit": "kg",
+   "s1_annual_before": 62400.0,
+   "s1_annual_after": 6720.0,
+   "s1_price_per_unit": 25.0,
+   "s2_carrier": "wood",
+   "s2_unit": "kg",
+   "s2_annual_before": 0.0,
+   "s2_annual_after": 216000.0,
+   "s2_price_per_unit": 3.0,
+   "s3_carrier": "added running cost (electricity and manpower)",
+   "s3_unit": "batch",
+   "s3_annual_before": 0.0,
+   "s3_annual_after": 960.0,
+   "s3_price_per_unit": 121.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "ask",
+ "unit": {
+  "unit_name": "Unit from dpr-jagadhri-brass-and-aluminium-cluster-14-wood-gasifier-for-oil-fired-brass-melting-furnace-jagadhri-cluster",
+  "sector": "jagadhri brass and aluminium",
+  "cluster": "jagadhri-brass-and-aluminium-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "pit_furnace_capacity",
+    "value": 600.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "furnace_oil_price",
+    "value": 25.0,
+    "unit": "`/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 240.0,
+    "unit": "days/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours",
+    "value": 12.0,
+    "unit": "Hours",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [
+  {
+   "parameter": "brass_melted_per_batch",
+   "value": 600.0,
+   "unit": "kg/batch",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "melting_temperature",
+   "value": 970.0,
+   "unit": "\u00b0C",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "heat_output_baseline",
+   "value": 72888.0,
+   "unit": "kCal/Batch",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "heat_input_baseline",
+   "value": 674265.0,
+   "unit": "kCal/Batch",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "questions": [
+  "What is the annual furnace oil consumption of the brass melting pit furnace (kg/year, or litres/year with density)?",
+  "What is the furnace oil calorific value (kcal/kg) and the current furnace thermal efficiency (%) of the oil-fired pit furnace?",
+  "What are the wood price (Rs/kg) and wood calorific value (kcal/kg), and the proposed gasifier-based furnace efficiency (%)?",
+  "What is the number of melting batches per day and the total annual melt output (kg/year)?",
+  "What is the investment cost of the proposed wood gasifier system (Rs), if quoted?",
+  "What are the electricity consumption and tariff for the pit furnace and gasifier fan/blower (kWh/year, Rs/kWh)?",
+  "What is the total annual furnace oil consumption of the pit furnace in kg/year or litres/year? (If only a monthly or per-batch figure is known, please give that.)",
+  "What is the current wood price (Rs/kg) and wood calorific value (kcal/kg) the unit would use with a gasifier, and what efficiency is expected for the gasifier-fired pit furnace (%)?",
+  "What are the unit's annual electricity consumption (kWh/yr) and tariff (Rs/kWh) for the furnace area?"
+ ],
+ "answers": [
+  {
+   "parameter": "pit_furnace_efficiency",
+   "value": 10.81,
+   "unit": "% age",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "furnace_oil_calorific_value",
+   "value": 10500.0,
+   "unit": "kCal/kg",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "batches_per_day",
+   "value": 4.0,
+   "unit": "batch/day",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "annual_production",
+   "value": 576.0,
+   "unit": "tonne",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "furnace_oil_per_batch",
+   "value": 65.0,
+   "unit": "kg/batch",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "report": {
+  "unit_name": "Unit from dpr-jagadhri-brass-and-aluminium-cluster-14-wood-gasifier-for-oil-fired-brass-melting-furnace-jagadhri-cluster",
+  "measures": [
+   {
+    "title": "Replace furnace oil in brass pit melting furnace with wood gasifier producer gas",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": "consumption_change",
+    "description": "Replace furnace oil (65 kg/batch, 4 batches/day, 240 days = 62,400 kg/yr, GCV 10,500 kcal/kg, 10.81% furnace efficiency) with wood-fired gasifier producer gas at the same efficiency. Wood needed ~291,200 kg/yr at 2,250 kcal/kg, costed at Rs 2.5/kg; gasifier electricity 41,400 kWh/yr at Rs 5.6/kWh. Net annual saving Rs 600,160 (run2). Investment borrowed from the Howrah DPR (Rs 40.71 lakh) is a larger galvanising-scale system and may overstate cost for this 600 kg batch furnace, so the payback (6.8 yr) should be confirmed with a quote.",
+    "annual_savings_value": 600160.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 4071000.0,
+    "payback_years": 6.783191149026926,
+    "irr": 0.03819570750137695,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-biomass-gasifier-for-fo-based-furnaces",
+      "text": "Replacing furnace oil with biomass gasifier producer gas for galvanizing furnaces (Howrah Galvanizing and Wire Drawing Cluster)\nCluster: howrah-galvinising-and-wire-drawing-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: furnace oil replaced by wood-based producer gas (biomass).\nAnnual savings Rs 28.07 lakh, energy saved 162000 l/yr, investment Rs 40.71 lakh, payback 1.45 years.\nInputs: fo consumption rate 90 l/hr; fo consumption l per yr 162000 l/yr; zinc vat temperature 490 deg C; furnace efficiency baseline 17.16 %; existing electricity kwh per yr 38410 kWh/yr; fo price 32 Rs/l; electricity tariff 5.6 Rs/kWh; wood price 2.5 Rs/kg",
+      "source_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-biomass-gasifier-for-fo-based-furnaces",
+      "source_type": "dpr",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03785,
+      "calculator_name": "fuel_switch",
+      "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_Biomass_Gasifier_for_FO_Based_Furnaces.pdf",
+      "source_pages": [
+       11,
+       21,
+       22,
+       23,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       40
+      ]
+     },
+     {
+      "chunk_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-rice-husk-gasification-5000kg",
+      "text": "Rice Husk Gasifier for Melting and Reheating Process (500 kg)\nCluster: bhubaneshwar-brass-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: rice husk (replacing hard coke in melting furnace and charcoal in reheating furnace).\nAnnual savings Rs 25.78 lakh, energy saved 60048 kg/yr, investment Rs 38.40 lakh, payback 1.49 years.\nInputs: melting batch quantity 500 kg; melting furnace temperature 950 oC; reheating furnace temperature 800 oC; hard coke consumption 60048 kg/year; charcoal consumption 95760 kg/year; production per unit 72000 kg/year; hard coke cost 8.5 rs/kg; charcoal cost 22.5 rs/kg",
+      "source_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-rice-husk-gasification-5000kg",
+      "source_type": "dpr",
+      "cluster": "bhubaneshwar-brass-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03754,
+      "calculator_name": "fuel_switch",
+      "source_document": "Bhubaneshwar_brass_cluster/DPR_on_Common_Facility_Rice_Husk_Gasification_5000kg.pdf",
+      "source_pages": [
+       10,
+       20,
+       28,
+       29,
+       31,
+       33,
+       34,
+       38
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "furnace_oil",
+      "s1_unit": "kg",
+      "s1_annual_before": 62400.0,
+      "s1_annual_after": 0.0,
+      "s1_price_per_unit": 25.0,
+      "s2_carrier": "wood",
+      "s2_unit": "kg",
+      "s2_annual_before": 0.0,
+      "s2_annual_after": 291200.0,
+      "s2_price_per_unit": 2.5,
+      "s3_carrier": "electricity",
+      "s3_unit": "kWh",
+      "s3_annual_before": 0.0,
+      "s3_annual_after": 41400.0,
+      "s3_price_per_unit": 5.6
+     },
+     "outputs": {
+      "annual_cost_savings": 600160.0,
+      "annual_energy_savings_kwh": -41400.0
+     },
+     "trace": [
+      "furnace_oil: (62400.0 - 0.0) kg/yr x 25.0 per kg = 1560000.0 per year",
+      "wood: (0.0 - 291200.0) kg/yr x 2.5 per kg = -728000.0 per year",
+      "electricity: (0.0 - 41400.0) kWh/yr x 5.6 per kWh = -231839.99999999997 per year",
+      "annual_cost_savings = sum of streams = 600160.0 (negative streams are added costs)"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 4071000.0,
+      "annual_savings": 600160.0,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": -869190.6930667353,
+      "payback_years": 6.783191149026926,
+      "irr": 0.03819570750137695
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 4071000.0 currency; annual_savings = 600160.0 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 3201809.3069332647 - 4071000.0 = -869190.6930667353 currency",
+      "payback_years = investment / annual_savings = 4071000.0 / 600160.0 = 6.783191149026926 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.03819570750137695 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "s1_carrier": "constant:furnace_oil",
+     "s1_unit": "constant:kg",
+     "s1_annual_before": "derived:{unit:spot_readings[8].value} * {unit:spot_readings[6].value} * {unit:spot_readings[2].value}",
+     "s1_annual_after": "derived:{unit:spot_readings[8].value} - {unit:spot_readings[8].value}",
+     "s1_price_per_unit": "unit:spot_readings[1].value",
+     "s2_carrier": "constant:wood",
+     "s2_unit": "constant:kg",
+     "s2_annual_before": "derived:{unit:spot_readings[8].value} - {unit:spot_readings[8].value}",
+     "s2_annual_after": "run:run1.annual_new_fuel",
+     "s2_price_per_unit": "case:dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-biomass-gasifier-for-fo-based-furnaces",
+     "s3_carrier": "constant:electricity",
+     "s3_unit": "constant:kWh",
+     "s3_annual_before": "derived:{unit:spot_readings[8].value} - {unit:spot_readings[8].value}",
+     "s3_annual_after": "case:dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-biomass-gasifier-for-fo-based-furnaces",
+     "s3_price_per_unit": "case:dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-biomass-gasifier-for-fo-based-furnaces"
+    },
+    "missing_inputs": [
+     "Wood price Rs/kg (borrowed Rs 2.5/kg, Howrah DPR)",
+     "Wood calorific value 2250 kcal/kg (borrowed, Howrah DPR)",
+     "Gasifier efficiency equal to existing 10.81% (assumed, not measured)",
+     "Gasifier electricity 41,400 kWh/yr and tariff Rs 5.6/kWh (borrowed, Howrah DPR)",
+     "Investment Rs 40.71 lakh (borrowed, Howrah DPR; need vendor quote for 600 kg furnace)"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Energy-efficient oil-fired pit melting furnace (replace ~10.8% efficiency conventional pit furnace)",
+    "technology": "furnace_efficiency",
+    "calculator_name": null,
+    "description": "The existing pit furnace runs at 10.81% efficiency and consumes 62,400 kg/yr of furnace oil. Jamnagar cluster precedent replaces conventional oil-fired pit furnaces (~10.2%) with energy-efficient oil-fired melting furnaces (recuperative/insulated, better burner), and a matching cluster manual reports a per-unit saving of about Rs 1.88 lakh/yr at Rs 4 lakh investment. This is a lower-capex route than gasification if the unit wants to keep oil. Savings cannot be calculated here because the efficiency gain of the proposed furnace is not stated.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-08-replacement-of-conventional-oil-fired-pi",
+      "text": "Replacement of conventional oil fired pit furnace with energy efficient oil fired furnace\nCluster manual: jamnagar-brass-cluster. Family: furnace_efficiency (calculator boiler_combustion). Existing: Conventional oil fired pit melting furnace (about 10.2% efficiency). Proposed: Energy efficient oil fired melting furnace.\nFigures are for one unit: annual savings Rs 1.88 lakh, investment Rs 4.00 lakh, payback 2.20 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-08-replacement-of-conventional-oil-fired-pi",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "furnace_efficiency",
+      "score": 0.03903,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       56,
+       57,
+       68
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Vendor-stated efficiency of the proposed energy-efficient oil-fired furnace (%)",
+     "Investment quote for the furnace",
+     "Melting loss % (metal lost in dross) before and after"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Waste-heat recovery / recuperator on pit furnace flue gas for combustion air preheat",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "At 10.81% efficiency, most of the furnace-oil heat leaves with the flue gas. Bhubaneshwar brass cluster precedents install recuperators on melting and reheating furnaces to preheat combustion air and cut fuel use, reporting paybacks under 2 years. Quantification needs flue gas temperature and mass flow.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-melting-and-re-heating-furnace-250kg",
+      "text": "Energy Efficient Melting & Reheating Furnace (250 kg) for Bhubaneshwar Brass Cluster\nCluster: bhubaneshwar-brass-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: hard_coke_and_charcoal.\nAnnual savings Rs 11.84 lakh, energy saved 22171 kg/yr, investment Rs 9.28 lakh, payback 0.78 years.\nInputs: melting furnace capacity 250 kg; hard coke consumption baseline 29988 kg/year; charcoal consumption baseline 47880 kg/year; production 36000 kg/year; melting temperature 950 oC; reheating temperature 800 oC; melting furnace efficiency baseline 3.91 %; reheating furnace efficiency baseline 0.99 %",
+      "source_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-melting-and-re-heating-furnace-250kg",
+      "source_type": "dpr",
+      "cluster": "bhubaneshwar-brass-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03871,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Bhubaneshwar_brass_cluster/DPR_on_Common_Facility_Melting_and_Re-Heating_Furnace_250kg.pdf",
+      "source_pages": [
+       10,
+       21,
+       22,
+       29,
+       30,
+       32,
+       34,
+       37
+      ]
+     },
+     {
+      "chunk_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-energy-efficient-melting-furncae-100kg",
+      "text": "Energy Efficient Melting Furnace (100 kg) with recuperator, Bhubaneshwar Brass Cluster\nCluster: bhubaneshwar-brass-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: hard_coke.\nAnnual savings Rs 1.15 lakh, energy saved 13910 kg/year, investment Rs 2.06 lakh, payback 1.79 years.\nInputs: capacity kg 100 kg; electricity kwh baseline 432 kWh/year; hard coke baseline kg 10080 kg/year; hard coke proposed kg 3125 kg/year; production kg 14400 kg/year; batches per year 144 Nos./year; batch time hours 3 hours; melting temp c 950 oC",
+      "source_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-energy-efficient-melting-furncae-100kg",
+      "source_type": "dpr",
+      "cluster": "bhubaneshwar-brass-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03425,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Bhubaneshwar_brass_cluster/DPR_on_Energy_Efficient_Melting_Furncae_100kg.pdf",
+      "source_pages": [
+       10,
+       17,
+       21,
+       22,
+       23,
+       26,
+       28,
+       29,
+       31,
+       33,
+       35
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas exit temperature (C) and flue gas / combustion air mass flow (kg/hr)",
+     "Furnace oil GCV (available: 10,500 kcal/kg) and current heater efficiency (available: 10.81%)",
+     "Recuperator investment quote"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": []
+ },
+ "seconds": 67.19378799991682,
+ "cost_usd": 0.011646590000000002
+}

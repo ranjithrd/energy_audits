@@ -1,0 +1,848 @@
+{
+ "unit": {
+  "unit_name": "Typical unit, orissa-sponge-iron-cluster",
+  "sector": "orissa sponge iron",
+  "cluster": "orissa-sponge-iron-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "motor, 44.76 kW",
+    "type": "motor",
+    "nameplate_kw": 44.76,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": null
+   },
+   {
+    "name": "motor, 17 kW",
+    "type": "motor",
+    "nameplate_kw": 17.0,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4200.0
+   },
+   {
+    "name": "pump, 15 kW",
+    "type": "pump",
+    "nameplate_kw": 15.0,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": null
+   },
+   {
+    "name": "pump, 10.01 kW",
+    "type": "pump",
+    "nameplate_kw": 10.01,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 3600.0
+   },
+   {
+    "name": "motor, 29.84 kW",
+    "type": "motor",
+    "nameplate_kw": 29.84,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 2800.0
+   },
+   {
+    "name": "thermal system",
+    "type": "thermal_system",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 8400.0
+   }
+  ],
+  "operating_hours_per_year": 3900.0,
+  "spot_readings": [
+   {
+    "parameter": "rewound_motor_efficiency",
+    "value": 85.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "estimated_efficiency_present_operating_conditions",
+    "value": 80.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_motor_efficiency_pct",
+    "value": 85.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "estimated_efficiency_present_operating_pct",
+    "value": 86.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_motor_efficiency_pct",
+    "value": 87.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_pump_motor_efficiency_pct",
+    "value": 41.18,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_pump_efficiency_pct",
+    "value": 41.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_pump_efficiency_pct",
+    "value": 47.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_pump_motor_efficiency_pct",
+    "value": 47.04,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_efficiency_pct",
+    "value": 85.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "estimated_efficiency_present_pct",
+    "value": 80.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coal_calorific_value",
+    "value": 3000.0,
+    "unit": "kcal/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "price_coal_price",
+    "value": 3000.0,
+    "unit": "Rs/ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "price_coal_price_rs_per_ton",
+    "value": 3000.0,
+    "unit": "Rs./ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "price_coal_price",
+    "value": 2500.0,
+    "unit": "Rs/ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "kiln_efficiency_existing",
+    "value": 30.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 3.3,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "report": {
+  "unit_name": "Typical unit, orissa-sponge-iron-cluster",
+  "measures": [
+   {
+    "title": "Replace 44.76 kW rewound motor with energy-efficient motor",
+    "technology": "efficient_motor",
+    "calculator_name": "efficient_motor",
+    "description": "Replace the rewound 44.76 kW motor (85% efficiency, spot reading rewound_motor_efficiency) with a high-efficiency motor (93.3%) at 3,900 h/yr and Rs 3.3/kWh. The 55.57% load factor is NOT measured for this motor; it is borrowed from a 30 HP common-shaft drive in another mill, and savings scale linearly with it. Measure the motor's load (kW, voltage, current, power factor) before relying on this figure. Target efficiency 93.3% is from a 50 HP precedent and should be confirmed against a 45 kW premium-efficiency datasheet. Investment borrowed from the 50 HP DPR (Rs 93,000), to be confirmed by quotation.",
+    "annual_savings_value": 33503.21963775296,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 93000.0,
+    "payback_years": 2.7758526197047444,
+    "irr": 0.3215235133075249,
+    "co2_savings_tonnes_per_year": 7.208268467516548,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+      "text": "Replacement of old, rewound common-shaft main motor (50 HP) with energy efficient motor, Ganjam rice mill cluster\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 33,000, energy saved 7900 kWh/yr, investment Rs 93,000, payback 2.82 years.\nInputs: rated hp existing 50 HP; rated kw existing 37.5 kW; rated voltage existing 415 V; rated amps existing 67 A; frequency existing 50 Hz; rpm existing 1440 rpm; measured power kw 21.18 kW; existing efficiency initial 92.3 %",
+      "source_id": "dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03105,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/03_Energy_efficient_motor_50_hp_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       18,
+       21,
+       25,
+       26,
+       27,
+       29,
+       31
+      ]
+     },
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-06-common-shaft-drive-system-10tph-ganjam-rice-mill",
+      "text": "Replacement of common shaft drive system with individual motor drives (1.0 TPH rice mill)\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 57,000, energy saved 13634 kWh/annum, investment Rs 1.50 lakh, payback 2.63 years.\nInputs: main motor rated hp 30 HP; main motor rated kw 22.5 kW; measured voltage 363 Volt; measured current 23.25 Amp; power factor 0.85 ratio; common drive actual power kw 12.43 kW; common drive loading pct 55.57 %; common drive rpm 1440 RPM",
+      "source_id": "dpr-ganjam-rice-mill-cluster-06-common-shaft-drive-system-10tph-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02886,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/06_Common_shaft_drive_system_10TPH_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       10,
+       11,
+       16,
+       17,
+       18,
+       25,
+       26,
+       27,
+       29,
+       30
+      ]
+     },
+     {
+      "chunk_id": "manual-ganjam-rice-mill-cluster-06-replacement-of-old-rewound-motors-with-e",
+      "text": "Replacement of old rewound motors with energy efficient motors\nCluster manual: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Old and repeatedly rewound motors. Proposed: New energy efficient motors.\nFigures are cluster-wide or unstated: annual savings Rs 16.63 lakh, investment Rs 25.00 lakh, payback 1.50 years.\nInputs: number of units 250 rice mills; electricity price per kwh 4.2 rs; total electricity consumption 1.4515e+07 kWh/annum; typical unit electricity consumption 18571 kWh/annum; specific energy consumption cluster average 15.5 kWh/ton; specific energy consumption typical units 11 kWh/ton; capacity utilization 60 %; cluster motor power consumption 3.96e+06 kWh",
+      "source_id": "manual-ganjam-rice-mill-cluster-06-replacement-of-old-rewound-motors-with-e",
+      "source_type": "manual",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03227,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_Rice_Mills_cluster/ganjam-rice-mills.pdf",
+      "source_pages": [
+       28,
+       36,
+       37,
+       38,
+       39,
+       42,
+       69
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "efficient_motor",
+     "inputs": {
+      "rated_kw": 44.76,
+      "load_factor_pct": 55.57,
+      "baseline_efficiency_pct": 85.0,
+      "target_efficiency_pct": 93.3,
+      "operating_hours_per_year": 3900.0,
+      "energy_rate_per_kwh": 3.3
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 10152.49079931908,
+      "annual_cost_savings": 33503.21963775296
+     },
+     "trace": [
+      "Assume unchanged mechanical load and annual hours; rated_kw is shaft output, and efficiencies represent operation at the specified load.",
+      "shaft_kw = rated_kw * load_factor_pct / 100 = 44.76 * 55.57 / 100 = 24.873132 kW",
+      "saved_kw = shaft_kw * (100 / baseline_efficiency_pct - 100 / target_efficiency_pct) = 24.873132 * (100 / 85.0 - 100 / 93.3) = 2.6032027690561748 kW",
+      "annual_energy_savings_kwh = saved_kw * operating_hours_per_year = 2.6032027690561748 * 3900.0 = 10152.49079931908 kWh/year",
+      "annual_cost_savings = annual_energy_savings_kwh * energy_rate_per_kwh = 10152.49079931908 * 3.3 = 33503.21963775296 currency/year",
+      "Negative savings indicate increased electricity use and cost."
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 93000.0,
+      "annual_savings": 33503.21963775296,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 85737.20415953561,
+      "payback_years": 2.7758526197047444,
+      "irr": 0.3215235133075249
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 93000.0 currency; annual_savings = 33503.21963775296 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 178737.2041595356 - 93000.0 = 85737.20415953561 currency",
+      "payback_years = investment / annual_savings = 93000.0 / 33503.21963775296 = 2.7758526197047444 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.3215235133075249 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "rated_kw": "unit:equipment[0].nameplate_kw",
+     "load_factor_pct": "case:dpr-ganjam-rice-mill-cluster-06-common-shaft-drive-system-10tph-ganjam-rice-mill",
+     "baseline_efficiency_pct": "unit:spot_readings[0].value",
+     "target_efficiency_pct": "case:dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+     "operating_hours_per_year": "unit:operating_hours_per_year",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "measured load factor of the 44.76 kW motor (borrowed 55.57%, from a different mill's drive)",
+     "vendor datasheet efficiency for a 45 kW premium motor (borrowed 93.3% from a 50 HP case)",
+     "investment for this motor size (borrowed Rs 93,000 from 50 HP DPR)"
+    ],
+    "confidence": "estimated"
+   },
+   {
+    "title": "Replace 29.84 kW motor (2,800 h/yr) with energy-efficient motor",
+    "technology": "efficient_motor",
+    "calculator_name": "efficient_motor",
+    "description": "Replace the 29.84 kW motor (85% efficiency, spot reading rewound_motor_efficiency) with a high-efficiency motor at 2,800 h/yr and Rs 3.3/kWh. The 93.3% target is from a 50 HP precedent; a 40 HP premium motor typically reaches about 92-93%, so the saving may be slightly overstated. The 55.57% load factor is NOT measured for this motor (borrowed from a 30 HP drive in another mill) and savings scale linearly with it. Measure load and confirm the 40 HP datasheet efficiency. Investment borrowed from the 40 HP DPR (Rs 73,000).",
+    "annual_savings_value": 16035.729057386035,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 73000.0,
+    "payback_years": 4.552334336577999,
+    "irr": 0.14564448365188049,
+    "co2_savings_tonnes_per_year": 3.4501114032557836,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+      "text": "Replacement of old rewound 40 HP common-shaft drive motor with energy efficient motor (Ganjam Rice Mill Cluster)\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 27,000, energy saved 6382 kWh/yr, investment Rs 73,000, payback 2.70 years.\nInputs: existing rated hp 40 HP; existing rated amps 52 A; existing speed 1440 rpm; existing efficiency 82.1 %; present power consumption 18.3 kW; proposed rated hp 40 HP; proposed rated amps 50 A; proposed speed 2955 rpm",
+      "source_id": "dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03252,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/02_Energy_efficient_motor_40_hp_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       21,
+       25,
+       26,
+       29,
+       31
+      ]
+     },
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-08-common-shaft-drive-system-20tph-ganjam-rice-mill",
+      "text": "Replacement of common shaft drive with individual motor drives (2.0 TPH rice mill)\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 73,000, energy saved 17369 kWh/annum, investment Rs 1.80 lakh, payback 2.47 years.\nInputs: rated hp main motor 40 HP; rated kw main motor 29.84 kW; main motor rpm 1440 rpm; measured voltage 380 V; measured current 31.2 A; power factor 0.99 ratio; existing actual power kw 20.3 kW; existing operating hours per day 8 hours",
+      "source_id": "dpr-ganjam-rice-mill-cluster-08-common-shaft-drive-system-20tph-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02858,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/08_Common_shaft_drive_system_20tph_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       10,
+       11,
+       16,
+       17,
+       18,
+       25,
+       26,
+       28,
+       30,
+       31
+      ]
+     },
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-06-common-shaft-drive-system-10tph-ganjam-rice-mill",
+      "text": "Replacement of common shaft drive system with individual motor drives (1.0 TPH rice mill)\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 57,000, energy saved 13634 kWh/annum, investment Rs 1.50 lakh, payback 2.63 years.\nInputs: main motor rated hp 30 HP; main motor rated kw 22.5 kW; measured voltage 363 Volt; measured current 23.25 Amp; power factor 0.85 ratio; common drive actual power kw 12.43 kW; common drive loading pct 55.57 %; common drive rpm 1440 RPM",
+      "source_id": "dpr-ganjam-rice-mill-cluster-06-common-shaft-drive-system-10tph-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02886,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/06_Common_shaft_drive_system_10TPH_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       10,
+       11,
+       16,
+       17,
+       18,
+       25,
+       26,
+       27,
+       29,
+       30
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "efficient_motor",
+     "inputs": {
+      "rated_kw": 29.84,
+      "load_factor_pct": 55.57,
+      "baseline_efficiency_pct": 85.0,
+      "target_efficiency_pct": 93.3,
+      "operating_hours_per_year": 2800.0,
+      "energy_rate_per_kwh": 3.3
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 4859.311835571526,
+      "annual_cost_savings": 16035.729057386035
+     },
+     "trace": [
+      "Assume unchanged mechanical load and annual hours; rated_kw is shaft output, and efficiencies represent operation at the specified load.",
+      "shaft_kw = rated_kw * load_factor_pct / 100 = 29.84 * 55.57 / 100 = 16.582088 kW",
+      "saved_kw = shaft_kw * (100 / baseline_efficiency_pct - 100 / target_efficiency_pct) = 16.582088 * (100 / 85.0 - 100 / 93.3) = 1.7354685127041165 kW",
+      "annual_energy_savings_kwh = saved_kw * operating_hours_per_year = 1.7354685127041165 * 2800.0 = 4859.311835571526 kWh/year",
+      "annual_cost_savings = annual_energy_savings_kwh * energy_rate_per_kwh = 4859.311835571526 * 3.3 = 16035.729057386035 currency/year",
+      "Negative savings indicate increased electricity use and cost."
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 73000.0,
+      "annual_savings": 16035.729057386035,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 12549.431050717772,
+      "payback_years": 4.552334336577999,
+      "irr": 0.14564448365188049
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 73000.0 currency; annual_savings = 16035.729057386035 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 85549.43105071777 - 73000.0 = 12549.431050717772 currency",
+      "payback_years = investment / annual_savings = 73000.0 / 16035.729057386035 = 4.552334336577999 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.14564448365188049 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "rated_kw": "unit:equipment[4].nameplate_kw",
+     "load_factor_pct": "case:dpr-ganjam-rice-mill-cluster-06-common-shaft-drive-system-10tph-ganjam-rice-mill",
+     "baseline_efficiency_pct": "unit:spot_readings[0].value",
+     "target_efficiency_pct": "case:dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+     "operating_hours_per_year": "unit:equipment[4].operating_hours_per_year",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "measured load factor of the 29.84 kW motor (borrowed 55.57%, from a different mill's drive)",
+     "vendor datasheet efficiency for a 40 HP premium motor (borrowed 93.3% from a 50 HP case)",
+     "investment for this motor size (borrowed Rs 73,000 from 40 HP DPR)"
+    ],
+    "confidence": "estimated"
+   },
+   {
+    "title": "Replace 17 kW motor (4,200 h/yr) with energy-efficient motor",
+    "technology": "efficient_motor",
+    "calculator_name": "efficient_motor",
+    "description": "Replace the 17 kW motor (85% efficiency) with a 93.3% efficiency motor at 55.57% load factor (borrowed) and 4,200 h/yr. Investment borrowed from the Ganjam 30 HP DPR (Rs 56,000), which is the nearest size; the 17 kW motor is smaller so the actual cost may be lower.",
+    "annual_savings_value": 13703.45479099678,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 56000.0,
+    "payback_years": 4.086560714367606,
+    "irr": 0.17928925255722783,
+    "co2_savings_tonnes_per_year": 2.9483190610932466,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-01-energy-efficient-motor30hp-ganjam-rice-mill",
+      "text": "Energy Efficient Motor (30 HP) replacing old rewound common-shaft drive motor\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 22,000, energy saved 5273 kWh/annum, investment Rs 56,000, payback 2.55 years.\nInputs: existing rated hp 30 HP; existing rated kw 22 kW; existing rated amps 40 A; existing rpm 1440 rpm; existing power kw 14.6 kW; existing efficiency 81.1 %; existing motor age 25 years; ambica annual consumption 45 MWh/annum",
+      "source_id": "dpr-ganjam-rice-mill-cluster-01-energy-efficient-motor30hp-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03227,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/01_Energy_efficient_motor30hp_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       21,
+       25,
+       26,
+       27,
+       29,
+       31
+      ]
+     },
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-06-common-shaft-drive-system-10tph-ganjam-rice-mill",
+      "text": "Replacement of common shaft drive system with individual motor drives (1.0 TPH rice mill)\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 57,000, energy saved 13634 kWh/annum, investment Rs 1.50 lakh, payback 2.63 years.\nInputs: main motor rated hp 30 HP; main motor rated kw 22.5 kW; measured voltage 363 Volt; measured current 23.25 Amp; power factor 0.85 ratio; common drive actual power kw 12.43 kW; common drive loading pct 55.57 %; common drive rpm 1440 RPM",
+      "source_id": "dpr-ganjam-rice-mill-cluster-06-common-shaft-drive-system-10tph-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02886,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/06_Common_shaft_drive_system_10TPH_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       10,
+       11,
+       16,
+       17,
+       18,
+       25,
+       26,
+       27,
+       29,
+       30
+      ]
+     },
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+      "text": "Replacement of old, rewound common-shaft main motor (50 HP) with energy efficient motor, Ganjam rice mill cluster\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 33,000, energy saved 7900 kWh/yr, investment Rs 93,000, payback 2.82 years.\nInputs: rated hp existing 50 HP; rated kw existing 37.5 kW; rated voltage existing 415 V; rated amps existing 67 A; frequency existing 50 Hz; rpm existing 1440 rpm; measured power kw 21.18 kW; existing efficiency initial 92.3 %",
+      "source_id": "dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03105,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/03_Energy_efficient_motor_50_hp_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       18,
+       21,
+       25,
+       26,
+       27,
+       29,
+       31
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "efficient_motor",
+     "inputs": {
+      "rated_kw": 17.0,
+      "load_factor_pct": 55.57,
+      "baseline_efficiency_pct": 85.0,
+      "target_efficiency_pct": 93.3,
+      "operating_hours_per_year": 4200.0,
+      "energy_rate_per_kwh": 3.3
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 4152.562057877813,
+      "annual_cost_savings": 13703.45479099678
+     },
+     "trace": [
+      "Assume unchanged mechanical load and annual hours; rated_kw is shaft output, and efficiencies represent operation at the specified load.",
+      "shaft_kw = rated_kw * load_factor_pct / 100 = 17.0 * 55.57 / 100 = 9.4469 kW",
+      "saved_kw = shaft_kw * (100 / baseline_efficiency_pct - 100 / target_efficiency_pct) = 9.4469 * (100 / 85.0 - 100 / 93.3) = 0.9887052518756696 kW",
+      "annual_energy_savings_kwh = saved_kw * operating_hours_per_year = 0.9887052518756696 * 4200.0 = 4152.562057877813 kWh/year",
+      "annual_cost_savings = annual_energy_savings_kwh * energy_rate_per_kwh = 4152.562057877813 * 3.3 = 13703.45479099678 currency/year",
+      "Negative savings indicate increased electricity use and cost."
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 56000.0,
+      "annual_savings": 13703.45479099678,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 17106.91996626345,
+      "payback_years": 4.086560714367606,
+      "irr": 0.17928925255722783
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 56000.0 currency; annual_savings = 13703.45479099678 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 73106.91996626345 - 56000.0 = 17106.91996626345 currency",
+      "payback_years = investment / annual_savings = 56000.0 / 13703.45479099678 = 4.086560714367606 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.17928925255722783 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "rated_kw": "unit:equipment[1].nameplate_kw",
+     "load_factor_pct": "case:dpr-ganjam-rice-mill-cluster-06-common-shaft-drive-system-10tph-ganjam-rice-mill",
+     "baseline_efficiency_pct": "unit:spot_readings[2].value",
+     "target_efficiency_pct": "case:dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+     "operating_hours_per_year": "unit:equipment[1].operating_hours_per_year",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "load factor of the 17 kW motor (borrowed 55.57%)",
+     "investment for 17 kW size (borrowed Rs 56,000 from 30 HP DPR)"
+    ],
+    "confidence": "estimated"
+   },
+   {
+    "title": "Pump efficiency improvement (15 kW and 10.01 kW pumps at 41\u201347% efficiency)",
+    "technology": "pump",
+    "calculator_name": null,
+    "description": "Existing pumps run at 41\u201347% pump efficiency (pump-motor set about 41\u201347%). Precedents show high-efficiency or right-sized pumps reaching 60\u201370%, and oversized pumps being replaced with smaller energy-efficient units. Savings cannot be quantified because flow, head and measured kW for the 15 kW and 10.01 kW pumps are not in the unit data; pump_fan_affinity needs the current and required flow percentages.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-muzaffarnagar-paper-cluster-08-energy-efficiency-improvement-in-process",
+      "text": "Energy Efficiency Improvement in Process Pumps\nCluster manual: muzaffarnagar-paper-cluster. Family: pump (calculator pump_fan_affinity). Existing: Process pumps operating at 18.8% to 60.5% efficiency (five pumps studied). Proposed: High efficiency pumps at 70% (55% for high pressure pump).\nFigures are for one unit: annual savings Rs 10.86 lakh, investment Rs 6.51 lakh, payback 0.60 years.\nInputs: number of units 29 units; installed capacity 542700 MTPA; total energy consumption 102645 MTOE; cumulative power generation capacity 68.3 MW; specific electricity consumption 550 kWh/MT; specific fuel consumption 10.13 GJ/MT; electricity tariff 3 Rs/kWh; coal price 2770 Rs/MT",
+      "source_id": "manual-muzaffarnagar-paper-cluster-08-energy-efficiency-improvement-in-process",
+      "source_type": "manual",
+      "cluster": "muzaffarnagar-paper-cluster",
+      "technology": "pump",
+      "score": 0.03226,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Muzaffarnagar_paper_cluster/Muzaffarnagar_Paper.pdf",
+      "source_pages": [
+       64,
+       65,
+       74,
+       90,
+       91
+      ]
+     },
+     {
+      "chunk_id": "manual-bhimavaram-ice-making-cluster-16-energy-efficient-raw-water-pump-1-5-hp-r",
+      "text": "Energy Efficient Raw Water Pump (1.5 HP replacing oversized 3 HP pump)\nCluster manual: bhimavaram-ice-making-cluster. Family: pump (calculator pump_fan_affinity). Existing: Oversized inefficient 3 HP raw water pump (28% efficiency). Proposed: 1.5 HP energy efficient mono-block pump (50% efficiency).\nFigures are for one unit: annual savings Rs 3,564, investment Rs 10,000, payback 2.81 years.\nInputs: number of units 80 units; annual production 376131 TPY; turnover 36 crore; electricity consumption 3.84109e+07 kWh/Year; diesel consumption 762220 Ltrs/Year; total energy toe 3971 TOE/Year; electricity tariff 3.75 rs/kWh; diesel price 38.9 rs/L",
+      "source_id": "manual-bhimavaram-ice-making-cluster-16-energy-efficient-raw-water-pump-1-5-hp-r",
+      "source_type": "manual",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "pump",
+      "score": 0.03101,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Bhimavaram_ice-making_cluster/Bhimavaram_Ice_Making.pdf",
+      "source_pages": [
+       42,
+       43,
+       44,
+       45,
+       46
+      ]
+     },
+     {
+      "chunk_id": "manual-bhimavaram-ice-making-cluster-17-energy-efficient-pump-for-condenser-comp",
+      "text": "Energy Efficient Pump for Condenser / Compressor Cooling Water (3 HP replacing 5 HP pump)\nCluster manual: bhimavaram-ice-making-cluster. Family: pump (calculator pump_fan_affinity). Existing: Oversized 5 HP re-wound pump (34.33% pump-motor efficiency). Proposed: 3 HP energy efficient mono-block pump (52% pump-motor efficiency).\nFigures are for one unit: annual savings Rs 20,140, investment Rs 12,000, payback 0.60 years.\nInputs: number of units 80 units; annual production 376131 TPY; turnover 36 crore; electricity consumption 3.84109e+07 kWh/Year; diesel consumption 762220 Ltrs/Year; total energy toe 3971 TOE/Year; electricity tariff 3.75 rs/kWh; diesel price 38.9 rs/L",
+      "source_id": "manual-bhimavaram-ice-making-cluster-17-energy-efficient-pump-for-condenser-comp",
+      "source_type": "manual",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "pump",
+      "score": 0.0315,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Bhimavaram_ice-making_cluster/Bhimavaram_Ice_Making.pdf",
+      "source_pages": [
+       46,
+       47,
+       48,
+       49
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "measured flow and discharge pressure of the 15 kW and 10.01 kW pumps",
+     "measured input kW of each pump",
+     "current and required flow (% of design) for each pump",
+     "pump curve or nameplate head and capacity",
+     "operating hours (10.01 kW pump is 3,600 h/yr; 15 kW pump hours not given)"
+    ],
+    "confidence": "indicative"
+   },
+   {
+    "title": "Kiln (thermal system) efficiency improvement and waste-heat recovery from kiln off-gas",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The thermal system (sponge-iron rotary kiln, 8,400 h/yr) runs at 30% kiln efficiency on 3,000 kcal/kg coal. Off-gas heat can be recovered for captive power generation or iron-ore/charge preheating, and kiln process changes can reduce specific coal use. The unit does not give coal consumption, production, or off-gas temperature and flow, so neither specific_energy_reduction nor waste_heat_recovery can be run.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-sundergarh-secondary-steel-cluster-10-waste-heat-recovery-whr-system-for-capti",
+      "text": "Waste heat recovery (WHR) system for captive power generation and/or iron ore preheating in DRI plants\nCluster manual: sundergarh-secondary-steel-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: rotary kiln off-gases without WHR (about 60% of DRI plants have WHR-based power generation). Proposed: WHR system for captive power generation and/or iron ore preheating.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of industries 87 industries; total energy consumption 1.85 mtoe; total co2 emissions 8.46 mtCO2; dri sponge iron production 2.5 mt; pig iron production 0.9 mt; eif production 1 mt; srrm production 0.5 mt; ferro alloy production 0.014 mt",
+      "source_id": "manual-sundergarh-secondary-steel-cluster-10-waste-heat-recovery-whr-system-for-capti",
+      "source_type": "manual",
+      "cluster": "sundergarh-secondary-steel-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03934,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Sundergarh_secondary_steel_cluster/Cluster%20Profile%20report%20-%20Sundergarh%20sec%20steel%20cluster.pdf",
+      "source_pages": [
+       36,
+       38
+      ]
+     },
+     {
+      "chunk_id": "manual-sundergarh-secondary-steel-cluster-12-dri-production-using-gas-route-natural-g",
+      "text": "DRI production using gas route (natural gas, hydrogen)\nCluster manual: sundergarh-secondary-steel-cluster. Family: kiln_process_change (calculator specific_energy_reduction). Existing: coal-based rotary kiln. Proposed: gas route DRI production using natural gas or hydrogen.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of industries 87 industries; total energy consumption 1.85 mtoe; total co2 emissions 8.46 mtCO2; dri sponge iron production 2.5 mt; pig iron production 0.9 mt; eif production 1 mt; srrm production 0.5 mt; ferro alloy production 0.014 mt",
+      "source_id": "manual-sundergarh-secondary-steel-cluster-12-dri-production-using-gas-route-natural-g",
+      "source_type": "manual",
+      "cluster": "sundergarh-secondary-steel-cluster",
+      "technology": "kiln_process_change",
+      "score": 0.03637,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Sundergarh_secondary_steel_cluster/Cluster%20Profile%20report%20-%20Sundergarh%20sec%20steel%20cluster.pdf",
+      "source_pages": [
+       38
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "annual coal consumption (tonnes/yr) and calorific value (3,000 kcal/kg given)",
+     "annual sponge iron production (tonnes/yr)",
+     "kiln exit gas flow (Nm3/hr) and temperature",
+     "specific coal consumption per tonne of sponge iron",
+     "current kiln efficiency measurement and coal price (unit lists both Rs 3,000/t and Rs 2,500/t)",
+     "electricity demand for captive power to size WHR output"
+    ],
+    "confidence": "indicative"
+   },
+   {
+    "title": "Replace 17 kW motor (4,200 h/yr) with energy-efficient motor",
+    "technology": "efficient_motor",
+    "calculator_name": null,
+    "description": "The 17 kW motor (about 23 HP, 4,200 h/yr) is a candidate for replacement with a premium-efficiency motor. The earlier quantified figure is withdrawn: it used a 93.3% target from a 50 HP motor, which a 23 HP motor will not reach, and a load factor borrowed from another mill. The 85% baseline is not confirmed for this motor. Savings cannot be calculated until the motor's own efficiency, load and a vendor target efficiency for a ~23 HP premium motor are known.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-01-energy-efficient-motor30hp-ganjam-rice-mill",
+      "text": "Energy Efficient Motor (30 HP) replacing old rewound common-shaft drive motor\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 22,000, energy saved 5273 kWh/annum, investment Rs 56,000, payback 2.55 years.\nInputs: existing rated hp 30 HP; existing rated kw 22 kW; existing rated amps 40 A; existing rpm 1440 rpm; existing power kw 14.6 kW; existing efficiency 81.1 %; existing motor age 25 years; ambica annual consumption 45 MWh/annum",
+      "source_id": "dpr-ganjam-rice-mill-cluster-01-energy-efficient-motor30hp-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03227,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/01_Energy_efficient_motor30hp_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       21,
+       25,
+       26,
+       27,
+       29,
+       31
+      ]
+     },
+     {
+      "chunk_id": "dpr-jodhpur-lime-kiln-cluster-05-en-cost-reduction-with-energy-efficient-motor-75hp-jodhpur-cluster",
+      "text": "Replacement of old 7.5 HP elevator motor with energy efficient motor\nCluster: jodhpur-lime-kiln-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 19,000, energy saved n/a, investment Rs 48,000, payback 2.50 years.\nInputs: rated power existing 7.5 kW; rated power proposed 5 kW; efficiency existing 85 %; efficiency proposed 94 %; running hours 16 Hrs/day; power saving 1 kW; monetary saving 19000 Rs/yr; actual power consumption 2.5 KW",
+      "source_id": "dpr-jodhpur-lime-kiln-cluster-05-en-cost-reduction-with-energy-efficient-motor-75hp-jodhpur-cluster",
+      "source_type": "dpr",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02813,
+      "calculator_name": "efficient_motor",
+      "source_document": "Jodhpur_lime_kiln_cluster/05_En_cost_reduction_with_energy_efficient_motor_75hp_Jodhpur_cluster.pdf",
+      "source_pages": [
+       22,
+       26,
+       27,
+       28,
+       30,
+       31,
+       32
+      ]
+     },
+     {
+      "chunk_id": "manual-ganjam-rice-mill-cluster-06-replacement-of-old-rewound-motors-with-e",
+      "text": "Replacement of old rewound motors with energy efficient motors\nCluster manual: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Old and repeatedly rewound motors. Proposed: New energy efficient motors.\nFigures are cluster-wide or unstated: annual savings Rs 16.63 lakh, investment Rs 25.00 lakh, payback 1.50 years.\nInputs: number of units 250 rice mills; electricity price per kwh 4.2 rs; total electricity consumption 1.4515e+07 kWh/annum; typical unit electricity consumption 18571 kWh/annum; specific energy consumption cluster average 15.5 kWh/ton; specific energy consumption typical units 11 kWh/ton; capacity utilization 60 %; cluster motor power consumption 3.96e+06 kWh",
+      "source_id": "manual-ganjam-rice-mill-cluster-06-replacement-of-old-rewound-motors-with-e",
+      "source_type": "manual",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03227,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_Rice_Mills_cluster/ganjam-rice-mills.pdf",
+      "source_pages": [
+       28,
+       36,
+       37,
+       38,
+       39,
+       42,
+       69
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "measured kW, voltage, current and power factor of the 17 kW motor (for load factor)",
+     "confirmation of which spot reading (85% or 87%) applies to this motor",
+     "vendor datasheet efficiency at full load for a ~23 HP premium-efficiency motor",
+     "quotation for replacement motor",
+     "confirmed operating hours (4,200 h/yr given)"
+    ],
+    "confidence": "indicative"
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflicts to resolve: (1) Existing motor efficiency reads 85% in one spot reading and 87% in another; estimated present efficiency reads 80% and 86%. The motor runs use 85%. (2) Coal price is recorded as Rs 3,000/t and Rs 2,500/t. The finance runs do not use coal price, so no coal-based figure is quoted. (3) The energy_bills field is empty, so the tariff Rs 3.3/kWh is taken from the tariff record only. (4) The 44.76 kW motor has no hours, so the unit-level 3,900 h/yr is used. (5) The finance calculator used a 8-year life from the platform constant, not 10 years. (6) The 17 kW motor financial figure uses the 30 HP investment as a proxy.",
+   "Audit correction on the 17 kW motor (4,200 h/yr): the earlier quantified measure (93.3% target from a 50 HP case, 55.57% borrowed load, Rs 56,000 investment from a 30 HP DPR) is not defensible for a ~23 HP motor. The corpus has no stated premium-efficiency target for a 17 kW / ~23 HP motor; the only small-motor target is a 7.5 kW case at 94%, which is not comparable. The saving figure from that earlier run should be disregarded until a vendor datasheet efficiency for a 23 HP motor and a measured load are obtained. Also, the 85% baseline is the same spot reading used for the other motors, and the 87% reading has no assigned motor, so its link to this motor is unconfirmed. Savings from the 44.76 and 29.84 kW motors were not changed by the reviewer's fixes because their baseline source (85%) and target (93.3%) are unchanged; only the source labels and caveats changed. The sensitivity to load could not be run because the calculator rejects bare numbers in derived inputs. [dpr-jodhpur-lime-kiln-cluster-05-en-cost-reduction-with-energy-efficient-motor-75hp-jodhpur-cluster, dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill]",
+   "Reviewer flagged (the agent then revised): Replace 44.76 kW rewound motor with energy-efficient motor: The load_factor_pct of 55.57% is taken from case dpr-ganjam-rice-mill-cluster-06, which is a common-shaft drive loading for a 30 HP, 1.0 TPH mill. The unit has no load field, and this value describes a different system. Because shaft_kw scales the saving linearly, this borrowed load drives the whole result. Fix: Obtain the load for the 44.76 kW motor from the unit's own measurements (measured kW, voltage, current, power factor) or from a spot reading, and use that. If none exists, state the 55.57% as an assumption and show the sensitivity of the saving to load.",
+   "Reviewer flagged (the agent then revised): Replace 17 kW motor (4,200 h/yr) with energy-efficient motor: Three inputs are borrowed rather than taken from this motor. The load factor comes from case 06, which is not a motor-load measurement for a 17 kW motor. The 93.3% target efficiency comes from case 03, a 50 HP (about 37.5 kW) motor. A 17 kW (about 23 HP) motor cannot reach 93.3% efficiency at this size, and the target is overstated. The 85% baseline is the spot reading existing_motor_efficiency_pct, which also appears with 87% for another motor, so its link to this motor is unclear. Fix: Use a target efficiency appropriate to a roughly 23 HP motor (about 91-92% for a premium/IE3 unit at full load, confirmed against the vendor datasheet). Recompute the saving; at 92% the saved fraction falls by about 14%, which exceeds the tolerance. Confirm which unit spot reading applies to this motor, and use the unit's own load data rather than case 06.",
+   "Reviewer flagged (the agent then revised): Replace 29.84 kW motor (2,800 h/yr) with energy-efficient motor: The target efficiency of 93.3% is borrowed from case 03, a 50 HP motor. A 29.84 kW (about 40 HP) motor will reach a lower efficiency, roughly 92-93% for a premium unit, so the saving is overstated. The load factor is again borrowed from case 06 (a common-shaft drive on a different mill), and the 85% baseline comes from the ambiguous existing_motor_efficiency_pct reading. Fix: Set the target efficiency from a 40 HP premium-efficiency datasheet (about 92-93%) and recompute the saving. Source the load factor from this motor's own measured data, or flag it as an assumption. Confirm the baseline spot reading applies to this motor."
+  ]
+ }
+}

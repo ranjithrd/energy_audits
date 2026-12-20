@@ -1,0 +1,420 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-eco-ventilator-in-place-of-exhaust-fans-alwar-om-cluster",
+  "cluster": "alwar-oil-mills-cluster",
+  "technology": "fan_blower",
+  "calculator_name": "pump_fan_affinity",
+  "baseline_fields": {
+   "fan_power_kw": 0.75,
+   "efficiency_pct": 85.0
+  },
+  "formula": "energy_saving_per_fan_kwh = fan_power_kw * running_hours\nannual_savings = energy_saving_per_fan_kwh * tariff_rs_per_kwh / 100000",
+  "annual_savings_value": 25000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 10400.0,
+  "payback_years": 0.5,
+  "irr": 1.65,
+  "npv": 50400.0,
+  "co2_savings_tonnes_per_year": 4.7,
+  "source_document": "Alwar_oil_mills_cluster/Energy_cost_reduction_with_eco_ventilator_in_place_of_exhaust_fans_Alwar_OM_cluster.pdf",
+  "source_page": 10,
+  "measure_title": "Installation of Eco Ventilator in place of exhaust fan in Oil Mills",
+  "energy_source": "electricity",
+  "roi": 1.64,
+  "dscr": 4.99,
+  "annual_energy_savings_value": 5250.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "fan_power_kw",
+    "value": 0.75,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 9,
+    "quote": "Power consumption of each fan = 0.75 kW",
+    "value_max": null
+   },
+   {
+    "name": "running_hours",
+    "value": 7000.0,
+    "unit": "hrs/year",
+    "role": "operating",
+    "page": 9,
+    "quote": "Running hrs = 7000 hrs/year",
+    "value_max": null
+   },
+   {
+    "name": "tariff_rs_per_kwh",
+    "value": 4.8,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 9,
+    "quote": "Monetary saving = 5250 kWh/year/exhaust fan X Rs. 4.8/kWh",
+    "value_max": null
+   },
+   {
+    "name": "efficiency_pct",
+    "value": 85.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 24,
+    "quote": "Efficiency % 85",
+    "value_max": null
+   },
+   {
+    "name": "eco_ventilators_per_fan",
+    "value": 2.0,
+    "unit": "nos",
+    "role": "proposed",
+    "page": 18,
+    "quote": "each exhaust fan must be replaced with 2 Eco Ventilators",
+    "value_max": null
+   },
+   {
+    "name": "outer_diameter_inch",
+    "value": 28.0,
+    "unit": "Inch",
+    "role": "other",
+    "page": 24,
+    "quote": "Outer diameter Inch 28",
+    "value_max": null
+   },
+   {
+    "name": "turbine_vanes",
+    "value": 42.0,
+    "unit": "Nos",
+    "role": "other",
+    "page": 24,
+    "quote": "Number of turbine vane Nos 42",
+    "value_max": null
+   },
+   {
+    "name": "Equipment cost",
+    "value": 0.0832,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 21,
+    "quote": "Equipment cost 0.0832",
+    "value_max": null
+   },
+   {
+    "name": "Other cost",
+    "value": 0.0104,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 21,
+    "quote": "Other cost 0.0104",
+    "value_max": null
+   },
+   {
+    "name": "Misc",
+    "value": 0.0104,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 21,
+    "quote": "Misc 0.0104",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 0.104,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 21,
+    "quote": "Total Cost 0.104",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "Debt component of Investment 75%",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "Equity component of investment 25%",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "Interest on term loan % 10%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 25,
+    "quote": "Loan tenure Years 5",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 25,
+    "quote": "Moratorium period Months 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 0.005,
+    "unit": "lakh",
+    "role": "financial",
+    "page": 25,
+    "quote": "O&M cost (5% of equipment cost) Rs(Lakhs) 0.005",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "Acceleration in O&M cost per year % 5%",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "Depreciation rate (Companies act) % 5.28%",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "Depreciation rate (IT act) % 80%",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "Income tax rate % 33.99%",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 12.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 22,
+    "quote": "The Net present value of the investment at 12% works out to be 0.504 Lakh.",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 21,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 5 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "energy_saving_per_fan_kwh",
+    "expression": "fan_power_kw * running_hours",
+    "stated_result": 5250.0,
+    "unit": "kWh/yr",
+    "page": 9
+   },
+   {
+    "output": "annual_savings",
+    "expression": "energy_saving_per_fan_kwh * tariff_rs_per_kwh / 100000",
+    "stated_result": 0.25,
+    "unit": "lakh",
+    "page": 9
+   }
+  ],
+  "flags": [
+   "report: IRR from cash flows is 174.2%, report states 165.0%"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 5250.0,
+   "s1_annual_after": 0.0,
+   "s1_price_per_unit": 4.8
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "ask",
+ "unit": {
+  "unit_name": "Unit from dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-eco-ventilator-in-place-of-exhaust-fans-alwar-om-cluster",
+  "sector": "edible_oil",
+  "cluster": "alwar-oil-mills-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "tariff_rs_per_kwh",
+    "value": 4.8,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 4.8,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [
+  {
+   "parameter": "efficiency_pct",
+   "value": 85.0,
+   "unit": "%",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "questions": [
+  "Please list the unit's major electrical loads: for each, the type (exhaust fan, ventilator, motor, expeller, boiler, etc.), count, rated kW per unit, and operating hours per year.",
+  "How many exhaust fans or ventilators are installed in the shed/plant, and what is the rated power (kW or HP) and hours of operation per day and days per year for each?",
+  "What are the annual electricity consumption (kWh) and annual electricity bill (Rs) from the latest 12 months of bills, and is there any other fuel used (biomass, diesel, LDO, coal)?",
+  "What are the proposed eco-ventilator specifications (number of units, rated power kW per unit, cost per unit or total investment in Rs)?",
+  "How many exhaust fans are installed and running in the unit (count)?",
+  "What is the quoted or estimated total investment (Rs) for the eco-ventilators, and how many eco-ventilators are proposed?"
+ ],
+ "answers": [
+  {
+   "parameter": "fan_power_kw",
+   "value": 0.75,
+   "unit": "kW",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "running_hours",
+   "value": 7000.0,
+   "unit": "hrs/year",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "report": {
+  "unit_name": "Unit from dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-eco-ventilator-in-place-of-exhaust-fans-alwar-om-cluster",
+  "measures": [
+   {
+    "title": "Replace exhaust fans with eco (natural-wind) ventilators",
+    "technology": "fan_blower",
+    "calculator_name": "consumption_change",
+    "description": "Replace each running 0.75 kW electric exhaust fan with passive eco-ventilators (precedent: six natural-wind ventilators per 0.75 kW fan). Saving per fan from the unit's measured 0.75 kW and 7,000 running hours/year at Rs 4.8/kWh. Total saving scales with the number of fans replaced, which the unit has not yet confirmed.",
+    "annual_savings_value": 25200.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-installation-of-eco-ventilators-in-place-of-exhaust-fan-batala-jlndr-ludh-fdry-cluster",
+      "text": "Installation of Eco Ventilators in place of Exhaust Fans (Batala, Jalandhar, Ludhiana Foundry Cluster)\nCluster: batala-jalandhar-ludhiana-foundry-cluster. Family: fan_blower (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 1.12 lakh, energy saved 22.5 MWh/ Year, investment Rs 2.14 lakh, payback 1.90 years.\nInputs: exhaust fan power capacity 1 HP; exhaust fan count 6 Nos.; electric load per fan kw 0.75 kW/ fan; effective load 4.5 kW; operating hours 5000 Hours/year; annual electricity consumption baseline 22500 kWh; cost of electricity 5 `/kWh; annual electricity cost rs 112500 `",
+      "source_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-installation-of-eco-ventilators-in-place-of-exhaust-fan-batala-jlndr-ludh-fdry-cluster",
+      "source_type": "dpr",
+      "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+      "technology": "fan_blower",
+      "score": 0.03279,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/Installation_of_eco_ventilators_in_place_of_exhaust_fan_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+      "source_pages": [
+       11,
+       17,
+       18,
+       19,
+       20,
+       22,
+       24,
+       25,
+       29
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "electricity",
+      "s1_unit": "kWh",
+      "s1_annual_before": 5250.0,
+      "s1_annual_after": 0.0,
+      "s1_price_per_unit": 4.8,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 25200.0,
+      "annual_energy_savings_kwh": 5250.0
+     },
+     "trace": [
+      "electricity: (5250.0 - 0.0) kWh/yr x 4.8 per kWh = 25200.0 per year",
+      "annual_cost_savings = sum of streams = 25200.0 (negative streams are added costs)"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "s1_carrier": "constant:electricity",
+     "s1_unit": "constant:kWh",
+     "s1_annual_before": "derived:{unit:spot_readings[1].value} * {unit:spot_readings[2].value}",
+     "s1_annual_after": "derived:{unit:spot_readings[1].value} - {unit:spot_readings[1].value}",
+     "s1_price_per_unit": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Number of exhaust fans to be replaced (saving above is per fan)",
+     "Eco-ventilator investment for the unit (precedent: Rs 2.14 lakh for 6 fans / 36 ventilators)",
+     "Confirmation of 7,000 running hours/year (site-supplied)"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "The unit record has no equipment list, no energy bills, no fuel data and no hours of operation other than the site answers. The only figures are the Rs 4.8/kWh tariff and the site-reported fan power (0.75 kW) and running hours (7,000/year). Without the fan count, the total saving and the payback cannot be calculated. Other major loads (oil expellers, boilers, motors) could not be assessed. [dpr-batala-jalandhar-ludhiana-foundry-cluster-installation-of-eco-ventilators-in-place-of-exhaust-fan-batala-jlndr-ludh-fdry-cluster]"
+  ]
+ },
+ "seconds": 49.48061379091814,
+ "cost_usd": 0.007165785000000001
+}

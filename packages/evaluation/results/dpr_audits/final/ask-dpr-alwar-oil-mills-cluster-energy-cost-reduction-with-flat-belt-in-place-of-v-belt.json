@@ -1,0 +1,587 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-flat-belt-in-place-of-v-belt",
+  "cluster": "alwar-oil-mills-cluster",
+  "technology": "transmission_drive",
+  "calculator_name": "percentage_saving",
+  "baseline_fields": {
+   "expeller_motor_capacity": 50.0,
+   "power_consumption": 37.0,
+   "voltage": 405.0,
+   "motors_with_v_belt_per_unit": 4.0
+  },
+  "formula": "energy_saving_kwh_per_day = power_saving_kw * running_hours_per_day\nannual_savings = energy_saving_kwh_per_day * operating_days * tariff / 100000",
+  "annual_savings_value": 21000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 48000.0,
+  "payback_years": 2.2,
+  "irr": 0.13,
+  "npv": 1100.0,
+  "co2_savings_tonnes_per_year": 4.0,
+  "source_document": "Alwar_oil_mills_cluster/Energy_cost_reduction_with_flat_belt_in_place_of_V_belt.pdf",
+  "source_page": 10,
+  "measure_title": "Energy cost reduction by replacing V-belts with flat belts on expeller motors in Alwar oil mill cluster",
+  "energy_source": "electricity",
+  "roi": 0.24,
+  "dscr": 0.99,
+  "annual_energy_savings_value": null,
+  "annual_energy_savings_unit": null,
+  "inputs": [
+   {
+    "name": "expeller_motor_capacity",
+    "value": 50.0,
+    "unit": "hp",
+    "role": "baseline",
+    "page": 16,
+    "quote": "50 HP Induction motor is the prime movers for the expeller.",
+    "value_max": null
+   },
+   {
+    "name": "power_consumption",
+    "value": 37.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Power            = 37.0 KW",
+    "value_max": null
+   },
+   {
+    "name": "voltage",
+    "value": 405.0,
+    "unit": "V",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Voltage          = 405 V",
+    "value_max": null
+   },
+   {
+    "name": "power_saving_pct",
+    "value": 4.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 9,
+    "quote": "Power saving            = 4%",
+    "value_max": null
+   },
+   {
+    "name": "power_saving_kw",
+    "value": 1.5,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 10,
+    "quote": "Power saving            = 1.5 kW",
+    "value_max": null
+   },
+   {
+    "name": "proposed_power_consumption",
+    "value": 35.5,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 25,
+    "quote": "Power consumption               kW               37                    35.5",
+    "value_max": null
+   },
+   {
+    "name": "running_hours_per_day",
+    "value": 10.0,
+    "unit": "hrs/day",
+    "role": "operating",
+    "page": 10,
+    "quote": "Running hrs             = 10 hrs/day",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 300.0,
+    "unit": "days/yr",
+    "role": "operating",
+    "page": 10,
+    "quote": "15 kWh/day x300 days/yr",
+    "value_max": null
+   },
+   {
+    "name": "tariff",
+    "value": 4.8,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 10,
+    "quote": "Rs. 4.8/kWh",
+    "value_max": null
+   },
+   {
+    "name": "motors_with_v_belt_per_unit",
+    "value": 4.0,
+    "unit": "Nos",
+    "role": "baseline",
+    "page": 25,
+    "quote": "Motor with V-belt                          Nos              4-20",
+    "value_max": 20.0
+   },
+   {
+    "name": "equipment_cost",
+    "value": 0.45,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Equipment cost        0.45",
+    "value_max": null
+   },
+   {
+    "name": "other_cost",
+    "value": 0.015,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Other cost         0.015",
+    "value_max": null
+   },
+   {
+    "name": "misc_cost",
+    "value": 0.015,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Misc            0.015",
+    "value_max": null
+   },
+   {
+    "name": "total_cost",
+    "value": 0.48,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Total Cost          0.48",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "Debt component of Investment          75%",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "Equity component of investment        25%",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "Interest on term loan             %          10%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 4.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 26,
+    "quote": "Loan tenure                 Years         4",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 26,
+    "quote": "Moratorium period              Months        6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 0.024,
+    "unit": "lakh",
+    "role": "financial",
+    "page": 26,
+    "quote": "O&M cost (5% of equipment cost)     Rs(Lakhs)     0.024",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "Acceleration in O&M cost per year       %          5%",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "Depreciation rate (Companies act)       %         5.28%",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "Depreciation rate (IT act)          %          80%",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "Income tax rate                %        33.99%",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 12.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 23,
+    "quote": "The Net present value of the investment at 12% works out to be 0.011 Lakh.",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 22,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 5 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "energy_saving_kwh_per_day",
+    "expression": "power_saving_kw * running_hours_per_day",
+    "stated_result": 15.0,
+    "unit": "kWh/day",
+    "page": 10
+   },
+   {
+    "output": "annual_savings",
+    "expression": "energy_saving_kwh_per_day * operating_days * tariff / 100000",
+    "stated_result": 0.21,
+    "unit": "lakh",
+    "page": 10
+   }
+  ],
+  "flags": [
+   "note: conflict annual_monetary_savings: 0.21 not on page 9",
+   "report: step annual_savings: working gives 0.216, report prints 0.21",
+   "report: IRR from cash flows is 15.2%, report states 13.0%"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 111000.0,
+   "s1_annual_after": 106500.0,
+   "s1_price_per_unit": 4.8
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "ask",
+ "unit": {
+  "unit_name": "Unit from dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-flat-belt-in-place-of-v-belt",
+  "sector": "edible_oil",
+  "cluster": "alwar-oil-mills-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "expeller_motor_capacity",
+    "value": 50.0,
+    "unit": "hp",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 300.0,
+    "unit": "days/yr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "tariff",
+    "value": 4.8,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 4.8,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [
+  {
+   "parameter": "voltage",
+   "value": 405.0,
+   "unit": "V",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "questions": [
+  "How many hours per day does the 50 hp expeller motor run (operating hours per year if known)?",
+  "What is the measured average input power (kW) or the load factor (%) of the expeller motor?",
+  "What is the motor's efficiency (%) and is the drive currently V-belt, and what is the proposed flat-belt transmission efficiency or the proposed system cost (Rs) for the belt change?",
+  "How many expeller or other V-belt driven machines are there at the unit, and what are the motor ratings of each?"
+ ],
+ "answers": [
+  {
+   "parameter": "power_consumption",
+   "value": 37.0,
+   "unit": "kW",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "running_hours_per_day",
+   "value": 10.0,
+   "unit": "hrs/day",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "motors_with_v_belt_per_unit",
+   "value": 4.0,
+   "unit": "Nos",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "report": {
+  "unit_name": "Unit from dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-flat-belt-in-place-of-v-belt",
+  "measures": [
+   {
+    "title": "Replace standard expeller motor (50 hp) with high-efficiency motor",
+    "technology": "efficient_motor",
+    "calculator_name": "motor_input_power",
+    "description": "Replace the existing 50 hp expeller motor (measured input 37 kW, 10 h/day, 300 days = 3,000 h/yr) with a high-efficiency motor. Same shaft output: input falls by old efficiency / new efficiency (83.3% to 93.3%, borrowed from the Ganjam 50 hp precedent). Saving about 11,900 kWh/yr at Rs 4.8/kWh. Investment Rs 93,000 borrowed from the same precedent. Alternative to the belt measure on the same motor, so the two should not be added together without re-measurement.",
+    "annual_savings_value": 57106.109324758814,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 93000.0,
+    "payback_years": 1.628547297297298,
+    "irr": 0.599727889491408,
+    "co2_savings_tonnes_per_year": 8.446945337620575,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+      "text": "Replacement of old, rewound common-shaft main motor (50 HP) with energy efficient motor, Ganjam rice mill cluster\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 33,000, energy saved 7900 kWh/yr, investment Rs 93,000, payback 2.82 years.\nInputs: rated hp existing 50 HP; rated kw existing 37.5 kW; rated voltage existing 415 V; rated amps existing 67 A; frequency existing 50 Hz; rpm existing 1440 rpm; measured power kw 21.18 kW; existing efficiency initial 92.3 %",
+      "source_id": "dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03128,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/03_Energy_efficient_motor_50_hp_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       18,
+       21,
+       25,
+       26,
+       27,
+       29,
+       31
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "motor_input_power",
+     "inputs": {
+      "measured_input_kw": 37.0,
+      "baseline_efficiency_pct": 83.3,
+      "target_efficiency_pct": 93.3,
+      "operating_hours_per_year": 3000.0,
+      "energy_rate_per_kwh": 4.8
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 11897.106109324754,
+      "annual_cost_savings": 57106.109324758814
+     },
+     "trace": [
+      "new input = 37.0 kW x 83.3 / 93.3 = 33.034297963558416 kW (same shaft output)",
+      "saved = 3.9657020364415843 kW x 3000.0 h = 11897.106109324754 kWh/yr",
+      "annual_cost_savings = 11897.106109324754 kWh x 4.8 = 57106.109324758814"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 93000.0,
+      "annual_savings": 57106.109324758814,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 211656.87869694986,
+      "payback_years": 1.628547297297298,
+      "irr": 0.599727889491408
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 93000.0 currency; annual_savings = 57106.109324758814 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 304656.87869694986 - 93000.0 = 211656.87869694986 currency",
+      "payback_years = investment / annual_savings = 93000.0 / 57106.109324758814 = 1.628547297297298 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.599727889491408 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "measured_input_kw": "unit:spot_readings[3].value",
+     "baseline_efficiency_pct": "case:dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+     "target_efficiency_pct": "case:dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+     "operating_hours_per_year": "derived:{unit:spot_readings[4].value} * {unit:spot_readings[1].value}",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Existing motor efficiency 83.3% (precedent derated value; measure nameplate or test efficiency on site)",
+     "Proposed motor efficiency 93.3% (precedent value; confirm with vendor quote)",
+     "Investment Rs 93,000 (precedent; obtain quote)",
+     "Finance assumptions: 8-year life and 10% discount rate as applied by the calculator"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Replace V-belt drive with energy-efficient (cogged/synchronous) belt on 50 hp expeller motor",
+    "technology": "transmission_drive",
+    "calculator_name": "percentage_saving",
+    "description": "Replace the existing V-belt drive on the 50 hp expeller motor (measured input 37 kW, 10 h/day, 300 days/yr) with an energy-efficient belt. Transmission-efficiency gain of 2% borrowed from the Gujarat dairy precedent (cogged belts on chiller compressor drives). Saving = 2% of 111,000 kWh/yr at Rs 4.8/kWh. Investment Rs 8,610 borrowed from the same precedent; confirm on site.",
+    "annual_savings_value": 10656.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 8610.0,
+    "payback_years": 0.8079954954954955,
+    "irr": 1.2356474713161394,
+    "co2_savings_tonnes_per_year": 1.5761999999999998,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-gujarat-dairy-cluster-04-replacing-conventional-v-belt-with-cogge",
+      "text": "Replacing conventional V-belt with cogged belt on chiller compressor drives\nCluster manual: gujarat-dairy-cluster. Family: transmission_drive (calculator percentage_saving). Existing: Conventional V-belt drives on chiller compressors. Proposed: Cogged belts on the same pulleys.\nFigures are for one unit: annual savings Rs 15,840, investment Rs 8,610, payback 0.54 years.\nInputs: number of units audited 22 units; annual electricity consumption 3.54468e+07 kWh/year; annual total energy consumption 391369 GJ/year; average specific energy consumption 15.7 kWh/Ton; electricity tariff lt 5.05 Rs./kWh; electricity tariff ht 5.65 Rs./kWh; wood price 2 Rs./kg; fo price 28 Rs./kg",
+      "source_id": "manual-gujarat-dairy-cluster-04-replacing-conventional-v-belt-with-cogge",
+      "source_type": "manual",
+      "cluster": "gujarat-dairy-cluster",
+      "technology": "transmission_drive",
+      "score": 0.03126,
+      "calculator_name": "percentage_saving",
+      "source_document": "Gujarat_dairy_cluster/Gujarat_Dairy.pdf",
+      "source_pages": [
+       48,
+       49,
+       89
+      ]
+     },
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-11-replacement-of-conventional-v-belts-with",
+      "text": "Replacement of conventional V belts with synchronous belts in various drives\nCluster manual: jamnagar-brass-cluster. Family: transmission_drive (calculator percentage_saving). Existing: Conventional V belt drives (about 93% transmission efficiency). Proposed: Synchronous transmission belts (about 98% transmission efficiency).\nFigures are for one unit: annual savings Rs 10,000, investment Rs 10,000, payback 1.00 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-11-replacement-of-conventional-v-belts-with",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "transmission_drive",
+      "score": 0.03175,
+      "calculator_name": "percentage_saving",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       60,
+       61,
+       69
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "percentage_saving",
+     "inputs": {
+      "energy_unit": "kWh",
+      "baseline_annual_consumption": 111000.0,
+      "saving_pct": 2.0,
+      "energy_cost_per_unit": 4.8,
+      "saving_basis": "V-belt to energy-efficient belt transmission gain of 2% on measured expeller motor input (37 kW x 10 h/day x 300 days)"
+     },
+     "outputs": {
+      "annual_energy_savings": 2220.0,
+      "annual_cost_savings": 10656.0
+     },
+     "trace": [
+      "saving_pct 2.0% is taken from: V-belt to energy-efficient belt transmission gain of 2% on measured expeller motor input (37 kW x 10 h/day x 300 days)",
+      "annual_energy_savings = 111000.0 * 2.0 / 100 = 2220.0 kWh/year",
+      "annual_cost_savings = 2220.0 * 4.8 = 10656.0 currency/year"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 8610.0,
+      "annual_savings": 10656.0,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 48238.97356485091,
+      "payback_years": 0.8079954954954955,
+      "irr": 1.2356474713161394
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 8610.0 currency; annual_savings = 10656.0 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 56848.97356485091 - 8610.0 = 48238.97356485091 currency",
+      "payback_years = investment / annual_savings = 8610.0 / 10656.0 = 0.8079954954954955 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 1.2356474713161394 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "energy_unit": "constant:kwh_text",
+     "baseline_annual_consumption": "derived:{unit:spot_readings[3].value} * {unit:spot_readings[4].value} * {unit:spot_readings[1].value}",
+     "saving_pct": "case:manual-gujarat-dairy-cluster-04-replacing-conventional-v-belt-with-cogge",
+     "energy_cost_per_unit": "unit:tariffs[0].energy_rate_per_kwh",
+     "saving_basis": "constant:kwh_text"
+    },
+    "missing_inputs": [
+     "Transmission gain 2% (from Gujarat dairy case; confirm by measuring input kW before and after the belt change)",
+     "Investment Rs 8,610 (from Gujarat dairy case; obtain vendor quote)",
+     "Project life 8 years and 10% discount rate (standard finance assumptions as applied by the calculator)"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data gaps and conflicts. (1) The unit reports 4 V-belt-driven motors per unit, but only the 37 kW expeller motor has measured power; the other three motors' kW, hours and loads are unknown, so the belt and motor savings cover only that one motor. (2) The belt-saving percentage (2%) is borrowed from a chiller-compressor precedent, not an oil-mill expeller, and should be confirmed by before/after input-power measurement. (3) The unit's bill, tariff slabs and sanctioned load were not provided (energy_bills and equipment arrays are empty), so the Rs 4.8/kWh tariff is from the spot reading only. (4) The efficient-motor and belt measures act on the same motor and are alternatives for it, so their savings are not additive. [manual-gujarat-dairy-cluster-04-replacing-conventional-v-belt-with-cogge, dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill]",
+   "Coverage limit: the corpus returned no oil-expeller precedent for process equipment, VFD or waste-heat measures. The rice-mill process-equipment cases (polishers, separators) are different machines and were not used. No further opportunities were quantified, so the audit covers only the 50 hp expeller motor drive. Energy bills, equipment list and tariff slabs are missing from the unit; a fuller audit needs them."
+  ]
+ },
+ "seconds": 64.30376304103993,
+ "cost_usd": 0.012865335
+}

@@ -1,0 +1,756 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-ahmedabad-chemical-cluster-ah-32000",
+  "cluster": "ahmedabad-chemical-cluster",
+  "technology": "process_equipment",
+  "calculator_name": "specific_energy_reduction",
+  "baseline_fields": {
+   "existing_capacity_l": 7000.0,
+   "existing_motor_input_kw": 8.5,
+   "existing_power_to_impeller_kw": 7.04,
+   "existing_motor_rating_hp": 15.0,
+   "existing_impeller_speed_rpm": 100.0,
+   "existing_system_efficiency_pct": 53.0
+  },
+  "formula": "existing_daily_kwh = existing_motor_input_kw * operating_hours_per_day\nproposed_daily_kwh_check = proposed_motor_hp * 0.746 * operating_hours_per_day\nexisting_specific_kwh_per_l = existing_daily_kwh / existing_capacity_l\nproposed_specific_kwh_per_l = proposed_daily_kwh / mixture_l_per_day\nspecific_saving_kwh_per_l = existing_daily_kwh / existing_capacity_l - proposed_daily_kwh / mixture_l_per_day\nannual_mixture_kl = mixture_l_per_day * working_days / 1000\nannual_electricity_saving_kwh = specific_saving_kwh_per_l * annual_mixture_kl * 1000\nannual_savings = annual_electricity_saving_kwh * tariff_rs_per_kwh / 100000",
+  "annual_savings_value": 387000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 461000.0,
+  "payback_years": 1.19,
+  "irr": 0.6446,
+  "npv": 981000.0,
+  "co2_savings_tonnes_per_year": 60.0,
+  "source_document": "Ahmedabad_Chemical_Cluster/Ah_32000.pdf",
+  "source_page": 28,
+  "measure_title": "Energy Efficient Vertical Agitator (32000 Liter) replacing conventional horizontal agitator",
+  "energy_source": "electricity",
+  "roi": 0.2802,
+  "dscr": 3.46,
+  "annual_energy_savings_value": 71625.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "existing_capacity_l",
+    "value": 7000.0,
+    "unit": "Liters",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Capacity of agitator Liters 7000",
+    "value_max": null
+   },
+   {
+    "name": "existing_motor_input_kw",
+    "value": 8.5,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Input power of motor kW 8.5",
+    "value_max": null
+   },
+   {
+    "name": "existing_power_to_impeller_kw",
+    "value": 7.04,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Power delivered by motor to impeller kW 7.04",
+    "value_max": null
+   },
+   {
+    "name": "existing_motor_rating_hp",
+    "value": 15.0,
+    "unit": "HP",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Motor rating HP 15",
+    "value_max": null
+   },
+   {
+    "name": "existing_impeller_speed_rpm",
+    "value": 100.0,
+    "unit": "RPM",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Speed of impeller RPM 100",
+    "value_max": null
+   },
+   {
+    "name": "existing_system_efficiency_pct",
+    "value": 53.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 33,
+    "quote": "Efficiency of system % age 53",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "hours",
+    "role": "operating",
+    "page": 19,
+    "quote": "Operational hours hours 12",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 300.0,
+    "unit": "Days",
+    "role": "operating",
+    "page": 40,
+    "quote": "No of working days Days 300",
+    "value_max": null
+   },
+   {
+    "name": "proposed_vessel_capacity_l",
+    "value": 32000.0,
+    "unit": "Liters",
+    "role": "proposed",
+    "page": 13,
+    "quote": "Vessel Capacity Liters 32000",
+    "value_max": null
+   },
+   {
+    "name": "proposed_motor_hp",
+    "value": 15.0,
+    "unit": "HP",
+    "role": "proposed",
+    "page": 25,
+    "quote": "Rated capacity of proposed agitator motor HP 15",
+    "value_max": null
+   },
+   {
+    "name": "proposed_daily_kwh",
+    "value": 134.28,
+    "unit": "kWh/day",
+    "role": "proposed",
+    "page": 37,
+    "quote": "Electricity consumption in proposed agitator kWh/day 134.28",
+    "value_max": null
+   },
+   {
+    "name": "mixture_l_per_day",
+    "value": 25600.0,
+    "unit": "Liter/day",
+    "role": "operating",
+    "page": 25,
+    "quote": "Total mixture of chemical processing Liter/day 25600",
+    "value_max": null
+   },
+   {
+    "name": "tariff_rs_per_kwh",
+    "value": 5.4,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 18,
+    "quote": "Cost `/kWh 5.4",
+    "value_max": null
+   },
+   {
+    "name": "Equipment cost",
+    "value": 4.16,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Equipment cost ` (in Lakh) 4.16",
+    "value_max": null
+   },
+   {
+    "name": "Erection & commissioning cost",
+    "value": 0.41,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Erection & Commissioning cost ` (in Lakh) 0.41",
+    "value_max": null
+   },
+   {
+    "name": "Other misc. cost (contingency)",
+    "value": 0.04,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Other misc. cost ` (in Lakh) 0.04",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 4.61,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Total cost ` (in Lakh) 4.61",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "75% of the project cost would be available as term loan from the banks/financial institutions",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "entrepreneur's contribution is 25%, which work out to be ` 1.15 lakh",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 40,
+    "quote": "Interest Rate % 10.00 SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 40,
+    "quote": "Loan Tenure Years 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 40,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 40,
+    "quote": "O& M Costs %( on Plant & Equip) 4.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 40,
+    "quote": "Annual Escalation % 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 40,
+    "quote": "St. line Depreciation % 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 40,
+    "quote": "IT Depreciation % 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 40,
+    "quote": "Income Tax % 33.99 Income Tax Act 2008-09",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "The Net present value of the investment on project is at @10.00% interest",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 6.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 31,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 6 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "existing_daily_kwh",
+    "expression": "existing_motor_input_kw * operating_hours_per_day",
+    "stated_result": 102.0,
+    "unit": "kWh/day",
+    "page": 25
+   },
+   {
+    "output": "proposed_daily_kwh_check",
+    "expression": "proposed_motor_hp * 0.746 * operating_hours_per_day",
+    "stated_result": 134.28,
+    "unit": "kWh/day",
+    "page": 25
+   },
+   {
+    "output": "existing_specific_kwh_per_l",
+    "expression": "existing_daily_kwh / existing_capacity_l",
+    "stated_result": 0.015,
+    "unit": "kWh/liter",
+    "page": 25
+   },
+   {
+    "output": "proposed_specific_kwh_per_l",
+    "expression": "proposed_daily_kwh / mixture_l_per_day",
+    "stated_result": 0.0052,
+    "unit": "kWh/liter",
+    "page": 25
+   },
+   {
+    "output": "specific_saving_kwh_per_l",
+    "expression": "existing_daily_kwh / existing_capacity_l - proposed_daily_kwh / mixture_l_per_day",
+    "stated_result": 0.0093,
+    "unit": "kWh/liter",
+    "page": 25
+   },
+   {
+    "output": "annual_mixture_kl",
+    "expression": "mixture_l_per_day * working_days / 1000",
+    "stated_result": 7680.0,
+    "unit": "Kiloliter/year",
+    "page": 25
+   },
+   {
+    "output": "annual_electricity_saving_kwh",
+    "expression": "specific_saving_kwh_per_l * annual_mixture_kl * 1000",
+    "stated_result": 71625.0,
+    "unit": "kWh/year",
+    "page": 25
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_electricity_saving_kwh * tariff_rs_per_kwh / 100000",
+    "stated_result": 3.87,
+    "unit": "lakh",
+    "page": 25
+   }
+  ],
+  "flags": [
+   "note: conflict analysis_years: 6.0 not on page 19",
+   "note: conflict analysis_years: 8.0 not on page 29",
+   "note: conflict loan_repayment_period: 60.0 not on page 19",
+   "note: conflict loan_repayment_period: 66.0 not on page 28",
+   "note: conflict contingency_cost: 10.0 not on page 14",
+   "note: conflict contingency_cost: 0.04 not on page 18"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "specific_energy_reduction",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "energy_unit": "kWh",
+   "output_unit": "litre",
+   "baseline_energy_per_output": 0.014571428571428572,
+   "proposed_energy_per_output": 0.0052453125,
+   "annual_output": 7680000.0,
+   "energy_cost_per_unit": 5.4
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "ask",
+ "unit": {
+  "unit_name": "Unit from dpr-ahmedabad-chemical-cluster-ah-32000",
+  "sector": "ahmedabad chemical",
+  "cluster": "ahmedabad-chemical-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "process machine, 7.04 kW",
+    "type": "process_machine",
+    "nameplate_kw": 7.04,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 3600.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "existing_capacity_l",
+    "value": 7000.0,
+    "unit": "Liters",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_motor_rating_hp",
+    "value": 15.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "hours",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "tariff_rs_per_kwh",
+    "value": 5.4,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.4,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [
+  {
+   "parameter": "existing_power_to_impeller_kw",
+   "value": 7.04,
+   "unit": "kW",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "existing_impeller_speed_rpm",
+   "value": 100.0,
+   "unit": "RPM",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "existing_system_efficiency_pct",
+   "value": 53.0,
+   "unit": "%",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "questions": [
+  "Measured input power (kW) of the process machine drive motor while running, from a power meter or clamp reading, and its rated efficiency (%) on the nameplate.",
+  "Is the 15 HP motor standard-efficiency or rewound? What is the motor's measured load factor (% of 15 HP shaft load while running)?",
+  "Proposed high-efficiency (IE3) motor or VFD quote: rated efficiency (%) and price (Rs) for the replacement.",
+  "Annual energy bill for electricity (Rs/year or kWh/year) and the production output of the machine per year (batches or litres per year), if available.",
+  "Does the 7000 L process machine have a speed-controllable drive, and what is the typical share of operating time at partial load (e.g. % of 12 h/day running below full capacity)?"
+ ],
+ "answers": [
+  {
+   "parameter": "existing_motor_input_kw",
+   "value": 8.5,
+   "unit": "kW",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "working_days",
+   "value": 300.0,
+   "unit": "Days",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "mixture_l_per_day",
+   "value": 25600.0,
+   "unit": "Liter/day",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "report": {
+  "unit_name": "Unit from dpr-ahmedabad-chemical-cluster-ah-32000",
+  "measures": [
+   {
+    "title": "Replace standard-efficiency 15 HP process machine motor with high-efficiency motor",
+    "technology": "efficient_motor",
+    "calculator_name": "motor_input_power",
+    "description": "Replace the existing standard-efficiency drive motor of the 7,000 L process machine (measured input 8.5 kW, 15 HP rating) with a high-efficiency motor. Same shaft output at higher efficiency: input x 85/94 at 3,600 h/yr and Rs 5.4/kWh. Baseline efficiency (85%) and target (94%) borrowed from the Jodhpur 40 HP EE-motor DPR; investment borrowed from the Jodhpur 15 HP hydrator EE-motor DPR (Rs 80,000). Confirm the motor's nameplate efficiency, the replacement quote and the measured input before committing.",
+    "annual_savings_value": 15820.851063829788,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 80000.0,
+    "payback_years": 5.056617983270125,
+    "irr": 0.11494502463707419,
+    "co2_savings_tonnes_per_year": 2.080148936170213,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jodhpur-lime-kiln-cluster-11-energy-cost-reduction-with-energy-efficient-motor-40hp-jodhpur-cluster",
+      "text": "Replacement of old 40 HP pulveriser motor with energy efficient motor (Jodhpur Limestone SME Cluster)\nCluster: jodhpur-lime-kiln-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 90,000, energy saved n/a, investment Rs 1.90 lakh, payback 1.75 years.\nInputs: motor rating hp 40 hp; actual power consumption hp 28.5 hp; measured voltage v 405 Volt; measured current a 40 Amps; measured current range a 38 A; measured power range kw 25 KW; rated power present kw 40 kW; efficiency present pct 85 %",
+      "source_id": "dpr-jodhpur-lime-kiln-cluster-11-energy-cost-reduction-with-energy-efficient-motor-40hp-jodhpur-cluster",
+      "source_type": "dpr",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03078,
+      "calculator_name": "efficient_motor",
+      "source_document": "Jodhpur_lime_kiln_cluster/11_Energy_cost_reduction_with_energy_efficient_motor_40HP_Jodhpur_cluster.pdf",
+      "source_pages": [
+       11,
+       12,
+       20,
+       26,
+       27,
+       29,
+       30,
+       31
+      ]
+     },
+     {
+      "chunk_id": "dpr-jodhpur-lime-kiln-cluster-06-en-cost-reduction-with-ee-motor-15hp",
+      "text": "Replacement of old re-wound 15 HP hydrator motor with energy efficient motor, Jodhpur Limestone SME Cluster\nCluster: jodhpur-lime-kiln-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 38,000, energy saved n/a, investment Rs 80,000, payback 2.08 years.\nInputs: hydrator motor capacity 15 hp; actual power consumption existing 4 KW; measured voltage 408 Volt; measured current 8.3 Amps.; current range existing 8 A; power range existing 4 KW; efficiency old motors range 70 %; rated power existing 15 kW",
+      "source_id": "dpr-jodhpur-lime-kiln-cluster-06-en-cost-reduction-with-ee-motor-15hp",
+      "source_type": "dpr",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03128,
+      "calculator_name": "efficient_motor",
+      "source_document": "Jodhpur_lime_kiln_cluster/06_En_cost_reduction_with_ee_motor_15HP.pdf",
+      "source_pages": [
+       11,
+       12,
+       24,
+       27,
+       28,
+       30,
+       31,
+       32
+      ]
+     },
+     {
+      "chunk_id": "manual-bhimavaram-ice-making-cluster-12-energy-efficient-motor-for-agitator-5-hp",
+      "text": "Energy Efficient Motor for Agitator (5 HP)\nCluster manual: bhimavaram-ice-making-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Normal / re-wound 5 HP agitator motor (85% efficiency). Proposed: Energy efficient 5 HP agitator motor (88.4% efficiency).\nFigures are for one unit: annual savings Rs 4,289, investment Rs 12,577, payback 2.93 years.\nInputs: number of units 80 units; annual production 376131 TPY; turnover 36 crore; electricity consumption 3.84109e+07 kWh/Year; diesel consumption 762220 Ltrs/Year; total energy toe 3971 TOE/Year; electricity tariff 3.75 rs/kWh; diesel price 38.9 rs/L",
+      "source_id": "manual-bhimavaram-ice-making-cluster-12-energy-efficient-motor-for-agitator-5-hp",
+      "source_type": "manual",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03132,
+      "calculator_name": "efficient_motor",
+      "source_document": "Bhimavaram_ice-making_cluster/Bhimavaram_Ice_Making.pdf",
+      "source_pages": [
+       60,
+       61,
+       62,
+       96
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "motor_input_power",
+     "inputs": {
+      "measured_input_kw": 8.5,
+      "baseline_efficiency_pct": 85.0,
+      "target_efficiency_pct": 94.0,
+      "operating_hours_per_year": 3600.0,
+      "energy_rate_per_kwh": 5.4
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 2929.7872340425533,
+      "annual_cost_savings": 15820.851063829788
+     },
+     "trace": [
+      "new input = 8.5 kW x 85.0 / 94.0 = 7.6861702127659575 kW (same shaft output)",
+      "saved = 0.8138297872340425 kW x 3600.0 h = 2929.7872340425533 kWh/yr",
+      "annual_cost_savings = 2929.7872340425533 kWh x 5.4 = 15820.851063829788"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 80000.0,
+      "annual_savings": 15820.851063829788,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 4403.072813541978,
+      "payback_years": 5.056617983270125,
+      "irr": 0.11494502463707419
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 80000.0 currency; annual_savings = 15820.851063829788 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 84403.07281354198 - 80000.0 = 4403.072813541978 currency",
+      "payback_years = investment / annual_savings = 80000.0 / 15820.851063829788 = 5.056617983270125 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.11494502463707419 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "measured_input_kw": "unit:spot_readings[4].value",
+     "baseline_efficiency_pct": "case:dpr-jodhpur-lime-kiln-cluster-11-energy-cost-reduction-with-energy-efficient-motor-40hp-jodhpur-cluster",
+     "target_efficiency_pct": "case:dpr-jodhpur-lime-kiln-cluster-11-energy-cost-reduction-with-energy-efficient-motor-40hp-jodhpur-cluster",
+     "operating_hours_per_year": "unit:equipment[0].operating_hours_per_year",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Nameplate efficiency of the existing motor (85% borrowed)",
+     "Target high-efficiency motor efficiency (94% borrowed)",
+     "Replacement motor quote (Rs 80,000 borrowed from Jodhpur 15 HP case)",
+     "Motor load factor (not needed by the calculator, but the 8.5 kW input is a single spot reading)"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Variable-speed drive on the process machine mixing/agitation duty",
+    "technology": "vfd",
+    "calculator_name": null,
+    "description": "The 7,000 L process machine runs 12 h/day, 300 days, and processes about 25,600 L/day. If the mixing duty is run at full speed for the whole batch, a VFD matching speed to the batch need would cut input power at partial load. Precedents show agitator VFDs saving about 15% of agitator electricity (Morbi), but agitator loading is 21-55% in those units. Not quantified: no percentage is borrowed across equipment types, and the unit has no speed-profile or partial-load data.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-morbi-cermaic-cluster-mrv-crm7",
+      "text": "Installation of VFD on agitator motors (Energy Conservation in Agitation Section, Morbi Ceramic Cluster)\nCluster: morbi-cermaic-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 2.13 lakh, energy saved 52648 kWh/year, investment Rs 3.99 lakh, payback 1.87 years.\nInputs: agitator motor count 8 -; agitator motor rating 7.5 kW; present consumption kwh 350989 kWh/year; proposed consumption kwh 298341 kWh/year; vfd saving pct 15 %; working days 330 days; electricity cost 4.05 `/kWh; existing energy cost 14.21 lakh/year",
+      "source_id": "dpr-morbi-cermaic-cluster-mrv-crm7",
+      "source_type": "dpr",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "vfd",
+      "score": 0.03252,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Morbi_Cermaic_Cluster/MRV_CRM7.pdf",
+      "source_pages": [
+       10,
+       23,
+       25,
+       29,
+       31,
+       34,
+       36,
+       39
+      ]
+     },
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-02-installation-of-vfd-in-motors-of-agitati",
+      "text": "Installation of VFD in motors of agitation tanks\nCluster manual: morbi-cermaic-cluster. Family: vfd (calculator pump_fan_affinity). Existing: Agitator motors running at higher speed than required. Proposed: VFD on agitator motors.\nFigures are for one unit: annual savings Rs 20,000 to Rs 2.50 lakh, investment Rs 80,000 to Rs 16.00 lakh, payback 1.50 years to 2.50 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-02-installation-of-vfd-in-motors-of-agitati",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "vfd",
+      "score": 0.03252,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       57,
+       75,
+       79
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Speed-profile of the process machine over a batch (rpm or % speed by stage)",
+     "Measured input kW at full speed and at the reduced speed the batch needs",
+     "Agitator or machine loading (% of rated) over the 12 h/day running time",
+     "Whether the drive is already VFD-controlled",
+     "VFD quote (Rs) for the motor size"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Energy-efficient process machine upgrade (specific energy per litre of mixture)",
+    "technology": "process_equipment",
+    "calculator_name": null,
+    "description": "Replacing the 7,000 L process machine with a newer design that delivers the same 25,600 L/day mixture at lower kWh per litre. Precedents show process-machine replacements that cut specific energy (Ganjam separators, whiteners, Surat stenters). The unit has no proposed machine specific energy, so no saving is quantified.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-04-replacement-of-cones-polishers-with-whitener-10-ton-ganjam-rice-mill",
+      "text": "Replacement of Cone Polishers with Whiteners 1 TPH\nCluster: ganjam-rice-mill-cluster. Family: process_equipment (calculator specific_energy_reduction). Energy source: electricity.\nAnnual savings Rs 1.40 lakh, energy saved n/a, investment Rs 2.18 lakh, payback 1.56 years.\nInputs: installed capacity 1 TPH; annual paddy processing 2000 tonne/annum; electricity consumption 28 MWh/annum; specific energy consumption 14 kWh/ton of production; existing operating hours 8 hours; whitener motor power 15 HP; production quintal 14000 Quintal/Annum; saving per quintal 10 rs/quintal",
+      "source_id": "dpr-ganjam-rice-mill-cluster-04-replacement-of-cones-polishers-with-whitener-10-ton-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "process_equipment",
+      "score": 0.02921,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Ganjam_rice_mill_cluster/04_Replacement_of_cones_polishers_with_Whitener_10_ton_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       10,
+       15,
+       16,
+       20,
+       24,
+       25,
+       28
+      ]
+     },
+     {
+      "chunk_id": "manual-surat-textile-cluster-11-energy-efficient-gas-stenters",
+      "text": "Energy efficient gas stenters\nCluster manual: surat-textile-cluster. Family: process_equipment (calculator specific_energy_reduction). Existing: Local make stenters with 70 kWh per machine per hour. Proposed: EHWHA energy efficient stenter with 45-50 kWh per hour.\nFigures are for one unit: annual savings Rs 12.18 lakh, investment Rs 95.00 lakh, payback 8.00 years.\nInputs: units in cluster 400 units; average production capacity 280 lakh meters per day; electricity tariff 5.6 rs; natural gas price 11.5 rs; lignite price 2500 rs; imported coal price 3500 rs; biomass price 3500 rs; total electricity consumption 725.7 GWh",
+      "source_id": "manual-surat-textile-cluster-11-energy-efficient-gas-stenters",
+      "source_type": "manual",
+      "cluster": "surat-textile-cluster",
+      "technology": "process_equipment",
+      "score": 0.03178,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Surat_textile_cluster/Surat_textile_cluster.pdf",
+      "source_pages": [
+       72,
+       73,
+       75,
+       76,
+       86,
+       87
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Baseline specific energy of the process machine (kWh per litre of mixture) from measured kW and throughput",
+     "Vendor proposal of the replacement machine's kWh per litre or rated kW",
+     "Replacement machine capital cost (Rs)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflicts: the equipment list gives a 7.04 kW nameplate for the process machine, while the measured input reading is 8.5 kW and the spot reading is a 15 HP motor. The measured input was used. The energy bill is empty, so no baseline electricity consumption or bill share was checked. The 15 HP rating and 7.04 kW nameplate should be reconciled."
+  ]
+ },
+ "seconds": 69.72355258394964,
+ "cost_usd": 0.014700805
+}

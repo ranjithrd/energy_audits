@@ -1,0 +1,569 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-surat-textile-cluster-surat-1-5kl",
+  "cluster": "surat-textile-cluster",
+  "technology": "waste_heat_recovery",
+  "calculator_name": "waste_heat_recovery",
+  "baseline_fields": {
+   "hot_water_drained_per_day": 31000.0,
+   "drain_temp": 90.0,
+   "boiler_efficiency": 65.0,
+   "calorific_value_fuel": 6000.0,
+   "jet_machines_existing_typical_unit": 8.0
+  },
+  "formula": "heat_recovered_kcal_day = avg_quantity_per_day*(drain_temp-temp_after_whr)\nfuel_saved_kg_day = heat_recovered_kcal_day/(calorific_value_fuel*boiler_efficiency/100)\nfuel_saving_t_yr = fuel_saved_kg_day*operating_days/1000\nannual_savings = fuel_saving_t_yr*fuel_cost/100000",
+  "annual_savings_value": 338000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 311000.0,
+  "payback_years": 1.08,
+  "irr": 0.8428,
+  "npv": 942000.0,
+  "co2_savings_tonnes_per_year": 64.0,
+  "source_document": "Surat_Textile_Cluster/surat_1.5kL.pdf",
+  "source_page": 10,
+  "measure_title": "Waste Heat Recovery System (1.5 kl/hr) for hot drained water from jet dyeing machines, Surat textile cluster",
+  "energy_source": "coal",
+  "roi": 0.29,
+  "dscr": 4.47,
+  "annual_energy_savings_value": 89.0,
+  "annual_energy_savings_unit": "tonne/annum",
+  "inputs": [
+   {
+    "name": "hot_water_drained_per_day",
+    "value": 31000.0,
+    "unit": "liters/day",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Quantity of drained hot water available liters/day 31000",
+    "value_max": null
+   },
+   {
+    "name": "avg_quantity_per_day",
+    "value": 24800.0,
+    "unit": "liters/day",
+    "role": "operating",
+    "page": 19,
+    "quote": "Average quantity per day (80%) liters/day 24800",
+    "value_max": null
+   },
+   {
+    "name": "drain_temp",
+    "value": 90.0,
+    "unit": "0C",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Temperature of hot drain water 0C 90",
+    "value_max": null
+   },
+   {
+    "name": "temp_after_whr",
+    "value": 50.0,
+    "unit": "0C",
+    "role": "proposed",
+    "page": 19,
+    "quote": "Temperature of hot drain water after WHR 0C 50",
+    "value_max": null
+   },
+   {
+    "name": "boiler_efficiency",
+    "value": 65.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Present Boiler efficiency % 65",
+    "value_max": null
+   },
+   {
+    "name": "calorific_value_fuel",
+    "value": 6000.0,
+    "unit": "kCal/kg",
+    "role": "baseline",
+    "page": 20,
+    "quote": "Calorific value of fuel kCal/kg 6000",
+    "value_max": null
+   },
+   {
+    "name": "fuel_cost",
+    "value": 3800.0,
+    "unit": "Rs/tonne",
+    "role": "price",
+    "page": 20,
+    "quote": "Cost of fuel Rs/fuel 3800",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 350.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 24,
+    "quote": "Operating days per annum days 350",
+    "value_max": null
+   },
+   {
+    "name": "shifts_per_day",
+    "value": 3.0,
+    "unit": "shifts",
+    "role": "operating",
+    "page": 29,
+    "quote": "No of Shifts per day Shifts 3",
+    "value_max": null
+   },
+   {
+    "name": "installed_capacity",
+    "value": 1.5,
+    "unit": "kl/hr",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Installed Capacity Kl/hr 1.5",
+    "value_max": null
+   },
+   {
+    "name": "jet_machines_existing_typical_unit",
+    "value": 8.0,
+    "unit": "nos",
+    "role": "baseline",
+    "page": 15,
+    "quote": "There are 8 jet machines of various capacities ranging from 50 to 200 kg",
+    "value_max": null
+   },
+   {
+    "name": "jet_machine_operating_hours",
+    "value": 24.0,
+    "unit": "hours/day",
+    "role": "operating",
+    "page": 15,
+    "quote": "all the jet machines are operated continuously for 24 hours in a day",
+    "value_max": null
+   },
+   {
+    "name": "fuel_saving_per_day",
+    "value": 254.0,
+    "unit": "kg/day",
+    "role": "other",
+    "page": 24,
+    "quote": "Fuel savings per day kg/day 254",
+    "value_max": null
+   },
+   {
+    "name": "heat_recovered_per_day",
+    "value": 992000.0,
+    "unit": "kCal/day",
+    "role": "other",
+    "page": 19,
+    "quote": "Quantity of heat can be recovered kCal/day 992000",
+    "value_max": null
+   },
+   {
+    "name": "Equipment cost",
+    "value": 3.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 21,
+    "quote": "Equipment Cost ` (In Lakh) 3.00",
+    "value_max": null
+   },
+   {
+    "name": "Erection & commissioning cost",
+    "value": 0.11,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 21,
+    "quote": "Erection & commissioning cost ` (In Lakh) 0.11",
+    "value_max": null
+   },
+   {
+    "name": "Interest during implementation",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 21,
+    "quote": "Interest during implementation ` (In Lakh) 0.00",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 3.11,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 21,
+    "quote": "Total Cost ` (In Lakh) 3.11",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 21,
+    "quote": "The term loan is 75% of the total project",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 21,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Interest Rate % 10.00 SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 29,
+    "quote": "Loan Tenure years 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 29,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "O & M Costs % on Plant & Equip 4.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Annual Escalation % 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 22,
+    "quote": "The Net present value of the investment at 10.00% interest rate",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "heat_recovered_kcal_day",
+    "expression": "avg_quantity_per_day*(drain_temp-temp_after_whr)",
+    "stated_result": 992000.0,
+    "unit": "kCal/day",
+    "page": 19
+   },
+   {
+    "output": "fuel_saved_kg_day",
+    "expression": "heat_recovered_kcal_day/(calorific_value_fuel*boiler_efficiency/100)",
+    "stated_result": 254.0,
+    "unit": "kg/day",
+    "page": 24
+   },
+   {
+    "output": "fuel_saving_t_yr",
+    "expression": "fuel_saved_kg_day*operating_days/1000",
+    "stated_result": 89.0,
+    "unit": "tonne/annum",
+    "page": 24
+   },
+   {
+    "output": "annual_savings",
+    "expression": "fuel_saving_t_yr*fuel_cost/100000",
+    "stated_result": 3.38,
+    "unit": "lakh",
+    "page": 24
+   }
+  ],
+  "flags": [
+   "report: payback stated 1.08y, investment/savings gives 0.92y"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "recovered_heat",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "heat_recovered_kcal_per_hr": 41333.333333333336,
+   "operating_hours_per_year": 8400.0,
+   "fuel_type": "boiler_fuel",
+   "fuel_calorific_value_kcal": 6000.0,
+   "heater_efficiency_pct": 65.0,
+   "fuel_cost_per_unit": 3.8
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-surat-textile-cluster-surat-1-5kl",
+  "sector": "surat textile",
+  "cluster": "surat-textile-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "hot_water_drained_per_day",
+    "value": 31000.0,
+    "unit": "liters/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "avg_quantity_per_day",
+    "value": 24800.0,
+    "unit": "liters/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "drain_temp",
+    "value": 90.0,
+    "unit": "0C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "boiler_efficiency",
+    "value": 65.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "calorific_value_fuel",
+    "value": 6000.0,
+    "unit": "kCal/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "fuel_cost",
+    "value": 3800.0,
+    "unit": "Rs/tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 350.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "shifts_per_day",
+    "value": 3.0,
+    "unit": "shifts",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "jet_machines_existing_typical_unit",
+    "value": 8.0,
+    "unit": "nos",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "jet_machine_operating_hours",
+    "value": 24.0,
+    "unit": "hours/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: temp_after_whr",
+    "value": 50.0,
+    "unit": "0C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: installed_capacity",
+    "value": 1.5,
+    "unit": "kl/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: heat_recovered_per_day",
+    "value": 992000.0,
+    "unit": "kCal/day",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-surat-textile-cluster-surat-1-5kl",
+  "measures": [
+   {
+    "title": "Recover heat from hot drain water to preheat process water",
+    "technology": "waste_heat_recovery",
+    "calculator_name": "recovered_heat",
+    "description": "Hot process water is drained at about 90 \u00b0C, around 24,800 L/day (spot readings). A heat exchanger cooling it to about 50 \u00b0C recovers about 992,000 kcal/day, or 41,333 kcal/hr over 24 h/day (jet machines run 24 h/day) for 350 days/yr. The heat preheats make-up/process water, cutting boiler fuel at 65% efficiency (6,000 kcal/kg fuel at Rs 3.8/kg). Investment is not stated by the unit and must be confirmed before a payback is quoted.",
+    "annual_savings_value": 338297.4358974359,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-solapur-textile-cluster-12-heat-recovery-from-hot-drained-water",
+      "text": "Heat recovery from hot drained water\nCluster manual: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Hot drained water discharged to drain. Proposed: Heat recovery from hot drained water for pre-heating process water.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: cluster units 600 units; units surveyed 51 units; annual production cluster 54000 tons; annual production surveyed units 6288 tonnes; production capacity per unit 150 kgs/day; operating hours per day 8 hours/day; operating days per week 6 days/week; electricity tariff subsidised 1.5 rs",
+      "source_id": "manual-solapur-textile-cluster-12-heat-recovery-from-hot-drained-water",
+      "source_type": "manual",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03723,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_textile_cluster/Solapur_textile_cluster.pdf",
+      "source_pages": [
+       60,
+       62,
+       65,
+       78
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "recovered_heat",
+     "inputs": {
+      "heat_recovered_kcal_per_hr": 41333.333333333336,
+      "operating_hours_per_year": 8400.0,
+      "fuel_type": "calorific_value_fuel",
+      "fuel_calorific_value_kcal": 6000.0,
+      "heater_efficiency_pct": 65.0,
+      "fuel_cost_per_unit": 3.8,
+      "added_annual_cost": 0.0
+     },
+     "outputs": {
+      "annual_heat_kcal": 347200000.0,
+      "annual_fuel_savings": 89025.64102564103,
+      "annual_cost_savings": 338297.4358974359
+     },
+     "trace": [
+      "heat = 41333.333333333336 kcal/hr x 8400.0 h = 347200000.0 kcal/yr",
+      "fuel saved = heat / (6000.0 kcal x 65.0%) = 89025.64102564103 calorific_value_fuel units/yr",
+      "annual_cost_savings = fuel x 3.8 - added 0.0 = 338297.4358974359"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "heat_recovered_kcal_per_hr": "derived:{unit:spot_readings[12].value} / {unit:spot_readings[9].value}",
+     "operating_hours_per_year": "derived:{unit:spot_readings[9].value} * {unit:spot_readings[6].value}",
+     "fuel_type": "unit:spot_readings[4].parameter",
+     "fuel_calorific_value_kcal": "unit:spot_readings[4].value",
+     "heater_efficiency_pct": "unit:spot_readings[3].value",
+     "fuel_cost_per_unit": "derived:{unit:spot_readings[5].value} / 1000"
+    },
+    "missing_inputs": [
+     "Heat-exchanger investment (Rs) for this unit",
+     "Confirmation of drain flow and temperature by measurement (spot readings used)",
+     "Fuel type: the bill is absent, so the Rs 3.8/kg price and 6000 kcal/kg value are from spot readings only",
+     "Emission factor and factor source for the fuel, needed for CO2"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Flash steam / condensate recovery from jet dyeing machines",
+    "technology": "boiler_thermal",
+    "calculator_name": null,
+    "description": "The unit runs 8 jet dyeing machines for 24 h/day, discharging hot water at 90 \u00b0C. Pali precedents recover flash steam and condensate from jet dyeing machines to reduce boiler fuel and feed-water load. This is a companion to the drain heat-recovery measure, and the two should be checked against each other so the same heat is not counted twice.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-09-flash-steam-recovery-from-jet-dyeing-mac",
+      "text": "Flash steam recovery from jet dyeing machines\nCluster manual: pali-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Existing: No flash steam or condensate recovery on jet dyeing machines. Proposed: Flash steam recovery system for 3 jet dyeing machines.\nFigures are cluster-wide or unstated: annual savings Rs 1.92 lakh, investment Rs 1.50 lakh, payback 0.78 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-09-flash-steam-recovery-from-jet-dyeing-mac",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03934,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       103,
+       163
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Steam or condensate flow and pressure per jet machine, or the condensate return arrangement",
+     "Steam consumption per machine and operating hours",
+     "Boiler fuel consumption (t/yr) and fuel price, to run boiler_combustion or recovered_heat",
+     "Installation cost quote for flash vessel and piping"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflict: the spot readings give hot water drained at 31,000 L/day and average quantity at 24,800 L/day. The 992,000 kcal/day heat figure matches 24,800 L/day x 40 K (90 to 50 C), so that flow was used. The 31,000 L/day figure should be confirmed by measurement, since it would raise the recoverable heat by about 25%.",
+   "Data gaps: the unit has no energy bills, equipment list or tariffs, so no electricity or steam baseline can be checked. Motor, pump and compressor measures cannot be sized. CO2 for the heat-recovery saving was not calculated because the fuel emission factor and its source are not given. Finance metrics were not run because no investment is stated for this unit."
+  ]
+ },
+ "seconds": 45.71353870793246,
+ "cost_usd": 0.00818597
+}

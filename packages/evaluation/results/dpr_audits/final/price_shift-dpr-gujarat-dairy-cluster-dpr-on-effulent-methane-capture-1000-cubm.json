@@ -1,0 +1,843 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-gujarat-dairy-cluster-dpr-on-effulent-methane-capture-1000-cubm",
+  "cluster": "gujarat-dairy-cluster",
+  "technology": "biogas_methane",
+  "calculator_name": "fuel_switch",
+  "baseline_fields": {
+   "fo_calorific": 10000.0,
+   "existing_aerobic_etp_power": 30.0,
+   "existing_aerator_installed_hp": 127.0
+  },
+  "formula": "cod_load_kg_day = effluent_m3_day*1000*cod_mg_l/1000000\nreduced_cod_kg_day = cod_load_kg_day*cod_reduction_pct/100\nbiogas_m3_day = reduced_cod_kg_day*biogas_yield\nheat_kcal_day = biogas_m3_day*biogas_calorific\nfo_equiv_ltrs_day = heat_kcal_day/fo_calorific\nfo_equiv_ltrs_year = fo_equiv_ltrs_day*working_days\nbiogas_saving_rs_day = fo_equiv_ltrs_day*fo_cost\nelectricity_saving_rs = electricity_saving_kwh*electricity_tariff\ntotal_saving_rs_year = biogas_saving_rs_day*working_days+electricity_saving_rs\nannual_savings = total_saving_rs_year/100000",
+  "annual_savings_value": 10582000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 24756000.0,
+  "payback_years": 2.34,
+  "irr": 0.2998,
+  "npv": 21490000.0,
+  "co2_savings_tonnes_per_year": 3535.0,
+  "source_document": "Gujarat_dairy_cluster/DPR_on_Effulent_Methane_Capture_1000_CUBM.pdf",
+  "source_page": 11,
+  "measure_title": "Methane capture by anaerobic treatment of 1000 m\u00b3/hr effluent (Gujarat Dairy Cluster)",
+  "energy_source": "electricity and furnace oil (biogas substitutes FO)",
+  "roi": 0.2243,
+  "dscr": 2.2,
+  "annual_energy_savings_value": 352800.0,
+  "annual_energy_savings_unit": "Ltrs/annum",
+  "inputs": [
+   {
+    "name": "effluent_m3_day",
+    "value": 1000.0,
+    "unit": "m3/day",
+    "role": "operating",
+    "page": 25,
+    "quote": "The quantity of effluent to be treated shall be 1000 m3/day.",
+    "value_max": null
+   },
+   {
+    "name": "effluent_flow_ltrs_hr",
+    "value": 41666.0,
+    "unit": "Ltrs/Hr",
+    "role": "operating",
+    "page": 25,
+    "quote": "Effluent Quantity Ltrs/Hr 41666",
+    "value_max": null
+   },
+   {
+    "name": "cod_mg_l",
+    "value": 5000.0,
+    "unit": "mg/Ltrs",
+    "role": "operating",
+    "page": 25,
+    "quote": "COD mg/Ltrs 5000",
+    "value_max": null
+   },
+   {
+    "name": "bod_mg_l",
+    "value": 2500.0,
+    "unit": "mg/Ltrs",
+    "role": "operating",
+    "page": 25,
+    "quote": "BOD mg/Ltrs 2500",
+    "value_max": null
+   },
+   {
+    "name": "cod_reduction_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 25,
+    "quote": "COD Reduction Percentage Considered % 80",
+    "value_max": null
+   },
+   {
+    "name": "biogas_yield",
+    "value": 0.5,
+    "unit": "m\u00b3/Kg of Reduced COD Load",
+    "role": "proposed",
+    "page": 25,
+    "quote": "Bio-gas (Methane) Generated m\u00b3/Kg of Reduced COD Load 0.5",
+    "value_max": null
+   },
+   {
+    "name": "biogas_calorific",
+    "value": 4900.0,
+    "unit": "Kcal/m\u00b3",
+    "role": "proposed",
+    "page": 25,
+    "quote": "Calorific Value of Bio-Gas Kcal/m\u00b3 4900",
+    "value_max": null
+   },
+   {
+    "name": "fo_calorific",
+    "value": 10000.0,
+    "unit": "Kcal/Ltrs",
+    "role": "baseline",
+    "page": 25,
+    "quote": "Calorific Value of FO Kcal/Ltrs 10000",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 360.0,
+    "unit": "Days",
+    "role": "operating",
+    "page": 38,
+    "quote": "No. of Working Days/Annum Days 360",
+    "value_max": null
+   },
+   {
+    "name": "fo_cost",
+    "value": 29.0,
+    "unit": "Rs./Ltrs",
+    "role": "price",
+    "page": 37,
+    "quote": "Cost of FO Rs./Ltrs 29",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff",
+    "value": 6.49,
+    "unit": "Rs./kWh",
+    "role": "price",
+    "page": 38,
+    "quote": "Cost of electricity Rs./ kWh 6.49",
+    "value_max": null
+   },
+   {
+    "name": "electricity_saving_kwh",
+    "value": 54000.0,
+    "unit": "kWh/annum",
+    "role": "proposed",
+    "page": 37,
+    "quote": "It is estimated that this system will save 54000 kWh per annum",
+    "value_max": null
+   },
+   {
+    "name": "power_saving_connected_hp",
+    "value": 10.0,
+    "unit": "HP",
+    "role": "proposed",
+    "page": 45,
+    "quote": "1000 Cumec Methane Capture 10",
+    "value_max": null
+   },
+   {
+    "name": "power_saving_actual_kwh",
+    "value": 6.3,
+    "unit": "kWh",
+    "role": "proposed",
+    "page": 45,
+    "quote": "Power Saving in Actual kWh (Considering 85% Load) 6.3",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 24.0,
+    "unit": "hrs",
+    "role": "operating",
+    "page": 45,
+    "quote": "Hrs of Operation per day 24",
+    "value_max": null
+   },
+   {
+    "name": "existing_aerobic_etp_power",
+    "value": 30.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 22,
+    "quote": "Currently aerobic type of effluent treatment plant provided with 30 kW of electricity consumption",
+    "value_max": null
+   },
+   {
+    "name": "existing_aerator_installed_hp",
+    "value": 127.0,
+    "unit": "HP / 95.25 kW",
+    "role": "baseline",
+    "page": 25,
+    "quote": "Total 127HP / 95.25kW 125 HP / 93.75 kW",
+    "value_max": null
+   },
+   {
+    "name": "proposed_installed_hp",
+    "value": 43.0,
+    "unit": "HP / 32.06 kW",
+    "role": "proposed",
+    "page": 31,
+    "quote": "Total 43HP / 32.06 kW 25 HP / 18.64kW",
+    "value_max": null
+   },
+   {
+    "name": "proposed_working_kw",
+    "value": 18.64,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 31,
+    "quote": "Total 43HP / 32.06 kW 25 HP / 18.64kW",
+    "value_max": null
+   },
+   {
+    "name": "load_factor_pct",
+    "value": 85.0,
+    "unit": "%",
+    "role": "operating",
+    "page": 45,
+    "quote": "Power Saving in Actual kWh (Considering 85% Load)",
+    "value_max": null
+   },
+   {
+    "name": "equipment_life",
+    "value": 15.0,
+    "unit": "years",
+    "role": "other",
+    "page": 35,
+    "quote": "Life of the equipment is about 15 years.",
+    "value_max": null
+   },
+   {
+    "name": "effluent_shifts_per_day",
+    "value": 3.0,
+    "unit": "Shifts",
+    "role": "operating",
+    "page": 47,
+    "quote": "No of Shifts per day Shifts 3",
+    "value_max": null
+   },
+   {
+    "name": "Cost of Retrofit/Additional Plant & Machinery",
+    "value": 135.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 39,
+    "quote": "Cost of Retrofit/Additional Plan & Machinery For Energy Saving Rs. (in Lacs) 135.5",
+    "value_max": null
+   },
+   {
+    "name": "Detail Engineering, Design & related expenses",
+    "value": 9.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 39,
+    "quote": "Detail Engineering, Design & related expenses Rs. (in Lacs) 9.5",
+    "value_max": null
+   },
+   {
+    "name": "Erection & Commissioning cost",
+    "value": 20.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 39,
+    "quote": "Erection & Commissioning cost Rs. (in Lacs) 20",
+    "value_max": null
+   },
+   {
+    "name": "Cost of civil work",
+    "value": 80.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 39,
+    "quote": "Cost of civil work Rs. (in Lacs) 80",
+    "value_max": null
+   },
+   {
+    "name": "Custom Clearance & Transportation Charges",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 39,
+    "quote": "Custom Clearance & Transportation Charges Rs. (in Lacs) 0",
+    "value_max": null
+   },
+   {
+    "name": "Import duty",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 39,
+    "quote": "Import duty Rs. (in Lacs) 0",
+    "value_max": null
+   },
+   {
+    "name": "Other charges (Including Contingency 10%)",
+    "value": 2.56,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 39,
+    "quote": "Other charges (Including Contingency 10%) Rs. (in Lacs) 2.56",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 47,
+    "quote": "Interest Rate %age 10.00% SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 7.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 47,
+    "quote": "Loan Tenure Years 7.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 47,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 2.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 47,
+    "quote": "O & M Costs % on Plant & Equip 2.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 47,
+    "quote": "Annual Escalation %age 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 47,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 47,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 47,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 40,
+    "quote": "The Net present value of the investment at 10% works out to be Rs. 214.90 lakh.",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 10.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 40,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 10 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "cod_load_kg_day",
+    "expression": "effluent_m3_day*1000*cod_mg_l/1000000",
+    "stated_result": 5000.0,
+    "unit": "Kg/Day",
+    "page": 25
+   },
+   {
+    "output": "reduced_cod_kg_day",
+    "expression": "cod_load_kg_day*cod_reduction_pct/100",
+    "stated_result": 4000.0,
+    "unit": "Kg/Day",
+    "page": 25
+   },
+   {
+    "output": "biogas_m3_day",
+    "expression": "reduced_cod_kg_day*biogas_yield",
+    "stated_result": 2000.0,
+    "unit": "m\u00b3/Day",
+    "page": 25
+   },
+   {
+    "output": "heat_kcal_day",
+    "expression": "biogas_m3_day*biogas_calorific",
+    "stated_result": 9800000.0,
+    "unit": "Kcal/Day",
+    "page": 25
+   },
+   {
+    "output": "fo_equiv_ltrs_day",
+    "expression": "heat_kcal_day/fo_calorific",
+    "stated_result": 980.0,
+    "unit": "Ltrs/Day",
+    "page": 25
+   },
+   {
+    "output": "fo_equiv_ltrs_year",
+    "expression": "fo_equiv_ltrs_day*working_days",
+    "stated_result": 352800.0,
+    "unit": "Ltrs/annum",
+    "page": 25
+   },
+   {
+    "output": "biogas_saving_rs_day",
+    "expression": "fo_equiv_ltrs_day*fo_cost",
+    "stated_result": 28420.0,
+    "unit": "Rs./Day",
+    "page": 37
+   },
+   {
+    "output": "electricity_saving_rs",
+    "expression": "electricity_saving_kwh*electricity_tariff",
+    "stated_result": 350460.0,
+    "unit": "Rs./Annum",
+    "page": 38
+   },
+   {
+    "output": "total_saving_rs_year",
+    "expression": "biogas_saving_rs_day*working_days+electricity_saving_rs",
+    "stated_result": 10581660.0,
+    "unit": "Rs./Annum",
+    "page": 38
+   },
+   {
+    "output": "annual_savings",
+    "expression": "total_saving_rs_year/100000",
+    "stated_result": 105.82,
+    "unit": "lakh",
+    "page": 37
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "recovered_heat",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "heat_recovered_kcal_per_hr": 408333.3333333333,
+   "operating_hours_per_year": 8640.0,
+   "fuel_type": "furnace_oil",
+   "fuel_calorific_value_kcal": 10000.0,
+   "heater_efficiency_pct": 100.0,
+   "fuel_cost_per_unit": 29.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "price_shift",
+ "unit": {
+  "unit_name": "Unit from dpr-gujarat-dairy-cluster-dpr-on-effulent-methane-capture-1000-cubm",
+  "sector": "dairy",
+  "cluster": "gujarat-dairy-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "effluent_m3_day",
+    "value": 1000.0,
+    "unit": "m3/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "effluent_flow_ltrs_hr",
+    "value": 49999.2,
+    "unit": "Ltrs/Hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "cod_mg_l",
+    "value": 5000.0,
+    "unit": "mg/Ltrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "bod_mg_l",
+    "value": 2500.0,
+    "unit": "mg/Ltrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "fo_calorific",
+    "value": 10000.0,
+    "unit": "Kcal/Ltrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_days",
+    "value": 360.0,
+    "unit": "Days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "fo_cost",
+    "value": 34.8,
+    "unit": "Rs./Ltrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_tariff",
+    "value": 7.788,
+    "unit": "Rs./kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 28.799999999999997,
+    "unit": "hrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_aerobic_etp_power",
+    "value": 30.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_aerator_installed_hp",
+    "value": 127.0,
+    "unit": "HP / 95.25 kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "load_factor_pct",
+    "value": 85.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "effluent_shifts_per_day",
+    "value": 3.0,
+    "unit": "Shifts",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: biogas_yield",
+    "value": 0.5,
+    "unit": "m\u00b3/Kg of Reduced COD Load",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: biogas_calorific",
+    "value": 4900.0,
+    "unit": "Kcal/m\u00b3",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_installed_hp",
+    "value": 43.0,
+    "unit": "HP / 32.06 kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_working_kw",
+    "value": 18.64,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: equipment_life",
+    "value": 15.0,
+    "unit": "years",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 7.788,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-gujarat-dairy-cluster-dpr-on-effulent-methane-capture-1000-cubm",
+  "measures": [
+   {
+    "title": "Replace existing aerobic ETP aeration load with biogas-based effluent treatment (electricity saving)",
+    "technology": "biogas_methane",
+    "calculator_name": "consumption_change",
+    "description": "Install anaerobic digestion on the 1000 m3/day dairy effluent (COD 5000 mg/L, BOD 2500 mg/L). The proposed system draws 18.64 kW working power against the existing 30 kW aerobic ETP aeration, run 28.8 h/day for 360 days. Saving is the metered-basis electricity difference at the state discom tariff of Rs 7.788/kWh. Existing aerator is installed at 127 HP (95.25 kW) but measured draw is 30 kW; the saving uses the measured draw.",
+    "annual_savings_value": 917274.3782399996,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": 83.62414079999996,
+    "cited_cases": [],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "grid_electricity",
+      "s1_unit": "kWh",
+      "s1_annual_before": 311039.99999999994,
+      "s1_annual_after": 193259.52,
+      "s1_price_per_unit": 7.788,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 917274.3782399996,
+      "annual_energy_savings_kwh": 0.0
+     },
+     "trace": [
+      "grid_electricity: (311039.99999999994 - 193259.52) kWh/yr x 7.788 per kWh = 917274.3782399996 per year",
+      "annual_cost_savings = sum of streams = 917274.3782399996 (negative streams are added costs)"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "s1_carrier": "constant:kcal_per_kwh",
+     "s1_unit": "constant:kcal_per_kwh",
+     "s1_annual_before": "derived:{unit:spot_readings[9].value} * {unit:spot_readings[8].value} * {unit:spot_readings[5].value}",
+     "s1_annual_after": "derived:{unit:spot_readings[16].value} * {unit:spot_readings[8].value} * {unit:spot_readings[5].value}",
+     "s1_price_per_unit": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Investment cost of the digester, gas handling and proposed 43 HP / 32.06 kW aeration package (needed for payback and NPV, no precedent for biogas capex in corpus)",
+     "Confirmation of the 18.64 kW proposed working power under the 3-shift, 28.8 h/day schedule",
+     "Digester COD removal efficiency (reduced COD load) to confirm the biogas yield basis"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Biogas utilisation as fuel substitute for furnace oil (boiler or hot-water use)",
+    "technology": "biogas_methane",
+    "calculator_name": null,
+    "description": "Captured methane (proposed spec: 0.5 m3 biogas per kg of reduced COD load, 4900 kcal/m3) can offset furnace oil currently bought at Rs 34.8/L (10000 kcal/L) in boilers or hot-water duty. Not quantified: the reduced COD load (removal efficiency on 5000 mg/L COD across 1000 m3/day) is not stated, and no biogas-to-heat precedent in the corpus states a fuel-displacement figure. Quantify with fuel_switch or recovered_heat once the removal efficiency, boiler efficiency and biogas usage schedule are known.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-ahmedabad-chemical-cluster-ahmedabad-120000",
+      "text": "Energy Efficient Gas Fired Hot Air Generator (1,20,000 kCal/hr) replacing conventional wood-fired hot air generator, Ahmedabad Chemical Cluster\nCluster: ahmedabad-chemical-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: natural gas (LNG) replacing wood; electricity increases.\nAnnual savings Rs 3.88 lakh, energy saved 518.4 tonnes/year, investment Rs 3.96 lakh, payback 1.02 years.\nInputs: wood consumption kg hr 144 kg/hr; existing efficiency pct 32 %; wood gcv 2700 kCal/kg; unit1 wood consumption kg hr 36 kg/hr; unit2 wood consumption kg hr 42 kg/hr; unit3 wood consumption kg hr 22 kg/hr; wood cost rs per kg 3 Rs/kg; operating hours 12 hours",
+      "source_id": "dpr-ahmedabad-chemical-cluster-ahmedabad-120000",
+      "source_type": "dpr",
+      "cluster": "ahmedabad-chemical-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.0205,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Ahmedabad_Chemical_Cluster/Ahmedabad_120000.pdf",
+      "source_pages": [
+       11,
+       19,
+       26,
+       31,
+       32,
+       36,
+       39,
+       43,
+       47,
+       50
+      ]
+     },
+     {
+      "chunk_id": "dpr-morbi-cermaic-cluster-mrv-crm8",
+      "text": "Gas Engine Based Co-generation Technology (2.72 MW), Morbi ceramic cluster, vitrified tiles unit\nCluster: morbi-cermaic-cluster. Family: cogeneration_power (calculator captive_generation). Energy source: natural_gas.\nAnnual savings Rs 527.45 lakh, energy saved 9.01555e+06 SCM/year, investment Rs 1904.00 lakh, payback 3.60 years.\nInputs: plant electricity load 2109 kW; engine power generation efficiency 40 %; jacket cooling heat loss 20 %; heat to spray dryer 30 %; calorific value natural gas 8800 kCal/SCM; natural gas price 15 Rs/SCM; electricity price 4.15 Rs/kWh; electricity tariff total 6.5 Rs/kWh",
+      "source_id": "dpr-morbi-cermaic-cluster-mrv-crm8",
+      "source_type": "dpr",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "cogeneration_power",
+      "score": 0.03279,
+      "calculator_name": "captive_generation",
+      "source_document": "Morbi_Cermaic_Cluster/MRV_CRM8.pdf",
+      "source_pages": [
+       10,
+       21,
+       32,
+       33,
+       34,
+       36,
+       39,
+       41
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "COD and BOD removal efficiency of the digester (reduced COD load in kg/day)",
+     "Boiler or hot-water load (kcal/hr) and current furnace oil consumption (litres/yr)",
+     "Biogas burner or boiler efficiency and calorific value at site",
+     "Gas storage and scrubbing (H2S removal) capex"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Biogas-fired gas engine for captive power generation",
+    "technology": "cogeneration_power",
+    "calculator_name": null,
+    "description": "Surplus captured methane can run a biogas gas-engine genset to offset grid electricity, with recovered jacket heat for the process. Precedent gas-engine cogeneration units in the corpus support the approach, but the unit's biogas output at the stated yield, the engine size and the genset investment are not stated, so no saving can be computed. Quantify with captive_generation once the engine output, hours and capex are supplied.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-surat-textile-cluster-surat-800kw",
+      "text": "Natural Gas Generator based Co-generation system (800 kW) with waste heat recovery boiler\nCluster: surat-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: natural gas (replaces grid electricity and coal-fired boiler steam).\nAnnual savings Rs 75.65 lakh, energy saved 2.52e+06 kWh/yr, investment Rs 213.30 lakh, payback 2.82 years.\nInputs: ng generator capacity 800 kW; plant load factor 75 %; operating hours per day 12 Hours/day; operating days per year 350 Days/annum; lower calorific value ng 8500 kCal/SCM; gas engine efficiency 42 %; gas consumption per kwh 0.24 SCM/kWh; cost of gas 12.32 Rs/SCM",
+      "source_id": "dpr-surat-textile-cluster-surat-800kw",
+      "source_type": "dpr",
+      "cluster": "surat-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03077,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Surat_Textile_Cluster/surat_800kW.pdf",
+      "source_pages": [
+       10,
+       16,
+       19,
+       31,
+       32,
+       34,
+       36,
+       39
+      ]
+     },
+     {
+      "chunk_id": "dpr-morbi-cermaic-cluster-mrv-crm8",
+      "text": "Gas Engine Based Co-generation Technology (2.72 MW), Morbi ceramic cluster, vitrified tiles unit\nCluster: morbi-cermaic-cluster. Family: cogeneration_power (calculator captive_generation). Energy source: natural_gas.\nAnnual savings Rs 527.45 lakh, energy saved 9.01555e+06 SCM/year, investment Rs 1904.00 lakh, payback 3.60 years.\nInputs: plant electricity load 2109 kW; engine power generation efficiency 40 %; jacket cooling heat loss 20 %; heat to spray dryer 30 %; calorific value natural gas 8800 kCal/SCM; natural gas price 15 Rs/SCM; electricity price 4.15 Rs/kWh; electricity tariff total 6.5 Rs/kWh",
+      "source_id": "dpr-morbi-cermaic-cluster-mrv-crm8",
+      "source_type": "dpr",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "cogeneration_power",
+      "score": 0.03279,
+      "calculator_name": "captive_generation",
+      "source_document": "Morbi_Cermaic_Cluster/MRV_CRM8.pdf",
+      "source_pages": [
+       10,
+       21,
+       32,
+       33,
+       34,
+       36,
+       39,
+       41
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Biogas production per day (m3/day) after COD removal",
+     "Biogas genset rated output (kW) and engine efficiency",
+     "Operating hours per year of the genset",
+     "Genset and gas-handling investment (Rs)",
+     "Plant load profile for dairy process and cold-chain (kW)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: the unit has no energy bills and no equipment list. The installed aerator rating (127 HP / 95.25 kW) differs widely from the measured existing ETP draw (30 kW), so the saving uses the 30 kW spot reading. Confirm with a power-analyser reading on the existing aerators. The fuel-oil price (Rs 34.8/L) and the 10000 kcal/L calorific value are unverified against any bill."
+  ]
+ },
+ "seconds": 70.51301450002939,
+ "cost_usd": 0.00998376
+}

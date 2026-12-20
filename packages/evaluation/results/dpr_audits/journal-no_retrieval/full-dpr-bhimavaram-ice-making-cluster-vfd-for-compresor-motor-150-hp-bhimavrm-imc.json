@@ -1,0 +1,527 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-bhimavaram-ice-making-cluster-vfd-for-compresor-motor-150-hp-bhimavrm-imc",
+  "cluster": "bhimavaram-ice-making-cluster",
+  "technology": "vfd",
+  "calculator_name": "pump_fan_affinity",
+  "baseline_fields": {
+   "installed_motor_capacity": 150.0,
+   "rated_motor_rpm": 1440.0,
+   "rated_amps": 190.0,
+   "speed_part_load_without_vfd": 884.0,
+   "power_without_vfd": 103.7,
+   "grid_electricity_consumption": 1149405.0,
+   "specific_energy_consumption": 111.0
+  },
+  "formula": "power_reduction_per_day = (power_without_vfd - power_with_vfd) * operating_hours_per_day\nannual_energy_savings_kwh = power_reduction_per_day * working_days\nannual_savings = annual_energy_savings_kwh * tariff / 100000",
+  "annual_savings_value": 123000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 310000.0,
+  "payback_years": 2.52,
+  "irr": 0.2585,
+  "npv": 177000.0,
+  "co2_savings_tonnes_per_year": 26.0,
+  "source_document": "Bhimavaram_ice_making_cluster/VFD_for_compresor_motor_150_HP_Bhimavrm_IMC.pdf",
+  "source_page": 11,
+  "measure_title": "Variable Frequency Drive for Compressor Motor 150 HP (Bhimavaram Ice Making Cluster)",
+  "energy_source": "electricity",
+  "roi": 0.2571,
+  "dscr": 1.71,
+  "annual_energy_savings_value": 32690.0,
+  "annual_energy_savings_unit": "kWh/annum",
+  "inputs": [
+   {
+    "name": "installed_motor_capacity",
+    "value": 150.0,
+    "unit": "HP",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Capacity of Compressor Motor HP 150 150",
+    "value_max": null
+   },
+   {
+    "name": "rated_motor_rpm",
+    "value": 1440.0,
+    "unit": "rpm",
+    "role": "baseline",
+    "page": 16,
+    "quote": "RPM 1440",
+    "value_max": null
+   },
+   {
+    "name": "rated_amps",
+    "value": 190.0,
+    "unit": "A",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Rated Amps 190",
+    "value_max": null
+   },
+   {
+    "name": "required_full_load_speed",
+    "value": 1000.0,
+    "unit": "rpm",
+    "role": "other",
+    "page": 16,
+    "quote": "Required speed of motor at full load conditions 1000",
+    "value_max": null
+   },
+   {
+    "name": "speed_part_load_without_vfd",
+    "value": 884.0,
+    "unit": "rpm",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Speed of motor During part load rpm 884 400",
+    "value_max": null
+   },
+   {
+    "name": "power_without_vfd",
+    "value": 103.7,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Power Consumption kW 103.7* 57*",
+    "value_max": null
+   },
+   {
+    "name": "speed_part_load_with_vfd",
+    "value": 400.0,
+    "unit": "rpm",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Speed of motor During part load rpm 884 400",
+    "value_max": null
+   },
+   {
+    "name": "power_with_vfd",
+    "value": 57.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Power Consumption kW 103.7* 57*",
+    "value_max": null
+   },
+   {
+    "name": "speed_reduction",
+    "value": 484.0,
+    "unit": "rpm",
+    "role": "operating",
+    "page": 26,
+    "quote": "Speed Reduction rpm 484",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 2.0,
+    "unit": "hr/day",
+    "role": "operating",
+    "page": 26,
+    "quote": "Total hours of operation at under loaded condition hr/day 2",
+    "value_max": null
+   },
+   {
+    "name": "plant_operating_hours_per_day",
+    "value": 24.0,
+    "unit": "Hrs",
+    "role": "operating",
+    "page": 28,
+    "quote": "No of operating hours Hrs 24",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 350.0,
+    "unit": "days/year",
+    "role": "operating",
+    "page": 26,
+    "quote": "No. of Working Days days/year 350",
+    "value_max": null
+   },
+   {
+    "name": "tariff",
+    "value": 3.75,
+    "unit": "/kWh",
+    "role": "price",
+    "page": 26,
+    "quote": "Power tariff /kWh 3.75",
+    "value_max": null
+   },
+   {
+    "name": "grid_electricity_consumption",
+    "value": 1149405.0,
+    "unit": "kWh/annum",
+    "role": "baseline",
+    "page": 15,
+    "quote": "V.V.S. Murty Ice factory 1149405",
+    "value_max": null
+   },
+   {
+    "name": "ice_production",
+    "value": 10900.0,
+    "unit": "tons/annum",
+    "role": "other",
+    "page": 15,
+    "quote": "Ice Production (tons/annum) 10900",
+    "value_max": null
+   },
+   {
+    "name": "specific_energy_consumption",
+    "value": 111.0,
+    "unit": "kWh/tons",
+    "role": "baseline",
+    "page": 15,
+    "quote": "Specific Energy Consumption kWh/tons 111",
+    "value_max": null
+   },
+   {
+    "name": "equipment_life",
+    "value": 10.0,
+    "unit": "years",
+    "role": "other",
+    "page": 19,
+    "quote": "Life of the equipment is about 10 years.",
+    "value_max": null
+   },
+   {
+    "name": "Cost of VFD (plant and machinery)",
+    "value": 2.9,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Cost of VFD in lakh 2.90",
+    "value_max": null
+   },
+   {
+    "name": "Panel, switch, cabling, electrical and modifications",
+    "value": 0.2,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Panel, Switch & Cabling, Elec. and Modifications etc. in lakh 0.20",
+    "value_max": null
+   },
+   {
+    "name": "Total investment",
+    "value": 3.1,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 22,
+    "quote": "Total Investment in lakh 3.10",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 22,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 22,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Interest Rate %age 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 28,
+    "quote": "Loan Tenure Years 5.00",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 28,
+    "quote": "Moratorium Period Months 6.00",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 1.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "O & M Costs % on Plant & Equip 1.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 1.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Annual Escalation %age 1.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "St. line Depn. %age 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "IT Depreciation %age 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Income Tax %age 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 23,
+    "quote": "The Net present value of the investment at 10.0% interest rate",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "power_reduction_per_day",
+    "expression": "(power_without_vfd - power_with_vfd) * operating_hours_per_day",
+    "stated_result": 93.4,
+    "unit": "kWh/day",
+    "page": 26
+   },
+   {
+    "output": "annual_energy_savings_kwh",
+    "expression": "power_reduction_per_day * working_days",
+    "stated_result": 32690.0,
+    "unit": "kWh/year",
+    "page": 26
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_energy_savings_kwh * tariff / 100000",
+    "stated_result": 1.23,
+    "unit": "lakh",
+    "page": 26
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 72590.0,
+   "s1_annual_after": 39900.0,
+   "s1_price_per_unit": 3.75
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-bhimavaram-ice-making-cluster-vfd-for-compresor-motor-150-hp-bhimavrm-imc",
+  "sector": "bhimavaram ice making",
+  "cluster": "bhimavaram-ice-making-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "motor",
+    "type": "motor",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 700.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "installed_motor_capacity",
+    "value": 150.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "rated_motor_rpm",
+    "value": 1440.0,
+    "unit": "rpm",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "rated_amps",
+    "value": 190.0,
+    "unit": "A",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "speed_part_load_without_vfd",
+    "value": 884.0,
+    "unit": "rpm",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "power_without_vfd",
+    "value": 103.7,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 2.0,
+    "unit": "hr/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "plant_operating_hours_per_day",
+    "value": 24.0,
+    "unit": "Hrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_days",
+    "value": 350.0,
+    "unit": "days/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "tariff",
+    "value": 3.75,
+    "unit": "/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "grid_electricity_consumption",
+    "value": 1149405.0,
+    "unit": "kWh/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "specific_energy_consumption",
+    "value": 111.0,
+    "unit": "kWh/tons",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 3.75,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-bhimavaram-ice-making-cluster-vfd-for-compresor-motor-150-hp-bhimavrm-imc",
+  "measures": [
+   {
+    "title": "Variable frequency drive on the 150 HP ice-plant compressor motor",
+    "technology": "vfd",
+    "calculator_name": null,
+    "description": "The compressor motor (150 HP, 1440 rpm rated, 190 A) currently runs at about 884 rpm with a throttled or unloaded control, drawing about 103.7 kW for about 700 hours a year (2 h/day, 350 days). Fitting a VFD to match speed to the ice-making load would cut electrical input. The saving cannot be calculated yet: the valid calculators need either a measured post-VFD power or a vendor-stated after-VFD consumption. The compressor is positive-displacement, so the centrifugal affinity-law calculator does not apply.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Vendor proposal or spot measurement of motor kW after the VFD is fitted at the required ice-making duty (for consumption_change)",
+     "Required compressor load profile over the run (suction and discharge pressures, ice-making capacity or tons per cycle, and load/unload pattern)",
+     "Motor nameplate efficiency and measured input kW at full speed to check the baseline",
+     "Confirmed annual running hours of the compressor motor (700 h/yr from 2 h/day is inconsistent with the 24 h/day plant hours and the 1.15 GWh grid total)",
+     "Whether the existing control is a slide valve, inlet throttling or on-off cycling, to judge the achievable speed reduction",
+     "Investment quote for VFD, panel, harmonic filter and installation (for finance_metrics)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Ice-plant refrigeration efficiency improvement (specific energy 111 kWh/ton)",
+    "technology": "refrigeration",
+    "calculator_name": null,
+    "description": "The unit reports a specific energy consumption of 111 kWh per ton of ice. Improving the ice plant's kW per TR (compressor and condenser optimisation, condenser water temperature and fouling control, suction-pressure optimisation, and cleaning or repair of ice-can evaporator surfaces) would cut the kWh per ton. The saving cannot be quantified yet because the unit gives no refrigeration load in TR, no baseline or proposed kW per TR, and no annual ice output in tons.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Annual ice production in tons and the plant's refrigeration capacity in TR",
+     "Measured baseline kW per TR (or kWh per ton, which the unit already gives as 111)",
+     "Achievable proposed kW per TR from a vendor or energy audit of the condenser, evaporator and compressor",
+     "Condenser water inlet/outlet temperatures and suction/discharge pressures",
+     "Total annual running hours of the ice plant"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data inconsistency to resolve before relying on any figure: the stated grid consumption (1,149,405 kWh/yr) is far larger than the compressor motor alone can draw. At 103.7 kW for 2 h/day over 350 days, the motor uses about 72,600 kWh/yr. Either the plant runs 24 h/day (plant_operating_hours_per_day = 24) or the grid figure covers the whole ice plant. Confirm the motor's actual running hours and whether the motor is the only load in the grid total.",
+   "Tariff: the unit lists 3.75 per kWh with no power-factor incentive and no time-of-day slabs. No energy bills were supplied, so no bill-based cross-check was possible. The motor's 884 rpm part-load operating point (against 1440 rpm rated) is the only evidence of speed control; no measured post-VFD power was given."
+  ]
+ },
+ "seconds": 15.399101583752781,
+ "cost_usd": 0.0023187850000000003
+}

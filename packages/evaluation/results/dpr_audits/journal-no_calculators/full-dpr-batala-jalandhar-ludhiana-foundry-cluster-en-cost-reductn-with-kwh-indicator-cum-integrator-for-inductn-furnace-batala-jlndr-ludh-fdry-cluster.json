@@ -1,0 +1,727 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-en-cost-reductn-with-kwh-indicator-cum-integrator-for-inductn-furnace-batala-jlndr-ludh-fdry-cluster",
+  "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+  "technology": "monitoring_control",
+  "calculator_name": "percentage_saving",
+  "baseline_fields": {
+   "sec_existing": 580.0,
+   "annual_electricity_existing": 208800.0,
+   "lowest_sec_achieved": 650.0,
+   "variation_sec_per_ton_low": 50.0,
+   "arc_induction_electricity_per_kg": 0.72
+  },
+  "formula": "total_cost_rs = equipment_cost + other_taxes + misc_cost\nenergy_savings_kwh = (sec_existing - sec_proposed) * annual_production\nannual_cost_savings_rs = energy_savings_kwh * electricity_rate\nannual_savings = annual_cost_savings_rs / 100000\npayback = investment / annual_savings",
+  "annual_savings_value": 36000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 38000.0,
+  "payback_years": 1.05,
+  "irr": 0.7503,
+  "npv": 97000.0,
+  "co2_savings_tonnes_per_year": 5.83,
+  "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/En_cost_reductn_with_kwh_indicator_cum_integrator_for_inductn_furnace_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+  "source_page": 11,
+  "measure_title": "Installation of kWh Indicator cum Integrator for Induction Furnace",
+  "energy_source": "electricity",
+  "roi": 0.2832,
+  "dscr": 3.97,
+  "annual_energy_savings_value": 7200.0,
+  "annual_energy_savings_unit": "kWh/Year",
+  "inputs": [
+   {
+    "name": "operating_days",
+    "value": 250.0,
+    "unit": "Days",
+    "role": "operating",
+    "page": 18,
+    "quote": "No. of operating days Days 250",
+    "value_max": null
+   },
+   {
+    "name": "sec_existing",
+    "value": 580.0,
+    "unit": "kWh/tonne",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Electricity Required per tonne for melting kWh/tonne 580",
+    "value_max": null
+   },
+   {
+    "name": "sec_proposed",
+    "value": 560.0,
+    "unit": "kWh/tonne",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Electricity Required per tonne for melting kWh/tonne 580 560",
+    "value_max": null
+   },
+   {
+    "name": "annual_production",
+    "value": 360.0,
+    "unit": "Tonne",
+    "role": "operating",
+    "page": 18,
+    "quote": "Annual Production Tonne 360",
+    "value_max": null
+   },
+   {
+    "name": "annual_electricity_existing",
+    "value": 208800.0,
+    "unit": "kWh/Year",
+    "role": "baseline",
+    "page": 22,
+    "quote": "Annual electricity Consumption kWh/Year 208800 201600",
+    "value_max": null
+   },
+   {
+    "name": "annual_electricity_proposed",
+    "value": 201600.0,
+    "unit": "kWh/Year",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Annual electricity Consumption kWh/Year 208800 201600",
+    "value_max": null
+   },
+   {
+    "name": "electricity_rate",
+    "value": 5.0,
+    "unit": "`/kWh",
+    "role": "price",
+    "page": 18,
+    "quote": "Rate of Electricity `/ kWh 5",
+    "value_max": null
+   },
+   {
+    "name": "lowest_sec_achieved",
+    "value": 650.0,
+    "unit": "units/ton",
+    "role": "baseline",
+    "page": 17,
+    "quote": "The lowest specific power consumption achieved is 650 units/ton of molten metal.",
+    "value_max": null
+   },
+   {
+    "name": "variation_sec_per_ton_low",
+    "value": 50.0,
+    "unit": "units/ton",
+    "role": "baseline",
+    "page": 17,
+    "quote": "The variation in per ton of metal melted is between 50 to 80 units.",
+    "value_max": null
+   },
+   {
+    "name": "arc_induction_electricity_per_kg",
+    "value": 0.72,
+    "unit": "kWh",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Arc / Induction Furnace Electricity 0.72 kWh 3.6",
+    "value_max": null
+   },
+   {
+    "name": "equipment_cost",
+    "value": 30000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Equipment cost (Annexure 7, Cost, Optional -2) 30000",
+    "value_max": null
+   },
+   {
+    "name": "other_taxes",
+    "value": 3752.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Other cost (Taxes) 3752",
+    "value_max": null
+   },
+   {
+    "name": "misc_cost",
+    "value": 4000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Misc 4000",
+    "value_max": null
+   },
+   {
+    "name": "loan_share",
+    "value": 75.0,
+    "unit": "%",
+    "role": "other",
+    "page": 24,
+    "quote": "Remaining 75% cost of the proposed project will be borrowed from bank",
+    "value_max": null
+   },
+   {
+    "name": "entrepreneur_share",
+    "value": 25.0,
+    "unit": "%",
+    "role": "other",
+    "page": 24,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "Equipment cost (kWh indicator)",
+    "value": 30000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Equipment cost (Annexure 7, Cost, Optional -2) 30000",
+    "value_max": null
+   },
+   {
+    "name": "Taxes (excise duty, cess, CST)",
+    "value": 3752.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Other cost (Taxes) 3752",
+    "value_max": null
+   },
+   {
+    "name": "Misc / contingency",
+    "value": 4000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Misc 4000",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 37752.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Total Cost 37752",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "Remaining 75% cost of the proposed project will be borrowed from bank",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Interest Rate 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 29,
+    "quote": "Loan Tenure Years 5.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 29,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "O & M Costs % on Plant & Equip 4.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Annual Escalation %age 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The Net present value of the investment at 10% works out to be 0.97 Lakhs.",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 24,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "total_cost_rs",
+    "expression": "equipment_cost + other_taxes + misc_cost",
+    "stated_result": 37752.0,
+    "unit": "rs",
+    "page": 24
+   },
+   {
+    "output": "energy_savings_kwh",
+    "expression": "(sec_existing - sec_proposed) * annual_production",
+    "stated_result": 7200.0,
+    "unit": "kWh/Year",
+    "page": 23
+   },
+   {
+    "output": "annual_cost_savings_rs",
+    "expression": "energy_savings_kwh * electricity_rate",
+    "stated_result": 36000.0,
+    "unit": "rs",
+    "page": 22
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_cost_savings_rs / 100000",
+    "stated_result": 0.36,
+    "unit": "lakh",
+    "page": 11
+   },
+   {
+    "output": "payback",
+    "expression": "investment / annual_savings",
+    "stated_result": 1.05,
+    "unit": "years",
+    "page": 25
+   }
+  ],
+  "flags": [
+   "report: IRR from cash flows is 74.0%, report states 75.03%"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "specific_energy_reduction",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "energy_unit": "kWh",
+   "output_unit": "tonne",
+   "baseline_energy_per_output": 580.0,
+   "proposed_energy_per_output": 560.0,
+   "annual_output": 360.0,
+   "energy_cost_per_unit": 5.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-batala-jalandhar-ludhiana-foundry-cluster-en-cost-reductn-with-kwh-indicator-cum-integrator-for-inductn-furnace-batala-jlndr-ludh-fdry-cluster",
+  "sector": "batala jalandhar ludhiana foundry",
+  "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "operating_days",
+    "value": 250.0,
+    "unit": "Days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "sec_existing",
+    "value": 580.0,
+    "unit": "kWh/tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_production",
+    "value": 360.0,
+    "unit": "Tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_electricity_existing",
+    "value": 208800.0,
+    "unit": "kWh/Year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_rate",
+    "value": 5.0,
+    "unit": "`/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "lowest_sec_achieved",
+    "value": 650.0,
+    "unit": "units/ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "variation_sec_per_ton_low",
+    "value": 50.0,
+    "unit": "units/ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "arc_induction_electricity_per_kg",
+    "value": 0.72,
+    "unit": "kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.0,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-batala-jalandhar-ludhiana-foundry-cluster-en-cost-reductn-with-kwh-indicator-cum-integrator-for-inductn-furnace-batala-jlndr-ludh-fdry-cluster",
+  "measures": [
+   {
+    "title": "Install kWh indicator-cum-integrator and enforce melt-cycle energy control on induction furnace",
+    "technology": "monitoring_control",
+    "calculator_name": null,
+    "description": "Install a kWh indicator-cum-integrator on the induction furnace to log energy per heat and per tonne, and use it to run melts at the low end of the unit's SEC band. Taking the unit's stated SEC variation of 50 kWh/t as the reducible gap: 50 kWh/t x 360 t/yr = 18,000 kWh/yr. At Rs 5/kWh that is Rs 90,000/yr. Investment is not stated for this unit; a kWh meter and integrator is a low-cost item, but the figure must be obtained from a vendor quote before a payback is calculated. Precedent for monitoring-led savings is the Kochi multifunction energy monitor, although that case gives no figures.",
+    "annual_savings_value": 90000.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-kochi-seafood-processing-cluster-20-improved-energy-consumption-monitoring-w",
+      "text": "Improved energy consumption monitoring with multifunction energy monitor\nCluster manual: kochi-seafood-processing-cluster. Family: monitoring_control (calculator percentage_saving). Existing: Limited energy consumption monitoring. Proposed: Multifunction energy monitoring system.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: units in cluster 35 units; units studied 30 units; monthly electricity consumption average 87943 units per month; monthly electricity consumption range 11731 units per month; annual energy consumption total 2.69073e+06 kWh; annual electricity bill total 1.42724e+07 rs; average electrical energy cost 5.3 rs; specific energy consumption 375.1 kW/ton",
+      "source_id": "manual-kochi-seafood-processing-cluster-20-improved-energy-consumption-monitoring-w",
+      "source_type": "manual",
+      "cluster": "kochi-seafood-processing-cluster",
+      "technology": "monitoring_control",
+      "score": 0.03041,
+      "calculator_name": "percentage_saving",
+      "source_document": "Kochi_seafood_processing_cluster/Kochi_See_Food_Processing.pdf",
+      "source_pages": [
+       62
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Power factor correction (APFC capacitor bank) at furnace incomer",
+    "technology": "power_factor",
+    "calculator_name": null,
+    "description": "The unit's power factor is not recorded and no bill is supplied. Induction furnaces and their supply transformers often run at low power factor, which draws reactive kVA and can attract demand or penalty charges. Installing an automatic power factor correction panel at the incomer to reach about 0.99 would reduce kVA demand and losses. The tariff states no power factor incentive. Precedents show payback from a small APFC panel is short.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-bangalore-machine-tools-cluster-21-power-factor-improvement-and-installatio",
+      "text": "Power factor improvement and installation of APFC panel\nCluster manual: bangalore-machine-tools-cluster. Family: power_factor (calculator bill_based_checks). Existing: Power factor about 0.73 at main incomer. Proposed: 20 kVAr capacitor bank / APFC panel.\nFigures are for one unit: annual savings Rs 18,000, investment Rs 11,000, payback 0.61 years.\nInputs: units studied 30 Nos.; annual electrical energy 2.26791e+07 kWh/year; annual total energy 85196 GJ/Year; annual diesel consumption 99376 Lt/Year; electricity tariff average 4.57 rs; energy cost share of production cost 5 %; plant load factor 55 %; contract demand 100 kVA",
+      "source_id": "manual-bangalore-machine-tools-cluster-21-power-factor-improvement-and-installatio",
+      "source_type": "manual",
+      "cluster": "bangalore-machine-tools-cluster",
+      "technology": "power_factor",
+      "score": 0.03102,
+      "calculator_name": "bill_based_checks",
+      "source_document": "Bangalore_machine_tool_cluster/Bangalore_machine_tools_pcra.pdf",
+      "source_pages": [
+       73,
+       100
+      ]
+     },
+     {
+      "chunk_id": "manual-warangal-rice-mills-cluster-18-power-factor-improvement-by-installing-c",
+      "text": "Power factor improvement by installing capacitors\nCluster manual: warangal-rice-mills-cluster. Family: power_factor (calculator bill_based_checks). Existing: Power factor 0.9 with connected load 140 kW. Proposed: Capacitor banks to achieve unity power factor.\nFigures are for one unit: annual savings Rs 2.39 lakh, investment Rs 50,000, payback 0.25 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg",
+      "source_id": "manual-warangal-rice-mills-cluster-18-power-factor-improvement-by-installing-c",
+      "source_type": "manual",
+      "cluster": "warangal-rice-mills-cluster",
+      "technology": "power_factor",
+      "score": 0.03101,
+      "calculator_name": "bill_based_checks",
+      "source_document": "Warangal_rice_mills_cluster/Warangal_Rice.pdf",
+      "source_pages": [
+       71
+      ]
+     },
+     {
+      "chunk_id": "dpr-jodhpur-lime-kiln-cluster-01-energy-cost-reduction-with-power-factor-correction-jodhpur-cluster",
+      "text": "Power factor improvement by installation of 15 kVAr capacitor bank (APFC) in a Jodhpur limestone unit\nCluster: jodhpur-lime-kiln-cluster. Family: power_factor (calculator bill_based_checks). Energy source: electricity.\nAnnual savings Rs 6,000, energy saved n/a, investment Rs 10,500, payback 1.75 years.\nInputs: connected load 50 KW; power factor 0.9 ratio; power factor proposed 0.99 ratio; kva requirement 55.5 KVA; kva requirement proposed 50.5 KVA; additional kvar 15 KVAr; proposed saving 6000 Rs/Year; project cost 10500 Rs",
+      "source_id": "dpr-jodhpur-lime-kiln-cluster-01-energy-cost-reduction-with-power-factor-correction-jodhpur-cluster",
+      "source_type": "dpr",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "power_factor",
+      "score": 0.03252,
+      "calculator_name": "bill_based_checks",
+      "source_document": "Jodhpur_lime_kiln_cluster/01_Energy_cost_reduction_with_power_factor_correction_Jodhpur_cluster.pdf",
+      "source_pages": [
+       9,
+       24,
+       25,
+       27,
+       29
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured power factor at incomer (spot reading or 12-month bill)",
+     "Maximum demand (kVA) and contract demand from bills",
+     "Connected furnace kVA and transformer rating from nameplate",
+     "Capacitor panel quote (kVAr and price)",
+     "Whether the discom levies a reactive or PF penalty"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Melt practice and furnace housekeeping (lid use, reduced holding time, minimum cold starts, charge planning)",
+    "technology": "housekeeping_management",
+    "calculator_name": null,
+    "description": "Induction furnace energy is driven by holding time, idle running and cold restarts. Scheduled charging, lid or cover use during holding, reduced holding time and keeping the furnace hot between heats reduce kWh per tonne. The precedents give practice-based savings for cluster furnaces but no per-unit figures. The unit's SEC of 580 kWh/t can be tested against its own melt log.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-14-housekeeping-practices-in-furnaces-and-u",
+      "text": "Housekeeping practices in furnaces and utilities\nCluster manual: jamnagar-brass-cluster. Family: furnace_efficiency (calculator boiler_combustion). Existing: Poor operational practices in utilities and furnaces. Proposed: Improved operating practices (reduced charging and holding time, controlled combustion air, minimum cold starts).\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-14-housekeeping-practices-in-furnaces-and-u",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "furnace_efficiency",
+      "score": 0.03435,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       38
+      ]
+     },
+     {
+      "chunk_id": "manual-jodhpur-lime-kiln-cluster-11-improve-operational-housekeeping-practic",
+      "text": "Improve operational/housekeeping practices\nCluster manual: jodhpur-lime-kiln-cluster. Family: housekeeping_management (calculator percentage_saving). Existing: poor housekeeping, no operating procedures. Proposed: monitored kiln charging time, scheduled kiln operation, avoidance of idle running.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of units 115 units; production capacity 600000 MT/annum; kiln output per day 10 tons; limestone input per day 30 tons; petcoke per kiln per day 2.5 Metric Tonnes; petcoke per t quicklime 0.2 Metric Ton Pet coke/T quicklime; petcoke price per kg 6.5 rs; petcoke calorific value 7400 Kcal/kg",
+      "source_id": "manual-jodhpur-lime-kiln-cluster-11-improve-operational-housekeeping-practic",
+      "source_type": "manual",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "housekeeping_management",
+      "score": 0.03252,
+      "calculator_name": "percentage_saving",
+      "source_document": "Jodhpur_limestone_cluster/Jodhpur.pdf",
+      "source_pages": [
+       29
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Melt log: heats per day, tonnes per heat, holding hours and idle hours per day",
+     "Measured kWh per heat from the kWh indicator",
+     "Furnace rated kW and number of furnaces",
+     "Operating days (the spot reading gives 250; confirm)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Rooftop solar PV to offset grid electricity",
+    "technology": "solar_renewable",
+    "calculator_name": null,
+    "description": "The unit buys about 208,800 kWh/yr at Rs 5/kWh from the state discom. A rooftop PV system would offset part of this at a daytime load share. The precedents give investment and payback for small PV in cluster units but no usable per-kWp output for this site. Feasibility depends on roof area, shading and the discom's net-metering rules.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-howrah-galvinising-and-wire-drawing-cluster-16-solar-photovoltaic-cell",
+      "text": "Solar photovoltaic cell\nCluster manual: howrah-galvinising-and-wire-drawing-cluster. Family: solar_renewable (calculator solar_water_heating). Existing: n/a. Proposed: Solar photovoltaic cell installation.\nFigures are cluster-wide or unstated: annual savings Rs 1.65 lakh, investment Rs 2.62 lakh, payback 15.85 years.\nInputs: units galvanizing 50 units; units wire drawing 51 units; operating hours per day 10 hours/day; working days per year galvanizing 240 days; electricity price galvanizing 4.59 rs/kWh; electricity price wire drawing 4.98 rs/kWh; furnace oil price 29.75 rs/l; coal price 4.7 rs/kg",
+      "source_id": "manual-howrah-galvinising-and-wire-drawing-cluster-16-solar-photovoltaic-cell",
+      "source_type": "manual",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "solar_renewable",
+      "score": 0.03041,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Howrah_galvanizing_and_wire_drawing_cluster/Howrah_Galvanizing_&_Wire_Drawing.pdf",
+      "source_pages": [
+       98
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Available roof area and orientation",
+     "Site solar yield (kWh/kWp/yr) for Jalandhar or Ludhiana",
+     "Daytime share of the unit's load and shift pattern",
+     "Discom net-metering or banking rules",
+     "PV vendor quote (kWp and price)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Efficient cooling-water pumping for induction furnace coils and transformer",
+    "technology": "pump",
+    "calculator_name": null,
+    "description": "Induction furnace coils, power supply and capacitors need closed-loop cooling water, which runs a pump motor for the whole operating day. An energy-efficient pump matched to the actual head and flow, or a VFD that trims flow to the furnace load, reduces pump kWh. The precedent pump-replacement cases show short payback but need pump data for this unit.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-orissa-sponge-iron-cluster-ee-water-pump-for-cooler-main-drive20hp",
+      "text": "Energy efficient water pump (20 HP) for cooler main drive cooling water supply, Orissa Sponge Iron SME Cluster\nCluster: orissa-sponge-iron-cluster. Family: pump (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 27,000, energy saved 7603 kWh/yr, investment Rs 70,000, payback 2.57 years.\nInputs: existing installed capacity kw 18.65 kW; ee installed capacity kw 14.92 kW; existing input power kw 21.44 kW; ee input power kw 17.15 kW; head m 60 m; flow m3hr 54 m3/hr; existing motor efficiency pct 87 %; ee motor efficiency pct 93 %",
+      "source_id": "dpr-orissa-sponge-iron-cluster-ee-water-pump-for-cooler-main-drive20hp",
+      "source_type": "dpr",
+      "cluster": "orissa-sponge-iron-cluster",
+      "technology": "pump",
+      "score": 0.03279,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Orissa_sponge_iron_cluster/EE_water_pump_for_cooler_main_drive20HP.pdf",
+      "source_pages": [
+       10,
+       16,
+       18,
+       21,
+       23,
+       24,
+       26,
+       28
+      ]
+     },
+     {
+      "chunk_id": "dpr-bhimavaram-ice-making-cluster-energy-efficient-pump-for-condenser-water-3-hp-bhimavrm-imc",
+      "text": "Energy Efficient Pump for Condenser Water (3 HP)\nCluster: bhimavaram-ice-making-cluster. Family: pump (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 42,000, energy saved 11170 kWh/year, investment Rs 30,000, payback 0.72 years.\nInputs: existing installed capacity kw 3.73 kW; proposed installed capacity kw 2.2 kW; head m 19 m; flow lps 7 lps; discharge m3 hr 25 m3/hr; motor efficiency pct 87 %age; density kg m3 998 Kg/m3; water power kw 1.3 kW",
+      "source_id": "dpr-bhimavaram-ice-making-cluster-energy-efficient-pump-for-condenser-water-3-hp-bhimavrm-imc",
+      "source_type": "dpr",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "pump",
+      "score": 0.03128,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Bhimavaram_ice_making_cluster/Energy_efficient_pump_for_condenser_water_3_hp_Bhimavrm_IMC.pdf",
+      "source_pages": [
+       11,
+       16,
+       18,
+       23,
+       24,
+       26,
+       28
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Cooling pump nameplate kW, head (m) and flow (m3/h)",
+     "Measured pump input kW and operating hours",
+     "Motor efficiency from nameplate",
+     "Whether the pump runs continuously or is controlled by furnace temperature"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflicts in the unit's readings: (1) existing SEC is 580 kWh/t (spot_readings[1]) and 360 t x 580 = 208,800 kWh/yr matches the electricity figure, but arc_induction_electricity_per_kg (0.72 kWh/kg = 720 kWh/t) implies a different SEC. (2) lowest_sec_achieved is 650 units/ton, which is higher than the existing 580, so it cannot be a best-practice benchmark unless the units or the basis differ. (3) Units are given as 'units/ton' and 'kWh/tonne' interchangeably. (4) energy_bills, equipment and tariff time-of-day slabs are empty, so no bill, furnace nameplate rating, load factor or power factor is available. Savings below assume the 580 kWh/t and the Rs 5/kWh tariff. Confirm the SEC basis and the 50 kWh/t spread before relying on the figures."
+  ]
+ },
+ "seconds": 47.70407229056582,
+ "cost_usd": 0.008667875
+}

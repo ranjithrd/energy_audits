@@ -1,0 +1,731 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-jorhat-tea-cluster-09-tech-upgradn-with-automatic-airflow-variation-in-withering-system-jorhat",
+  "cluster": "jorhat-tea-cluster",
+  "technology": "vfd",
+  "calculator_name": "pump_fan_affinity",
+  "baseline_fields": {
+   "withering_troughs": 10.0,
+   "fans_per_trough": 2.0,
+   "number_of_motors": 20.0,
+   "motor_rating": 2.23,
+   "baseline_power_per_motor": 1.88,
+   "baseline_power_kw_20_motors": 37.66,
+   "existing_power_kw_20_motors": 37.6,
+   "initial_airflow": 5000.0
+  },
+  "formula": "baseline_annual_kwh = baseline_power_kw_20_motors * hours_per_year\nproposed_annual_kwh = proposed_power_kw_20_motors * hours_per_year\nannual_energy_savings = baseline_annual_kwh - proposed_annual_kwh\nannual_savings = annual_energy_savings * tariff / 100000",
+  "annual_savings_value": 433000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 797000.0,
+  "payback_years": 1.84,
+  "irr": 0.3907,
+  "npv": 869000.0,
+  "co2_savings_tonnes_per_year": 59.92,
+  "source_document": "Jorhat_tea_cluster/09_Tech_upgradn_with_automatic_airflow_variation_in_withering_system_Jorhat.pdf",
+  "source_page": 10,
+  "measure_title": "Technological upgradation with automatic variation in air flow in withering system having 10 troughs (VFD speed control of withering fans)",
+  "energy_source": "electricity",
+  "roi": 0.269,
+  "dscr": 2.28,
+  "annual_energy_savings_value": 58176.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "withering_troughs",
+    "value": 10.0,
+    "unit": "nos",
+    "role": "baseline",
+    "page": 31,
+    "quote": "Number of withering trough 10",
+    "value_max": null
+   },
+   {
+    "name": "fans_per_trough",
+    "value": 2.0,
+    "unit": "nos",
+    "role": "baseline",
+    "page": 31,
+    "quote": "Number of withering fans in each trough 02",
+    "value_max": null
+   },
+   {
+    "name": "number_of_motors",
+    "value": 20.0,
+    "unit": "nos",
+    "role": "baseline",
+    "page": 18,
+    "quote": "baseline energy consumption by the withering fans ... 20 withering fans",
+    "value_max": null
+   },
+   {
+    "name": "motor_rating",
+    "value": 2.23,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 31,
+    "quote": "2.23 kW, 3\u00d8, induction motor",
+    "value_max": null
+   },
+   {
+    "name": "baseline_power_per_motor",
+    "value": 1.88,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Average 1.88",
+    "value_max": null
+   },
+   {
+    "name": "baseline_power_kw_20_motors",
+    "value": 37.66,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Average 1.88 ... 37.66",
+    "value_max": null
+   },
+   {
+    "name": "existing_power_kw_20_motors",
+    "value": 37.6,
+    "unit": "kW/hour",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Actual electrical power Consumption under existing condition kW/ hour 37.6",
+    "value_max": null
+   },
+   {
+    "name": "proposed_power_kw_20_motors",
+    "value": 21.5,
+    "unit": "kW/hour",
+    "role": "proposed",
+    "page": 25,
+    "quote": "21.50/ 77400",
+    "value_max": null
+   },
+   {
+    "name": "savings_kw_per_hour",
+    "value": 16.16,
+    "unit": "kW/hour",
+    "role": "other",
+    "page": 25,
+    "quote": "16.16 / 58176",
+    "value_max": null
+   },
+   {
+    "name": "hours_per_day",
+    "value": 12.0,
+    "unit": "hours/day",
+    "role": "operating",
+    "page": 31,
+    "quote": "Average hours of operation of withering fans per day 12 hours per day",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 300.0,
+    "unit": "days/year",
+    "role": "operating",
+    "page": 31,
+    "quote": "Number of working days per year 300 days per year",
+    "value_max": null
+   },
+   {
+    "name": "hours_per_year",
+    "value": 3600.0,
+    "unit": "hours/year",
+    "role": "operating",
+    "page": 25,
+    "quote": "Hours of operation per year, Hrs 3600",
+    "value_max": null
+   },
+   {
+    "name": "hours_at_rated_speed",
+    "value": 1.0,
+    "unit": "hours/day",
+    "role": "operating",
+    "page": 22,
+    "quote": "withering fan rotates for 1 hour at full rated speed",
+    "value_max": null
+   },
+   {
+    "name": "hours_at_90pct_speed",
+    "value": 3.0,
+    "unit": "hours/day",
+    "role": "operating",
+    "page": 22,
+    "quote": "3 hours at 90% of rated speed",
+    "value_max": null
+   },
+   {
+    "name": "hours_at_85pct_speed",
+    "value": 4.0,
+    "unit": "hours/day",
+    "role": "operating",
+    "page": 22,
+    "quote": "4 hours at 85% of the rated speed",
+    "value_max": null
+   },
+   {
+    "name": "hours_at_75pct_speed",
+    "value": 4.0,
+    "unit": "hours/day",
+    "role": "operating",
+    "page": 22,
+    "quote": "4 hours at 75% of rated speed",
+    "value_max": null
+   },
+   {
+    "name": "fan_power_reduction_pct",
+    "value": 27.0,
+    "unit": "%",
+    "role": "other",
+    "page": 17,
+    "quote": "10% decrease in the speed of the fan will result in the decrease in the power consumption by 27%",
+    "value_max": null
+   },
+   {
+    "name": "tariff",
+    "value": 7.45,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 25,
+    "quote": "Cost of electricity `/kWh 7.45",
+    "value_max": null
+   },
+   {
+    "name": "grid_tariff",
+    "value": 5.5,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 17,
+    "quote": "Average cost of grid power `5.5 per unit",
+    "value_max": null
+   },
+   {
+    "name": "dg_tariff",
+    "value": 12.0,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 17,
+    "quote": "Average cost of DG `12 per unit",
+    "value_max": null
+   },
+   {
+    "name": "grid_availability_pct",
+    "value": 70.0,
+    "unit": "%",
+    "role": "other",
+    "page": 17,
+    "quote": "Grid Availability 70%",
+    "value_max": null
+   },
+   {
+    "name": "dg_power_pct",
+    "value": 30.0,
+    "unit": "%",
+    "role": "other",
+    "page": 17,
+    "quote": "DG Power 30%",
+    "value_max": null
+   },
+   {
+    "name": "initial_airflow",
+    "value": 5000.0,
+    "unit": "cfm",
+    "role": "baseline",
+    "page": 16,
+    "quote": "more air is blown during the initial stage (about 5000 cubic feet per minute)",
+    "value_max": null
+   },
+   {
+    "name": "cost_of_proposed_equipment",
+    "value": 7.25,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Cost of proposed equipment `(in Lacs) 7.25",
+    "value_max": null
+   },
+   {
+    "name": "erection_and_commissioning",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Erection & Commissioning cost `(in Lacs) 0.00",
+    "value_max": null
+   },
+   {
+    "name": "civil_work",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Cost of civil work `(in Lacs) 0.00",
+    "value_max": null
+   },
+   {
+    "name": "other_charges_incl_10pct_contingency",
+    "value": 0.72,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Other charges (Including Contingency @ 10%) 0.72",
+    "value_max": null
+   },
+   {
+    "name": "total_project_cost",
+    "value": 7.97,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Total cost `(in Lacs) 7.97",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "financial institutes can extend loan of 75%",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "Interest Rate %age 10.00 %",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 34,
+    "quote": "Loan Tenure Years 5.00",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 34,
+    "quote": "Moratorium Period Months 6.00",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 2.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "O & M Costs % on Plant & Equip 2.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "Annual Escalation %age 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "St. line Depn. %age 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "IT Depreciation %age 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "Income Tax %age 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "The Net present value of the investment at 10% works out to be ` 8.69 lakh.",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 28,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 08 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "baseline_annual_kwh",
+    "expression": "baseline_power_kw_20_motors * hours_per_year",
+    "stated_result": 135576.0,
+    "unit": "kWh/yr",
+    "page": 18
+   },
+   {
+    "output": "proposed_annual_kwh",
+    "expression": "proposed_power_kw_20_motors * hours_per_year",
+    "stated_result": 77400.0,
+    "unit": "kWh/yr",
+    "page": 23
+   },
+   {
+    "output": "annual_energy_savings",
+    "expression": "baseline_annual_kwh - proposed_annual_kwh",
+    "stated_result": 58176.0,
+    "unit": "kWh/yr",
+    "page": 25
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_energy_savings * tariff / 100000",
+    "stated_result": 4.33,
+    "unit": "lakh",
+    "page": 25
+   }
+  ],
+  "flags": [
+   "note: conflict number_of_withering_motors: 20.0 not on page 24"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 135576.0,
+   "s1_annual_after": 77400.0,
+   "s1_price_per_unit": 7.45
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "ask",
+ "unit": {
+  "unit_name": "Unit from dpr-jorhat-tea-cluster-09-tech-upgradn-with-automatic-airflow-variation-in-withering-system-jorhat",
+  "sector": "tea_processing",
+  "cluster": "jorhat-tea-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "motor, 37.6 kW",
+    "type": "motor",
+    "nameplate_kw": 37.6,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 3600.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "motor_rating",
+    "value": 2.23,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "tariff",
+    "value": 7.45,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "grid_tariff",
+    "value": 5.5,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dg_tariff",
+    "value": 12.0,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 7.45,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [
+  {
+   "parameter": "withering_troughs",
+   "value": 10.0,
+   "unit": "nos",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "fans_per_trough",
+   "value": 2.0,
+   "unit": "nos",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "baseline_power_kw_20_motors",
+   "value": 37.66,
+   "unit": "kW",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "existing_power_kw_20_motors",
+   "value": 37.6,
+   "unit": "kW/hour",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "questions": [
+  "Measured input power (kW) of the withering fan motor under current operation, and its load factor (%) or measured shaft load.",
+  "Confirm the spot reading 'motor_rating 2.23 kW': does it refer to the withering fan motor or to something else? The nameplate is 37.6 kW.",
+  "Current airflow/damper setting of the withering fan (e.g. % opening or % of rated flow) and the target airflow with the automatic airflow variation system (proposed flow %).",
+  "Motor efficiency (%) of the existing motor and nameplate details (rated kW, rpm, efficiency class) and whether it is a rewound motor.",
+  "Proposed system spec: VFD or automatic airflow controller power and vendor quote for investment (Rs), and the expected energy use after the upgrade (kW or kWh/yr).",
+  "Annual energy bill (kWh or Rs) for the unit and the number of withering fan motors (quantity) and withering days per year."
+ ],
+ "answers": [
+  {
+   "parameter": "number_of_motors",
+   "value": 20.0,
+   "unit": "nos",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "baseline_power_per_motor",
+   "value": 1.88,
+   "unit": "kW",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "hours_per_day",
+   "value": 12.0,
+   "unit": "hours/day",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "working_days",
+   "value": 300.0,
+   "unit": "days/year",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "hours_per_year",
+   "value": 3600.0,
+   "unit": "hours/year",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "initial_airflow",
+   "value": 5000.0,
+   "unit": "cfm",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "report": {
+  "unit_name": "Unit from dpr-jorhat-tea-cluster-09-tech-upgradn-with-automatic-airflow-variation-in-withering-system-jorhat",
+  "measures": [
+   {
+    "title": "Automatic airflow variation (VFD-based fan speed control) on withering fans",
+    "technology": "vfd",
+    "calculator_name": null,
+    "description": "Replace fixed-speed withering fan control (currently running at 5,000 cfm initial airflow) with automatic airflow variation through VFDs on the 20 withering fan motors (1.88 kW measured input each, 37.6 kW total, 12 h/day, 300 days = 3,600 h/yr). Fan power falls steeply with speed, so matching airflow to the withering-stage demand should cut kWh substantially. Quantification needs the target airflow per stage and the proposed system's power, because the precedent percentages are for stenter and boiler fans and cannot be transferred to tea withering.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pal-txt2",
+      "text": "Blower Speed Optimization in Stenters (VFD on stenter fans)\nCluster: pali-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 3.31 lakh, energy saved 72000 kWh/yr, investment Rs 2.60 lakh, payback 0.83 years.\nInputs: fan power high speed 4.2 kW; fan power slow speed 1.7 kW; fans slowed 4 fans; total operating hours per day 24 days; working days 300 days; electricity tariff 4.6 rs/kWh; fan motor rating 7.5 HP; fans per stenter 10 fans",
+      "source_id": "dpr-pali-textile-cluster-pal-txt2",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03151,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Pali_Textile_Cluster/PAL_TXT2.pdf",
+      "source_pages": [
+       11,
+       22,
+       37,
+       38,
+       44,
+       49
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-vfd-idfan",
+      "text": "Variable Frequency Drives for FD & ID Fans (Solapur Textile Cluster)\nCluster: solapur-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 20,000, energy saved 8250 kWh/yr, investment Rs 32,000, payback 1.90 years.\nInputs: present id fan consumption 33000 kWh/annum; operating hours 12 hours/day; operating days 300 days/annum; vfd power saving pct 25 %; electricity tariff 2.42 rs/kWh; flow utilization pct 50 %; motor rating kw 2.2 kW; motor rating hp 3 HP",
+      "source_id": "dpr-solapur-textile-cluster-vfd-idfan",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "vfd",
+      "score": 0.02996,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Solapur_Textile_Cluster/VFD_IDfan.pdf",
+      "source_pages": [
+       10,
+       12,
+       16,
+       21,
+       22,
+       23,
+       25,
+       26,
+       28,
+       33
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Target airflow (cfm or % of rated) for each withering stage / trough and hours at each stage",
+     "Proposed VFD or airflow controller spec (kW, efficiency) and vendor quote for investment (Rs)",
+     "Measured input kW per motor at the proposed reduced speed (or a trial run at target airflow)",
+     "Confirmed tariff for the withering motors (Rs/kWh) - the bill tariff of 7.45 vs grid 5.5 needs reconciling"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Replace withering fan motors with high-efficiency motors",
+    "technology": "efficient_motor",
+    "calculator_name": null,
+    "description": "The 20 withering fan motors (1.88 kW measured input each, 37.6 kW total, 3,600 h/yr) are likely standard-efficiency units. High-efficiency replacement would reduce input power for the same shaft output. The calculator needs the existing and target efficiencies and the load factor, which the unit lacks. Precedents show motor replacement paybacks of about 2.5 to 3 years at similar scale.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+      "text": "Replacement of old, rewound common-shaft main motor (50 HP) with energy efficient motor, Ganjam rice mill cluster\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 33,000, energy saved 7900 kWh/yr, investment Rs 93,000, payback 2.82 years.\nInputs: rated hp existing 50 HP; rated kw existing 37.5 kW; rated voltage existing 415 V; rated amps existing 67 A; frequency existing 50 Hz; rpm existing 1440 rpm; measured power kw 21.18 kW; existing efficiency initial 92.3 %",
+      "source_id": "dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03033,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/03_Energy_efficient_motor_50_hp_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       18,
+       21,
+       25,
+       26,
+       27,
+       29,
+       31
+      ]
+     },
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+      "text": "Replacement of old rewound 40 HP common-shaft drive motor with energy efficient motor (Ganjam Rice Mill Cluster)\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 27,000, energy saved 6382 kWh/yr, investment Rs 73,000, payback 2.70 years.\nInputs: existing rated hp 40 HP; existing rated amps 52 A; existing speed 1440 rpm; existing efficiency 82.1 %; present power consumption 18.3 kW; proposed rated hp 40 HP; proposed rated amps 50 A; proposed speed 2955 rpm",
+      "source_id": "dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03105,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/02_Energy_efficient_motor_40_hp_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       21,
+       25,
+       26,
+       29,
+       31
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Nameplate efficiency of the existing motors and their load factor (or measured shaft load)",
+     "Proposed high-efficiency motor efficiency (%) and vendor price (Rs)",
+     "Whether motors are original or rewound"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflict: the tariff is 7.45 Rs/kWh in tariffs[0] and spot readings, but grid_tariff reads 5.5 Rs/kWh and dg_tariff 12.0 Rs/kWh. The 7.45 figure has been used as the unit's energy rate for any quantification. Confirm the applicable grid rate. The nameplate 37.6 kW (quantity 1) equals 20 motors x 1.88 kW, so the nameplate probably represents the whole fan bank rather than one motor. The spot reading motor_rating 2.23 kW does not match either figure and should be verified. No energy bills were provided."
+  ]
+ },
+ "seconds": 39.25956029072404,
+ "cost_usd": 0.00800431
+}

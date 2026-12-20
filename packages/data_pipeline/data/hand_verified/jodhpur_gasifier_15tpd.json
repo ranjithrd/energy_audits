@@ -1,0 +1,46 @@
+{
+  "source": "Jodhpur_lime_kiln_cluster/02_Energy_cost_saving_by_installing_gasifier_for_kilns15tpd_Jodhpur_cluster.pdf",
+  "verified_by": "Claude reading the PDF text before seeing any extraction; not yet checked by a person",
+  "headline": {"investment": 6270000, "annual_savings": 2500000, "npv": 118000, "payback_years": 2.5, "irr_pct": 11, "roi_pct": 97, "dscr": 0.47},
+  "parameters": {
+    "theoretical_energy_kcal_kg": 900,
+    "existing_energy_kcal_kg": 1530,
+    "proposed_energy_kcal_kg": 1100,
+    "pet_coke_kg_per_mt": 180,
+    "coal_kg_per_mt": 220,
+    "pet_coke_price": 9,
+    "coal_price": 5.5,
+    "market_price_per_mt": 3500,
+    "annual_production": 4500,
+    "gasifier_coal_consumption_kg_day": 4750,
+    "gasifier_heat_kcal_hr": 1000000
+  },
+  "cost_items": {"equipment": 57.0, "erection": 2.85},
+  "assumptions": {"debt_pct": 75, "equity_pct": 25, "interest_pct": 10, "loan_tenure_years": 4, "moratorium_months": 6, "om_cost": [2.85, 5], "om_escalation_pct": 5, "depreciation_book_pct": 5.28, "depreciation_it_pct": 80, "tax_pct": 33.99, "discount_rate_pct": 12, "analysis_years": 5},
+  "yearly": {
+    "1": {"total_saving": 25.0, "om_cost": 2.85, "interest": 4.62, "principal": 6.72, "book_depreciation": 3.01, "tax": 0, "pat": 14.52, "net_cash_inflow": 22.15, "dscr": 0.25},
+    "2": {"total_saving": 25.0, "om_cost": 2.99, "interest": 3.53, "principal": 13.44, "book_depreciation": 2.85, "tax": 6.08, "pat": 9.55, "net_cash_inflow": 15.93, "dscr": 0.30},
+    "3": {"total_saving": 25.0, "om_cost": 3.14, "interest": 2.18, "principal": 13.44, "book_depreciation": 2.70, "tax": 6.49, "pat": 10.48, "net_cash_inflow": 15.36, "dscr": 0.45},
+    "4": {"total_saving": 25.0, "om_cost": 3.30, "interest": 0.84, "principal": 13.44, "book_depreciation": 2.56, "tax": 6.91, "pat": 11.40, "net_cash_inflow": 14.79, "dscr": 0.90},
+    "5": {"total_saving": 25.0, "om_cost": 3.46, "interest": 0.0, "book_depreciation": 2.42, "tax": 7.15, "pat": 11.97, "net_cash_inflow": 14.39, "dscr": null}
+  },
+  "sensitivity": {
+    "pessimistic": {"annual_savings": 23.75, "irr_pct": 8.42, "npv": -2.33, "roi_pct": 29},
+    "base": {"annual_savings": 25.0, "irr_pct": 10.8, "npv": 1.185, "roi_pct": 27},
+    "optimistic": {"annual_savings": 26.25, "irr_pct": 13.13, "npv": 4.69, "roi_pct": 26}
+  },
+  "conflicts": {
+    "payback_months": [30, 27],
+    "irr_text_vs_table": [97, 10.8],
+    "roi_text_vs_table": [100, 97],
+    "loan_tenure_years": [5, 4],
+    "net_saving_fuel_vs_total": [16.85, 25]
+  },
+  "report_errors_found_by_recomputing": {
+    "npv_rate": "section 4.3.3 says NPV at 12%, but printed flows give 1.18 at 10% and -1.73 at 12%",
+    "production_unit": "annual production 4500 printed in Kg; the savings only work in MT",
+    "savings_range": "Rs 525-750/MT x 4500 MT gives 23.6-33.8 lakh; the report does not derive 25.0 exactly",
+    "copy_paste": "summary table is named 'Replacement of Old and Inefficient motors'; annexure II lists a 50 HP motor",
+    "dscr_below_one": "average DSCR 0.47 appears only in annexure IV and looks wrong for this project"
+  }
+}

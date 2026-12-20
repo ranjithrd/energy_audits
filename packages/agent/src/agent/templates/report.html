@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ name }} — energy audit</title>
+<style>
+{{ font_faces | safe }}
+@page {
+  size: A4; margin: 22mm 18mm 20mm 18mm;
+  @top-left { content: "{{ name }} · Energy audit"; font: 600 8pt Nacelle, Helvetica, sans-serif; color: #111; }
+  @top-right { content: "{{ date }}"; font: 8pt Nacelle, Helvetica, sans-serif; color: #111; }
+  @bottom-right { content: counter(page) " / " counter(pages); font: 8pt Nacelle, Helvetica, sans-serif; }
+}
+@page :first { @top-left { content: none; } @top-right { content: none; } }
+* { box-sizing: border-box; }
+html { font: 9.5pt/1.45 Nacelle, "Helvetica Neue", Helvetica, Arial, sans-serif; color: #111; background: #fff; }
+body { margin: 0 auto; max-width: 180mm; }
+h1, h2, h3, p { margin: 0; }
+.mark { width: 9mm; height: 9mm; background: #e2231a; }
+.eyebrow { font-size: 8pt; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+.cover { padding-top: 6mm; }
+.cover h1 { font-size: 34pt; line-height: 1.02; font-weight: 600; letter-spacing: -.02em; margin: 10mm 0 3mm; }
+.rule { border-top: 1.5pt solid #111; }
+.hair { border-top: .5pt solid #cfccc4; }
+.headline { margin-top: 12mm; padding-top: 4mm; }
+.big { font-size: 30pt; font-weight: 600; letter-spacing: -.02em; }
+.big small { font-size: 13pt; font-weight: 400; letter-spacing: 0; }
+.figures { display: flex; gap: 0; margin-top: 5mm; }
+.figures > div { flex: 1; padding: 3mm 4mm 0 0; border-top: .5pt solid #cfccc4; }
+.figures .v { font-size: 13pt; font-weight: 600; }
+.figures .n { font-size: 8pt; }
+section { margin-top: 11mm; }
+h2 { font-size: 14pt; font-weight: 600; padding-top: 2.5mm; border-top: 1.5pt solid #111; margin-bottom: 4mm; }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-weight: 400; font-size: 8pt; padding: 1.5mm 2mm 1.5mm 0; border-bottom: .5pt solid #111; }
+td { padding: 1.8mm 2mm 1.8mm 0; border-bottom: .5pt solid #e3e0d9; vertical-align: top; }
+td.num, th.num { text-align: right; white-space: nowrap; }
+.badge { display: inline-block; font-size: 6.5pt; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; padding: .6mm 1.4mm; border: .6pt solid #111; white-space: nowrap; }
+.badge.calculated { background: #111; color: #fff; }
+.badge.estimated { color: #a35e0b; border-color: #a35e0b; }
+.badge.indicative { border-color: #111; }
+.legend td:first-child { width: 28mm; }
+.measure { margin-top: 9mm; }
+.measure-head { break-inside: avoid; break-after: avoid; }
+.measure h3 { font-size: 12pt; font-weight: 600; margin: 1mm 0 2mm; }
+.measure .num-row { display: flex; gap: 8mm; margin: 2mm 0 3mm; }
+.measure .num-row b { display: block; font-size: 11pt; }
+.sub { font-weight: 600; margin: 4mm 0 1.5mm; }
+.src { font-size: 7pt; font-weight: 600; padding: .3mm 1.2mm; white-space: nowrap; }
+.src-plant { background: #111; color: #fff; }
+.src-similar { background: #f3e3cc; color: #7a4608; }
+.src-other { border: .5pt solid #111; }
+.trace { font: 7pt/1.5 Menlo, monospace; background: #f6f5f1; padding: 2.5mm 3mm; margin-top: 2mm; }
+.trace div { break-inside: avoid; }
+.note { font-size: 8.5pt; }
+ul { margin: 1mm 0 0 4mm; padding: 0; }
+li { margin: .8mm 0; }
+.alt { font-size: 8.5pt; font-style: italic; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="mark"></div>
+  <h1>{{ name }}</h1>
+  <p class="eyebrow">Energy audit · {{ date }}</p>
+  {% if unit %}<p style="margin-top:2mm">{{ unit.sector | replace("_", " ") | capitalize }}{% if unit.cluster %} · {{ unit.cluster | replace("-", " ") }}{% endif %}</p>{% endif %}
+
+  <div class="headline rule">
+    <p class="eyebrow">Potential savings</p>
+    {% if totals.counted %}
+    <p class="big">{{ totals.savings | money }} <small>a year</small></p>
+    <div class="figures">
+      <div><p class="n">Investment</p><p class="v">{{ totals.investment | money if totals.investment else "Not priced" }}</p>
+        {% if totals.investment and totals.priced < totals.counted|length %}<p class="n">for {{ totals.priced }} of {{ totals.counted|length }} measures</p>{% endif %}</div>
+      <div><p class="n">Pays back in</p><p class="v">{{ totals.payback_years | years }}</p></div>
+      <div><p class="n">CO₂ avoided</p><p class="v">{{ "%.1f t/yr" % totals.co2 if totals.co2 else "—" }}</p></div>
+    </div>
+    {% else %}
+    <p style="margin-top:2mm">No measure could be costed with the data available. Each measure below says what data it needs.</p>
+    {% endif %}
+    <p class="note" style="margin-top:4mm">
+      {{ measures|length }} measure{{ "s" if measures|length != 1 }} found.
+      {% if totals.alternatives %}{{ totals.alternatives|length }} alternative{{ "s" if totals.alternatives|length != 1 }} on the same equipment {{ "are" if totals.alternatives|length != 1 else "is" }} not added twice. {% endif %}
+      {% if totals.need_data %}{{ totals.need_data|length }} need{{ "s" if totals.need_data|length == 1 }} more data before {{ "they" if totals.need_data|length != 1 else "it" }} can be costed.{% endif %}
+    </p>
+  </div>
+</div>
+
+<section>
+  <h2>Measures</h2>
+  <table>
+    <thead><tr><th>#</th><th>Measure</th><th></th><th class="num">Saves</th><th class="num">Costs</th><th class="num">Pays back in</th></tr></thead>
+    <tbody>
+    {% for m in measures %}
+      <tr>
+        <td>{{ "%02d" % loop.index }}</td>
+        <td>{{ m.title }}{% if m.title in totals.alternatives %}<br><span class="alt">Alternative, not in the total</span>{% endif %}</td>
+        <td><span class="badge {{ m.confidence }}">{{ confidence[m.confidence][0] if m.confidence else "" }}</span></td>
+        <td class="num">{{ (m.annual_savings_value | money) ~ "/yr" if m.annual_savings_value is not none else "—" }}</td>
+        <td class="num">{{ m.investment | money if m.investment is not none else "—" }}</td>
+        <td class="num">{{ m.payback_years | years }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section>
+  <h2>How to read this report</h2>
+  <p>Every figure comes from a calculator. Each input says where it came from: the plant's own data, a similar plant's project report, or a standard value. Nothing is estimated by hand.</p>
+  <table class="legend" style="margin-top:3mm">
+    {% for key, (label, meaning) in confidence.items() %}
+    <tr><td><span class="badge {{ key }}">{{ label }}</span></td><td>{{ meaning }}</td></tr>
+    {% endfor %}
+  </table>
+</section>
+
+{% for m in measures %}
+<div class="measure">
+  <div class="measure-head">
+    <div class="hair" style="padding-top:2mm"></div>
+    <p class="eyebrow">Measure {{ "%02d" % loop.index }} · <span class="badge {{ m.confidence }}">{{ confidence[m.confidence][0] if m.confidence else "" }}</span></p>
+    <h3>{{ m.title }}</h3>
+    {% if m.equipment %}<p class="note">On: {{ m.equipment }}</p>{% endif %}
+    {% if m.title in totals.alternatives %}<p class="alt">Alternative on the same equipment as a larger measure; not added to the total.</p>{% endif %}
+    {% if m.confidence != "indicative" %}
+    <div class="num-row">
+      <div>Saves<b>{{ m.annual_savings_value | money }}/yr</b></div>
+      <div>Costs<b>{{ m.investment | money if m.investment is not none else "Not priced" }}</b></div>
+      <div>Pays back in<b>{{ m.payback_years | years }}</b></div>
+      <div>CO₂ avoided<b>{{ "%.1f t/yr" % m.co2_savings_tonnes_per_year if m.co2_savings_tonnes_per_year is not none else "Not calculated" }}</b></div>
+    </div>
+    {% endif %}
+  </div>
+  <p>{{ m.description }}</p>
+  {% if precedents(m) %}<p style="margin-top:2mm">{{ precedents(m) }}</p>{% endif %}
+  {% if m.confidence != "indicative" and m.co2_savings_tonnes_per_year is none %}<p class="note" style="margin-top:2mm">CO₂ is not calculated: the CO₂ calculator needs a cited emission factor for this fuel, and none was found.</p>{% endif %}
+
+  {% if m.missing_inputs %}
+  <p class="sub">{{ "Data that would let us cost it" if m.confidence == "indicative" else "Confirm on site" }}</p>
+  <ul>{% for x in m.missing_inputs %}<li>{{ x }}</li>{% endfor %}</ul>
+  {% endif %}
+
+  {% for calc, sources, heading in [(m.calculation, m.input_sources, "How the saving was calculated"), (m.finance, {}, "Payback and returns")] if calc %}
+  <p class="sub">{{ heading }}</p>
+  <table>
+    <thead><tr><th>Input</th><th class="num">Value</th>{% if sources %}<th>From</th>{% endif %}</tr></thead>
+    {% for k, v in calc.inputs.items() if v is not none %}
+    <tr><td>{{ k | humanize }}</td><td class="num">{{ value(v, units.get(calc.calculator_name, {}).get(k, ""), calc.inputs) }}</td>
+      {% if sources %}{% set s = source(sources.get(k)) %}<td><span class="src {{ 'src-plant' if s == 'Plant data' else 'src-similar' if s == 'Similar plant' else 'src-other' }}">{{ s }}</span></td>{% endif %}</tr>
+    {% endfor %}
+    {% for k, v in calc.outputs.items() %}
+    <tr><td><b>{{ k | humanize }}</b></td><td class="num"><b>{{ k | output(v) }}</b></td>{% if sources %}<td></td>{% endif %}</tr>
+    {% endfor %}
+  </table>
+  <div class="trace">{% for line in calc.trace %}<div>{{ line }}</div>{% endfor %}</div>
+  {% endfor %}
+
+  {% if m.cited_cases %}
+  <p class="sub">Similar projects it draws on</p>
+  <ul>{% for c in m.cited_cases %}<li>{{ c.source_document or c.source_id }}{% if c.source_type == "web" %} ({{ c.source_id }}){% endif %}</li>{% endfor %}</ul>
+  {% endif %}
+</div>
+{% endfor %}
+
+{% if unit %}
+<section>
+  <h2>Plant data used</h2>
+  {% if unit.equipment %}
+  <table>
+    <thead><tr><th>Equipment</th><th class="num">Rating</th><th class="num">Hours</th><th class="num">Quantity</th></tr></thead>
+    {% for e in unit.equipment %}
+    <tr><td>{{ e.name }}</td><td class="num">{{ "%g kW" % e.nameplate_kw if e.nameplate_kw is not none else "—" }}</td>
+      <td class="num">{{ "{:,.0f} h/yr".format(e.operating_hours_per_year) if e.operating_hours_per_year is not none else "—" }}</td><td class="num">{{ e.quantity or 1 }}</td></tr>
+    {% endfor %}
+  </table>
+  {% endif %}
+  {% if unit.spot_readings %}
+  <p class="sub">Measurements and figures supplied</p>
+  <table>
+    {% for r in unit.spot_readings %}<tr><td>{{ r.parameter }}{% if r.equipment_name %} ({{ r.equipment_name }}){% endif %}</td><td class="num">{{ "{:,.4g}".format(r.value) }} {{ r.unit }}</td></tr>{% endfor %}
+  </table>
+  {% endif %}
+  {% if answers %}
+  <p class="sub">Answers given during the audit</p>
+  <ul>{% for a in answers %}<li>{{ a }}</li>{% endfor %}</ul>
+  {% endif %}
+</section>
+{% endif %}
+
+{% if report.notes %}
+<section>
+  <h2>Notes</h2>
+  <ul>{% for n in report.notes %}<li>{{ n | note }}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+
+</body>
+</html>

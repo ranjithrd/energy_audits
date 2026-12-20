@@ -1,0 +1,505 @@
+{
+ "unit": {
+  "unit_name": "Typical unit, batala-jalandhar-ludhiana-foundry-cluster",
+  "sector": "batala jalandhar ludhiana foundry",
+  "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "thermal system",
+    "type": "thermal_system",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 2000.0
+   },
+   {
+    "name": "motor, 6 kW",
+    "type": "motor",
+    "nameplate_kw": 6.0,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4500.0
+   },
+   {
+    "name": "motor, 7.5 kW",
+    "type": "motor",
+    "nameplate_kw": 7.5,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4500.0
+   },
+   {
+    "name": "motor, 11 kW",
+    "type": "motor",
+    "nameplate_kw": 11.0,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4500.0
+   },
+   {
+    "name": "motor",
+    "type": "motor",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 3600.0
+   },
+   {
+    "name": "fan",
+    "type": "fan",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 5000.0
+   }
+  ],
+  "operating_hours_per_year": 4500.0,
+  "spot_readings": [
+   {
+    "parameter": "price_coal_price",
+    "value": 15000.0,
+    "unit": "rs/tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "calorific_value_existing",
+    "value": 10500.0,
+    "unit": "Kcal/lit",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_efficiency",
+    "value": 80.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "price_coal_price_rs_per_kg",
+    "value": 15.0,
+    "unit": "rs/kg",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.0,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "report": {
+  "unit_name": "Typical unit, batala-jalandhar-ludhiana-foundry-cluster",
+  "measures": [
+   {
+    "title": "Efficient replacement of 11 kW motor (Eff1)",
+    "technology": "efficient_motor",
+    "calculator_name": "efficient_motor",
+    "description": "Replace the 11 kW standard motor running about 4,500 h/yr with an Eff1 motor. The 60% load is the upper end of the 40-60% under-loading range stated for the Jamnagar motors. The 91% and 94.3% efficiencies are the full-load values stated in the Jamnagar case. Savings scale linearly with load, so a lower measured load gives a proportionally lower saving. Measure this motor's load and nameplate efficiency before committing. No investment figure is available, so no payback is stated.",
+    "annual_savings_value": 5710.67320802209,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+      "text": "Replacement of under loaded motors with suitable rating energy efficient motors in hydraulic press\nCluster manual: jamnagar-brass-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Under loaded (40-60%) conventional motors on hydraulic press. Proposed: Energy efficient motor (Eff1) of suitable rating.\nFigures are for one unit: annual savings Rs 42,000, investment Rs 1.50 lakh, payback 3.57 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03519,
+      "calculator_name": "efficient_motor",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       59,
+       60,
+       68
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "efficient_motor",
+     "inputs": {
+      "rated_kw": 11.0,
+      "load_factor_pct": 60.0,
+      "baseline_efficiency_pct": 91.0,
+      "target_efficiency_pct": 94.3,
+      "operating_hours_per_year": 4500.0,
+      "energy_rate_per_kwh": 5.0
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 1142.134641604418,
+      "annual_cost_savings": 5710.67320802209
+     },
+     "trace": [
+      "Assume unchanged mechanical load and annual hours; rated_kw is shaft output, and efficiencies represent operation at the specified load.",
+      "shaft_kw = rated_kw * load_factor_pct / 100 = 11.0 * 60.0 / 100 = 6.6 kW",
+      "saved_kw = shaft_kw * (100 / baseline_efficiency_pct - 100 / target_efficiency_pct) = 6.6 * (100 / 91.0 - 100 / 94.3) = 0.2538076981343151 kW",
+      "annual_energy_savings_kwh = saved_kw * operating_hours_per_year = 0.2538076981343151 * 4500.0 = 1142.134641604418 kWh/year",
+      "annual_cost_savings = annual_energy_savings_kwh * energy_rate_per_kwh = 1142.134641604418 * 5.0 = 5710.67320802209 currency/year",
+      "Negative savings indicate increased electricity use and cost."
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "rated_kw": "unit:equipment[3].nameplate_kw",
+     "load_factor_pct": "case:manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+     "baseline_efficiency_pct": "case:manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+     "target_efficiency_pct": "case:manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+     "operating_hours_per_year": "unit:equipment[3].operating_hours_per_year",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Measured load of this 11 kW motor (borrowed 60%, upper end of the 40-60% range)",
+     "Nameplate efficiency of existing motor (borrowed 91% from Jamnagar case)",
+     "Eff1 efficiency at the operating load (borrowed 94.3% from Jamnagar case)",
+     "Investment cost for an Eff1 motor of this rating"
+    ],
+    "confidence": "estimated"
+   },
+   {
+    "title": "Efficient replacement of 7.5 kW motor (Eff1)",
+    "technology": "efficient_motor",
+    "calculator_name": "efficient_motor",
+    "description": "Replace the 7.5 kW standard motor running about 4,500 h/yr with an Eff1 motor. The 60% load is the upper end of the 40-60% under-loading range stated for the Jamnagar motors. The 91% and 94.3% efficiencies are the full-load values stated in the Jamnagar case. Savings scale linearly with load, so a lower measured load gives a proportionally lower saving. Measure this motor's load and nameplate efficiency before committing. No investment figure is available, so no payback is stated.",
+    "annual_savings_value": 3893.6408236514244,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+      "text": "Replacement of under loaded motors with suitable rating energy efficient motors in hydraulic press\nCluster manual: jamnagar-brass-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Under loaded (40-60%) conventional motors on hydraulic press. Proposed: Energy efficient motor (Eff1) of suitable rating.\nFigures are for one unit: annual savings Rs 42,000, investment Rs 1.50 lakh, payback 3.57 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03519,
+      "calculator_name": "efficient_motor",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       59,
+       60,
+       68
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "efficient_motor",
+     "inputs": {
+      "rated_kw": 7.5,
+      "load_factor_pct": 60.0,
+      "baseline_efficiency_pct": 91.0,
+      "target_efficiency_pct": 94.3,
+      "operating_hours_per_year": 4500.0,
+      "energy_rate_per_kwh": 5.0
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 778.7281647302849,
+      "annual_cost_savings": 3893.6408236514244
+     },
+     "trace": [
+      "Assume unchanged mechanical load and annual hours; rated_kw is shaft output, and efficiencies represent operation at the specified load.",
+      "shaft_kw = rated_kw * load_factor_pct / 100 = 7.5 * 60.0 / 100 = 4.5 kW",
+      "saved_kw = shaft_kw * (100 / baseline_efficiency_pct - 100 / target_efficiency_pct) = 4.5 * (100 / 91.0 - 100 / 94.3) = 0.17305070327339664 kW",
+      "annual_energy_savings_kwh = saved_kw * operating_hours_per_year = 0.17305070327339664 * 4500.0 = 778.7281647302849 kWh/year",
+      "annual_cost_savings = annual_energy_savings_kwh * energy_rate_per_kwh = 778.7281647302849 * 5.0 = 3893.6408236514244 currency/year",
+      "Negative savings indicate increased electricity use and cost."
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "rated_kw": "unit:equipment[2].nameplate_kw",
+     "load_factor_pct": "case:manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+     "baseline_efficiency_pct": "case:manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+     "target_efficiency_pct": "case:manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+     "operating_hours_per_year": "unit:equipment[2].operating_hours_per_year",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Measured load of this 7.5 kW motor (borrowed 60%, upper end of the 40-60% range)",
+     "Nameplate efficiency of existing motor (borrowed 91% from Jamnagar case)",
+     "Eff1 efficiency at the operating load (borrowed 94.3% from Jamnagar case)",
+     "Investment cost for an Eff1 motor of this rating"
+    ],
+    "confidence": "estimated"
+   },
+   {
+    "title": "Efficient replacement of 6 kW motor (Eff1)",
+    "technology": "efficient_motor",
+    "calculator_name": "efficient_motor",
+    "description": "Replace the 6 kW standard motor running about 4,500 h/yr with an Eff1 motor. The 60% load is the upper end of the 40-60% under-loading range stated for the Jamnagar motors. The 91% existing and 94.3% Eff1 efficiencies are the full-load values stated in the Jamnagar case. Savings scale linearly with load, so if the measured load is lower (down to 40%), the saving is proportionally lower. Measure this motor's load and nameplate efficiency before committing. No investment figure for this rating is available, so no payback is stated.",
+    "annual_savings_value": 3114.912658921139,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+      "text": "Replacement of under loaded motors with suitable rating energy efficient motors in hydraulic press\nCluster manual: jamnagar-brass-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Under loaded (40-60%) conventional motors on hydraulic press. Proposed: Energy efficient motor (Eff1) of suitable rating.\nFigures are for one unit: annual savings Rs 42,000, investment Rs 1.50 lakh, payback 3.57 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03519,
+      "calculator_name": "efficient_motor",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       59,
+       60,
+       68
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "efficient_motor",
+     "inputs": {
+      "rated_kw": 6.0,
+      "load_factor_pct": 60.0,
+      "baseline_efficiency_pct": 91.0,
+      "target_efficiency_pct": 94.3,
+      "operating_hours_per_year": 4500.0,
+      "energy_rate_per_kwh": 5.0
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 622.9825317842278,
+      "annual_cost_savings": 3114.912658921139
+     },
+     "trace": [
+      "Assume unchanged mechanical load and annual hours; rated_kw is shaft output, and efficiencies represent operation at the specified load.",
+      "shaft_kw = rated_kw * load_factor_pct / 100 = 6.0 * 60.0 / 100 = 3.5999999999999996 kW",
+      "saved_kw = shaft_kw * (100 / baseline_efficiency_pct - 100 / target_efficiency_pct) = 3.5999999999999996 * (100 / 91.0 - 100 / 94.3) = 0.1384405626187173 kW",
+      "annual_energy_savings_kwh = saved_kw * operating_hours_per_year = 0.1384405626187173 * 4500.0 = 622.9825317842278 kWh/year",
+      "annual_cost_savings = annual_energy_savings_kwh * energy_rate_per_kwh = 622.9825317842278 * 5.0 = 3114.912658921139 currency/year",
+      "Negative savings indicate increased electricity use and cost."
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "rated_kw": "unit:equipment[1].nameplate_kw",
+     "load_factor_pct": "case:manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+     "baseline_efficiency_pct": "case:manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+     "target_efficiency_pct": "case:manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+     "operating_hours_per_year": "unit:equipment[1].operating_hours_per_year",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Measured load of this 6 kW motor (borrowed 60%, upper end of the 40-60% range)",
+     "Nameplate efficiency of existing motor (borrowed 91% from Jamnagar case)",
+     "Eff1 efficiency at the operating load (borrowed 94.3% from Jamnagar case)",
+     "Investment cost for an Eff1 motor of this rating"
+    ],
+    "confidence": "estimated"
+   },
+   {
+    "title": "Combustion (excess air / flue gas O2) optimisation on coal-fired thermal system",
+    "technology": "boiler_thermal",
+    "calculator_name": null,
+    "description": "The thermal system runs about 2,000 h/yr on coal at a stated efficiency of 80%. Installing an O2 sensor with a combustion control loop, or tuning excess air, can lift efficiency and cut coal burn. The precedent reports a boiler improving from 61.1% to 70% with O2 control. The unit's 80% baseline leaves less headroom, so the realistic gain is smaller. Coal price is Rs 15/kg (spot). Annual coal consumption is not recorded, so the saving cannot be calculated yet.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-muzaffarnagar-paper-cluster-01-boiler-efficiency-improvement-flue-gas-o",
+      "text": "Boiler Efficiency Improvement (flue gas oxygen control)\nCluster manual: muzaffarnagar-paper-cluster. Family: boiler_thermal (calculator boiler_combustion). Existing: Boiler running with flue gas O2 about 13%, efficiency 61.1%. Proposed: Flue gas oxygen controller (O2 sensor with PID) with combustion control loop, O2 5-7%, efficiency 70%.\nFigures are for one unit: annual savings Rs 44.69 lakh, investment Rs 30.25 lakh, payback 0.68 years.\nInputs: number of units 29 units; installed capacity 542700 MTPA; total energy consumption 102645 MTOE; cumulative power generation capacity 68.3 MW; specific electricity consumption 550 kWh/MT; specific fuel consumption 10.13 GJ/MT; electricity tariff 3 Rs/kWh; coal price 2770 Rs/MT",
+      "source_id": "manual-muzaffarnagar-paper-cluster-01-boiler-efficiency-improvement-flue-gas-o",
+      "source_type": "manual",
+      "cluster": "muzaffarnagar-paper-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03279,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Muzaffarnagar_paper_cluster/Muzaffarnagar_Paper.pdf",
+      "source_pages": [
+       47,
+       48,
+       49,
+       90,
+       91,
+       97
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Annual coal consumption (kg/yr or tonnes/yr) for the thermal system",
+     "Measured flue gas O2 % and stack temperature",
+     "Confirm coal calorific value (spot reading is 10,500 kcal/lit, which is inconsistent with coal units)",
+     "Measured efficiency basis (80% is stated; confirm by test)",
+     "Investment for O2 sensor and control loop"
+    ],
+    "confidence": "indicative"
+   },
+   {
+    "title": "Fan flow control (VFD or damper-to-speed) on 5,000 h/yr fan",
+    "technology": "fan_blower",
+    "calculator_name": null,
+    "description": "The fan runs about 5,000 h/yr, the longest of any equipment on the unit. If its flow is throttled by dampers or it runs at full speed when demand is lower, a VFD or speed match can cut power sharply under the affinity laws. Precedents show fan-efficiency and flow-control measures paying back in about 1 to 1.5 years. The fan's rating and flow profile are not recorded, so no saving can be calculated.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-27-energy-efficient-radial-fans-in-stenter",
+      "text": "Energy efficient radial fans in stenter\nCluster manual: pali-textile-cluster. Family: fan_blower (calculator pump_fan_affinity). Existing: Axial fans with 70 percent efficiency. Proposed: Radial fans with 80 percent efficiency.\nFigures are for one unit: annual savings Rs 2.07 lakh, investment Rs 3.00 lakh, payback 1.45 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-27-energy-efficient-radial-fans-in-stenter",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "fan_blower",
+      "score": 0.03016,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       133,
+       165
+      ]
+     },
+     {
+      "chunk_id": "manual-surat-textile-cluster-08-online-flue-gas-oxygen-monitoring-with-f",
+      "text": "Online flue gas oxygen monitoring with FD fan integration\nCluster manual: surat-textile-cluster. Family: fan_blower (calculator pump_fan_affinity). Existing: Excess air not monitored; manual air control in boilers. Proposed: Online oxygen analyzer controlling ID/FD fan speed.\nFigures are for one unit: annual savings Rs 5.47 lakh, investment Rs 5.00 lakh, payback 1.00 years.\nInputs: units in cluster 400 units; average production capacity 280 lakh meters per day; electricity tariff 5.6 rs; natural gas price 11.5 rs; lignite price 2500 rs; imported coal price 3500 rs; biomass price 3500 rs; total electricity consumption 725.7 GWh",
+      "source_id": "manual-surat-textile-cluster-08-online-flue-gas-oxygen-monitoring-with-f",
+      "source_type": "manual",
+      "cluster": "surat-textile-cluster",
+      "technology": "fan_blower",
+      "score": 0.03101,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Surat_textile_cluster/Surat_textile_cluster.pdf",
+      "source_pages": [
+       67,
+       68,
+       85,
+       86,
+       87
+      ]
+     },
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-12-installation-of-timers-in-cooling-towers",
+      "text": "Installation of timers in cooling towers\nCluster manual: jamnagar-brass-cluster. Family: fan_blower (calculator pump_fan_affinity). Existing: Cooling tower fans operating continuously irrespective of water temperature. Proposed: Timers switching cooling tower fans on/off based on water temperature.\nFigures are for one unit: annual savings Rs 15,000, investment Rs 10,000, payback 0.67 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-12-installation-of-timers-in-cooling-towers",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "fan_blower",
+      "score": 0.03619,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       61,
+       62,
+       69
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Fan motor rating (kW) and measured input power",
+     "Current flow % and required flow % (or damper position profile)",
+     "Whether flow is throttled by dampers or the fan runs continuously",
+     "Operating hours and duty profile",
+     "Investment quote for VFD or fan retrofit"
+    ],
+    "confidence": "indicative"
+   },
+   {
+    "title": "Survey and rating of unlabelled 3,600 h/yr motor",
+    "technology": "efficient_motor",
+    "calculator_name": null,
+    "description": "A motor on the equipment list has no rating recorded but runs 3,600 h/yr. Once its kW rating and load are measured, it can be assessed for Eff1 replacement or right-sizing, using the same method as the 6, 7.5 and 11 kW motors. Precedents show under-loaded motors are a common saving, with payback around 3.6 years. The saving cannot be calculated until the rating is known.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+      "text": "Replacement of under loaded motors with suitable rating energy efficient motors in hydraulic press\nCluster manual: jamnagar-brass-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Under loaded (40-60%) conventional motors on hydraulic press. Proposed: Energy efficient motor (Eff1) of suitable rating.\nFigures are for one unit: annual savings Rs 42,000, investment Rs 1.50 lakh, payback 3.57 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03519,
+      "calculator_name": "efficient_motor",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       59,
+       60,
+       68
+      ]
+     },
+     {
+      "chunk_id": "manual-bangalore-machine-tools-cluster-06-replacement-of-old-inefficient-motors-wi",
+      "text": "Replacement of old, inefficient motors with energy efficient motors\nCluster manual: bangalore-machine-tools-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Old standard efficiency motors (60-80% efficiency, low loading). Proposed: Energy efficient (Eff-1) motors.\nFigures are cluster-wide or unstated: annual savings Rs 48,000, investment Rs 1.20 lakh, payback 2.50 years.\nInputs: units studied 30 Nos.; annual electrical energy 2.26791e+07 kWh/year; annual total energy 85196 GJ/Year; annual diesel consumption 99376 Lt/Year; electricity tariff average 4.57 rs; energy cost share of production cost 5 %; plant load factor 55 %; contract demand 100 kVA",
+      "source_id": "manual-bangalore-machine-tools-cluster-06-replacement-of-old-inefficient-motors-wi",
+      "source_type": "manual",
+      "cluster": "bangalore-machine-tools-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03041,
+      "calculator_name": "efficient_motor",
+      "source_document": "Bangalore_machine_tool_cluster/Bangalore_machine_tools_pcra.pdf",
+      "source_pages": [
+       54,
+       55,
+       98
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Nameplate kW rating of the motor",
+     "Measured input kW and load factor",
+     "Existing motor efficiency (nameplate or test)"
+    ],
+    "confidence": "indicative"
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: the energy_bills list is empty, so no actual consumption or spend can be checked against the calculated figures. The coal calorific value spot reading (10,500 kcal/lit) uses a liquid unit for coal and needs correcting. The tariff is a single flat rate of Rs 5/kWh with no time-of-day slabs or power-factor incentive. The motor savings are small (about Rs 2.9k to 5.2k per motor per year) and should be read as indicative until the load factors are measured.",
+   "Review response on motor measures: the reviewer is right that the 55% plant-wide load factor should not be used for these motors, and it has been removed. The 91% and 94.3% efficiencies are not missing from the Jamnagar case. They are stated in its inputs as the existing motor's rated full-load efficiency (91%) and the Eff1 motor's full-load efficiency (94.3%), page 59. The case's own load is given as 40-60% under-loading. The calculator rejected 40% because that number is not in the case inputs, so the 60% upper end is used, and the lower end is described as a sensitivity. The motor measures are still borrowed inputs (load, and efficiencies at the operating load) and must be confirmed on site. [manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-]",
+   "Reviewer flagged (the agent then revised): Efficient replacement of 6 kW motor (Eff1): The 55% load factor is taken from the Bangalore case's plant-level load factor, which describes the whole plant, not this motor's loading. The baseline (91%) and target (94.3%) efficiencies are taken from the Jamnagar case, which concerns under-loaded conventional motors on hydraulic presses, and that case text does not state these efficiency values. Both inputs come from equipment and contexts that differ from this unit, and the saving scales directly with the load factor, so an error here moves the result well beyond 10%. Fix: Use this motor's own loading. If the unit has no measured load, take the load from a metered or spot reading on this motor, or state it as an assumption and run a sensitivity range. Source the baseline and target efficiencies from the nameplate of the existing motor and from the Eff1 standard for a 6 kW motor at the operating load, not from the Jamnagar hydraulic-press case. Cite the actual values, since the case does not state them.",
+   "Reviewer flagged (the agent then revised): Efficient replacement of 7.5 kW motor (Eff1): Same issue as the 6 kW measure: the 55% load factor is a plant-wide figure from the Bangalore case, and the 91%/94.3% efficiencies come from the Jamnagar hydraulic-press case, which does not state those values. The saving depends directly on both, so the result is not supported for this motor. Fix: Replace the load factor with this motor's measured or metered loading, and source the baseline and Eff1 efficiencies for a 7.5 kW motor from the nameplate and the efficiency standard at that load. Record the source of each value.",
+   "Reviewer flagged (the agent then revised): Efficient replacement of 11 kW motor (Eff1): Same issue as the other motor measures: the 55% plant load factor and the 91%/94.3% efficiencies are borrowed from the Bangalore and Jamnagar cases, which concern different plants and equipment. The Jamnagar efficiencies are not stated in that case, and the saving scales with both values. Fix: Use this motor's measured loading and nameplate-based efficiencies for an 11 kW motor, sourced from the equipment itself or an efficiency standard, with citations for each value."
+  ]
+ }
+}

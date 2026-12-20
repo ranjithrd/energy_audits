@@ -1,0 +1,805 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-cost-reduction-with-infrared-thermometer-batala-jlndr-ludh-fdry-cluster",
+  "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+  "technology": "monitoring_control",
+  "calculator_name": "percentage_saving",
+  "baseline_fields": {
+   "raw_material_per_day": 8.32,
+   "electricity_consumption_existing": 5990.4,
+   "raw_material_rejection_per_day": 0.32,
+   "electricity_cost_per_day_existing": 29952.0,
+   "output_per_day": 8.0,
+   "annual_production": 2000.0,
+   "annual_production_cost_existing": 74.88,
+   "specific_electricity_arc_induction": 0.72
+  },
+  "formula": "annual_production_cost_existing = electricity_cost_per_day_existing * operating_days / 100000\nannual_production_cost_proposed = electricity_cost_per_day_proposed * operating_days / 100000\nannual_savings = (electricity_cost_per_day_existing - electricity_cost_per_day_proposed) * operating_days / 100000",
+  "annual_savings_value": 50000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 46000.0,
+  "payback_years": 0.92,
+  "irr": 0.8709,
+  "npv": 141000.0,
+  "co2_savings_tonnes_per_year": 8.1,
+  "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/Energy_cost_reduction_with_infrared_thermometer_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+  "source_page": 10,
+  "measure_title": "Installation of online infrared thermometer for melting furnaces in foundry units (Batala, Jalandhar, Ludhiana)",
+  "energy_source": "electricity",
+  "roi": 0.2856,
+  "dscr": 4.53,
+  "annual_energy_savings_value": 10000.0,
+  "annual_energy_savings_unit": "kWh/Year",
+  "inputs": [
+   {
+    "name": "raw_material_per_day",
+    "value": 8.32,
+    "unit": "Tonne / Day",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Raw Material Tonne / Day 8.32",
+    "value_max": null
+   },
+   {
+    "name": "electricity_consumption_existing",
+    "value": 5990.4,
+    "unit": "kWh/Day",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Electricity Consumption kWh/Day 5990.4",
+    "value_max": null
+   },
+   {
+    "name": "raw_material_rejection_per_day",
+    "value": 0.32,
+    "unit": "Kg/Day",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Raw Material rejection Kg/Day 0.32",
+    "value_max": null
+   },
+   {
+    "name": "electricity_cost_per_day_existing",
+    "value": 29952.0,
+    "unit": "`/ Day",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Cost per batch (Electricity @ ` 5/kWh) `/ Day 29952",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff",
+    "value": 5.0,
+    "unit": "`/kWh",
+    "role": "price",
+    "page": 18,
+    "quote": "Cost per batch (Electricity @ ` 5/kWh)",
+    "value_max": null
+   },
+   {
+    "name": "output_per_day",
+    "value": 8.0,
+    "unit": "Tonne / Day",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Output per batch Tonne / Day 8",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 250.0,
+    "unit": "Days",
+    "role": "operating",
+    "page": 18,
+    "quote": "No. of operating days Days 250",
+    "value_max": null
+   },
+   {
+    "name": "annual_production",
+    "value": 2000.0,
+    "unit": "Tonne/ year",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Annual Production Tonne/ year 2000",
+    "value_max": null
+   },
+   {
+    "name": "annual_production_cost_existing",
+    "value": 74.88,
+    "unit": "`( in lakh)/ year",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Annual Production Cost `( in lakh)/ year 74.88",
+    "value_max": null
+   },
+   {
+    "name": "electricity_consumption_proposed",
+    "value": 5948.8,
+    "unit": "kWh/Day",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Electricity Consumption kWh/Day 5990.4 5948.8",
+    "value_max": null
+   },
+   {
+    "name": "electricity_cost_per_day_proposed",
+    "value": 29752.0,
+    "unit": "`/ Day",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Cost per batch (Electricity @ ` 5/kWh) `/ Day 29952 29752",
+    "value_max": null
+   },
+   {
+    "name": "annual_production_cost_proposed",
+    "value": 74.38,
+    "unit": "`( in lakh)/ year",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Annual Production Cost `( in lakh)/ year 74.88 74.38",
+    "value_max": null
+   },
+   {
+    "name": "specific_electricity_arc_induction",
+    "value": 0.72,
+    "unit": "kWh",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Arc/ Induction Furnace Electricity 0.72 kWh",
+    "value_max": null
+   },
+   {
+    "name": "energy_reduction_per_tonne_molten",
+    "value": 5.0,
+    "unit": "kWh /ton of molten metal",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Reduction in energy consumption of about 5 kWh /ton of molten metal is achieved.",
+    "value_max": null
+   },
+   {
+    "name": "operating_shifts_hours",
+    "value": 1.0,
+    "unit": "No. / Hours",
+    "role": "operating",
+    "page": 29,
+    "quote": "No. of Shifts/ Hours 1/8",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_shift",
+    "value": 8.0,
+    "unit": "Hours",
+    "role": "operating",
+    "page": 29,
+    "quote": "No. of Shifts/ Hours 1/8",
+    "value_max": null
+   },
+   {
+    "name": "process_downtime",
+    "value": 5.0,
+    "unit": "Days",
+    "role": "other",
+    "page": 21,
+    "quote": "the process will be effected for a period of 5 days",
+    "value_max": null
+   },
+   {
+    "name": "equipment_life",
+    "value": 5.0,
+    "unit": "years",
+    "role": "other",
+    "page": 21,
+    "quote": "Life of the proposed Infrared Thermometer will be around 5 to 10 years",
+    "value_max": null
+   },
+   {
+    "name": "equipment_cost",
+    "value": 25000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Equipment cost 25000",
+    "value_max": null
+   },
+   {
+    "name": "taxes_12_5_pct",
+    "value": 3125.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Taxes @ 12.5% 3125",
+    "value_max": null
+   },
+   {
+    "name": "civil_works",
+    "value": 3000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Civil Works 3000",
+    "value_max": null
+   },
+   {
+    "name": "erection_commissioning",
+    "value": 5000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Erection & Commissioning 5000",
+    "value_max": null
+   },
+   {
+    "name": "other_cost",
+    "value": 10000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Other cost 10000",
+    "value_max": null
+   },
+   {
+    "name": "total_project_cost",
+    "value": 46125.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Total Cost 46125",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "Remaining 75% cost of the proposed project will be borrowed from bank",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Interest Rate %age 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 29,
+    "quote": "Loan Tenure Years 5.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 29,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "O & M Costs % on Plant & Equip 4.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Annual Escalation %age 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The Net present value of the investment at 10% works out to be 1.41 Lakhs.",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 24,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "annual_production_cost_existing",
+    "expression": "electricity_cost_per_day_existing * operating_days / 100000",
+    "stated_result": 74.88,
+    "unit": "lakh/year",
+    "page": 18
+   },
+   {
+    "output": "annual_production_cost_proposed",
+    "expression": "electricity_cost_per_day_proposed * operating_days / 100000",
+    "stated_result": 74.38,
+    "unit": "lakh/year",
+    "page": 22
+   },
+   {
+    "output": "annual_savings",
+    "expression": "(electricity_cost_per_day_existing - electricity_cost_per_day_proposed) * operating_days / 100000",
+    "stated_result": 0.5,
+    "unit": "lakh/year",
+    "page": 22
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 1497600.0,
+   "s1_annual_after": 1487200.0,
+   "s1_price_per_unit": 5.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-cost-reduction-with-infrared-thermometer-batala-jlndr-ludh-fdry-cluster",
+  "sector": "batala jalandhar ludhiana foundry",
+  "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "raw_material_per_day",
+    "value": 8.32,
+    "unit": "Tonne / Day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_consumption_existing",
+    "value": 5990.4,
+    "unit": "kWh/Day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "raw_material_rejection_per_day",
+    "value": 0.32,
+    "unit": "Kg/Day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_cost_per_day_existing",
+    "value": 29952.0,
+    "unit": "`/ Day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_tariff",
+    "value": 5.0,
+    "unit": "`/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "output_per_day",
+    "value": 8.0,
+    "unit": "Tonne / Day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 250.0,
+    "unit": "Days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_production",
+    "value": 2000.0,
+    "unit": "Tonne/ year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_production_cost_existing",
+    "value": 74.88,
+    "unit": "`( in lakh)/ year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "specific_electricity_arc_induction",
+    "value": 0.72,
+    "unit": "kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_shifts_hours",
+    "value": 1.0,
+    "unit": "No. / Hours",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_shift",
+    "value": 8.0,
+    "unit": "Hours",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.0,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-cost-reduction-with-infrared-thermometer-batala-jlndr-ludh-fdry-cluster",
+  "measures": [
+   {
+    "title": "Infrared thermometer based melt temperature control and superheat reduction",
+    "technology": "monitoring_control",
+    "calculator_name": null,
+    "description": "The unit melts about 8 t/day (unit:spot_readings output_per_day 8.0; operating_days 250) at about 720 kWh per tonne of raw material (unit:spot_readings electricity_consumption_existing 5990.4 kWh/day over raw_material_per_day 8.32 t, matching specific_electricity_arc_induction 0.72 kWh/kg). Melt temperature is currently not measured with a calibrated instrument, so holding and superheat margins are likely overshot. An infrared thermometer for spot temperature checks, with a melt-temperature set point and a pouring-temperature procedure, cuts superheat and holding energy. Precedents show temperature-measurement and control retrofits in brass melting, but none states a kWh saving for an electric melter, so no saving is stated. Confirm the percentage on site before costing.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-06-induction-furnace-for-brass-750kg-jagadhri-cluster",
+      "text": "Induction Furnace for Brass Melting (750 kg Capacity)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: induction_furnace (calculator specific_energy_reduction). Energy source: electricity.\nAnnual savings Rs 16.12 lakh, energy saved 150 tonne/year, investment Rs 19.85 lakh, payback 1.23 years.\nInputs: pit capacity kg batch 600 kg/batch; brass melted pit kg batch 600 kg/batch; coke per batch kg 80 kg/batch; pit melting temperature 1021 oC; pit flue gas temperature 500 oC; pit unburnt fuel kg batch 20 kg/batch; pit furnace efficiency ahuja 11.4 %; coke annual ahuja 96 tonne/annum",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-06-induction-furnace-for-brass-750kg-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "induction_furnace",
+      "score": 0.032,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/06_Induction_furnace_for_brass_750kg_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       17,
+       19,
+       28,
+       29,
+       31,
+       34,
+       37,
+       38
+      ]
+     },
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-02-installation-of-air-fuel-control-system-",
+      "text": "Installation of air-fuel control system in conventional reheating furnace\nCluster manual: jamnagar-brass-cluster. Family: monitoring_control (calculator percentage_saving). Existing: Conventional oil fired reheating furnace without air-fuel ratio control. Proposed: Air-fuel ratio controllers (Ratiotrol model 7052-0).\nFigures are for one unit: annual savings Rs 84,000, investment Rs 30,000, payback 0.34 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-02-installation-of-air-fuel-control-system-",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "monitoring_control",
+      "score": 0.0319,
+      "calculator_name": "percentage_saving",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       45,
+       46,
+       67
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Melt temperature readings over several heats (IR thermometer or pyrometer log) against the specification pouring temperature",
+     "Holding time and power draw per heat, from the furnace power logger or energy meter",
+     "Heats per day and kg per heat (to convert kWh per heat to annual kWh)",
+     "Instrument cost and the tariff (unit:tariffs[0].energy_rate_per_kwh = 5.0 Rs/kWh)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Power factor correction with capacitor bank or APFC panel",
+    "technology": "power_factor",
+    "calculator_name": null,
+    "description": "The unit's power factor is not recorded (no bill or PF reading in the unit data), and tariffs[0].power_factor_incentive is false. Electric melting at a low PF draws reactive current that raises kVA demand and losses. Correcting PF to about 0.99 with capacitors or an APFC panel can cut demand charges and losses, and a PF incentive may apply if the discom offers one. The precedent that states a rebate (Pali, PF 0.95 to 0.995, 4.5% maximum rebate on the bill) cannot be transferred directly, because the unit's bill is Rs 74.88 lakh/yr (unit:spot_readings annual_production_cost_existing) but its PF and tariff structure are unknown.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-01-power-factor-improvement-with-capacitors",
+      "text": "Power factor improvement with capacitors\nCluster manual: pali-textile-cluster. Family: power_factor (calculator bill_based_checks). Existing: PF maintained around 0.95 in Mandia Road Industrial Area. Proposed: Capacitor bank (45 KVAR) to raise PF from 0.95 to 0.995.\nFigures are for one unit: annual savings Rs 1.62 lakh, investment Rs 1.00 lakh, payback 0.62 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-01-power-factor-improvement-with-capacitors",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "power_factor",
+      "score": 0.03151,
+      "calculator_name": "bill_based_checks",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       80,
+       81,
+       163
+      ]
+     },
+     {
+      "chunk_id": "dpr-jodhpur-lime-kiln-cluster-01-energy-cost-reduction-with-power-factor-correction-jodhpur-cluster",
+      "text": "Power factor improvement by installation of 15 kVAr capacitor bank (APFC) in a Jodhpur limestone unit\nCluster: jodhpur-lime-kiln-cluster. Family: power_factor (calculator bill_based_checks). Energy source: electricity.\nAnnual savings Rs 6,000, energy saved n/a, investment Rs 10,500, payback 1.75 years.\nInputs: connected load 50 KW; power factor 0.9 ratio; power factor proposed 0.99 ratio; kva requirement 55.5 KVA; kva requirement proposed 50.5 KVA; additional kvar 15 KVAr; proposed saving 6000 Rs/Year; project cost 10500 Rs",
+      "source_id": "dpr-jodhpur-lime-kiln-cluster-01-energy-cost-reduction-with-power-factor-correction-jodhpur-cluster",
+      "source_type": "dpr",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "power_factor",
+      "score": 0.03279,
+      "calculator_name": "bill_based_checks",
+      "source_document": "Jodhpur_lime_kiln_cluster/01_Energy_cost_reduction_with_power_factor_correction_Jodhpur_cluster.pdf",
+      "source_pages": [
+       9,
+       24,
+       25,
+       27,
+       29
+      ]
+     },
+     {
+      "chunk_id": "manual-bangalore-machine-tools-cluster-21-power-factor-improvement-and-installatio",
+      "text": "Power factor improvement and installation of APFC panel\nCluster manual: bangalore-machine-tools-cluster. Family: power_factor (calculator bill_based_checks). Existing: Power factor about 0.73 at main incomer. Proposed: 20 kVAr capacitor bank / APFC panel.\nFigures are for one unit: annual savings Rs 18,000, investment Rs 11,000, payback 0.61 years.\nInputs: units studied 30 Nos.; annual electrical energy 2.26791e+07 kWh/year; annual total energy 85196 GJ/Year; annual diesel consumption 99376 Lt/Year; electricity tariff average 4.57 rs; energy cost share of production cost 5 %; plant load factor 55 %; contract demand 100 kVA",
+      "source_id": "manual-bangalore-machine-tools-cluster-21-power-factor-improvement-and-installatio",
+      "source_type": "manual",
+      "cluster": "bangalore-machine-tools-cluster",
+      "technology": "power_factor",
+      "score": 0.03126,
+      "calculator_name": "bill_based_checks",
+      "source_document": "Bangalore_machine_tool_cluster/Bangalore_machine_tools_pcra.pdf",
+      "source_pages": [
+       73,
+       100
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Monthly electricity bills showing kWh, kVA demand and PF or PF penalty/rebate lines",
+     "Measured PF at the main incomer during melting and idle periods",
+     "Contract demand (kVA) and the discom's PF incentive or penalty rule",
+     "Capacitor bank quote (kVAr and cost)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Furnace and ladle insulation, lid and refractory heat-loss reduction",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "Melting and holding furnace shells, lids and ladles lose heat continuously. Improving refractory lining, fitting lids and insulating ladles and launders cuts the energy needed per tonne. The corpus precedent is for a coal-fired pit (Jamnagar, surface 110 C, 11% to 12.2% efficiency), so it shows the method but not an electric figure. Surface temperatures and the electrical heat-loss basis for this unit are needed before costing.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-05-improving-the-insulation-of-coal-fired-b",
+      "text": "Improving the insulation of coal fired brass melting furnace\nCluster manual: jamnagar-brass-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Coal fired pit melting furnace with existing insulation. Proposed: Suitable refractory lining and insulation system for melting furnace.\nFigures are for one unit: annual savings Rs 1.02 lakh, investment Rs 30,000, payback 0.30 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-05-improving-the-insulation-of-coal-fired-b",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "insulation",
+      "score": 0.03903,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       51,
+       52,
+       68
+      ]
+     },
+     {
+      "chunk_id": "manual-bangalore-machine-tools-cluster-12-improvement-of-furnace-insulation-cerami",
+      "text": "Improvement of furnace insulation (ceramic coating)\nCluster manual: bangalore-machine-tools-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Furnace outer surface at about 100 C. Proposed: Ceramic coating on inside surface of furnace.\nFigures are for one unit: annual savings Rs 1.89 lakh, investment Rs 61,000, payback 0.32 years.\nInputs: units studied 30 Nos.; annual electrical energy 2.26791e+07 kWh/year; annual total energy 85196 GJ/Year; annual diesel consumption 99376 Lt/Year; electricity tariff average 4.57 rs; energy cost share of production cost 5 %; plant load factor 55 %; contract demand 100 kVA",
+      "source_id": "manual-bangalore-machine-tools-cluster-12-improvement-of-furnace-insulation-cerami",
+      "source_type": "manual",
+      "cluster": "bangalore-machine-tools-cluster",
+      "technology": "insulation",
+      "score": 0.03055,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Bangalore_machine_tool_cluster/Bangalore_machine_tools_pcra.pdf",
+      "source_pages": [
+       60,
+       61,
+       98
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Surface temperature readings of the melting furnace shell, lid and ladles (IR thermometer)",
+     "Furnace refractory thickness and lining condition, and lid usage",
+     "Melting energy per heat (kWh) and the furnace's rated power",
+     "Refractory and lid quote (Rs)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Rooftop solar PV for the foundry's daytime load",
+    "technology": "solar_renewable",
+    "calculator_name": null,
+    "description": "The unit buys about 1.50 GWh/yr of grid power at Rs 5/kWh (unit:tariffs[0].energy_rate_per_kwh 5.0; unit:spot_readings electricity_consumption_existing 5990.4 kWh/day over 250 days). A rooftop PV system on the factory shed would offset part of the daytime melting load at no fuel cost. Precedents in the corpus name PV and solar hot-water measures, but they give no stated savings for a foundry or per kWp, so the saving is not quantified here. Roof area, the shift pattern and the net-metering rule are needed.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-sundergarh-secondary-steel-cluster-09-installation-of-solar-photovoltaic-syste",
+      "text": "Installation of solar photovoltaic system in pellet plants\nCluster manual: sundergarh-secondary-steel-cluster. Family: solar_renewable (calculator solar_water_heating). Existing: grid electricity. Proposed: solar photovoltaic (SPV) system.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of industries 87 industries; total energy consumption 1.85 mtoe; total co2 emissions 8.46 mtCO2; dri sponge iron production 2.5 mt; pig iron production 0.9 mt; eif production 1 mt; srrm production 0.5 mt; ferro alloy production 0.014 mt",
+      "source_id": "manual-sundergarh-secondary-steel-cluster-09-installation-of-solar-photovoltaic-syste",
+      "source_type": "manual",
+      "cluster": "sundergarh-secondary-steel-cluster",
+      "technology": "solar_renewable",
+      "score": 0.02938,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Sundergarh_secondary_steel_cluster/Cluster%20Profile%20report%20-%20Sundergarh%20sec%20steel%20cluster.pdf",
+      "source_pages": [
+       29
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Usable roof area (m2) and roof orientation",
+     "Shift timing against the melting schedule (unit:spot_readings operating_shifts_hours 1 shift of 8 h)",
+     "Discom net-metering or open-access rules and capacity limit",
+     "PV installed cost per kWp and yield (kWh/kWp/yr) for the site"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Total energy management: energy manager, melt-shop housekeeping and operating procedures",
+    "technology": "housekeeping_management",
+    "calculator_name": null,
+    "description": "The unit runs one 8-hour shift a day (unit:spot_readings operating_shifts_hours 1, operating_hours_per_shift 8) with no recorded energy monitoring. Cluster precedents show that a named energy owner, a log of melting energy per heat, and standard operating procedures (charge preparation, no idle or part-load melting, scheduled furnace use, cover-on holding) reduce electricity use per tonne. The precedents give no stated percentage for foundries, so no saving is quantified.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-orissa-sponge-iron-cluster-19-total-energy-management-small-group-acti",
+      "text": "Total Energy Management / small group activities (SGA) and 5S housekeeping\nCluster manual: orissa-sponge-iron-cluster. Family: housekeeping_management (calculator percentage_saving). Existing: No formal energy management in cluster units. Proposed: TEM with energy manager, SGA and 5S.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: units studied 30 units; units cluster 107 units; production 1.37686e+06 TPA; turnover 1376 crore; employment 1800 No; electricity consumption 107 units 6177 lakh kWh/year; coal consumption 107 units 9.53561e+06 MT; electricity consumption 30 units 125.07 lakh kWh/year",
+      "source_id": "manual-orissa-sponge-iron-cluster-19-total-energy-management-small-group-acti",
+      "source_type": "manual",
+      "cluster": "orissa-sponge-iron-cluster",
+      "technology": "housekeeping_management",
+      "score": 0.03252,
+      "calculator_name": "percentage_saving",
+      "source_document": "Odisha_sponge_iron_cluster/ODISHA_SPONGE_IRON_CLUSTER.pdf",
+      "source_pages": [
+       62
+      ]
+     },
+     {
+      "chunk_id": "manual-jodhpur-lime-kiln-cluster-11-improve-operational-housekeeping-practic",
+      "text": "Improve operational/housekeeping practices\nCluster manual: jodhpur-lime-kiln-cluster. Family: housekeeping_management (calculator percentage_saving). Existing: poor housekeeping, no operating procedures. Proposed: monitored kiln charging time, scheduled kiln operation, avoidance of idle running.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of units 115 units; production capacity 600000 MT/annum; kiln output per day 10 tons; limestone input per day 30 tons; petcoke per kiln per day 2.5 Metric Tonnes; petcoke per t quicklime 0.2 Metric Ton Pet coke/T quicklime; petcoke price per kg 6.5 rs; petcoke calorific value 7400 Kcal/kg",
+      "source_id": "manual-jodhpur-lime-kiln-cluster-11-improve-operational-housekeeping-practic",
+      "source_type": "manual",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "housekeeping_management",
+      "score": 0.03175,
+      "calculator_name": "percentage_saving",
+      "source_document": "Jodhpur_limestone_cluster/Jodhpur.pdf",
+      "source_pages": [
+       29
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Heat log: kg melted, kWh per heat, idle minutes and holding time, for 4 to 6 weeks",
+     "Current charge-preparation and scrap-sorting practice",
+     "Monthly bills to set a baseline kWh per tonne"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: (1) unit:energy_bills and unit:equipment are empty, so no furnace nameplate, measured kW, PF or bill split is available; savings cannot be verified against a bill. (2) The baseline is internally consistent: 5990.4 kWh/day x 250 days = 1.4976 GWh/yr x Rs 5/kWh = Rs 74.88 lakh/yr, matching unit:spot_readings annual_production_cost_existing, so that figure is electricity cost only. (3) specific_electricity_arc_induction is labelled 0.72 kWh and is consistent with 720 kWh per tonne of raw material (5990.4 / 8.32 t). The melting technology (arc or induction) is not stated; confirm it. (4) raw_material_rejection_per_day is 0.32 kg/day, while raw_material_per_day (8.32) minus output_per_day (8.0) is 0.32 t/day. Either the rejection unit is wrong (0.32 t, i.e. about 4% of input) or the input-output gap is unexplained; check it, because it changes the yield case for melt-loss reduction. (5) The DPR title refers to an infrared thermometer, but no precedent in the corpus states its saving, so the measure is indicative only."
+  ]
+ },
+ "seconds": 77.94150816602632,
+ "cost_usd": 0.013985154999999999
+}

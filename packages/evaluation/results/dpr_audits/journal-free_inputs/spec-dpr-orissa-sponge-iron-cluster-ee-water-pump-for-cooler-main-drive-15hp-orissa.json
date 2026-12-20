@@ -1,0 +1,843 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-orissa-sponge-iron-cluster-ee-water-pump-for-cooler-main-drive-15hp-orissa",
+  "cluster": "orissa-sponge-iron-cluster",
+  "technology": "pump",
+  "calculator_name": "pump_fan_affinity",
+  "baseline_fields": {
+   "flow_lps": 8.0,
+   "head_m": 60.0,
+   "existing_pump_efficiency_pct": 47.0,
+   "existing_power_kw": 10.01,
+   "existing_energy_consumption_kwh": 36036.0,
+   "installed_capacity_kw": 11.19,
+   "existing_input_power_kw": 12.86,
+   "existing_measured_power_kw": 10.01,
+   "existing_motor_efficiency_pct": 87.0,
+   "existing_pump_motor_efficiency_pct": 47.04
+  },
+  "formula": "power_savings_kw = existing_measured_power_kw - proposed_measured_power_kw\nannual_energy_savings_kwh = power_savings_kw * operating_hours_per_day * operating_days_per_year\nannual_savings = annual_energy_savings_kwh * power_tariff / 100000",
+  "annual_savings_value": 26000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 65000.0,
+  "payback_years": 0.20583333333333334,
+  "irr": 0.142,
+  "npv": 8000.0,
+  "co2_savings_tonnes_per_year": null,
+  "source_document": "Orissa_sponge_iron_cluster/EE_water_pump_for_cooler_main_drive_15HP_Orissa.pdf",
+  "source_page": 10,
+  "measure_title": "EE Water Pump for Cooler Main Drive - 15 HP",
+  "energy_source": "electricity",
+  "roi": 0.2738,
+  "dscr": 1.47,
+  "annual_energy_savings_value": 7110.0,
+  "annual_energy_savings_unit": "kWh/year",
+  "inputs": [
+   {
+    "name": "flow_lps",
+    "value": 8.0,
+    "unit": "LPS",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Flow LPS 8",
+    "value_max": null
+   },
+   {
+    "name": "head_m",
+    "value": 60.0,
+    "unit": "meters",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Head meters 60",
+    "value_max": null
+   },
+   {
+    "name": "existing_pump_efficiency_pct",
+    "value": 47.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Overall Efficiency of pump % 47",
+    "value_max": null
+   },
+   {
+    "name": "existing_power_kw",
+    "value": 10.01,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Power Consumption kW 10.01",
+    "value_max": null
+   },
+   {
+    "name": "existing_energy_consumption_kwh",
+    "value": 36036.0,
+    "unit": "kWh/annum",
+    "role": "baseline",
+    "page": 21,
+    "quote": "Present electricity consumption kWh/annum 36036",
+    "value_max": null
+   },
+   {
+    "name": "installed_capacity_kw",
+    "value": 11.19,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Installed Capacity kW 11.19 11.19",
+    "value_max": null
+   },
+   {
+    "name": "existing_input_power_kw",
+    "value": 12.86,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Input Power kW 12.86 12.43",
+    "value_max": null
+   },
+   {
+    "name": "proposed_input_power_kw",
+    "value": 12.43,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Input Power kW 12.86 12.43",
+    "value_max": null
+   },
+   {
+    "name": "existing_measured_power_kw",
+    "value": 10.01,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 26,
+    "quote": "measured Power kW 10.01 8.03",
+    "value_max": null
+   },
+   {
+    "name": "proposed_measured_power_kw",
+    "value": 8.03,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 26,
+    "quote": "measured Power kW 10.01 8.03",
+    "value_max": null
+   },
+   {
+    "name": "existing_motor_efficiency_pct",
+    "value": 87.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Efficiency of motor % 87 90",
+    "value_max": null
+   },
+   {
+    "name": "proposed_motor_efficiency_pct",
+    "value": 90.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Efficiency of motor % 87 90",
+    "value_max": null
+   },
+   {
+    "name": "existing_pump_motor_efficiency_pct",
+    "value": 47.04,
+    "unit": "%",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Efficiency of Pump & Motor % 47.04 58.60",
+    "value_max": null
+   },
+   {
+    "name": "proposed_pump_motor_efficiency_pct",
+    "value": 58.6,
+    "unit": "%",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Efficiency of Pump & Motor % 47.04 58.60",
+    "value_max": null
+   },
+   {
+    "name": "proposed_pump_efficiency_pct",
+    "value": 59.34,
+    "unit": "%",
+    "role": "proposed",
+    "page": 18,
+    "quote": "Overall of Efficiency of pump % 59.34",
+    "value_max": null
+   },
+   {
+    "name": "discharge_m3hr",
+    "value": 29.0,
+    "unit": "m3/hr",
+    "role": "proposed",
+    "page": 18,
+    "quote": "Discharge m3/hr 29",
+    "value_max": null
+   },
+   {
+    "name": "pump_speed_rpm",
+    "value": 2915.0,
+    "unit": "rpm",
+    "role": "proposed",
+    "page": 18,
+    "quote": "Speed Rpm 2915",
+    "value_max": null
+   },
+   {
+    "name": "pump_size_hp",
+    "value": 15.0,
+    "unit": "HP",
+    "role": "proposed",
+    "page": 20,
+    "quote": "The normal pump size required for the all 50 TPD Sponge Iron plants are 15 HP",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "Hrs/day",
+    "role": "operating",
+    "page": 26,
+    "quote": "No of Hours operation Hrs/day 12 12",
+    "value_max": null
+   },
+   {
+    "name": "operating_days_per_year",
+    "value": 300.0,
+    "unit": "Days/Year",
+    "role": "operating",
+    "page": 26,
+    "quote": "No of Days operation Days/Year 300 300",
+    "value_max": null
+   },
+   {
+    "name": "power_savings_kw",
+    "value": 1.88,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Power Savings kW 1.88",
+    "value_max": null
+   },
+   {
+    "name": "power_tariff",
+    "value": 3.6,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 26,
+    "quote": "Power Tariff Rs/kWh 3.60",
+    "value_max": null
+   },
+   {
+    "name": "Pump, Motor and Base coupling",
+    "value": 0.63,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 23,
+    "quote": "Pump, Motor and Base coupling (Rs. in lakh) 0.63",
+    "value_max": null
+   },
+   {
+    "name": "Panel, switch & cabling, Elec. modifications etc",
+    "value": 0.06,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 23,
+    "quote": "Panel, switch & cabling, Elec. modifications etc (Rs. in lakh) 0.06",
+    "value_max": null
+   },
+   {
+    "name": "Total Investment (Table 4.1)",
+    "value": 0.69,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 23,
+    "quote": "Total Investment (Rs. in lakh) 0.69",
+    "value_max": null
+   },
+   {
+    "name": "Erection and Commissioning",
+    "value": 0.03,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Erection and Comisioning Rs.in Lakhs 0.03",
+    "value_max": null
+   },
+   {
+    "name": "Cabling, Civils and Modifications",
+    "value": 0.03,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Cabling, Civils and Modifications lumpsum 0.03",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 23,
+    "quote": "The term loan is 75% of the total project",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 23,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Interest Rate % 10 SIDBI Lending Rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 28,
+    "quote": "Loan Tenure Years 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 28,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "O & M Costs % on Plant & Equip 5",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Annual Escalation % 5 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "St. line Depn. % 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "IT Depreciation % 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Income Tax % 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "The Net present value of the investment at 10.00 % interest rate",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 6.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 29,
+    "quote": "Projected Profitability Particulars / Years 1 2 3 4 5 6",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "power_savings_kw",
+    "expression": "existing_measured_power_kw - proposed_measured_power_kw",
+    "stated_result": 1.88,
+    "unit": "kW",
+    "page": 26
+   },
+   {
+    "output": "annual_energy_savings_kwh",
+    "expression": "power_savings_kw * operating_hours_per_day * operating_days_per_year",
+    "stated_result": 6755.0,
+    "unit": "kWh/year",
+    "page": 26
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_energy_savings_kwh * power_tariff / 100000",
+    "stated_result": 0.24,
+    "unit": "lakh",
+    "page": 26
+   }
+  ],
+  "flags": [
+   "note: conflict new_pump_efficiency_pct: 58.0 not on page 19",
+   "report: payback stated 0.21y, investment/savings gives 2.50y",
+   "report: cost items sum to 69000, investment is 65000",
+   "report: step power_savings_kw: working gives 1.98, report prints 1.88",
+   "extract: no step reaches annual_savings 0.26 lakh"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 36036.0,
+   "s1_annual_after": 28907.999999999996,
+   "s1_price_per_unit": 3.6
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-orissa-sponge-iron-cluster-ee-water-pump-for-cooler-main-drive-15hp-orissa",
+  "sector": "orissa sponge iron",
+  "cluster": "orissa-sponge-iron-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "pump, 10.01 kW",
+    "type": "pump",
+    "nameplate_kw": 10.01,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 3600.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "flow_lps",
+    "value": 8.0,
+    "unit": "LPS",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "head_m",
+    "value": 60.0,
+    "unit": "meters",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_pump_efficiency_pct",
+    "value": 47.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_power_kw",
+    "value": 10.01,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_energy_consumption_kwh",
+    "value": 36036.0,
+    "unit": "kWh/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "installed_capacity_kw",
+    "value": 11.19,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_input_power_kw",
+    "value": 12.86,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_measured_power_kw",
+    "value": 10.01,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_motor_efficiency_pct",
+    "value": 87.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_pump_motor_efficiency_pct",
+    "value": 47.04,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "Hrs/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days_per_year",
+    "value": 300.0,
+    "unit": "Days/Year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "power_tariff",
+    "value": 3.6,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_input_power_kw",
+    "value": 12.43,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_measured_power_kw",
+    "value": 8.03,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_motor_efficiency_pct",
+    "value": 90.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_pump_motor_efficiency_pct",
+    "value": 58.6,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_pump_efficiency_pct",
+    "value": 59.34,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: discharge_m3hr",
+    "value": 29.0,
+    "unit": "m3/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: pump_speed_rpm",
+    "value": 2915.0,
+    "unit": "rpm",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: pump_size_hp",
+    "value": 15.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 3.6,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-orissa-sponge-iron-cluster-ee-water-pump-for-cooler-main-drive-15hp-orissa",
+  "measures": [
+   {
+    "title": "Replace pump with high-efficiency pump and motor (proposed spec)",
+    "technology": "pump",
+    "calculator_name": "consumption_change",
+    "description": "Replace the existing cooler-circuit pump (measured 10.01 kW, 47% pump efficiency, 87% motor efficiency) with the proposed 15 HP high-efficiency pump and 90% motor (measured 8.03 kW, 59.34% pump efficiency). Running 12 h/day for 300 days gives 3,600 h/yr. Savings are calculated from the measured before and after power.",
+    "annual_savings_value": 25660.800000000014,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 100000.0,
+    "payback_years": 3.8969946377353764,
+    "irr": 0.1948330565258461,
+    "co2_savings_tonnes_per_year": 5.060880000000002,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-bhimavaram-ice-making-cluster-energy-efficient-pump-for-condenser-water-3-hp-bhimavrm-imc",
+      "text": "Energy Efficient Pump for Condenser Water (3 HP)\nCluster: bhimavaram-ice-making-cluster. Family: pump (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 42,000, energy saved 11170 kWh/year, investment Rs 30,000, payback 0.72 years.\nInputs: existing installed capacity kw 3.73 kW; proposed installed capacity kw 2.2 kW; head m 19 m; flow lps 7 lps; discharge m3 hr 25 m3/hr; motor efficiency pct 87 %age; density kg m3 998 Kg/m3; water power kw 1.3 kW",
+      "source_id": "dpr-bhimavaram-ice-making-cluster-energy-efficient-pump-for-condenser-water-3-hp-bhimavrm-imc",
+      "source_type": "dpr",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "pump",
+      "score": 0.03037,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Bhimavaram_ice_making_cluster/Energy_efficient_pump_for_condenser_water_3_hp_Bhimavrm_IMC.pdf",
+      "source_pages": [
+       11,
+       16,
+       18,
+       23,
+       24,
+       26,
+       28
+      ]
+     },
+     {
+      "chunk_id": "manual-bhimavaram-ice-making-cluster-17-energy-efficient-pump-for-condenser-comp",
+      "text": "Energy Efficient Pump for Condenser / Compressor Cooling Water (3 HP replacing 5 HP pump)\nCluster manual: bhimavaram-ice-making-cluster. Family: pump (calculator pump_fan_affinity). Existing: Oversized 5 HP re-wound pump (34.33% pump-motor efficiency). Proposed: 3 HP energy efficient mono-block pump (52% pump-motor efficiency).\nFigures are for one unit: annual savings Rs 20,140, investment Rs 12,000, payback 0.60 years.\nInputs: number of units 80 units; annual production 376131 TPY; turnover 36 crore; electricity consumption 3.84109e+07 kWh/Year; diesel consumption 762220 Ltrs/Year; total energy toe 3971 TOE/Year; electricity tariff 3.75 rs/kWh; diesel price 38.9 rs/L",
+      "source_id": "manual-bhimavaram-ice-making-cluster-17-energy-efficient-pump-for-condenser-comp",
+      "source_type": "manual",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "pump",
+      "score": 0.03226,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Bhimavaram_ice-making_cluster/Bhimavaram_Ice_Making.pdf",
+      "source_pages": [
+       46,
+       47,
+       48,
+       49
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "electricity",
+      "s1_unit": "kWh",
+      "s1_annual_before": 36036.0,
+      "s1_annual_after": 28907.999999999996,
+      "s1_price_per_unit": 3.6,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 25660.800000000014,
+      "annual_energy_savings_kwh": 7128.000000000004
+     },
+     "trace": [
+      "electricity: (36036.0 - 28907.999999999996) kWh/yr x 3.6 per kWh = 25660.800000000014 per year",
+      "annual_cost_savings = sum of streams = 25660.800000000014 (negative streams are added costs)"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 100000.0,
+      "annual_savings": 25660.800000000014,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 36898.47417914108,
+      "payback_years": 3.8969946377353764,
+      "irr": 0.1948330565258461
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 100000.0 currency; annual_savings = 25660.800000000014 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 136898.47417914108 - 100000.0 = 36898.47417914108 currency",
+      "payback_years = investment / annual_savings = 100000.0 / 25660.800000000014 = 3.8969946377353764 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.1948330565258461 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "s1_carrier": "stated:electricity",
+     "s1_unit": "stated:kWh",
+     "s1_annual_before": "derived:{unit:spot_readings[7].value} * {unit:equipment[0].operating_hours_per_year}",
+     "s1_annual_after": "derived:{unit:spot_readings[14].value} * {unit:equipment[0].operating_hours_per_year}",
+     "s1_price_per_unit": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Investment of Rs 1.0 lakh is an estimate scaled from the Bhimavaram 3 HP condenser pump case (Rs 30,000); obtain a vendor quote for the 15 HP pump and motor",
+     "Finance uses an 8-year life from the calculator constant, not a 10-year assumption",
+     "No energy bill provided; savings are based on the 3.6 Rs/kWh tariff",
+     "Proposed 8.03 kW measured power is a vendor or design figure, not a measured post-installation value"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Variable frequency drive on cooler pump to match flow to demand",
+    "technology": "vfd",
+    "calculator_name": null,
+    "description": "If the cooler circuit flow is throttled by a valve or runs at full flow regardless of cooling demand, a VFD on the 15 HP pump motor can track required flow through the affinity laws. The unit gives 8 LPS at 60 m head but no required-flow or throttling data, so the saving cannot be quantified.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-muzaffarnagar-paper-cluster-08-energy-efficiency-improvement-in-process",
+      "text": "Energy Efficiency Improvement in Process Pumps\nCluster manual: muzaffarnagar-paper-cluster. Family: pump (calculator pump_fan_affinity). Existing: Process pumps operating at 18.8% to 60.5% efficiency (five pumps studied). Proposed: High efficiency pumps at 70% (55% for high pressure pump).\nFigures are for one unit: annual savings Rs 10.86 lakh, investment Rs 6.51 lakh, payback 0.60 years.\nInputs: number of units 29 units; installed capacity 542700 MTPA; total energy consumption 102645 MTOE; cumulative power generation capacity 68.3 MW; specific electricity consumption 550 kWh/MT; specific fuel consumption 10.13 GJ/MT; electricity tariff 3 Rs/kWh; coal price 2770 Rs/MT",
+      "source_id": "manual-muzaffarnagar-paper-cluster-08-energy-efficiency-improvement-in-process",
+      "source_type": "manual",
+      "cluster": "muzaffarnagar-paper-cluster",
+      "technology": "pump",
+      "score": 0.03055,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Muzaffarnagar_paper_cluster/Muzaffarnagar_Paper.pdf",
+      "source_pages": [
+       64,
+       65,
+       74,
+       90,
+       91
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Required flow profile over the day, or the flow-control method (valve, bypass, or on/off)",
+     "Valve position or throttling loss data",
+     "Measured kW at reduced speed"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Pump-motor sizing and piping/system optimisation for cooler circuit",
+    "technology": "pump",
+    "calculator_name": null,
+    "description": "Low pump efficiency (47%) at 8 LPS and 60 m head suggests losses from the piping layout, strainers, or throttling. Checking the system curve, removing unnecessary bends or restrictions, and matching the impeller trim to the actual head may recover energy beyond the pump swap itself.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-bhimavaram-ice-making-cluster-17-energy-efficient-pump-for-condenser-comp",
+      "text": "Energy Efficient Pump for Condenser / Compressor Cooling Water (3 HP replacing 5 HP pump)\nCluster manual: bhimavaram-ice-making-cluster. Family: pump (calculator pump_fan_affinity). Existing: Oversized 5 HP re-wound pump (34.33% pump-motor efficiency). Proposed: 3 HP energy efficient mono-block pump (52% pump-motor efficiency).\nFigures are for one unit: annual savings Rs 20,140, investment Rs 12,000, payback 0.60 years.\nInputs: number of units 80 units; annual production 376131 TPY; turnover 36 crore; electricity consumption 3.84109e+07 kWh/Year; diesel consumption 762220 Ltrs/Year; total energy toe 3971 TOE/Year; electricity tariff 3.75 rs/kWh; diesel price 38.9 rs/L",
+      "source_id": "manual-bhimavaram-ice-making-cluster-17-energy-efficient-pump-for-condenser-comp",
+      "source_type": "manual",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "pump",
+      "score": 0.03226,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Bhimavaram_ice-making_cluster/Bhimavaram_Ice_Making.pdf",
+      "source_pages": [
+       46,
+       47,
+       48,
+       49
+      ]
+     },
+     {
+      "chunk_id": "manual-muzaffarnagar-paper-cluster-02-boiler-feed-water-pump-efficiency-improv",
+      "text": "Boiler Feed Water Pump Efficiency Improvement\nCluster manual: muzaffarnagar-paper-cluster. Family: pump (calculator pump_fan_affinity). Existing: Old high-pressure boiler feed water pump, operating efficiency 46%, 261 kW. Proposed: New high efficiency pump operating at about 60% efficiency, 201 kW.\nFigures are for one unit: annual savings Rs 18.68 lakh, investment Rs 22.50 lakh, payback 1.20 years.\nInputs: number of units 29 units; installed capacity 542700 MTPA; total energy consumption 102645 MTOE; cumulative power generation capacity 68.3 MW; specific electricity consumption 550 kWh/MT; specific fuel consumption 10.13 GJ/MT; electricity tariff 3 Rs/kWh; coal price 2770 Rs/MT",
+      "source_id": "manual-muzaffarnagar-paper-cluster-02-boiler-feed-water-pump-efficiency-improv",
+      "source_type": "manual",
+      "cluster": "muzaffarnagar-paper-cluster",
+      "technology": "pump",
+      "score": 0.03279,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Muzaffarnagar_paper_cluster/Muzaffarnagar_Paper.pdf",
+      "source_pages": [
+       50,
+       51,
+       90,
+       91
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Pipe length, diameter and fittings on the discharge line",
+     "Discharge valve position and throttling",
+     "Measured suction and discharge pressure, and actual head"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "The energy_bills list is empty. Savings rely on the spot readings: measured 10.01 kW before and 8.03 kW proposed, 3,600 h/yr, and a 3.6 Rs/kWh tariff. The existing 36,036 kWh/yr matches the reported annual consumption. The investment figure is an estimate and needs a vendor quote."
+  ]
+ },
+ "seconds": 31.25613783299923,
+ "cost_usd": 0.0060919400000000005
+}

@@ -1,0 +1,808 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-pali-textile-cluster-pal-txt9",
+  "cluster": "pali-textile-cluster",
+  "technology": "insulation",
+  "calculator_name": "insulation_heat_loss",
+  "baseline_fields": {
+   "heat_loss_per_valve_kcal_hr": 378.0,
+   "valves_count": 18.0,
+   "stenter_chambers": 5.0,
+   "valves_per_chamber": 3.0,
+   "header_size_inch": 4.0
+  },
+  "formula": "heat_loss_per_year_kcal = 18*1500*350*24\nfuel_saving_mt = heat_loss_per_year_kcal/(thermopac_efficiency_pct/100)/rpc_cv_kcal_kg/1000\nannual_savings = fuel_saving_mt*rpc_price_rs_per_mt\npayback_months = installed_cost_rs/annual_savings*12",
+  "annual_savings_value": 74000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 137000.0,
+  "payback_years": 1.8333333333333333,
+  "irr": 0.3701,
+  "npv": 137000.0,
+  "co2_savings_tonnes_per_year": 27.0,
+  "source_document": "Pali_Textile_Cluster/PAL_TXT9.pdf",
+  "source_page": 11,
+  "measure_title": "Provision of Insulation in Stenter Motor Operated Valves (Pali Textile Cluster)",
+  "energy_source": "residual_pet_coke",
+  "roi": 0.2664,
+  "dscr": 2.21,
+  "annual_energy_savings_value": 9.95,
+  "annual_energy_savings_unit": "MT RPC/yr",
+  "inputs": [
+   {
+    "name": "heat_loss_per_valve_kcal_hr",
+    "value": 378.0,
+    "unit": "kCal/hr",
+    "role": "baseline",
+    "page": 43,
+    "quote": "Heat loss per hour from every valve | kCal/hr | 378",
+    "value_max": null
+   },
+   {
+    "name": "valves_count",
+    "value": 18.0,
+    "unit": "valves",
+    "role": "baseline",
+    "page": 43,
+    "quote": "18X1500X350X24=",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 350.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 43,
+    "quote": "Heat loss per year from 18 valves, 350 days, 24 hours per day",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 24.0,
+    "unit": "hours/day",
+    "role": "operating",
+    "page": 43,
+    "quote": "18X1500X350X24=",
+    "value_max": null
+   },
+   {
+    "name": "thermopac_efficiency_pct",
+    "value": 70.0,
+    "unit": "%",
+    "role": "operating",
+    "page": 43,
+    "quote": "Considering Thermopac Efficiency to be 70%",
+    "value_max": null
+   },
+   {
+    "name": "rpc_cv_kcal_kg",
+    "value": 8200.0,
+    "unit": "kCal/Kg",
+    "role": "other",
+    "page": 43,
+    "quote": "CV of RPC to be 8200 kCal/Kg",
+    "value_max": null
+   },
+   {
+    "name": "rpc_price_rs_per_mt",
+    "value": 7500.0,
+    "unit": "rs",
+    "role": "price",
+    "page": 43,
+    "quote": "Monetary Equivalent of savings @ Rs.7500/- per MT",
+    "value_max": null
+   },
+   {
+    "name": "jacket_unit_cost_rs",
+    "value": 6250.0,
+    "unit": "rs",
+    "role": "price",
+    "page": 43,
+    "quote": "Cost of providing 18 insulation jackets @ ` 6250/- per jacket",
+    "value_max": null
+   },
+   {
+    "name": "installed_cost_rs",
+    "value": 137000.0,
+    "unit": "rs",
+    "role": "price",
+    "page": 43,
+    "quote": "Cost of providing 18 insulation jackets ... 137000",
+    "value_max": null
+   },
+   {
+    "name": "thermic_fluid_temp_c",
+    "value": 235.0,
+    "unit": "\u00b0C",
+    "role": "operating",
+    "page": 25,
+    "quote": "carry hot thermic fluid at 235\u00b0C to 255\u00b0C",
+    "value_max": 255.0
+   },
+   {
+    "name": "stenter_chambers",
+    "value": 5.0,
+    "unit": "chambers",
+    "role": "baseline",
+    "page": 22,
+    "quote": "A stenter has 5 chambers in it and each chamber has 3 valves",
+    "value_max": null
+   },
+   {
+    "name": "valves_per_chamber",
+    "value": 3.0,
+    "unit": "valves",
+    "role": "baseline",
+    "page": 22,
+    "quote": "each chamber has 3 valves which have no insulation",
+    "value_max": null
+   },
+   {
+    "name": "header_size_inch",
+    "value": 4.0,
+    "unit": "inch",
+    "role": "baseline",
+    "page": 24,
+    "quote": "the header size carrying heated thermic fluid was 4\u201d",
+    "value_max": null
+   },
+   {
+    "name": "equipment_cost",
+    "value": 1.12,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 33,
+    "quote": "Equipment cost ` (in Lakh) 1.12",
+    "value_max": null
+   },
+   {
+    "name": "erection_commissioning_cost",
+    "value": 0.25,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 33,
+    "quote": "Erection & Commissioning cost ` (in Lakh) 0.25",
+    "value_max": null
+   },
+   {
+    "name": "total_cost",
+    "value": 1.37,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 33,
+    "quote": "Total cost ` (in Lakh) 1.37",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Remaining 75% cost of the proposed project will be taken from the bank",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "Interest Rate %age 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 38,
+    "quote": "Loan Tenure years 5",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 38,
+    "quote": "Moratorium Period Months 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "O & M Costs % on Plant & Equip 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "Annual Escalation %age 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "St. line Depn. %age 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "IT Depreciation %age 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "Income Tax %age 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "The Net present value of the investment at 10% works out",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 33,
+    "quote": "worked out for a period of 8 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "heat_loss_per_year_kcal",
+    "expression": "18*1500*350*24",
+    "stated_result": 57153600.0,
+    "unit": "kCal/yr",
+    "page": 43
+   },
+   {
+    "output": "fuel_saving_mt",
+    "expression": "heat_loss_per_year_kcal/(thermopac_efficiency_pct/100)/rpc_cv_kcal_kg/1000",
+    "stated_result": 9.95,
+    "unit": "MT RPC",
+    "page": 43
+   },
+   {
+    "output": "annual_savings",
+    "expression": "fuel_saving_mt*rpc_price_rs_per_mt",
+    "stated_result": 74625.0,
+    "unit": "rs",
+    "page": 43
+   },
+   {
+    "output": "payback_months",
+    "expression": "installed_cost_rs/annual_savings*12",
+    "stated_result": 19.3,
+    "unit": "months",
+    "page": 43
+   }
+  ],
+  "flags": [
+   "note: conflict energy_type_of_saving: 0.0 not on page 31",
+   "report: step heat_loss_per_year_kcal: working gives 2.268e+08, report prints 57153600.0",
+   "report: step payback_months: working gives 22.0302, report prints 19.3"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "recovered_heat",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "heat_recovered_kcal_per_hr": 6804.0,
+   "operating_hours_per_year": 8400.0,
+   "fuel_type": "RPC",
+   "fuel_calorific_value_kcal": 8200.0,
+   "heater_efficiency_pct": 70.0,
+   "fuel_cost_per_unit": 7.5
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-pali-textile-cluster-pal-txt9",
+  "sector": "textile_processing",
+  "cluster": "pali-textile-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "thermal system",
+    "type": "thermal_system",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 8400.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "heat_loss_per_valve_kcal_hr",
+    "value": 378.0,
+    "unit": "kCal/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "valves_count",
+    "value": 18.0,
+    "unit": "valves",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 350.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 24.0,
+    "unit": "hours/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "thermopac_efficiency_pct",
+    "value": 70.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "rpc_price_rs_per_mt",
+    "value": 7500.0,
+    "unit": "rs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "thermic_fluid_temp_c",
+    "value": 235.0,
+    "unit": "\u00b0C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "stenter_chambers",
+    "value": 5.0,
+    "unit": "chambers",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "valves_per_chamber",
+    "value": 3.0,
+    "unit": "valves",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "header_size_inch",
+    "value": 4.0,
+    "unit": "inch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: rpc_cv_kcal_kg",
+    "value": 8200.0,
+    "unit": "kCal/Kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: jacket_unit_cost_rs",
+    "value": 6250.0,
+    "unit": "rs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: installed_cost_rs",
+    "value": 137000.0,
+    "unit": "rs",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-pali-textile-cluster-pal-txt9",
+  "measures": [
+   {
+    "title": "Insulate thermic fluid valves (18 valves, stenter circuit)",
+    "technology": "insulation",
+    "calculator_name": "recovered_heat",
+    "description": "Valves on the thermic fluid circuit lose 378 kcal/hr each (18 valves, 5 stenter chambers x 3 valves plus headers). Fitting removable jackets (proposed spec ~Rs 6,250 per jacket, installed Rs 137,000) cuts this loss. Savings are the avoided heat (6,804 kcal/hr x 8,400 h) converted to RPC fuel at 8,200 kcal/kg and 70% thermopac efficiency, valued at Rs 7.5/kg. Payback is about 1.8 years by the finance run.",
+    "annual_savings_value": 74678.0487804878,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 137000.0,
+    "payback_years": 1.8345417728133777,
+    "irr": 0.5266183716418176,
+    "co2_savings_tonnes_per_year": 13.93990243902439,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-en-cost-reduction-with-insulation-improvemt-by-insulation-paint-coatgs-batala-jlndr-ludh-fdry-cluster",
+      "text": "Insulation Paint on the Outer Surface of Rotary Furnace\nCluster: batala-jalandhar-ludhiana-foundry-cluster. Family: insulation (calculator insulation_heat_loss). Energy source: furnace oil.\nAnnual savings Rs 20,029, energy saved 715 Lit/Year, investment Rs 21,000, payback 1.06 years.\nInputs: skin temp existing 120 0C; ambient temp 40 0C; surface area 5 M2; surface heat loss existing 4371 Kcal/Hr.; calorific value existing 10500 Kcal/lit; fuel wastage existing hr 0.44 kg/ hr; operating hours 2000 hrs; fuel rate 28 `/ Lit",
+      "source_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-en-cost-reduction-with-insulation-improvemt-by-insulation-paint-coatgs-batala-jlndr-ludh-fdry-cluster",
+      "source_type": "dpr",
+      "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+      "technology": "insulation",
+      "score": 0.03252,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/En_cost_reduction_with_insulation_improvemt_by_insulation_paint_coatgs_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+      "source_pages": [
+       18,
+       24,
+       25,
+       26,
+       27,
+       30,
+       32
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-slp-txt3",
+      "text": "Energy efficient wood fired Hot Water Generator replacing wood-fired thermic fluid heater (Solapur textile cluster)\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 1.85 lakh, energy saved 74 Tonnes /year, investment Rs 3.56 lakh, payback 1.90 years.\nInputs: wood consumption existing 140 Tonnes/annum; wood consumption proposed 66 Tonnes/annum; operating hours per day 8 hours/day; operating days per year 240 Days/annum; wood cost 2500 rs/Tonne; co2 emission factor 1.4 tCO2 per tonne of wood; existing tfh capacity 300000 kCal/hr; proposed hwg capacity 100000 kCal/hr",
+      "source_id": "dpr-solapur-textile-cluster-slp-txt3",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.0381,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/SLP_TXT3.pdf",
+      "source_pages": [
+       10,
+       26,
+       27,
+       29,
+       30,
+       33,
+       42
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "recovered_heat",
+     "inputs": {
+      "heat_recovered_kcal_per_hr": 6804.0,
+      "operating_hours_per_year": 8400.0,
+      "fuel_type": "rpc_price_rs_per_mt",
+      "fuel_calorific_value_kcal": 8200.0,
+      "heater_efficiency_pct": 70.0,
+      "fuel_cost_per_unit": 7.5,
+      "added_annual_cost": 0.0
+     },
+     "outputs": {
+      "annual_heat_kcal": 57153600.0,
+      "annual_fuel_savings": 9957.073170731708,
+      "annual_cost_savings": 74678.0487804878
+     },
+     "trace": [
+      "heat = 6804.0 kcal/hr x 8400.0 h = 57153600.0 kcal/yr",
+      "fuel saved = heat / (8200.0 kcal x 70.0%) = 9957.073170731708 rpc_price_rs_per_mt units/yr",
+      "annual_cost_savings = fuel x 7.5 - added 0.0 = 74678.0487804878"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 137000.0,
+      "annual_savings": 74678.0487804878,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 261401.87884727708,
+      "payback_years": 1.8345417728133777,
+      "irr": 0.5266183716418176
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 137000.0 currency; annual_savings = 74678.0487804878 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 398401.8788472771 - 137000.0 = 261401.87884727708 currency",
+      "payback_years = investment / annual_savings = 137000.0 / 74678.0487804878 = 1.8345417728133777 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.5266183716418176 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "heat_recovered_kcal_per_hr": "derived:{unit:spot_readings[0].value} * {unit:spot_readings[1].value}",
+     "operating_hours_per_year": "unit:equipment[0].operating_hours_per_year",
+     "fuel_type": "unit:spot_readings[5].parameter",
+     "fuel_calorific_value_kcal": "unit:spot_readings[10].value",
+     "heater_efficiency_pct": "unit:spot_readings[4].value",
+     "fuel_cost_per_unit": "derived:{unit:spot_readings[5].value} / 1000"
+    },
+    "missing_inputs": [
+     "Assumed 100% of valve heat loss is avoided by jacketing; confirm with a post-installation surface temperature survey",
+     "Investment Rs 137,000 is the proposed-spec installed cost; confirm vendor quote",
+     "Emission factor 1.4 kg CO2 per kg RPC borrowed from Solapur wood case; confirm for RPC",
+     "No energy bills or tariffs supplied; fuel price taken from RPC price spot reading",
+     "Finance run used the project-life constant (8 years); confirm the unit's life assumption"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Install economizer / waste heat recovery on thermopac flue gas",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The thermopac runs at 70% efficiency on 8,400 h/yr. Flue gas leaves a thermic fluid heater at high temperature, so an economizer for preheating feed water or combustion air can recover heat and cut fuel use. Precedents show economizer payback under 2 years on wood-fired thermic fluid heaters in the Solapur textile cluster.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-solapur-textile-cluster-03-installation-of-economizer-waste-heat-re",
+      "text": "Installation of economizer (waste heat recovery) in boilers and thermic fluid heaters\nCluster manual: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Wood-fired boilers and thermic fluid heaters discharging flue gas at 260-360 C without heat recovery. Proposed: Economizer for hot water generation / boiler feed water preheating.\nFigures are for one unit: annual savings Rs 42,500, investment Rs 75,000, payback 1.76 years.\nInputs: cluster units 600 units; units surveyed 51 units; annual production cluster 54000 tons; annual production surveyed units 6288 tonnes; production capacity per unit 150 kgs/day; operating hours per day 8 hours/day; operating days per week 6 days/week; electricity tariff subsidised 1.5 rs",
+      "source_id": "manual-solapur-textile-cluster-03-installation-of-economizer-waste-heat-re",
+      "source_type": "manual",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03318,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_textile_cluster/Solapur_textile_cluster.pdf",
+      "source_pages": [
+       45,
+       46,
+       47,
+       58,
+       59,
+       60,
+       65,
+       66,
+       71,
+       72
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-fluid-heater",
+      "text": "Waste heat recovery through economizer (2500 LPD) on wood-fired thermic fluid heater, Solapur textile cluster\nCluster: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: wood.\nAnnual savings Rs 75,000, energy saved 30 tonnes/year, investment Rs 1.29 lakh, payback 1.70 years.\nInputs: wood saving 30 tonnes/annum; wood cost 2500 rs/tonne; operating hours 8 hours; operating days 240 days; calorific value wood 3200 kCal/kg; wood consumption existing 144 Ton per year; production yarn dyeing 288 Ton per year; installed capacity tfh 300000 kCal/hr",
+      "source_id": "dpr-solapur-textile-cluster-fluid-heater",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.0364,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_Textile_Cluster/fluid_heater.pdf",
+      "source_pages": [
+       10,
+       16,
+       17,
+       23,
+       25,
+       28,
+       29,
+       31,
+       33,
+       34
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas temperature and mass flow at thermopac stack",
+     "Feed water or combustion air flow and inlet temperature",
+     "Fuel (RPC) consumption per year and calorific value",
+     "Economizer quote and installed cost"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Excess air control and oxygen trim on thermopac burner",
+    "technology": "furnace_efficiency",
+    "calculator_name": null,
+    "description": "Thermopac efficiency is 70%, and precedents show thermic fluid heaters and boilers running with excess air. Trimming excess air with an oxygen sensor or damper, plus soot blowing and scale removal, can lift efficiency and cut RPC use. No savings figure is quantified yet.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-solapur-textile-cluster-10-reduce-excess-air-supply-in-boilers-and-",
+      "text": "Reduce excess air supply in boilers and thermic fluid heaters\nCluster manual: solapur-textile-cluster. Family: furnace_efficiency (calculator boiler_combustion). Existing: Boilers and thermic fluid heaters with excess air supply. Proposed: Optimise excess air by ID/FD fans or dampers, soot blowing and scale removal.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: cluster units 600 units; units surveyed 51 units; annual production cluster 54000 tons; annual production surveyed units 6288 tonnes; production capacity per unit 150 kgs/day; operating hours per day 8 hours/day; operating days per week 6 days/week; electricity tariff subsidised 1.5 rs",
+      "source_id": "manual-solapur-textile-cluster-10-reduce-excess-air-supply-in-boilers-and-",
+      "source_type": "manual",
+      "cluster": "solapur-textile-cluster",
+      "technology": "furnace_efficiency",
+      "score": 0.03934,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_textile_cluster/Solapur_textile_cluster.pdf",
+      "source_pages": [
+       40,
+       65
+      ]
+     },
+     {
+      "chunk_id": "manual-howrah-galvinising-and-wire-drawing-cluster-04-installation-of-air-fuel-controller-to-o",
+      "text": "Installation of air-fuel controller to optimize excess air\nCluster manual: howrah-galvinising-and-wire-drawing-cluster. Family: monitoring_control (calculator percentage_saving). Existing: Furnace operating at measured oxygen 11 % and actual excess air 181 %. Proposed: Automatic air/fuel ratio controller with oxygen analyzer and VFD, 15 % excess air.\nFigures are for one unit: annual savings Rs 5.98 lakh, investment Rs 1.05 lakh, payback 0.18 years.\nInputs: units galvanizing 50 units; units wire drawing 51 units; operating hours per day 10 hours/day; working days per year galvanizing 240 days; electricity price galvanizing 4.59 rs/kWh; electricity price wire drawing 4.98 rs/kWh; furnace oil price 29.75 rs/l; coal price 4.7 rs/kg",
+      "source_id": "manual-howrah-galvinising-and-wire-drawing-cluster-04-installation-of-air-fuel-controller-to-o",
+      "source_type": "manual",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "monitoring_control",
+      "score": 0.0315,
+      "calculator_name": "percentage_saving",
+      "source_document": "Howrah_galvanizing_and_wire_drawing_cluster/Howrah_Galvanizing_&_Wire_Drawing.pdf",
+      "source_pages": [
+       57,
+       58,
+       59,
+       60,
+       97
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured flue gas oxygen (%) and flue gas temperature",
+     "Current excess air (%) and RPC consumption per year",
+     "Target oxygen level and retrofit cost of O2 trim"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Replace thermic fluid circuit with energy-efficient hot-air stenter",
+    "technology": "process_equipment",
+    "calculator_name": null,
+    "description": "The unit runs five stenter chambers 24 h/day, 350 days. A precedent shows an energy-efficient hot-air stenter cutting connected power by about 36%. This reduces thermal and electrical load on the stenter, but the unit has no measured energy per output yet.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-surat-textile-cluster-surat-7chamber",
+      "text": "Replacement of conventional 7-chamber stenter with energy efficient hot air stenter (Surat textile cluster)\nCluster: surat-textile-cluster. Family: process_equipment (calculator specific_energy_reduction). Energy source: electricity.\nAnnual savings Rs 23.11 lakh, energy saved 412608 kWh/yr, investment Rs 60.60 lakh, payback 2.60 years.\nInputs: existing connected load hp 230 HP; existing connected load kw 173 kW; existing actual load kw 140 kW; proposed connected load kw 136 kW; proposed actual load kw 90.88 kW; power reduction pct 36 %; operating hours per day 24 hours/day; operating days per year 350 days/yr",
+      "source_id": "dpr-surat-textile-cluster-surat-7chamber",
+      "source_type": "dpr",
+      "cluster": "surat-textile-cluster",
+      "technology": "process_equipment",
+      "score": 0.03349,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Surat_Textile_Cluster/surat_7Chamber.pdf",
+      "source_pages": [
+       11,
+       17,
+       20,
+       22,
+       25,
+       26,
+       28,
+       30
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Stenter production output (metres or kg per day)",
+     "Measured stenter electrical kWh and thermic fluid kcal per unit of output, before and after",
+     "Retrofit investment quote"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Insulate thermic fluid header and stenter feed pipelines",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "The thermic fluid header is 4 inch and runs at 235\u00b0C. Bare or damaged pipe insulation on steam and hot fluid lines is a recurring loss in textile and dairy precedents. Insulating the header and feed lines can recover heat, though the loss has not been measured.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-gujarat-dairy-cluster-02-improvement-of-steam-and-hot-water-pipe-",
+      "text": "Improvement of steam and hot water pipe line insulation\nCluster manual: gujarat-dairy-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Damaged or inadequate insulation on steam and hot water pipelines, fittings and pump casings. Proposed: Economical-thickness insulation and repair of steam and hot water pipelines.\nFigures are for one unit: annual savings Rs 18,000, investment Rs 28,000, payback 1.56 years.\nInputs: number of units audited 22 units; annual electricity consumption 3.54468e+07 kWh/year; annual total energy consumption 391369 GJ/year; average specific energy consumption 15.7 kWh/Ton; electricity tariff lt 5.05 Rs./kWh; electricity tariff ht 5.65 Rs./kWh; wood price 2 Rs./kg; fo price 28 Rs./kg",
+      "source_id": "manual-gujarat-dairy-cluster-02-improvement-of-steam-and-hot-water-pipe-",
+      "source_type": "manual",
+      "cluster": "gujarat-dairy-cluster",
+      "technology": "insulation",
+      "score": 0.03048,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Gujarat_dairy_cluster/Gujarat_Dairy.pdf",
+      "source_pages": [
+       46,
+       47,
+       88
+      ]
+     },
+     {
+      "chunk_id": "manual-kochi-seafood-processing-cluster-03-proper-insulation-of-damaged-insulation-",
+      "text": "Proper insulation of damaged insulation areas on ammonia lines\nCluster manual: kochi-seafood-processing-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Poor or damaged insulation on ammonia lines with ice accumulation. Proposed: Complete and proper insulation of ammonia lines.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: units in cluster 35 units; units studied 30 units; monthly electricity consumption average 87943 units per month; monthly electricity consumption range 11731 units per month; annual energy consumption total 2.69073e+06 kWh; annual electricity bill total 1.42724e+07 rs; average electrical energy cost 5.3 rs; specific energy consumption 375.1 kW/ton",
+      "source_id": "manual-kochi-seafood-processing-cluster-03-proper-insulation-of-damaged-insulation-",
+      "source_type": "manual",
+      "cluster": "kochi-seafood-processing-cluster",
+      "technology": "insulation",
+      "score": 0.03397,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Kochi_seafood_processing_cluster/Kochi_See_Food_Processing.pdf",
+      "source_pages": [
+       57,
+       79
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Length and surface temperature of the 4-inch header and feed pipes",
+     "Ambient temperature and existing insulation condition",
+     "Pipe insulation quote"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "The unit supplied no energy bills or tariff data. Fuel cost is the RPC price spot reading (Rs 7,500/MT) and the electricity tariff is not known. The valve-jacketing saving is therefore based on heat and fuel, not on a billed baseline. Obtain 12 months of RPC purchase bills and the electricity tariff before final sign-off."
+  ]
+ },
+ "seconds": 55.35866204183549,
+ "cost_usd": 0.0098404
+}

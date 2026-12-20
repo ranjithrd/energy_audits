@@ -1,0 +1,558 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-e-e-seed-cracker-motor-hp-alwar-om-cluster",
+  "cluster": "alwar-oil-mills-cluster",
+  "technology": "efficient_motor",
+  "calculator_name": "efficient_motor",
+  "baseline_fields": {
+   "rated_power": 11.0,
+   "old_efficiency": 0.8,
+   "existing_motor_efficiency": 80.0,
+   "existing_motor_rating": 15.0,
+   "existing_motor_year": 1986.0,
+   "rated_voltage": 415.0,
+   "existing_rpm": 1440.0,
+   "present_running_hours": 16.0,
+   "present_power_consumption": 11.0
+  },
+  "formula": "daily_energy_saving = power_saving * running_hours_per_day\nannual_monetary_saving = daily_energy_saving * operating_days * tariff / 100000",
+  "annual_savings_value": 35000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 55000.0,
+  "payback_years": 1.6,
+  "irr": 0.34,
+  "npv": 30000.0,
+  "co2_savings_tonnes_per_year": 6.48,
+  "source_document": "Alwar_oil_mills_cluster/Energy_cost_reduction_with_e_e_seed_cracker_motor_HP_Alwar_OM_cluster.pdf",
+  "source_page": 10,
+  "measure_title": "Energy Efficient Motors (15 hp) for Seed Cracker in Oil Mills",
+  "energy_source": "electricity",
+  "roi": 0.43,
+  "dscr": 1.46,
+  "annual_energy_savings_value": null,
+  "annual_energy_savings_unit": null,
+  "inputs": [
+   {
+    "name": "rated_power",
+    "value": 11.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 9,
+    "quote": "Rated Power = 11 kW",
+    "value_max": null
+   },
+   {
+    "name": "old_efficiency",
+    "value": 0.8,
+    "unit": "ratio",
+    "role": "baseline",
+    "page": 9,
+    "quote": "Old efficiency = 0.80",
+    "value_max": null
+   },
+   {
+    "name": "existing_motor_efficiency",
+    "value": 80.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 17,
+    "quote": "1440 & 80%",
+    "value_max": null
+   },
+   {
+    "name": "existing_motor_rating",
+    "value": 15.0,
+    "unit": "hp",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Rated HP/kW 15/11",
+    "value_max": null
+   },
+   {
+    "name": "existing_motor_year",
+    "value": 1986.0,
+    "unit": "year",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Year 1986",
+    "value_max": null
+   },
+   {
+    "name": "rated_voltage",
+    "value": 415.0,
+    "unit": "V",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Rated Voltage 415",
+    "value_max": null
+   },
+   {
+    "name": "existing_rpm",
+    "value": 1440.0,
+    "unit": "rpm",
+    "role": "baseline",
+    "page": 17,
+    "quote": "RPM & Efficiency 1440 & 80%",
+    "value_max": null
+   },
+   {
+    "name": "present_running_hours",
+    "value": 16.0,
+    "unit": "Hrs/day",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Running hrs Hrs/day 16 22",
+    "value_max": null
+   },
+   {
+    "name": "present_power_consumption",
+    "value": 11.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Power consumption kW 11 9.6",
+    "value_max": null
+   },
+   {
+    "name": "new_efficiency",
+    "value": 92.2,
+    "unit": "%",
+    "role": "proposed",
+    "page": 20,
+    "quote": "overall efficiency of more than 92.2% at full load",
+    "value_max": null
+   },
+   {
+    "name": "proposed_power_consumption",
+    "value": 9.6,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Power consumption kW 11 9.6",
+    "value_max": null
+   },
+   {
+    "name": "power_saving",
+    "value": 1.4,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 9,
+    "quote": "Power saving = 1.4 kW",
+    "value_max": null
+   },
+   {
+    "name": "power_factor",
+    "value": 0.89,
+    "unit": "ratio",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Power Factor 0.89",
+    "value_max": null
+   },
+   {
+    "name": "running_hours_per_day",
+    "value": 17.0,
+    "unit": "hrs/day",
+    "role": "operating",
+    "page": 9,
+    "quote": "Running hrs = 17 hrs/day",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 300.0,
+    "unit": "days/yr",
+    "role": "operating",
+    "page": 17,
+    "quote": "300 days in a year",
+    "value_max": null
+   },
+   {
+    "name": "tariff",
+    "value": 4.8,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 9,
+    "quote": "Rs. 4.8/kWh",
+    "value_max": null
+   },
+   {
+    "name": "number_of_motors_per_unit",
+    "value": 4.0,
+    "unit": "motors",
+    "role": "other",
+    "page": 18,
+    "quote": "Each unit is having around 4 - 20 motors",
+    "value_max": 20.0
+   },
+   {
+    "name": "equipment_cost",
+    "value": 0.25,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 23,
+    "quote": "Equipment cost 0.25",
+    "value_max": null
+   },
+   {
+    "name": "other_cost",
+    "value": 0.15,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 23,
+    "quote": "Other cost 0.15",
+    "value_max": null
+   },
+   {
+    "name": "misc_contingency",
+    "value": 0.15,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 23,
+    "quote": "Misc 0.15",
+    "value_max": null
+   },
+   {
+    "name": "total_cost",
+    "value": 0.55,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 23,
+    "quote": "Total Cost 0.55",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "Debt component of Investment 75%",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "Equity component of investment 25%",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "Interest on term loan 10%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 27,
+    "quote": "Loan tenure Years 5",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 27,
+    "quote": "Moratorium period Months 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 0.028,
+    "unit": "lakh",
+    "role": "financial",
+    "page": 27,
+    "quote": "O&M cost (5% of equipment cost) 0.028",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "Acceleration in O&M cost per year 5%",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "Depreciation rate (Companies act) 5.28%",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "Depreciation rate (IT act) 80%",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "Income tax rate 33.99%",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 12.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "The Net present value of the investment at 12%",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 23,
+    "quote": "worked out for a period of 5 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "daily_energy_saving",
+    "expression": "power_saving * running_hours_per_day",
+    "stated_result": 24.0,
+    "unit": "kWh/day",
+    "page": 9
+   },
+   {
+    "output": "annual_monetary_saving",
+    "expression": "daily_energy_saving * operating_days * tariff / 100000",
+    "stated_result": 0.35,
+    "unit": "lakh",
+    "page": 9
+   }
+  ],
+  "flags": [
+   "report: NPV from printed cash flows is 33463.1, report states 30000",
+   "report: IRR from cash flows is 36.8%, report states 34.0%"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "motor_input_power",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "measured_input_kw": 11.0,
+   "baseline_efficiency_pct": 80.0,
+   "target_efficiency_pct": 92.2,
+   "operating_hours_per_year": 5100.0,
+   "energy_rate_per_kwh": 4.8
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "thin",
+ "unit": {
+  "unit_name": "Unit from dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-e-e-seed-cracker-motor-hp-alwar-om-cluster",
+  "sector": "edible_oil",
+  "cluster": "alwar-oil-mills-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "motor",
+    "type": "motor",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 5100.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "rated_power",
+    "value": 11.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_motor_rating",
+    "value": 15.0,
+    "unit": "hp",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "rated_voltage",
+    "value": 415.0,
+    "unit": "V",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "tariff",
+    "value": 4.8,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 4.8,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-e-e-seed-cracker-motor-hp-alwar-om-cluster",
+  "measures": [
+   {
+    "title": "Replace standard seed cracker motor (15 HP) with IE3/high-efficiency motor",
+    "technology": "efficient_motor",
+    "calculator_name": "efficient_motor",
+    "description": "Replace the existing 15 HP (11 kW) seed cracker motor, run about 5,100 h/yr, with a high-efficiency motor. Savings use the unit's rated power, hours and tariff. Load factor (79.95%), baseline efficiency (84%), target efficiency (90%) and investment are borrowed from a 10 HP crusher motor precedent and must be confirmed by measurement. Calculator result is about Rs 17,086/yr, which is plausible for an 11 kW motor at this duty.",
+    "annual_savings_value": 17086.45714285714,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 20600.0,
+    "payback_years": 1.2056331998943193,
+    "irr": 0.8226288555147021,
+    "co2_savings_tonnes_per_year": 2.5273717857142857,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-east-and-west-godavari-refractories-cluster-14-ee-motor-for-crushers-10hp-godavari-refract-cluster",
+      "text": "Energy Efficient Motor for Crushers-10HP\nCluster: east-and-west-godavari-refractories-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 15,000, energy saved 3976 kWh/annum, investment Rs 20,600, payback 1.38 years.\nInputs: rated hp 10 HP; rated kw 7.46 kW; existing efficiency 84 % age; existing rated current 8 Amps; actual power kw 7.1 kW; loading pct 79.95 %; present power kwh 59640 kWh/annum; new motor rated kw 7.46 kW",
+      "source_id": "dpr-east-and-west-godavari-refractories-cluster-14-ee-motor-for-crushers-10hp-godavari-refract-cluster",
+      "source_type": "dpr",
+      "cluster": "east-and-west-godavari-refractories-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03178,
+      "calculator_name": "efficient_motor",
+      "source_document": "East_and_West_Godavari_refractories_cluster/14_EE_Motor_for_Crushers_10HP_Godavari_Refract_cluster.pdf",
+      "source_pages": [
+       11,
+       16,
+       20,
+       22,
+       24,
+       25,
+       27,
+       29
+      ]
+     },
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+      "text": "Replacement of old rewound 40 HP common-shaft drive motor with energy efficient motor (Ganjam Rice Mill Cluster)\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 27,000, energy saved 6382 kWh/yr, investment Rs 73,000, payback 2.70 years.\nInputs: existing rated hp 40 HP; existing rated amps 52 A; existing speed 1440 rpm; existing efficiency 82.1 %; present power consumption 18.3 kW; proposed rated hp 40 HP; proposed rated amps 50 A; proposed speed 2955 rpm",
+      "source_id": "dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03279,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/02_Energy_efficient_motor_40_hp_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       21,
+       25,
+       26,
+       29,
+       31
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "efficient_motor",
+     "inputs": {
+      "rated_kw": 11.0,
+      "load_factor_pct": 79.95,
+      "baseline_efficiency_pct": 84.0,
+      "target_efficiency_pct": 90.0,
+      "operating_hours_per_year": 5100.0,
+      "energy_rate_per_kwh": 4.8
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 3559.678571428571,
+      "annual_cost_savings": 17086.45714285714
+     },
+     "trace": [
+      "Assume unchanged mechanical load and annual hours; rated_kw is shaft output, and efficiencies represent operation at the specified load.",
+      "shaft_kw = rated_kw * load_factor_pct / 100 = 11.0 * 79.95 / 100 = 8.7945 kW",
+      "saved_kw = shaft_kw * (100 / baseline_efficiency_pct - 100 / target_efficiency_pct) = 8.7945 * (100 / 84.0 - 100 / 90.0) = 0.6979761904761904 kW",
+      "annual_energy_savings_kwh = saved_kw * operating_hours_per_year = 0.6979761904761904 * 5100.0 = 3559.678571428571 kWh/year",
+      "annual_cost_savings = annual_energy_savings_kwh * energy_rate_per_kwh = 3559.678571428571 * 4.8 = 17086.45714285714 currency/year",
+      "Negative savings indicate increased electricity use and cost."
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 20600.0,
+      "annual_savings": 17086.45714285714,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 70554.98784076965,
+      "payback_years": 1.2056331998943193,
+      "irr": 0.8226288555147021
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 20600.0 currency; annual_savings = 17086.45714285714 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 91154.98784076965 - 20600.0 = 70554.98784076965 currency",
+      "payback_years = investment / annual_savings = 20600.0 / 17086.45714285714 = 1.2056331998943193 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.8226288555147021 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "rated_kw": "unit:spot_readings[0].value",
+     "load_factor_pct": "case:dpr-east-and-west-godavari-refractories-cluster-14-ee-motor-for-crushers-10hp-godavari-refract-cluster",
+     "baseline_efficiency_pct": "case:dpr-east-and-west-godavari-refractories-cluster-14-ee-motor-for-crushers-10hp-godavari-refract-cluster",
+     "target_efficiency_pct": "case:dpr-east-and-west-godavari-refractories-cluster-14-ee-motor-for-crushers-10hp-godavari-refract-cluster",
+     "operating_hours_per_year": "unit:equipment[0].operating_hours_per_year",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Measured load factor / measured input kW of the seed cracker motor (borrowed 79.95% from case)",
+     "Nameplate efficiency of existing motor (borrowed 84%)",
+     "Target efficiency of proposed motor (borrowed 90%)",
+     "Investment cost for 11 kW motor (case investment Rs 20,600 used only as a placeholder in finance run)"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data gaps: the unit has no energy bills, no measured kW or load factor for the seed cracker motor, no power factor reading, and no boiler or thermal equipment listed. The only equipment is one 11 kW (15 HP) motor at 5,100 h/yr and Rs 4.8/kWh. Measured input kW and nameplate efficiency are needed to firm up the motor measure. Boiler, waste-heat and VFD opportunities could not be quantified from this data; the seed cracker is a constant-load crusher, so a VFD was not proposed without flow or speed data."
+  ]
+ },
+ "seconds": 51.3834679168649,
+ "cost_usd": 0.0094354
+}

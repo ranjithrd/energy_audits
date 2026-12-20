@@ -1,0 +1,812 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-energy-efficient-re-heating-furnace-30kg",
+  "cluster": "bhubaneshwar-brass-cluster",
+  "technology": "waste_heat_recovery",
+  "calculator_name": "waste_heat_recovery",
+  "baseline_fields": {
+   "furnace_capacity": 30.0,
+   "baseline_electricity_consumption": 121.0,
+   "hard_coke_consumption_melting": 3600.0,
+   "charcoal_existing": 5760.0,
+   "charcoal_per_batch": 40.0,
+   "existing_furnace_efficiency": 0.09
+  },
+  "formula": "charcoal_saving_kg = charcoal_existing - charcoal_proposed\ncharcoal_saving_cost_rs = charcoal_saving_kg * charcoal_cost\nelectricity_cost_rs = proposed_electricity_consumption * electricity_tariff\nannual_savings = charcoal_saving_cost_rs - electricity_cost_rs",
+  "annual_savings_value": 120000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 196000.0,
+  "payback_years": 1.63,
+  "irr": 0.4286,
+  "npv": 243000.0,
+  "co2_savings_tonnes_per_year": 15.0,
+  "source_document": "Bhubaneshwar_brass_cluster/DPR_on_Energy_Efficient_Re-Heating_Furnace_30kg.pdf",
+  "source_page": 10,
+  "measure_title": "Energy Efficient Reheating Furnace (30 kg) with recuperator, Bhubaneshwar Brass Cluster",
+  "energy_source": "charcoal",
+  "roi": 0.2712,
+  "dscr": 2.46,
+  "annual_energy_savings_value": 5380.0,
+  "annual_energy_savings_unit": "kg/year",
+  "inputs": [
+   {
+    "name": "furnace_capacity",
+    "value": 30.0,
+    "unit": "kg",
+    "role": "baseline",
+    "page": 20,
+    "quote": "Capacity of Reheating Furnace ... 30",
+    "value_max": null
+   },
+   {
+    "name": "baseline_electricity_consumption",
+    "value": 121.0,
+    "unit": "kWh/year",
+    "role": "baseline",
+    "page": 20,
+    "quote": "Electricity Consumption ... kWh/year ... 121",
+    "value_max": null
+   },
+   {
+    "name": "hard_coke_consumption_melting",
+    "value": 3600.0,
+    "unit": "kg/year",
+    "role": "baseline",
+    "page": 21,
+    "quote": "Hard Coke Consumption in melting furnace ... 3600",
+    "value_max": null
+   },
+   {
+    "name": "charcoal_existing",
+    "value": 5760.0,
+    "unit": "kg/year",
+    "role": "baseline",
+    "page": 21,
+    "quote": "Charcoal Consumption in reheating furnace ... 5760",
+    "value_max": null
+   },
+   {
+    "name": "annual_production",
+    "value": 4320.0,
+    "unit": "kg/year",
+    "role": "operating",
+    "page": 21,
+    "quote": "Production ... kg/year ... 4320",
+    "value_max": null
+   },
+   {
+    "name": "reheating_temperature",
+    "value": 800.0,
+    "unit": "C",
+    "role": "operating",
+    "page": 21,
+    "quote": "Reheating Furnace Temperature ... 800",
+    "value_max": null
+   },
+   {
+    "name": "batch_operation_time",
+    "value": 6.0,
+    "unit": "hours",
+    "role": "operating",
+    "page": 21,
+    "quote": "Operation time of one batch of reheating ... 6",
+    "value_max": null
+   },
+   {
+    "name": "batches_per_year",
+    "value": 144.0,
+    "unit": "Nos./year",
+    "role": "operating",
+    "page": 21,
+    "quote": "Total batches carried out ... 144",
+    "value_max": null
+   },
+   {
+    "name": "charcoal_per_batch",
+    "value": 40.0,
+    "unit": "kg",
+    "role": "baseline",
+    "page": 31,
+    "quote": "Quantity of charcoal per batch ... 40",
+    "value_max": null
+   },
+   {
+    "name": "production_per_batch",
+    "value": 30.0,
+    "unit": "kg",
+    "role": "operating",
+    "page": 31,
+    "quote": "Quantity of production per batch ... 30",
+    "value_max": null
+   },
+   {
+    "name": "ambient_temperature",
+    "value": 35.0,
+    "unit": "C",
+    "role": "operating",
+    "page": 31,
+    "quote": "Ambient Temperature ... 35",
+    "value_max": null
+   },
+   {
+    "name": "specific_heat_brass",
+    "value": 0.112,
+    "unit": "kCal/Kg C",
+    "role": "other",
+    "page": 31,
+    "quote": "Specific heat of Brass ... 0.112",
+    "value_max": null
+   },
+   {
+    "name": "calorific_value_charcoal",
+    "value": 6500.0,
+    "unit": "kCal/kg",
+    "role": "other",
+    "page": 31,
+    "quote": "Calorific value of Charcoal ... 6500",
+    "value_max": null
+   },
+   {
+    "name": "existing_furnace_efficiency",
+    "value": 0.09,
+    "unit": "% age",
+    "role": "baseline",
+    "page": 33,
+    "quote": "Reheating Furnace Efficiency ... 0.09",
+    "value_max": null
+   },
+   {
+    "name": "proposed_furnace_efficiency",
+    "value": 15.0,
+    "unit": "% age",
+    "role": "proposed",
+    "page": 33,
+    "quote": "Reheating Furnace Efficiency ... 15",
+    "value_max": null
+   },
+   {
+    "name": "charcoal_proposed",
+    "value": 380.0,
+    "unit": "kg/year",
+    "role": "proposed",
+    "page": 33,
+    "quote": "Charcoal Consumption ... kg/year ... 5760 ... 380",
+    "value_max": null
+   },
+   {
+    "name": "annual_operational_hours_proposed",
+    "value": 864.0,
+    "unit": "hours/year",
+    "role": "operating",
+    "page": 33,
+    "quote": "Annual operational hours ... 864",
+    "value_max": null
+   },
+   {
+    "name": "rated_blower_power",
+    "value": 0.37,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 33,
+    "quote": "Rated Blower Power ... kW ... 0.37",
+    "value_max": null
+   },
+   {
+    "name": "proposed_electricity_consumption",
+    "value": 320.0,
+    "unit": "kWh/year",
+    "role": "proposed",
+    "page": 33,
+    "quote": "Electricity Consumption ... kWh/year ... 320",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff",
+    "value": 2.3,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 33,
+    "quote": "Cost of Electricity ... Rs/kWh ... 2.3",
+    "value_max": null
+   },
+   {
+    "name": "charcoal_cost",
+    "value": 22.5,
+    "unit": "rs/kg",
+    "role": "price",
+    "page": 33,
+    "quote": "Cost of Charcoal ... Rs/kg ... 22.5",
+    "value_max": null
+   },
+   {
+    "name": "charcoal_savings_kg_financial",
+    "value": 5380.0,
+    "unit": "Kg/Year",
+    "role": "other",
+    "page": 35,
+    "quote": "Charcoal savings ... Kg/Year ... 5380",
+    "value_max": null
+   },
+   {
+    "name": "furnace_recuperator_blower_equipment",
+    "value": 1.15,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Cost of Equipment includes Furnace, Recuperator, Blower etc. ... 1.15",
+    "value_max": null
+   },
+   {
+    "name": "service_charges",
+    "value": 0.3,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Service charges ... 0.30",
+    "value_max": null
+   },
+   {
+    "name": "vat",
+    "value": 0.14,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Vat ... 0.14",
+    "value_max": null
+   },
+   {
+    "name": "transportation",
+    "value": 0.06,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Transportation Cost ... 0.06",
+    "value_max": null
+   },
+   {
+    "name": "total_equipment_cost",
+    "value": 1.65,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Total Equipment Cost ... 1.65",
+    "value_max": null
+   },
+   {
+    "name": "erection_commissioning",
+    "value": 0.07,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Erection & Commissioning Cost ... 0.07",
+    "value_max": null
+   },
+   {
+    "name": "contingency",
+    "value": 0.24,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Contingency Value ... 0.24",
+    "value_max": null
+   },
+   {
+    "name": "total_capital_cost",
+    "value": 1.96,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Total Capital Cost ... 1.96",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Remaining 75% cost of the proposed project will be funded by the bank",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "Interest Rate ... 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 35,
+    "quote": "Loan Tenure ... years ... 5.00",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 35,
+    "quote": "Moratorium Period ... Months ... 6.00",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "O & M Costs ... % on Plant & Equip ... 5.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 3.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "Annual Escalation ... % ... 3.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "St. line Depn. ... %age ... 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "IT Depreciation ... %age ... 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "Income Tax ... %age ... 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "The Net present value of the investment at 10 % works out to be",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 29,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "charcoal_saving_kg",
+    "expression": "charcoal_existing - charcoal_proposed",
+    "stated_result": 5380.0,
+    "unit": "kg/year",
+    "page": 26
+   },
+   {
+    "output": "charcoal_saving_cost_rs",
+    "expression": "charcoal_saving_kg * charcoal_cost",
+    "stated_result": 121050.0,
+    "unit": "rs/year",
+    "page": 33
+   },
+   {
+    "output": "electricity_cost_rs",
+    "expression": "proposed_electricity_consumption * electricity_tariff",
+    "stated_result": 735.0,
+    "unit": "rs/year",
+    "page": 33
+   },
+   {
+    "output": "annual_savings",
+    "expression": "charcoal_saving_cost_rs - electricity_cost_rs",
+    "stated_result": 119360.0,
+    "unit": "rs/year",
+    "page": 33
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "charcoal",
+   "s1_unit": "kg",
+   "s1_annual_before": 5760.0,
+   "s1_annual_after": 380.0,
+   "s1_price_per_unit": 22.5,
+   "s2_carrier": "electricity",
+   "s2_unit": "kWh",
+   "s2_annual_before": 0.0,
+   "s2_annual_after": 320.0,
+   "s2_price_per_unit": 2.3
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-bhubaneshwar-brass-cluster-dpr-on-energy-efficient-re-heating-furnace-30kg",
+  "sector": "bhubaneshwar brass",
+  "cluster": "bhubaneshwar-brass-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "furnace_capacity",
+    "value": 30.0,
+    "unit": "kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "baseline_electricity_consumption",
+    "value": 121.0,
+    "unit": "kWh/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "hard_coke_consumption_melting",
+    "value": 3600.0,
+    "unit": "kg/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "charcoal_existing",
+    "value": 5760.0,
+    "unit": "kg/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "reheating_temperature",
+    "value": 800.0,
+    "unit": "C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "batch_operation_time",
+    "value": 6.0,
+    "unit": "hours",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "batches_per_year",
+    "value": 144.0,
+    "unit": "Nos./year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "charcoal_per_batch",
+    "value": 40.0,
+    "unit": "kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "production_per_batch",
+    "value": 30.0,
+    "unit": "kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "ambient_temperature",
+    "value": 35.0,
+    "unit": "C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_furnace_efficiency",
+    "value": 0.09,
+    "unit": "% age",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_tariff",
+    "value": 2.3,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "charcoal_cost",
+    "value": 22.5,
+    "unit": "rs/kg",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 2.3,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-bhubaneshwar-brass-cluster-dpr-on-energy-efficient-re-heating-furnace-30kg",
+  "measures": [
+   {
+    "title": "Energy-efficient redesign of charcoal-fired reheating furnace",
+    "technology": "furnace_efficiency",
+    "calculator_name": "boiler_combustion",
+    "description": "Replace the existing charcoal-fired reheating furnace (about 9% efficiency, 144 batches/yr of 30 kg at 800 C, 40 kg charcoal per batch) with an energy-efficient reheating furnace with better insulation, refractory and combustion. Target efficiency of 28% is borrowed from a Jamnagar reheating precedent and must be confirmed. Annual charcoal saving is 5,760 kg x (1 - 9/28) = about 3,909 kg/yr, valued at Rs 22.5/kg.",
+    "annual_savings_value": 87942.85714285714,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jamnagar-brass-cluster-dpr-on-energy-efficient-oil-fired-reheating-furnace-1200-kg",
+      "text": "Energy Efficient Oil Fired Reheating Furnace (1200 kg/hr), Jamnagar Brass Cluster\nCluster: jamnagar-brass-cluster. Family: furnace_efficiency (calculator boiler_combustion). Energy source: furnace oil.\nAnnual savings Rs 8.66 lakh, energy saved 33048 litre/year, investment Rs 9.35 lakh, payback 1.08 years.\nInputs: furnace capacity 1200 kg/hr; annual production 2400 tonne; operating hours 2000 Hrs/year; specific fuel conventional 37.03 litre/tonne; specific fuel efficient 23.26 litre/tonne; efficiency existing 18.73 %; efficiency proposed 28 %; fuel cost 28 /liter",
+      "source_id": "dpr-jamnagar-brass-cluster-dpr-on-energy-efficient-oil-fired-reheating-furnace-1200-kg",
+      "source_type": "dpr",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "furnace_efficiency",
+      "score": 0.03565,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Jamnagar_brass_cluster/DPR_on_Energy_Efficient_Oil_Fired_Reheating_Furnace_1200_Kg.pdf",
+      "source_pages": [
+       11,
+       18,
+       19,
+       24,
+       26,
+       29,
+       30,
+       32,
+       36,
+       37
+      ]
+     },
+     {
+      "chunk_id": "dpr-jamnagar-brass-cluster-dpr-on-energy-efficient-gas-fired-reheating-furnace-1200-kg",
+      "text": "Energy Efficient Gas Fired Reheating Furnace (1200 kg/hr) replacing conventional oil fired reheating furnace\nCluster: jamnagar-brass-cluster. Family: furnace_efficiency (calculator boiler_combustion). Energy source: furnace oil replaced by natural gas (electricity increase).\nAnnual savings Rs 9.74 lakh, energy saved 88872 litre/year, investment Rs 15.20 lakh, payback 1.56 years.\nInputs: capacity 1200 kg/hr; operating hours 2000 Hrs/year; annual production 2400 tons; specific oil consumption 37.03 litre/tonne; specific gas consumption 26 Nm3/tonne; existing efficiency 18.73 %; proposed efficiency 29 %; oil price 28 `/liter",
+      "source_id": "dpr-jamnagar-brass-cluster-dpr-on-energy-efficient-gas-fired-reheating-furnace-1200-kg",
+      "source_type": "dpr",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "furnace_efficiency",
+      "score": 0.0384,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Jamnagar_brass_cluster/DPR_on_Energy_Efficient_Gas_Fired_Reheating_Furnace_1200_Kg.pdf",
+      "source_pages": [
+       11,
+       18,
+       24,
+       26,
+       29,
+       30,
+       33,
+       36,
+       37
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "boiler_combustion",
+     "inputs": {
+      "fuel_type": "charcoal",
+      "annual_fuel_consumption": 5760.0,
+      "fuel_cost_per_unit": 22.5,
+      "baseline_efficiency_pct": 9.0,
+      "target_efficiency_pct": 28.0
+     },
+     "outputs": {
+      "annual_fuel_savings": 3908.571428571429,
+      "annual_cost_savings": 87942.85714285714
+     },
+     "trace": [
+      "Assume constant annual useful heat, unchanged fuel and heating-value basis, and consistent fuel quantity/cost units (kg or litres).",
+      "fuel_type = charcoal; annual_fuel_consumption = 5760.0 fuel units/year; fuel_cost_per_unit = 22.5 currency/fuel unit",
+      "fuel_savings_fraction = 1 - baseline_efficiency_pct / target_efficiency_pct = 1 - 9.0 / 28.0 = 0.6785714285714286",
+      "annual_fuel_savings = annual_fuel_consumption * fuel_savings_fraction = 5760.0 * 0.6785714285714286 = 3908.571428571429 fuel units/year",
+      "annual_cost_savings = annual_fuel_savings * fuel_cost_per_unit = 3908.571428571429 * 22.5 = 87942.85714285714 currency/year",
+      "Negative savings indicate increased fuel use and cost; no improvement is assumed."
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "fuel_type": "constant:charcoal",
+     "annual_fuel_consumption": "unit:spot_readings[3].value",
+     "fuel_cost_per_unit": "unit:spot_readings[12].value",
+     "baseline_efficiency_pct": "derived:{unit:spot_readings[10].value} * 100",
+     "target_efficiency_pct": "case:dpr-jamnagar-brass-cluster-dpr-on-energy-efficient-oil-fired-reheating-furnace-1200-kg"
+    },
+    "missing_inputs": [
+     "Proposed furnace efficiency 28% (borrowed from Jamnagar 1200 kg/hr oil-fired reheating DPR; confirm with vendor or trial)",
+     "Investment cost for the redesigned furnace (not stated; no finance_metrics run)",
+     "Measured existing efficiency 9% and charcoal use 5,760 kg/yr should be checked against a trial batch"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Switch hard-coke melting furnace to wood gasifier or cleaner fuel",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "The unit consumes about 3,600 kg/yr of hard coke in melting, in addition to 5,760 kg/yr of charcoal for reheating. Jagadhri precedents replaced coke in brass pit melting furnaces with a wood gasifier at lower fuel cost and about one-year payback. Not quantified because the unit does not state the coke calorific value, the existing melting furnace efficiency, the coke price or the investment.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-12-wood-gasifier-for-coke-fired-brass-melting-furnace-jagadhri-cluster",
+      "text": "Wood Gasifier for Coke Fired Brass Melting (600 kg)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: coke.\nAnnual savings Rs 17.62 lakh, energy saved 134.4 tonne/year, investment Rs 16.38 lakh, payback 0.93 years.\nInputs: pit furnace capacity 600 kg/batch; brass melted per batch 600 kg/batch; coke consumption per batch 112 kg/batch; melting temperature 970 \u00b0C; pit furnace efficiency 10.81 %; coke calorific value 6000 kCal/kg; typical unit coke consumption 96 tonne/annum; batches per day 4 batch/day",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-12-wood-gasifier-for-coke-fired-brass-melting-furnace-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03872,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/12_Wood_gasifier_for_coke_fired_brass_melting_furnace_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       17,
+       19,
+       22,
+       27,
+       28,
+       31,
+       33,
+       34,
+       36,
+       37
+      ]
+     },
+     {
+      "chunk_id": "manual-jagadhri-brass-and-aluminium-cluster-01-wood-gasifier-for-brass-and-aluminium-me",
+      "text": "Wood gasifier for Brass and Aluminium melting furnaces\nCluster manual: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: Coke fired and furnace oil fired pit melting furnaces. Proposed: Wood gasifier (GT-700, 200 kW) for melting furnaces.\nFigures are for one unit: annual savings Rs 11.30 lakh, investment Rs 15.00 lakh, payback 1.30 years.\nInputs: number of units 175 units; operating hours per day 12 hours/day; operating days per year 300 days/annum; electricity price 4.5 rs; furnace oil price 30 rs; imported coke price 19000 rs; wood price 2500 rs; cluster electricity consumption 25 GWh",
+      "source_id": "manual-jagadhri-brass-and-aluminium-cluster-01-wood-gasifier-for-brass-and-aluminium-me",
+      "source_type": "manual",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.0381,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_Brass_and_Aluminium_Cluster/Jagadhri_Brass_and_Aluminium_Cluster.pdf",
+      "source_pages": [
+       37,
+       38,
+       39,
+       49,
+       52,
+       68
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Hard coke price (Rs/kg) and calorific value (kcal/kg)",
+     "Melting furnace efficiency and batch size/batches per year for the melting furnace",
+     "Wood gasifier quote: investment, efficiency and wood price",
+     "Confirm the 3,600 kg/yr hard-coke figure is the full melting fuel use"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Waste-heat air preheater on reheating furnace flue gas",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Recover flue-gas heat from the charcoal-fired reheating furnace (operating at 800 C reheating temperature, 144 batches/yr) to preheat combustion air or charge. Precedents report lower fuel use per year from pit-furnace and boiler air preheaters. Not quantified because the flue-gas temperature, air flow and temperature gain are not in the unit data.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jagadhri-brass-and-aluminium-cluster-03-waste-heat-recovery-system-for-pit-furna",
+      "text": "Waste heat recovery system for Pit furnaces\nCluster manual: jagadhri-brass-and-aluminium-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Pit furnaces venting hot flue gases without heat recovery. Proposed: Waste heat recovery system for pre-heating charge and/or combustion air.\nFigures are for one unit: annual savings Rs 1.92 lakh, investment Rs 30,000, payback 0.17 years.\nInputs: number of units 175 units; operating hours per day 12 hours/day; operating days per year 300 days/annum; electricity price 4.5 rs; furnace oil price 30 rs; imported coke price 19000 rs; wood price 2500 rs; cluster electricity consumption 25 GWh",
+      "source_id": "manual-jagadhri-brass-and-aluminium-cluster-03-waste-heat-recovery-system-for-pit-furna",
+      "source_type": "manual",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03453,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Jagadhri_Brass_and_Aluminium_Cluster/Jagadhri_Brass_and_Aluminium_Cluster.pdf",
+      "source_pages": [
+       41,
+       42,
+       49,
+       52,
+       68
+      ]
+     },
+     {
+      "chunk_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "text": "Waste heat recovery from flue gas by air pre-heater (3 TPH, chapter and summary row)\nCluster manual: warangal-rice-mills-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Boiler flue gas exhausted at 170 C to chimney. Proposed: Air pre-heater recovering flue gas heat for combustion air.\nFigures are for one unit: annual savings Rs 97,237, investment Rs 2.00 lakh, payback 2.00 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg",
+      "source_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "source_type": "manual",
+      "cluster": "warangal-rice-mills-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03154,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Warangal_rice_mills_cluster/Warangal_Rice.pdf",
+      "source_pages": [
+       63,
+       64,
+       65,
+       73
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue-gas exit temperature and combustion-air flow (m3/hr) at the reheating furnace",
+     "Target preheat temperature gain (C)",
+     "Charcoal calorific value (kcal/kg) and heater efficiency",
+     "Investment quote for the air preheater",
+     "Operating hours per year (6 h x 144 batches = 864 h)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": []
+ },
+ "seconds": 46.771297625033185,
+ "cost_usd": 0.00917588
+}

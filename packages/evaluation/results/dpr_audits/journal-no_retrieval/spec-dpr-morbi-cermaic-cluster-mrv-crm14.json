@@ -1,0 +1,553 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-morbi-cermaic-cluster-mrv-crm14",
+  "cluster": "morbi-cermaic-cluster",
+  "technology": "insulation",
+  "calculator_name": "insulation_heat_loss",
+  "baseline_fields": {
+   "ng_consumption_existing": 3200.0,
+   "kiln_efficiency": 37.89,
+   "radiation_heat_loss": 5710539.0,
+   "radiation_loss_share": 20.44
+  },
+  "formula": "saving_scm_day = ng_consumption_existing - ng_consumption_proposed\nsaving_scm_year = saving_scm_day * working_days\nannual_savings = saving_scm_year * ng_price / 100000",
+  "annual_savings_value": 840000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 1534500.0,
+  "payback_years": 1.8,
+  "irr": 0.17,
+  "npv": 200000.0,
+  "co2_savings_tonnes_per_year": 114.0,
+  "source_document": "Morbi_Cermaic_Cluster/MRV_CRM14.pdf",
+  "source_page": 10,
+  "measure_title": "Kiln Insulation Improvement",
+  "energy_source": "natural_gas",
+  "roi": 1.24,
+  "dscr": 2.76,
+  "annual_energy_savings_value": 56000.0,
+  "annual_energy_savings_unit": "SCM/year",
+  "inputs": [
+   {
+    "name": "ng_consumption_existing",
+    "value": 3200.0,
+    "unit": "SCM/day",
+    "role": "baseline",
+    "page": 26,
+    "quote": "Natural Gas Consumption SCM/day 3200 3040",
+    "value_max": null
+   },
+   {
+    "name": "ng_consumption_proposed",
+    "value": 3040.0,
+    "unit": "SCM/day",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Natural Gas Consumption SCM/day 3200 3040",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 350.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 27,
+    "quote": "Working days in a year Days 350 350",
+    "value_max": null
+   },
+   {
+    "name": "saving_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 27,
+    "quote": "Saving in Natural gas consumption %age 5",
+    "value_max": null
+   },
+   {
+    "name": "ng_price",
+    "value": 15.0,
+    "unit": "rs/SCM",
+    "role": "price",
+    "page": 27,
+    "quote": "Cost of Natural gas `/SCM 15",
+    "value_max": null
+   },
+   {
+    "name": "production_m2_day",
+    "value": 5032.0,
+    "unit": "m2/day",
+    "role": "operating",
+    "page": 26,
+    "quote": "Production from kiln m2/day 5032 5032",
+    "value_max": null
+   },
+   {
+    "name": "firing_temperature",
+    "value": 1200.0,
+    "unit": "\u00b0C",
+    "role": "operating",
+    "page": 36,
+    "quote": "Firing Temperature in kiln 0C 1200",
+    "value_max": null
+   },
+   {
+    "name": "kiln_efficiency",
+    "value": 37.89,
+    "unit": "%",
+    "role": "baseline",
+    "page": 34,
+    "quote": "Efficiency of kiln % 37.89",
+    "value_max": null
+   },
+   {
+    "name": "radiation_heat_loss",
+    "value": 5710539.0,
+    "unit": "kCal/day",
+    "role": "baseline",
+    "page": 32,
+    "quote": "Total 5710539",
+    "value_max": null
+   },
+   {
+    "name": "radiation_loss_share",
+    "value": 20.44,
+    "unit": "%",
+    "role": "baseline",
+    "page": 33,
+    "quote": "Radiation loss 5710539 20.44",
+    "value_max": null
+   },
+   {
+    "name": "kiln_cycle_time",
+    "value": 40.0,
+    "unit": "min",
+    "role": "operating",
+    "page": 31,
+    "quote": "kiln Cycle time min 40",
+    "value_max": null
+   },
+   {
+    "name": "equipment_cost",
+    "value": 11.72,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Equipment Cost ` (in Lakh) 11.72",
+    "value_max": null
+   },
+   {
+    "name": "erection_commissioning_cost",
+    "value": 2.34,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Erection & commissioning cost ` (in Lakh) 2.34",
+    "value_max": null
+   },
+   {
+    "name": "interest_during_implementation",
+    "value": 0.35,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Interest During Implementation ` (in Lakh) 0.35",
+    "value_max": null
+   },
+   {
+    "name": "misc_cost",
+    "value": 1.17,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Misc. Cost ` (in Lakh) 1.17",
+    "value_max": null
+   },
+   {
+    "name": "total_cost",
+    "value": 15.58,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Total Cost ` (in Lakh) 15.58",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Remaining 75% cost of the proposed project will be funded by bank",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "Interest Rate % 10.00",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 37,
+    "quote": "Loan Tenure years 5",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 37,
+    "quote": "Moratorium Period Months 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "O & M Costs % on Plant & Equip 10.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 8.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "Annual Escalation % 8.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "St. line Depn. %age 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "IT Depreciation %age 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "Income Tax %age 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "The Net present value of the investment at 10% works out to be",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 28,
+    "quote": "worked out for a period of 5 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "saving_scm_day",
+    "expression": "ng_consumption_existing - ng_consumption_proposed",
+    "stated_result": 160.0,
+    "unit": "SCM/day",
+    "page": 27
+   },
+   {
+    "output": "saving_scm_year",
+    "expression": "saving_scm_day * working_days",
+    "stated_result": 56000.0,
+    "unit": "SCM/year",
+    "page": 27
+   },
+   {
+    "output": "annual_savings",
+    "expression": "saving_scm_year * ng_price / 100000",
+    "stated_result": 8.4,
+    "unit": "lakh",
+    "page": 27
+   }
+  ],
+  "flags": [
+   "report: cost items sum to 1.558e+06, investment is 1.5345e+06",
+   "report: NPV from printed cash flows is 702804, report states 200000",
+   "report: IRR from cash flows is 26.3%, report states 17.0%",
+   "report: DSCR recomputes to 2.10, 1.94, 1.94, report states 2.76"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "natural gas",
+   "s1_unit": "SCM",
+   "s1_annual_before": 1120000.0,
+   "s1_annual_after": 1064000.0,
+   "s1_price_per_unit": 15.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-morbi-cermaic-cluster-mrv-crm14",
+  "sector": "morbi cermaic",
+  "cluster": "morbi-cermaic-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "ng_consumption_existing",
+    "value": 3200.0,
+    "unit": "SCM/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_days",
+    "value": 350.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "ng_price",
+    "value": 15.0,
+    "unit": "rs/SCM",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "production_m2_day",
+    "value": 5032.0,
+    "unit": "m2/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "firing_temperature",
+    "value": 1200.0,
+    "unit": "\u00b0C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "kiln_efficiency",
+    "value": 37.89,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "radiation_heat_loss",
+    "value": 5710539.0,
+    "unit": "kCal/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "radiation_loss_share",
+    "value": 20.44,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "kiln_cycle_time",
+    "value": 40.0,
+    "unit": "min",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: ng_consumption_proposed",
+    "value": 3040.0,
+    "unit": "SCM/day",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-morbi-cermaic-cluster-mrv-crm14",
+  "measures": [
+   {
+    "title": "Kiln fuel reduction to proposed NG consumption (3,040 SCM/day)",
+    "technology": "kiln_process_change",
+    "calculator_name": "consumption_change",
+    "description": "Reduce kiln natural gas use from the existing 3,200 SCM/day to the proposed 3,040 SCM/day, over 350 working days. Based on the unit's proposed-spec reading; savings are at the unit's stated gas price of Rs 15/SCM.",
+    "annual_savings_value": 840000.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "ng_consumption_existing",
+      "s1_unit": "SCM/day",
+      "s1_annual_before": 1120000.0,
+      "s1_annual_after": 1064000.0,
+      "s1_price_per_unit": 15.0,
+      "s2_carrier": null,
+      "s2_unit": null,
+      "s2_annual_before": null,
+      "s2_annual_after": null,
+      "s2_price_per_unit": null,
+      "s3_carrier": null,
+      "s3_unit": null,
+      "s3_annual_before": null,
+      "s3_annual_after": null,
+      "s3_price_per_unit": null
+     },
+     "outputs": {
+      "annual_cost_savings": 840000.0,
+      "annual_energy_savings_kwh": 0.0
+     },
+     "trace": [
+      "ng_consumption_existing: (1120000.0 - 1064000.0) SCM/day/yr x 15.0 per SCM/day = 840000.0 per year",
+      "annual_cost_savings = sum of streams = 840000.0 (negative streams are added costs)"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "s1_carrier": "unit:spot_readings[0].parameter",
+     "s1_unit": "unit:spot_readings[0].unit",
+     "s1_annual_before": "derived:{unit:spot_readings[0].value} * {unit:spot_readings[1].value}",
+     "s1_annual_after": "derived:{unit:spot_readings[9].value} * {unit:spot_readings[1].value}",
+     "s1_price_per_unit": "unit:spot_readings[2].value"
+    },
+    "missing_inputs": [
+     "Investment cost for the kiln modification (needed for payback and NPV)",
+     "Emission factor and factor source for natural gas (needed for CO2 savings)",
+     "Confirmation of the proposed-spec consumption figure from the vendor or design"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Kiln waste-heat recovery for combustion air or dryer preheat",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The kiln runs at 37.89% efficiency, so a large share of its gas energy leaves in flue gases. Recovering flue-gas heat to preheat combustion air or to feed a dryer could cut fuel use further. No calculator run is possible because the unit gives no flue-gas flow, exit temperature or temperature gain.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas mass flow (kg/hr) and exit temperature (\u00b0C)",
+     "Combustion air flow and achievable preheat temperature gain (\u00b0C)",
+     "Gas calorific value and heater efficiency",
+     "Operating hours per year",
+     "Investment cost"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Reduce kiln radiation and wall heat loss (insulation/refractory upgrade)",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "Radiation loss is 5,710,539 kcal/day, about 20.44% of heat input. Upgrading kiln walls, roof and car seals with better refractory or ceramic-fibre insulation could recover part of this loss. The unit does not give the surface areas, temperatures or insulation conductivity needed for a calculation, so the saving is not quantified.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Kiln surface areas (walls, roof, car top) in m2",
+     "Outer surface temperatures and ambient temperature (\u00b0C)",
+     "Existing and proposed insulation thickness and conductivity (W/m-K)",
+     "Gas calorific value and heat supply efficiency",
+     "Operating hours per year",
+     "Investment cost"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Kiln firing-cycle and car-loading optimisation",
+    "technology": "kiln_process_change",
+    "calculator_name": null,
+    "description": "The kiln cycle time is 40 min and the kiln runs at 37.89% efficiency. Better loading density, a shorter firing cycle, or sealing the kiln car and door gaps could reduce gas per m2 of output. No validated percentage or proposed energy per m2 is available, so the saving is not quantified.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Proposed energy per m2 output after the change, or a measured gas-per-m2 baseline",
+     "Kiln loading density and car-seal condition",
+     "Kiln door and car-gap leakage measurements",
+     "Investment cost"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": []
+ },
+ "seconds": 19.66616995772347,
+ "cost_usd": 0.0032870350000000002
+}

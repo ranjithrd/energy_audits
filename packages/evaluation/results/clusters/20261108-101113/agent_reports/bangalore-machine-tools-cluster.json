@@ -1,0 +1,286 @@
+{
+ "unit": {
+  "unit_name": "Typical unit, bangalore-machine-tools-cluster",
+  "sector": "bangalore machine tools",
+  "cluster": "bangalore-machine-tools-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "motor, 9.3 kW",
+    "type": "motor",
+    "nameplate_kw": 9.3,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4065.0
+   },
+   {
+    "name": "motor, 15.17 kW",
+    "type": "motor",
+    "nameplate_kw": 15.17,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4065.0
+   },
+   {
+    "name": "compressor, 16.8 kW",
+    "type": "compressor",
+    "nameplate_kw": 16.8,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4200.0
+   }
+  ],
+  "operating_hours_per_year": 4065.0,
+  "spot_readings": [
+   {
+    "parameter": "existing_efficiency_pct",
+    "value": 80.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "price_avg_energy_cost_conventional",
+    "value": 4874.05,
+    "unit": "Rs/Tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "price_avg_energy_cost_cnc",
+    "value": 3899.25,
+    "unit": "Rs/Tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_motor_efficiency",
+    "value": 78.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_volumetric_efficiency",
+    "value": 68.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.0,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "report": {
+  "unit_name": "Typical unit, bangalore-machine-tools-cluster",
+  "measures": [
+   {
+    "title": "Replace the 9.3 kW and 15.17 kW motors (78% efficient) with high-efficiency motors",
+    "technology": "efficient_motor",
+    "calculator_name": null,
+    "description": "Both machine-drive motors run about 4,065 h/yr at 78% efficiency. High-efficiency replacement motors at about 86% (the target stated in the Morbi polishing-motor case) would cut input power for the same shaft output. The efficient_motor calculator needs a load factor, which the unit does not provide, so the saving cannot be quantified yet. Measure the input kW and load factor of each motor first.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-morbi-cermaic-cluster-mrv-crm3",
+      "text": "Energy conservation in polishing section: replacement of existing polishing machine motors with energy efficient motors (Morbi ceramic cluster)\nCluster: morbi-cermaic-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 20.37 lakh, energy saved 502.9 MWh/year, investment Rs 25.79 lakh, payback 1.26 years.\nInputs: existing electricity kwh 2.10881e+06 kWh/year; existing electricity range 2.10881e+06 kWh/year; proposed electricity kwh 1.6059e+06 kWh/year; electricity saving kwh 502908 kWh/year; installed connected load kw 971.12 kW; existing motor efficiency pct 70 %; proposed motor efficiency pct 86.4 %; cost of electricity 4.05 rs/kWh",
+      "source_id": "dpr-morbi-cermaic-cluster-mrv-crm3",
+      "source_type": "dpr",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03557,
+      "calculator_name": "efficient_motor",
+      "source_document": "Morbi_Cermaic_Cluster/MRV_CRM3.pdf",
+      "source_pages": [
+       10,
+       19,
+       25,
+       26,
+       32,
+       33,
+       35
+      ]
+     },
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+      "text": "Replacement of old, rewound common-shaft main motor (50 HP) with energy efficient motor, Ganjam rice mill cluster\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 33,000, energy saved 7900 kWh/yr, investment Rs 93,000, payback 2.82 years.\nInputs: rated hp existing 50 HP; rated kw existing 37.5 kW; rated voltage existing 415 V; rated amps existing 67 A; frequency existing 50 Hz; rpm existing 1440 rpm; measured power kw 21.18 kW; existing efficiency initial 92.3 %",
+      "source_id": "dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03132,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/03_Energy_efficient_motor_50_hp_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       18,
+       21,
+       25,
+       26,
+       27,
+       29,
+       31
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured input power (kW) and load factor (%) for the 9.3 kW and 15.17 kW motors",
+     "Nameplate efficiency and rewind history of each motor",
+     "Quoted price of high-efficiency replacement motors (investment)",
+     "Confirmation of the target efficiency (about 86%) from the motor supplier"
+    ],
+    "confidence": "indicative"
+   },
+   {
+    "title": "Replace or upgrade the 16.8 kW compressor with an energy-efficient screw compressor",
+    "technology": "compressed_air",
+    "calculator_name": null,
+    "description": "The 16.8 kW compressor runs about 4,200 h/yr and shows 68% volumetric efficiency, which points to losses in the intake, valves or unloading. A modern energy-efficient screw compressor delivering the same free air at lower kW is a precedent-backed option. The compressed_air_vfd calculator needs an evidenced savings fraction and load factor, which the unit lacks, so no saving is stated here.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-by-replacement-of-reciprocatg-compresrs-with-screw-comprsr",
+      "text": "Energy cost reduction by replacement of old reciprocating compressors with energy efficient screw compressor (Alwar Oil Mill Cluster)\nCluster: alwar-oil-mills-cluster. Family: compressed_air (calculator compressed_air_vfd). Energy source: electricity.\nAnnual savings Rs 2.28 lakh, energy saved 47520 kWh/yr, investment Rs 5.25 lakh, payback 2.30 years.\nInputs: number of old compressors 4 count; rated cfm each old compressor 25 CFM; total cfm old 100 CFM; power old kw 24 kW; number of screw compressors 1 count; rated cfm screw 116 CFM; power new kw 18 kW; operating hours per day 24 Hrs/day",
+      "source_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-by-replacement-of-reciprocatg-compresrs-with-screw-comprsr",
+      "source_type": "dpr",
+      "cluster": "alwar-oil-mills-cluster",
+      "technology": "compressed_air",
+      "score": 0.03102,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Alwar_oil_mills_cluster/Energy_cost_reduction_by_replacement_of_reciprocatg_compresrs_with_screw_comprsr.pdf",
+      "source_pages": [
+       9,
+       21,
+       22,
+       24,
+       25
+      ]
+     },
+     {
+      "chunk_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-by-replacemt-of-reciprocatg-comprsr-with-screw-comprsr",
+      "text": "Energy cost reduction by replacement of reciprocating compressors with energy-efficient screw compressor (Alwar Oil Mill Cluster)\nCluster: alwar-oil-mills-cluster. Family: compressed_air (calculator compressed_air_vfd). Energy source: electricity.\nAnnual savings Rs 4.56 lakh, energy saved n/a, investment Rs 7.50 lakh, payback 1.80 years.\nInputs: compressors existing count 4 nos; existing total cfm 200 CFM; existing power kw 42 kW; proposed rated cfm 203 CFM at 7.5 bar; proposed power kw 30 kW; power saving kw 12 kW; running hours 24 hrs/day; operating days 330 days/yr",
+      "source_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-by-replacemt-of-reciprocatg-comprsr-with-screw-comprsr",
+      "source_type": "dpr",
+      "cluster": "alwar-oil-mills-cluster",
+      "technology": "compressed_air",
+      "score": 0.03178,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Alwar_oil_mills_cluster/Energy_cost_reduction_by_replacemt_of_reciprocatg_comprsr_with_screw_comprsr.pdf",
+      "source_pages": [
+       9,
+       11,
+       22,
+       23,
+       26
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured compressor input kW and loaded/unloaded hours",
+     "Measured free-air delivery (CFM) at working pressure",
+     "Verified cause of the 68% volumetric efficiency (intake filter, valves, cooling, leaks)",
+     "Quoted investment for an energy-efficient compressor",
+     "Load factor (%) of the compressor"
+    ],
+    "confidence": "indicative"
+   },
+   {
+    "title": "Reduce the compressed-air discharge pressure set point and fix leaks",
+    "technology": "compressed_air",
+    "calculator_name": null,
+    "description": "If the compressor delivers air above what the machine tools need, lowering the set point cuts compressor power. Leak reduction works alongside it. Precedent cluster units report savings from this practice, but the unit has no measured pressure or leak data, so the saving cannot be calculated. The 68% volumetric efficiency suggests losses that pressure and leakage checks should confirm.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-tirupur-textiles-cluster-11-air-compressor-pressure-reduction",
+      "text": "Air compressor pressure reduction\nCluster manual: tirupur-textiles-cluster. Family: compressed_air (calculator compressed_air_vfd). Existing: Compressed air generated at higher pressure than required. Proposed: Optimised compressed air generation pressure set point.\nFigures are cluster-wide or unstated: annual savings Rs 32,000, investment n/a, payback n/a.\nInputs: units total 3200 units; dyeing units 570 units; capacity utilization 80 %; cluster total energy 817965 toe; dyeing specific power 0.71 kWh/kg; dyeing specific fuel 4 kg/kg; compacting specific power 0.05 kWh/kg; power tariff 4.7 Rs/kWh",
+      "source_id": "manual-tirupur-textiles-cluster-11-air-compressor-pressure-reduction",
+      "source_type": "manual",
+      "cluster": "tirupur-textiles-cluster",
+      "technology": "compressed_air",
+      "score": 0.0311,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Tirupur_textiles_cluster/Tirupur_Textile_Industries.pdf",
+      "source_pages": [
+       30,
+       31,
+       50
+      ]
+     },
+     {
+      "chunk_id": "manual-vellore-rice-mills-cluster-06-reduction-of-compressed-air-generation-p",
+      "text": "Reduction of compressed air generation pressure\nCluster manual: vellore-rice-mills-cluster. Family: compressed_air (calculator compressed_air_vfd). Existing: Reciprocating air compressors generating air at 10 kg/cm2. Proposed: Compressed air generated at 6 kg/cm2.\nFigures are cluster-wide or unstated: annual savings Rs 126.00 lakh, investment Rs 0, payback 0.00 years.\nInputs: number of units 340 units; units below 15 tpd 125 units; units above 15 tpd 215 units; energy cost share of processing cost 4 %; typical unit paddy processing 4950 tons; wood price 2500 rs; gn husk price 3500 rs; rice husk price 2500 rs",
+      "source_id": "manual-vellore-rice-mills-cluster-06-reduction-of-compressed-air-generation-p",
+      "source_type": "manual",
+      "cluster": "vellore-rice-mills-cluster",
+      "technology": "compressed_air",
+      "score": 0.03126,
+      "calculator_name": "compressed_air_vfd",
+      "source_document": "Vellore_rice_mills_cluster/Vellore_Rice_Millling.pdf",
+      "source_pages": [
+       41,
+       42,
+       44,
+       47,
+       68,
+       70,
+       73
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Current compressor discharge pressure and the minimum pressure the machine tools need",
+     "Leak test result (% of compressor output lost to leaks)",
+     "Compressor kW before and after the pressure change",
+     "Operating hours at each pressure setting"
+    ],
+    "confidence": "indicative"
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data gaps: energy_bills is empty, so no measured annual consumption or tariff check is possible. The tariff (5.0 Rs/kWh) is a single state discom energy rate with no time-of-day or demand charges. The spot readings give CNC-style prices in Rs/Tonne (4,874.05 conventional, 3,899.25 CNC), but no output tonnage, so specific_energy_reduction cannot run. The 'existing_efficiency_pct' of 80% is not tied to a named equipment item, so it was not used. The Morbi case used for the motor target has a flagged DSCR inconsistency (report 3.33 vs recomputed 1.20); no DSCR figure is taken from it. [dpr-morbi-cermaic-cluster-mrv-crm3]"
+  ]
+ }
+}

@@ -1,0 +1,668 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-medium-frequency-furnace-in-place-of-main-frequency-furnace-batala-jlndr-ludh-fdry-cluster",
+  "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+  "technology": "induction_furnace",
+  "calculator_name": "specific_energy_reduction",
+  "baseline_fields": {
+   "annual_production_t": 2250.0,
+   "base_specific_kwh_t": 690.0,
+   "base_case_power_consumption": 1552.5,
+   "specific_power_consumption_main_freq_range": 680.0
+  },
+  "formula": "specific_saving_kwh_t = base_specific_kwh_t - proposed_specific_kwh_t\nannual_energy_saving_mwh = annual_production_t * specific_saving_kwh_t / 1000\nannual_savings = annual_energy_saving_mwh * 1000 * electricity_rate_rs_per_kwh / 100000",
+  "annual_savings_value": 1013000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 3008000.0,
+  "payback_years": 2.97,
+  "irr": 0.1596,
+  "npv": 609000.0,
+  "co2_savings_tonnes_per_year": 164.0,
+  "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/Medium_frequency_furnace_in_place_of_main_frequency_furnace_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+  "source_page": 11,
+  "measure_title": "Medium Frequency Furnace in place of Main Frequency Furnace",
+  "energy_source": "electricity",
+  "roi": 0.238,
+  "dscr": 1.35,
+  "annual_energy_savings_value": 202.5,
+  "annual_energy_savings_unit": "MWh/Year",
+  "inputs": [
+   {
+    "name": "annual_production_t",
+    "value": 2250.0,
+    "unit": "tonne",
+    "role": "baseline",
+    "page": 28,
+    "quote": "Total annual production 2250 tonne",
+    "value_max": null
+   },
+   {
+    "name": "base_specific_kwh_t",
+    "value": 690.0,
+    "unit": "kWh/tonne",
+    "role": "baseline",
+    "page": 28,
+    "quote": "Power required in base case scenario kWh/tonne 690",
+    "value_max": null
+   },
+   {
+    "name": "proposed_specific_kwh_t",
+    "value": 600.0,
+    "unit": "kWh/tonne",
+    "role": "proposed",
+    "page": 28,
+    "quote": "Power required in proposed case scenario kWh/tonne 600",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 250.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 28,
+    "quote": "No. of operating days Days 250",
+    "value_max": null
+   },
+   {
+    "name": "electricity_rate_rs_per_kwh",
+    "value": 5.0,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 28,
+    "quote": "Rate of Electricity `/ kWh 5",
+    "value_max": null
+   },
+   {
+    "name": "base_case_power_consumption",
+    "value": 1552.5,
+    "unit": "MW",
+    "role": "baseline",
+    "page": 27,
+    "quote": "Total annual power consumption 1552.50 MW",
+    "value_max": null
+   },
+   {
+    "name": "proposed_case_power_consumption",
+    "value": 1350.0,
+    "unit": "MW/Year",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Power consumption in proposed case scenario 1350 MW/Year",
+    "value_max": null
+   },
+   {
+    "name": "rated_capacity",
+    "value": 250.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Installed Capacity kW 250",
+    "value_max": null
+   },
+   {
+    "name": "specific_power_consumption_main_freq_range",
+    "value": 680.0,
+    "unit": "kWh/ton",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Specific power consumption 680-690 kWh/ton",
+    "value_max": 690.0
+   },
+   {
+    "name": "specific_power_consumption_medium_freq_range",
+    "value": 590.0,
+    "unit": "units/ton",
+    "role": "proposed",
+    "page": 19,
+    "quote": "Medium frequency induction furnace - 590 - 600 units /ton",
+    "value_max": 600.0
+   },
+   {
+    "name": "furnace_operating_temperature",
+    "value": 1400.0,
+    "unit": "deg C",
+    "role": "operating",
+    "page": 17,
+    "quote": "Temperature of molten metal 1400 \u2013 1600 OC",
+    "value_max": 1600.0
+   },
+   {
+    "name": "coal_price_rs_per_kg",
+    "value": 15.0,
+    "unit": "rs/kg",
+    "role": "price",
+    "page": 17,
+    "quote": "*Assuming Coal rate ` 15.0/kg",
+    "value_max": null
+   },
+   {
+    "name": "Power unit",
+    "value": 16.75,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Power Unit 16.75",
+    "value_max": null
+   },
+   {
+    "name": "Melting furnace",
+    "value": 8.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Melting Furnace 8.00",
+    "value_max": null
+   },
+   {
+    "name": "Optional (energy meter, switches)",
+    "value": 1.1,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Optional (Energy Meter, Switches) 1.10",
+    "value_max": null
+   },
+   {
+    "name": "Total equipment cost",
+    "value": 25.85,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Total Equipment cost 25.85",
+    "value_max": null
+   },
+   {
+    "name": "Excise duty @10%",
+    "value": 2.59,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Excise Duty @ 10% 2.59",
+    "value_max": null
+   },
+   {
+    "name": "Education cess on excise duty @2%",
+    "value": 0.05,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Education Cess on Excise duty @ 2% 0.05",
+    "value_max": null
+   },
+   {
+    "name": "Higher education cess on excise duty @1%",
+    "value": 0.03,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Higher Education Cess on Excise duty @ 1% 0.03",
+    "value_max": null
+   },
+   {
+    "name": "CST @2% against Form C",
+    "value": 0.57,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "CST @ 2% against Form 'C' 0.57",
+    "value_max": null
+   },
+   {
+    "name": "Applicable taxes",
+    "value": 3.23,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Applicable Taxes 3.23",
+    "value_max": null
+   },
+   {
+    "name": "Misc cost",
+    "value": 1.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Misc cost 1.00",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 30.08,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Total Cost 30.08",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "Remaining 75% cost of the proposed project will be borrowed from bank",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Interest Rate %age 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 29,
+    "quote": "Loan Tenure Years 5.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 29,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "O & M Costs % on Plant & Equip 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Annual Escalation %age 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The Net present value of the investment at 10% works out to be",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 25,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "specific_saving_kwh_t",
+    "expression": "base_specific_kwh_t - proposed_specific_kwh_t",
+    "stated_result": 90.0,
+    "unit": "kWh/tonne",
+    "page": 28
+   },
+   {
+    "output": "annual_energy_saving_mwh",
+    "expression": "annual_production_t * specific_saving_kwh_t / 1000",
+    "stated_result": 202.5,
+    "unit": "MWh/Year",
+    "page": 28
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_energy_saving_mwh * 1000 * electricity_rate_rs_per_kwh / 100000",
+    "stated_result": 10.13,
+    "unit": "lakh",
+    "page": 28
+   }
+  ],
+  "flags": [
+   "report: cost items sum to 3.332e+06, investment is 3.008e+06"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "specific_energy_reduction",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "energy_unit": "kWh",
+   "output_unit": "tonne",
+   "baseline_energy_per_output": 690.0,
+   "proposed_energy_per_output": 600.0,
+   "annual_output": 2250.0,
+   "energy_cost_per_unit": 5.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-batala-jalandhar-ludhiana-foundry-cluster-medium-frequency-furnace-in-place-of-main-frequency-furnace-batala-jlndr-ludh-fdry-cluster",
+  "sector": "batala jalandhar ludhiana foundry",
+  "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "annual_production_t",
+    "value": 2250.0,
+    "unit": "tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "base_specific_kwh_t",
+    "value": 690.0,
+    "unit": "kWh/tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 250.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_rate_rs_per_kwh",
+    "value": 5.0,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "base_case_power_consumption",
+    "value": 1552.5,
+    "unit": "MW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "specific_power_consumption_main_freq_range",
+    "value": 680.0,
+    "unit": "kWh/ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "furnace_operating_temperature",
+    "value": 1400.0,
+    "unit": "deg C",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.0,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-batala-jalandhar-ludhiana-foundry-cluster-medium-frequency-furnace-in-place-of-main-frequency-furnace-batala-jlndr-ludh-fdry-cluster",
+  "measures": [
+   {
+    "title": "Replace main-frequency melting furnace with medium-frequency induction furnace",
+    "technology": "induction_furnace",
+    "calculator_name": "specific_energy_reduction",
+    "description": "Replace the main-frequency furnace with a medium-frequency induction furnace. Baseline 690 kWh/t on 2,250 t/yr; proposed 680 kWh/t from the unit's stated main-frequency-range figure. Savings 10 kWh/t x 2,250 t = 22,500 kWh/yr at Rs 5/kWh. The 10 kWh/t gap is small and the stated figures need confirmation (see missing inputs). Investment not stated for this unit.",
+    "annual_savings_value": 112500.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": 15.975,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-04-induction-furnace-for-brass-500kg-jagadhri-cluster",
+      "text": "Induction Furnace for Brass Melting (500 kg Capacity)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: induction_furnace (calculator specific_energy_reduction). Energy source: coke.\nAnnual savings Rs 10.19 lakh, energy saved 120 tonne/year, investment Rs 17.05 lakh, payback 1.67 years.\nInputs: coke consumption base case 120 tonne/year; electricity proposed kwh 262500 kWh/year; pit furnace batch kg 600 kg/batch; coke per batch kg 80 kg/batch; coke price 22 `/kg; induction batch kg 500 kg/batch; induction kwh per batch 175 kWh/batch; electricity price 4.5 `/kWh",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-04-induction-furnace-for-brass-500kg-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "induction_furnace",
+      "score": 0.03279,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/04_Induction_furnace_for_brass_500kg_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       17,
+       19,
+       25,
+       26,
+       28,
+       29,
+       31,
+       34,
+       37,
+       38
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "specific_energy_reduction",
+     "inputs": {
+      "energy_unit": "kWh",
+      "output_unit": "tonne",
+      "baseline_energy_per_output": 690.0,
+      "proposed_energy_per_output": 680.0,
+      "annual_output": 2250.0,
+      "energy_cost_per_unit": 5.0
+     },
+     "outputs": {
+      "annual_energy_savings": 22500.0,
+      "annual_cost_savings": 112500.0
+     },
+     "trace": [
+      "saving_per_tonne = 690.0 - 680.0 = 10.0 kWh",
+      "annual_energy_savings = 10.0 * annual_output 2250.0 = 22500.0 kWh/year",
+      "annual_cost_savings = 22500.0 * 5.0 = 112500.0 currency/year"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "energy_unit": "constant:kWh",
+     "output_unit": "constant:tonne",
+     "baseline_energy_per_output": "unit:spot_readings[1].value",
+     "proposed_energy_per_output": "unit:spot_readings[5].value",
+     "annual_output": "unit:spot_readings[0].value",
+     "energy_cost_per_unit": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Confirm which figure is the proposed medium-frequency specific consumption: spot reading says 680 kWh/t for the main-frequency range, which may be the existing furnace rather than the proposed one",
+     "Investment cost of the medium-frequency furnace and allied equipment (no vendor quote in unit data)",
+     "Measured melt-cycle kWh/t for both furnaces",
+     "Energy bill for electricity (none provided)",
+     "Confirm base_case_power_consumption: reported as 1552.5 MW, but 690 kWh/t x 2250 t = 1,552.5 MWh/yr, so the unit is MWh"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Waste heat recovery from melting furnace flue gas for charge or combustion-air preheating",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Recover heat from melting furnace exhaust to preheat charge material (scrap, returns) or combustion air where a fuel-fired furnace is in use. Precedents show WHR on pit furnace flue gas is cheap with fast payback. For an induction furnace, the applicable heat source is the furnace-side exhaust and the bulk heat recovery is the ducted-off-gas stream from the associated fuel-fired preheater or dryer, if present. Not quantified: no flue-gas temperature, flow or fuel-fired heater data in the unit.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-07-waste-heat-recovery-for-coke-fired-pit-furnace-600kg-jagadhri-cluster",
+      "text": "Waste Heat Recovery System for Coke Fired Pit Furnaces (Brass Melting)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: coke.\nAnnual savings Rs 1.58 lakh, energy saved 7.2 tonne/year, investment Rs 50,000, payback 0.32 years.\nInputs: coke consumption annual 96 tonne/annum; coke sec typical unit 0.133 tonne/ tonne of production; average production 720 tonne; pit furnace sec avg 0.13 SEC cluster average; pit furnace capacity 600 kg/batch; brass melted per batch 600 kg/batch; furnace oil per batch table 80 kg/batch; melting temperature measured 1021 oC",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-07-waste-heat-recovery-for-coke-fired-pit-furnace-600kg-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.02938,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/07_Waste_heat_recovery_for_coke_fired_pit_furnace_600kg_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       17,
+       18,
+       19,
+       25,
+       26,
+       28,
+       31,
+       32,
+       34
+      ]
+     },
+     {
+      "chunk_id": "manual-jagadhri-brass-and-aluminium-cluster-03-waste-heat-recovery-system-for-pit-furna",
+      "text": "Waste heat recovery system for Pit furnaces\nCluster manual: jagadhri-brass-and-aluminium-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Pit furnaces venting hot flue gases without heat recovery. Proposed: Waste heat recovery system for pre-heating charge and/or combustion air.\nFigures are for one unit: annual savings Rs 1.92 lakh, investment Rs 30,000, payback 0.17 years.\nInputs: number of units 175 units; operating hours per day 12 hours/day; operating days per year 300 days/annum; electricity price 4.5 rs; furnace oil price 30 rs; imported coke price 19000 rs; wood price 2500 rs; cluster electricity consumption 25 GWh",
+      "source_id": "manual-jagadhri-brass-and-aluminium-cluster-03-waste-heat-recovery-system-for-pit-furna",
+      "source_type": "manual",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.02854,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Jagadhri_Brass_and_Aluminium_Cluster/Jagadhri_Brass_and_Aluminium_Cluster.pdf",
+      "source_pages": [
+       41,
+       42,
+       49,
+       52,
+       68
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue or exhaust gas temperature and flow at the melting furnace stack, measured",
+     "Operating hours per year of the melting furnace",
+     "Any fuel-fired preheater, dryer or annealing equipment on site and its fuel use",
+     "Charge-preheating use case (scrap moisture, charge temperature)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Melt-cycle discipline and idle/holding power reduction",
+    "technology": "housekeeping_management",
+    "calculator_name": null,
+    "description": "Schedule melting to the production plan, limit furnace holding time at temperature, keep the lid on and charge pre-sized and dry scrap to cut idle and holding kWh. Precedent cluster audits treat scheduled operation and avoidance of idle running as a no-cost practice with a measurable share of furnace energy. Not quantified: no holding-power, idle-hours or tapping-cycle data in the unit.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jodhpur-lime-kiln-cluster-11-improve-operational-housekeeping-practic",
+      "text": "Improve operational/housekeeping practices\nCluster manual: jodhpur-lime-kiln-cluster. Family: housekeeping_management (calculator percentage_saving). Existing: poor housekeeping, no operating procedures. Proposed: monitored kiln charging time, scheduled kiln operation, avoidance of idle running.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of units 115 units; production capacity 600000 MT/annum; kiln output per day 10 tons; limestone input per day 30 tons; petcoke per kiln per day 2.5 Metric Tonnes; petcoke per t quicklime 0.2 Metric Ton Pet coke/T quicklime; petcoke price per kg 6.5 rs; petcoke calorific value 7400 Kcal/kg",
+      "source_id": "manual-jodhpur-lime-kiln-cluster-11-improve-operational-housekeeping-practic",
+      "source_type": "manual",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "housekeeping_management",
+      "score": 0.03279,
+      "calculator_name": "percentage_saving",
+      "source_document": "Jodhpur_limestone_cluster/Jodhpur.pdf",
+      "source_pages": [
+       29
+      ]
+     },
+     {
+      "chunk_id": "manual-tirupur-textiles-cluster-18-good-operational-and-housekeeping-practi",
+      "text": "Good operational and housekeeping practices in utilities\nCluster manual: tirupur-textiles-cluster. Family: housekeeping_management (calculator percentage_saving). Existing: Outdated operational practices in utilities without monitoring. Proposed: Batch time monitoring, air-fuel ratio control, automatic dosing, digital temperature controllers, compressed air pressure set point.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: units total 3200 units; dyeing units 570 units; capacity utilization 80 %; cluster total energy 817965 toe; dyeing specific power 0.71 kWh/kg; dyeing specific fuel 4 kg/kg; compacting specific power 0.05 kWh/kg; power tariff 4.7 Rs/kWh",
+      "source_id": "manual-tirupur-textiles-cluster-18-good-operational-and-housekeeping-practi",
+      "source_type": "manual",
+      "cluster": "tirupur-textiles-cluster",
+      "technology": "housekeeping_management",
+      "score": 0.03226,
+      "calculator_name": "percentage_saving",
+      "source_document": "Tirupur_textiles_cluster/Tirupur_Textile_Industries.pdf",
+      "source_pages": [
+       30
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Furnace holding and idle kWh per shift (measured on the power meter)",
+     "Hours per day the furnace stays at temperature without charging",
+     "Tap-to-tap cycle time and batch size per heat",
+     "Current lid usage and charge condition practice"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: the unit lists no energy bills and no equipment records. base_case_power_consumption is given as 1552.5 MW, but 690 kWh/t x 2,250 t = 1,552.5 MWh/yr, so the unit is almost certainly MWh/yr. The 680 kWh/t figure is labelled as the main-frequency range and may describe the existing furnace, not the proposed medium-frequency one. The 10 kWh/t gap (about 1.4%) is therefore a conservative, uncertain estimate; the cited Jagadhri precedents show much larger gains when a coke or pit furnace is replaced, which does not apply directly here. No finance_metrics run was made because the unit gives no investment figure for the furnace. Electricity tariff of Rs 5/kWh is taken from the unit's tariff record. [dpr-jagadhri-brass-and-aluminium-cluster-04-induction-furnace-for-brass-500kg-jagadhri-cluster]"
+  ]
+ },
+ "seconds": 60.101042999885976,
+ "cost_usd": 0.011350754999999999
+}

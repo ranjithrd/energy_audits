@@ -1,0 +1,701 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-energy-efficient-expeller",
+  "cluster": "alwar-oil-mills-cluster",
+  "technology": "process_equipment",
+  "calculator_name": "specific_energy_reduction",
+  "baseline_fields": {
+   "rated_power_old": 50.0,
+   "actual_power_old": 34.0,
+   "annex2_present_power": 37.0,
+   "feed_rate": 1600.0,
+   "specific_energy_consumption": 10.0,
+   "typical_plant_electricity": 18.6
+  },
+  "formula": "daily_energy_saving_kwh = energy_saving_kw*running_hours_per_day\nequity_contribution = 3.55*0.25\nloan_amount = 3.55*0.75\nom_cost_year1 = 3.55*0.05\nannual_savings = daily_energy_saving_kwh*operating_days*tariff/100000",
+  "annual_savings_value": 106000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 355000.0,
+  "payback_years": 3.4,
+  "irr": -0.02,
+  "npv": -106000.0,
+  "co2_savings_tonnes_per_year": 20.0,
+  "source_document": "Alwar_oil_mills_cluster/Energy_cost_reduction_with_energy_efficient_expeller.pdf",
+  "source_page": 9,
+  "measure_title": "Energy efficient expeller replacing old expellers in Alwar oil mill cluster",
+  "energy_source": "electricity",
+  "roi": 0.12,
+  "dscr": 0.91,
+  "annual_energy_savings_value": null,
+  "annual_energy_savings_unit": null,
+  "inputs": [
+   {
+    "name": "rated_power_old",
+    "value": 50.0,
+    "unit": "hp",
+    "role": "baseline",
+    "page": 9,
+    "quote": "Rated Power             = 50 hp (actual power consumption 34 kW)",
+    "value_max": null
+   },
+   {
+    "name": "actual_power_old",
+    "value": 34.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 9,
+    "quote": "Rated Power             = 50 hp (actual power consumption 34 kW)",
+    "value_max": null
+   },
+   {
+    "name": "rated_power_new",
+    "value": 40.0,
+    "unit": "hp",
+    "role": "proposed",
+    "page": 9,
+    "quote": "Rated Power             = 40 hp (proposed maximum power consumption would be 26.5 kW)",
+    "value_max": null
+   },
+   {
+    "name": "proposed_power_max",
+    "value": 26.5,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 9,
+    "quote": "proposed maximum power consumption would be 26.5 kW",
+    "value_max": null
+   },
+   {
+    "name": "hp_reduction",
+    "value": 10.0,
+    "unit": "hp",
+    "role": "operating",
+    "page": 9,
+    "quote": "Energy saving          = 10 hp x 10 hrs/day",
+    "value_max": null
+   },
+   {
+    "name": "energy_saving_kw",
+    "value": 7.4,
+    "unit": "kW",
+    "role": "operating",
+    "page": 9,
+    "quote": "= 7.4 kW x 10 hrs/day",
+    "value_max": null
+   },
+   {
+    "name": "running_hours_per_day",
+    "value": 10.0,
+    "unit": "hrs/day",
+    "role": "operating",
+    "page": 9,
+    "quote": "Running hrs             = 10 hrs/day",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 300.0,
+    "unit": "days/yr",
+    "role": "operating",
+    "page": 9,
+    "quote": "74 kWh/day x300 days/yr Rs. 4.8/kWh",
+    "value_max": null
+   },
+   {
+    "name": "tariff",
+    "value": 4.8,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 9,
+    "quote": "74 kWh/day x300 days/yr Rs. 4.8/kWh",
+    "value_max": null
+   },
+   {
+    "name": "annex2_present_power",
+    "value": 37.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 24,
+    "quote": "Power consumption            kW                 37                      30",
+    "value_max": null
+   },
+   {
+    "name": "annex2_proposed_power",
+    "value": 30.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 24,
+    "quote": "Power consumption            kW                 37                      30",
+    "value_max": null
+   },
+   {
+    "name": "annex2_power_saving",
+    "value": 7.0,
+    "unit": "kW",
+    "role": "operating",
+    "page": 24,
+    "quote": "Power saving                 kW                                          7",
+    "value_max": null
+   },
+   {
+    "name": "annex2_monetary_saving",
+    "value": 106000.0,
+    "unit": "Rs/yr",
+    "role": "operating",
+    "page": 24,
+    "quote": "Monetary saving            Rs/yr                                      106000",
+    "value_max": null
+   },
+   {
+    "name": "feed_rate",
+    "value": 1600.0,
+    "unit": "Kg/hr",
+    "role": "baseline",
+    "page": 24,
+    "quote": "Feed- mustard seed                          Kg/hr               1600",
+    "value_max": null
+   },
+   {
+    "name": "oil_cake_formation",
+    "value": 1250.0,
+    "unit": "Kg/hr",
+    "role": "other",
+    "page": 24,
+    "quote": "Oil cake formation                          Kg/hr               1250",
+    "value_max": null
+   },
+   {
+    "name": "oil_percent_in_cake",
+    "value": 7.5,
+    "unit": "%",
+    "role": "other",
+    "page": 24,
+    "quote": "Oil percent in cake                         %                   7.5",
+    "value_max": null
+   },
+   {
+    "name": "specific_energy_consumption",
+    "value": 10.0,
+    "unit": "kWh/quintal",
+    "role": "baseline",
+    "page": 12,
+    "quote": "Oil units in Alwar & Sawaimadhopur regions are having Specific Energy Consumption in range of 10-15 kWh/Quintal",
+    "value_max": 15.0
+   },
+   {
+    "name": "annual_mustard_oil_production",
+    "value": 122691.0,
+    "unit": "MT/annum",
+    "role": "operating",
+    "page": 15,
+    "quote": "Mustard Oil               122691",
+    "value_max": null
+   },
+   {
+    "name": "typical_plant_electricity",
+    "value": 18.6,
+    "unit": "Mwh/year",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Electricity     Mwh/year   18.6",
+    "value_max": null
+   },
+   {
+    "name": "gear_power_reduction",
+    "value": 15.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 16,
+    "quote": "Consume 15% less power as compare to old oil expellers",
+    "value_max": null
+   },
+   {
+    "name": "efficiency_gain_points",
+    "value": 5.0,
+    "unit": "percentage points",
+    "role": "proposed",
+    "page": 18,
+    "quote": "typically 5 to 10 percentage points higher than old expellers",
+    "value_max": 10.0
+   },
+   {
+    "name": "equipment_cost",
+    "value": 3.4,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 21,
+    "quote": "1     Equipment cost        3.40",
+    "value_max": null
+   },
+   {
+    "name": "other_cost",
+    "value": 0.1,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 21,
+    "quote": "2       Other cost          0.10",
+    "value_max": null
+   },
+   {
+    "name": "misc_cost",
+    "value": 0.05,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 21,
+    "quote": "3          Misc             0.05",
+    "value_max": null
+   },
+   {
+    "name": "total_cost",
+    "value": 3.55,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 21,
+    "quote": "4       Total Cost          3.55",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "Debt component of Investment          75%",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "Equity component of investment        25%",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "Interest on term loan             %                 SIDBI Lending rates 10%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 4.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 25,
+    "quote": "Loan tenure                 Years       4",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 25,
+    "quote": "Moratorium period             Months       6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 0.178,
+    "unit": "lakh",
+    "role": "financial",
+    "page": 25,
+    "quote": "O&M cost (5% of equipment cost)     Rs(Lakhs)  0.178",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "Acceleration in O&M cost per year       %  5%",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "Depreciation rate (Companies act)       %       5.28%",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "Depreciation rate (IT act)          %        80%",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "Income tax rate                %       33.99%",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 12.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 22,
+    "quote": "The Net present value of the investment at 12% works out to be -1.35 Lakh.",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 22,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 5 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "daily_energy_saving_kwh",
+    "expression": "energy_saving_kw*running_hours_per_day",
+    "stated_result": 74.0,
+    "unit": "kWh/day",
+    "page": 9
+   },
+   {
+    "output": "equity_contribution",
+    "expression": "3.55*0.25",
+    "stated_result": 0.8875,
+    "unit": "lakh",
+    "page": 10
+   },
+   {
+    "output": "loan_amount",
+    "expression": "3.55*0.75",
+    "stated_result": 2.6625,
+    "unit": "lakh",
+    "page": 10
+   },
+   {
+    "output": "om_cost_year1",
+    "expression": "3.55*0.05",
+    "stated_result": 0.178,
+    "unit": "lakh",
+    "page": 25
+   },
+   {
+    "output": "annual_savings",
+    "expression": "daily_energy_saving_kwh*operating_days*tariff/100000",
+    "stated_result": 1.06,
+    "unit": "lakh",
+    "page": 9
+   }
+  ],
+  "flags": [
+   "note: conflict investment_cost: 3.65 not on page 28",
+   "note: conflict five_year_total_savings: 5.3 not on page 26"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 102000.0,
+   "s1_annual_after": 79500.0,
+   "s1_price_per_unit": 4.8
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "ask",
+ "unit": {
+  "unit_name": "Unit from dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-energy-efficient-expeller",
+  "sector": "edible_oil",
+  "cluster": "alwar-oil-mills-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "process machine, 34 kW",
+    "type": "process_machine",
+    "nameplate_kw": 34.0,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 3000.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "rated_power_old",
+    "value": 50.0,
+    "unit": "hp",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 300.0,
+    "unit": "days/yr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "tariff",
+    "value": 4.8,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "feed_rate",
+    "value": 1600.0,
+    "unit": "Kg/hr",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 4.8,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [
+  {
+   "parameter": "annex2_present_power",
+   "value": 37.0,
+   "unit": "kW",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "specific_energy_consumption",
+   "value": 10.0,
+   "unit": "kWh/quintal",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "questions": [
+  "Measured input kW of the existing 50 HP expeller/process motor (clamp-meter or logger reading under normal load), not nameplate.",
+  "Measured input kW of the proposed energy-efficient expeller (34 kW nameplate: is that the vendor's rated or measured draw at 1600 kg/hr?).",
+  "Annual seed/cake throughput of the unit in tonnes per year (or operating hours per day), to scale energy per tonne of output.",
+  "Any electricity bill (annual kWh and Rs) or the fuel mix, so the unit's electricity cost can be checked against the savings.",
+  "Is the existing expeller a screw press driven directly or via belt/gear drive, and is there a pre-heater or cake/oil-cooling system whose heat could be recovered?"
+ ],
+ "answers": [
+  {
+   "parameter": "actual_power_old",
+   "value": 34.0,
+   "unit": "kW",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "running_hours_per_day",
+   "value": 10.0,
+   "unit": "hrs/day",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "annual_mustard_oil_production",
+   "value": 122691.0,
+   "unit": "MT/annum",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "typical_plant_electricity",
+   "value": 18.6,
+   "unit": "Mwh/year",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "report": {
+  "unit_name": "Unit from dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-energy-efficient-expeller",
+  "measures": [
+   {
+    "title": "Replace expeller drive motor with energy-efficient motor",
+    "technology": "efficient_motor",
+    "calculator_name": "motor_input_power",
+    "description": "Replace the existing standard-efficiency expeller drive motor (measured input 34 kW, 50 HP rated) with a high-efficiency motor. Same shaft output at 92.9% instead of 82.1% efficiency draws about 30.0 kW, saving about 3.95 kW over 3,000 operating hours a year. Baseline and target efficiencies are borrowed from the Ganjam rice-mill 40 HP motor case; confirm against the unit's motor nameplate. Investment borrowed from the same case (Rs 73,000 for a 40 HP unit); scale to the 50 HP motor on quotation.",
+    "annual_savings_value": 56917.97631862226,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 73000.0,
+    "payback_years": 1.2825473553618958,
+    "irr": 0.7716653944182871,
+    "co2_savings_tonnes_per_year": 8.419117330462875,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+      "text": "Replacement of old rewound 40 HP common-shaft drive motor with energy efficient motor (Ganjam Rice Mill Cluster)\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 27,000, energy saved 6382 kWh/yr, investment Rs 73,000, payback 2.70 years.\nInputs: existing rated hp 40 HP; existing rated amps 52 A; existing speed 1440 rpm; existing efficiency 82.1 %; present power consumption 18.3 kW; proposed rated hp 40 HP; proposed rated amps 50 A; proposed speed 2955 rpm",
+      "source_id": "dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03101,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/02_Energy_efficient_motor_40_hp_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       21,
+       25,
+       26,
+       29,
+       31
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "motor_input_power",
+     "inputs": {
+      "measured_input_kw": 34.0,
+      "baseline_efficiency_pct": 82.1,
+      "target_efficiency_pct": 92.9,
+      "operating_hours_per_year": 3000.0,
+      "energy_rate_per_kwh": 4.8
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 11857.911733046305,
+      "annual_cost_savings": 56917.97631862226
+     },
+     "trace": [
+      "new input = 34.0 kW x 82.1 / 92.9 = 30.047362755651232 kW (same shaft output)",
+      "saved = 3.952637244348768 kW x 3000.0 h = 11857.911733046305 kWh/yr",
+      "annual_cost_savings = 11857.911733046305 kWh x 4.8 = 56917.97631862226"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 73000.0,
+      "annual_savings": 56917.97631862226,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 230653.20299382147,
+      "payback_years": 1.2825473553618958,
+      "irr": 0.7716653944182871
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 73000.0 currency; annual_savings = 56917.97631862226 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 303653.20299382147 - 73000.0 = 230653.20299382147 currency",
+      "payback_years = investment / annual_savings = 73000.0 / 56917.97631862226 = 1.2825473553618958 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.7716653944182871 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "measured_input_kw": "unit:spot_readings[4].value",
+     "baseline_efficiency_pct": "case:dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+     "target_efficiency_pct": "case:dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+     "operating_hours_per_year": "unit:equipment[0].operating_hours_per_year",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Existing motor nameplate efficiency (82.1% borrowed from case)",
+     "Proposed EE motor efficiency (92.9% borrowed from case)",
+     "Investment for 50 HP EE motor (Rs 73,000 borrowed from 40 HP case)",
+     "Confirm 34 kW measured draw under normal load and 3,000 h/yr operating hours"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Replace old expeller with energy-efficient expeller / process upgrade",
+    "technology": "process_equipment",
+    "calculator_name": null,
+    "description": "The expeller itself is the main energy user. Precedent process-equipment upgrades (screw press replacement, improved separators, whiteners in cluster units) show that a machine redesign can cut electricity per tonne of output. The unit's current specific energy per tonne of seed/oil is not known because the throughput data conflict (1600 kg/hr feed versus 122,691 t/yr oil output and 18.6 MWh/yr plant electricity). Quantify once a verified annual throughput and the vendor's proposed kWh per tonne are available.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-muzaffarnagar-paper-cluster-09-installation-of-screw-press-washing",
+      "text": "Installation of Screw Press (washing)\nCluster manual: muzaffarnagar-paper-cluster. Family: process_equipment (calculator specific_energy_reduction). Existing: Twin drum washers, average electricity 631.30 kW. Proposed: Screw press, average electricity 565.20 kW.\nFigures are for one unit: annual savings Rs 20.68 lakh, investment Rs 45.55 lakh, payback 2.20 years.\nInputs: number of units 29 units; installed capacity 542700 MTPA; total energy consumption 102645 MTOE; cumulative power generation capacity 68.3 MW; specific electricity consumption 550 kWh/MT; specific fuel consumption 10.13 GJ/MT; electricity tariff 3 Rs/kWh; coal price 2770 Rs/MT",
+      "source_id": "manual-muzaffarnagar-paper-cluster-09-installation-of-screw-press-washing",
+      "source_type": "manual",
+      "cluster": "muzaffarnagar-paper-cluster",
+      "technology": "process_equipment",
+      "score": 0.03279,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Muzaffarnagar_paper_cluster/Muzaffarnagar_Paper.pdf",
+      "source_pages": [
+       66,
+       67,
+       90,
+       91
+      ]
+     },
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-13-paddy-separator20ton-ganjam-rice-mill",
+      "text": "Replacement of old separator with new 2.0 TPH improved design separator (Ganjam rice mill cluster)\nCluster: ganjam-rice-mill-cluster. Family: process_equipment (calculator specific_energy_reduction). Energy source: electricity.\nAnnual savings Rs 26,000, energy saved 6129 kWh/yr, investment Rs 80,000, payback 3.08 years.\nInputs: existing motor rating 15 HP; existing power 3.6 kW; existing processing capacity 2 TPH; existing annual operating energy 16200 kWh; padhy mill power 3.1 kW; radha krishna mill power 2.9 kW; unit annual electricity 200 MWh/annum; unit annual production 9000 tonne/annum",
+      "source_id": "dpr-ganjam-rice-mill-cluster-13-paddy-separator20ton-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "process_equipment",
+      "score": 0.02942,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Ganjam_rice_mill_cluster/13_Paddy_separator20ton_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       18,
+       20,
+       25,
+       26,
+       29,
+       30
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Verified annual seed crushed and oil output (t/yr) and operating hours (reconcile 1600 kg/hr, 10 h/day, 300 days)",
+     "Proposed energy-efficient expeller spec: kW draw and throughput (kWh per tonne)",
+     "Vendor quotation for the new expeller",
+     "Annual electricity bill (kWh and Rs) to check baseline kWh/tonne"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflicts: the 34 kW measured draw at 3,000 h/yr gives about 102 MWh/yr, but the stated plant electricity is 18.6 MWh/yr. The stated 122,691 t/yr oil output is inconsistent with 1,600 kg/hr feed at 10 h/day and 300 days (about 4,800 t/yr seed). The energy-bill list is empty. Confirm operating hours, throughput and the electricity bill before relying on the savings. The 3,000 h/yr from the equipment record was used in the calculation, which is also inconsistent with 10 h/day x 300 days (3,000 h, consistent). The 18.6 MWh/yr figure should be reconciled."
+  ]
+ },
+ "seconds": 43.33390933414921,
+ "cost_usd": 0.008026829999999999
+}

@@ -1,0 +1,790 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-jorhat-tea-cluster-02-biomass-gasifier-of50kw-electrical-application-jorhat",
+  "cluster": "jorhat-tea-cluster",
+  "technology": "cogeneration_power",
+  "calculator_name": "captive_generation",
+  "baseline_fields": {
+   "present_electricity_cost_rs_per_kwh": 7.45,
+   "grid_availability_pct": 70.0,
+   "grid_cost_rs_per_kwh": 5.5,
+   "dg_cost_rs_per_kwh": 12.0
+  },
+  "formula": "biomass_cost_rs = biomass_rate_rs_per_kg * annual_biomass_kg\npresent_cost_rs = annual_generation_kwh * present_electricity_cost_rs_per_kwh\nproposed_cost_rs = annual_generation_kwh * proposed_electricity_cost_rs_per_kwh\nmonetary_benefit_rs = present_cost_rs - proposed_cost_rs\nannual_savings = monetary_benefit_rs / 100000",
+  "annual_savings_value": 1026000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 2200000.0,
+  "payback_years": 2.14,
+  "irr": 0.3153,
+  "npv": 1738000.0,
+  "co2_savings_tonnes_per_year": 185.4,
+  "source_document": "Jorhat_tea_cluster/02_Biomass_gasifier_of50kW_electrical_application_Jorhat.pdf",
+  "source_page": 11,
+  "measure_title": "Biomass gasifier based 50 kW power generation system, Jorhat Tea Cluster, Assam",
+  "energy_source": "woody biomass (replacing grid electricity and DG set diesel)",
+  "roi": 0.2626,
+  "dscr": 1.98,
+  "annual_energy_savings_value": 180000.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "installed_capacity_kw",
+    "value": 50.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 24,
+    "quote": "Installed capacity of the 100 % Gas mode Genset kW 50",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_year",
+    "value": 3600.0,
+    "unit": "Hours/ Year",
+    "role": "operating",
+    "page": 24,
+    "quote": "Hours of operation Per Year Hours/ Year 3600",
+    "value_max": null
+   },
+   {
+    "name": "annual_generation_kwh",
+    "value": 180000.0,
+    "unit": "kWh/ Year",
+    "role": "operating",
+    "page": 24,
+    "quote": "Expected Saving in Grid electricity through captive generation kWh/ Year 180000",
+    "value_max": null
+   },
+   {
+    "name": "biomass_consumption_kg_per_hour",
+    "value": 50.0,
+    "unit": "kg/hour",
+    "role": "operating",
+    "page": 31,
+    "quote": "Rated Hourly Consumption 50 kg of woody biomass per hour",
+    "value_max": null
+   },
+   {
+    "name": "annual_biomass_kg",
+    "value": 180000.0,
+    "unit": "kg/year",
+    "role": "operating",
+    "page": 24,
+    "quote": "Yearly Quantity required, kg/ year 180000",
+    "value_max": null
+   },
+   {
+    "name": "biomass_rate_rs_per_kg",
+    "value": 1.75,
+    "unit": "rs/kg",
+    "role": "price",
+    "page": 24,
+    "quote": "Rate of Solid Bio mass, ` / kg 1.75",
+    "value_max": null
+   },
+   {
+    "name": "present_electricity_cost_rs_per_kwh",
+    "value": 7.45,
+    "unit": "rs/kWh",
+    "role": "baseline",
+    "page": 24,
+    "quote": "Present cost of electrical power @ `7.45/ kWh",
+    "value_max": null
+   },
+   {
+    "name": "proposed_electricity_cost_rs_per_kwh",
+    "value": 1.25,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 24,
+    "quote": "Proposed cost of electrical power @` 1.25/ kWh",
+    "value_max": null
+   },
+   {
+    "name": "grid_availability_pct",
+    "value": 70.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Grid Availability 70%",
+    "value_max": null
+   },
+   {
+    "name": "grid_cost_rs_per_kwh",
+    "value": 5.5,
+    "unit": "rs/kWh",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Average cost of grid power ` 5.5 per unit",
+    "value_max": null
+   },
+   {
+    "name": "dg_cost_rs_per_kwh",
+    "value": 12.0,
+    "unit": "rs/kWh",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Average cost of DG ` 12 per unit",
+    "value_max": null
+   },
+   {
+    "name": "hours_per_day",
+    "value": 12.0,
+    "unit": "Hours/ Day",
+    "role": "operating",
+    "page": 18,
+    "quote": "Hours of operation of the tea factory Hours/ Day 12",
+    "value_max": null
+   },
+   {
+    "name": "days_per_year",
+    "value": 300.0,
+    "unit": "Days/ Year",
+    "role": "operating",
+    "page": 18,
+    "quote": "Number of days of operation of the tea factory Days/ Year 300",
+    "value_max": null
+   },
+   {
+    "name": "producer_gas_calorific_value",
+    "value": 1000.0,
+    "unit": "kCal/ m3",
+    "role": "proposed",
+    "page": 31,
+    "quote": "Average Calorific Value 1000 kCal/ m3",
+    "value_max": null
+   },
+   {
+    "name": "rated_gas_flow",
+    "value": 500.0,
+    "unit": "Nm3",
+    "role": "proposed",
+    "page": 31,
+    "quote": "Rated Gas Flow 500 Nm3",
+    "value_max": null
+   },
+   {
+    "name": "typical_conversion_efficiency_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 31,
+    "quote": "Typical Conversion efficiency 75 %",
+    "value_max": null
+   },
+   {
+    "name": "co2_factor_kg_per_kwh",
+    "value": 1.03,
+    "unit": "kg/kWh",
+    "role": "other",
+    "page": 25,
+    "quote": "1 kWh of clean power generation will reduce CO2 emission by 1.03 kg",
+    "value_max": null
+   },
+   {
+    "name": "Down draft gasification system with genset (100% gas mode)",
+    "value": 1700000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 26,
+    "quote": "Down Draft gasification system for 50 kW electrical power generation including Gas Genset ... 1700000",
+    "value_max": null
+   },
+   {
+    "name": "Supervision of installation and commissioning / training",
+    "value": 50000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 26,
+    "quote": "Supervision of installation and commissioning/ training 50000",
+    "value_max": null
+   },
+   {
+    "name": "Civil work by tea factory",
+    "value": 250000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 26,
+    "quote": "Civil Work required to be done by the tea factories 250000",
+    "value_max": null
+   },
+   {
+    "name": "Miscellaneous charges (contingencies @10%)",
+    "value": 200000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 26,
+    "quote": "Miscellaneous charges (Contingencies @10% Capital investment) 200000",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The balance capital requirement of 75% will be arranged by means of loans",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The entrepreneur requires contributing 25% of the total capital investment",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Interest Rate %age 10 SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 33,
+    "quote": "Loan Tenure Years 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 33,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 2.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "O & M Costs % on Plant & Equip 2.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Annual Escalation %age 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Income Tax %age 33.99 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "The Net present value of the investment at 10% works out to be",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 27,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "biomass_cost_rs",
+    "expression": "biomass_rate_rs_per_kg * annual_biomass_kg",
+    "stated_result": 315000.0,
+    "unit": "rs/year",
+    "page": 24
+   },
+   {
+    "output": "present_cost_rs",
+    "expression": "annual_generation_kwh * present_electricity_cost_rs_per_kwh",
+    "stated_result": 1341000.0,
+    "unit": "rs/year",
+    "page": 24
+   },
+   {
+    "output": "proposed_cost_rs",
+    "expression": "annual_generation_kwh * proposed_electricity_cost_rs_per_kwh",
+    "stated_result": 315000.0,
+    "unit": "rs/year",
+    "page": 24
+   },
+   {
+    "output": "monetary_benefit_rs",
+    "expression": "present_cost_rs - proposed_cost_rs",
+    "stated_result": 1026000.0,
+    "unit": "rs/year",
+    "page": 24
+   },
+   {
+    "output": "annual_savings",
+    "expression": "monetary_benefit_rs / 100000",
+    "stated_result": 10.26,
+    "unit": "lakh",
+    "page": 24
+   }
+  ],
+  "flags": [
+   "note: conflict grid_electricity_cost: 5.0 not on page 5",
+   "note: conflict dg_electricity_cost: 11.0 not on page 5",
+   "note: conflict annual_savings_period: 10.26 not on page 15",
+   "report: step proposed_cost_rs: working gives 225000, report prints 315000.0"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "captive_generation",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "average_output_kw": 50.0,
+   "operating_hours_per_year": 3600.0,
+   "grid_tariff_per_kwh": 7.45,
+   "generation_cost_per_kwh": 1.25
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-jorhat-tea-cluster-02-biomass-gasifier-of50kw-electrical-application-jorhat",
+  "sector": "tea_processing",
+  "cluster": "jorhat-tea-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "power supply",
+    "type": "power_supply",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 3600.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "present_electricity_cost_rs_per_kwh",
+    "value": 7.45,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "grid_availability_pct",
+    "value": 70.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "grid_cost_rs_per_kwh",
+    "value": 5.5,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dg_cost_rs_per_kwh",
+    "value": 12.0,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: installed_capacity_kw",
+    "value": 50.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: operating_hours_per_year",
+    "value": 3600.0,
+    "unit": "Hours/ Year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: annual_generation_kwh",
+    "value": 180000.0,
+    "unit": "kWh/ Year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: biomass_consumption_kg_per_hour",
+    "value": 50.0,
+    "unit": "kg/hour",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: annual_biomass_kg",
+    "value": 180000.0,
+    "unit": "kg/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: biomass_rate_rs_per_kg",
+    "value": 1.75,
+    "unit": "rs/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_electricity_cost_rs_per_kwh",
+    "value": 1.25,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: hours_per_day",
+    "value": 12.0,
+    "unit": "Hours/ Day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: days_per_year",
+    "value": 300.0,
+    "unit": "Days/ Year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: producer_gas_calorific_value",
+    "value": 1000.0,
+    "unit": "kCal/ m3",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: rated_gas_flow",
+    "value": 500.0,
+    "unit": "Nm3",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: typical_conversion_efficiency_pct",
+    "value": 75.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: co2_factor_kg_per_kwh",
+    "value": 1.03,
+    "unit": "kg/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 7.45,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-jorhat-tea-cluster-02-biomass-gasifier-of50kw-electrical-application-jorhat",
+  "measures": [
+   {
+    "title": "Biomass gasifier (50 kW electrical) replacing grid and DG purchased power",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "Install a 50 kW biomass gasifier with producer-gas engine genset running 12 h/day, 300 days (3,600 h/yr), generating 180,000 kWh/yr for the unit's power supply. Baseline: blended purchased power at Rs 7.45/kWh (70% grid at Rs 5.50, 30% DG at Rs 12.00; the blend reproduces the Rs 7.45 spot reading). Baseline cost = 180,000 x 7.45 = Rs 13.41 lakh/yr. Proposed generation cost per the proposed spec, Rs 1.25/kWh, gives Rs 2.25 lakh/yr, so saving = Rs 11.16 lakh/yr. Data conflict: the proposed Rs 1.25/kWh is below the biomass fuel cost alone (50 kg/h x Rs 1.75/kg = Rs 1.75/kWh, i.e. Rs 3.15 lakh/yr). If Rs 1.75/kWh is the true fuel-only cost, the saving falls to about Rs 10.26 lakh/yr before O&M, operator and auxiliary costs. Investment is not in the unit data and no comparable gasifier-genset investment is in the corpus, so payback is not stated; obtain a vendor quote. Also confirm the unit's load is about 180,000 kWh/yr (50 kW x 3,600 h) and whether the 70% grid availability means DG covers the rest. CO2 avoided at 1.03 kg/kWh is about 185 t/yr.",
+    "annual_savings_value": 1116000.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-08-wood-gasifier-aluminium-400kg-jagadhri-cluster",
+      "text": "Wood Gasifier (400 kg) for Aluminium Melting\nCluster: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: furnace oil replaced by wood chips (biomass); grid electricity for auxiliaries.\nAnnual savings Rs 9.69 lakh, energy saved 76.8 kilolitre/year, investment Rs 16.38 lakh, payback 1.69 years.\nInputs: batch size kg 400 kg/batch; fo per batch 64 litre/batch; fo price 25 `/litre; wood per batch 224 kg/batch; wood price 3 `/kg; electricity cost per batch 41 `/batch; manpower cost per batch 80 `/batch; batches per day 5 batch/day",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-08-wood-gasifier-aluminium-400kg-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03279,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/08_Wood_gasifier_aluminium_400kg_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       16,
+       18,
+       21,
+       24,
+       26,
+       27,
+       32,
+       33,
+       35,
+       36
+      ]
+     },
+     {
+      "chunk_id": "manual-jagadhri-brass-and-aluminium-cluster-01-wood-gasifier-for-brass-and-aluminium-me",
+      "text": "Wood gasifier for Brass and Aluminium melting furnaces\nCluster manual: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: Coke fired and furnace oil fired pit melting furnaces. Proposed: Wood gasifier (GT-700, 200 kW) for melting furnaces.\nFigures are for one unit: annual savings Rs 11.30 lakh, investment Rs 15.00 lakh, payback 1.30 years.\nInputs: number of units 175 units; operating hours per day 12 hours/day; operating days per year 300 days/annum; electricity price 4.5 rs; furnace oil price 30 rs; imported coke price 19000 rs; wood price 2500 rs; cluster electricity consumption 25 GWh",
+      "source_id": "manual-jagadhri-brass-and-aluminium-cluster-01-wood-gasifier-for-brass-and-aluminium-me",
+      "source_type": "manual",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03021,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_Brass_and_Aluminium_Cluster/Jagadhri_Brass_and_Aluminium_Cluster.pdf",
+      "source_pages": [
+       37,
+       38,
+       39,
+       49,
+       52,
+       68
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Heat recovery from gasifier engine exhaust and jacket water to tea dryer or hot water",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "A producer-gas engine genset rejects a large share of its fuel energy as exhaust and jacket-water heat. Recovering it for tea dryer air, withering air or hot water could displace firewood or coal used in drying. Precedents recover exhaust heat for combustion air or process water (Tirupur boiler flue gas WHR; Pali stenter exhaust). Quantify once the engine model, exhaust temperature and flow, jacket-water loop and the tea dryer's fuel use are known.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-tirupur-textiles-cluster-05-waste-heat-recovery-system-from-boiler-f",
+      "text": "Waste heat recovery system from boiler flue gases (economizer or air pre-heater)\nCluster manual: tirupur-textiles-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Flue gases at 220 C vented to atmosphere without heat recovery. Proposed: Waste heat recovery system for pre-heating feed water or combustion air.\nFigures are for one unit: annual savings Rs 46,080, investment Rs 50,000, payback 1.10 years.\nInputs: units total 3200 units; dyeing units 570 units; capacity utilization 80 %; cluster total energy 817965 toe; dyeing specific power 0.71 kWh/kg; dyeing specific fuel 4 kg/kg; compacting specific power 0.05 kWh/kg; power tariff 4.7 Rs/kWh",
+      "source_id": "manual-tirupur-textiles-cluster-05-waste-heat-recovery-system-from-boiler-f",
+      "source_type": "manual",
+      "cluster": "tirupur-textiles-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.02942,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Tirupur_textiles_cluster/Tirupur_Textile_Industries.pdf",
+      "source_pages": [
+       32,
+       38,
+       46,
+       47,
+       50
+      ]
+     },
+     {
+      "chunk_id": "manual-pali-textile-cluster-23-stenter-waste-heat-recovery-from-exhaust",
+      "text": "Stenter waste heat recovery from exhaust (air to air and air to water)\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Stenter exhaust at 120 to 140 C discharged. Proposed: Heat recovery exchanger for fresh air or process water.\nFigures are for one unit: annual savings Rs 5.64 lakh, investment Rs 10.00 lakh, payback 1.77 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-23-stenter-waste-heat-recovery-from-exhaust",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03202,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       128,
+       129,
+       165
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Gas engine model, rated kW and exhaust flow and temperature",
+     "Jacket-water flow and temperature",
+     "Tea dryer type, fuel and annual fuel consumption (kg/yr and Rs/kg)",
+     "Operating hours of dryers during gasifier running"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Rooftop solar PV to offset daytime grid and DG power",
+    "technology": "solar_renewable",
+    "calculator_name": null,
+    "description": "Solar PV on factory roof or open land could offset daytime grid purchases (Rs 5.50/kWh) and DG hours (Rs 12/kWh), reducing dependence on the 30% of time the unit runs on DG. The gasifier then serves as the backup. Precedent PV case (Howrah) gives a modest payback, and the PV investment is not stated in unit data. Quantify with roof area, kWp, local irradiation, and daytime load profile.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-howrah-galvinising-and-wire-drawing-cluster-16-solar-photovoltaic-cell",
+      "text": "Solar photovoltaic cell\nCluster manual: howrah-galvinising-and-wire-drawing-cluster. Family: solar_renewable (calculator solar_water_heating). Existing: n/a. Proposed: Solar photovoltaic cell installation.\nFigures are cluster-wide or unstated: annual savings Rs 1.65 lakh, investment Rs 2.62 lakh, payback 15.85 years.\nInputs: units galvanizing 50 units; units wire drawing 51 units; operating hours per day 10 hours/day; working days per year galvanizing 240 days; electricity price galvanizing 4.59 rs/kWh; electricity price wire drawing 4.98 rs/kWh; furnace oil price 29.75 rs/l; coal price 4.7 rs/kg",
+      "source_id": "manual-howrah-galvinising-and-wire-drawing-cluster-16-solar-photovoltaic-cell",
+      "source_type": "manual",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "solar_renewable",
+      "score": 0.02939,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Howrah_galvanizing_and_wire_drawing_cluster/Howrah_Galvanizing_&_Wire_Drawing.pdf",
+      "source_pages": [
+       98
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Available roof or land area",
+     "Daytime load profile (kW by hour)",
+     "Site irradiation (kWh/kWp/yr)",
+     "PV vendor quote (Rs/kWp)",
+     "Grid and DG split by hour"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Biomass gasifier thermal supply for tea drying (fuel switch from firewood or coal)",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "Tea processing uses large amounts of thermal energy for withering and drying. The biomass gasifier concept, already proposed for power, could supply producer gas for dryer firing, displacing firewood or coal. Precedents show gasifiers replacing coal or furnace oil in thermal duties with paybacks under 2 years. The unit's current thermal fuel and cost are not in the data, so this is not quantified. Avoid double-counting with the power measure: gas used for dryers is not available for the genset.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-east-and-west-godavari-refractories-cluster-01-biomass-gasifier-system-up-to-50ton-capacity-kiln-godavari-refr-cluster",
+      "text": "Biomass gasifier system (up to 50 ton/batch) for heat supply to down draft kiln, East & West Godavari Refractories Cluster\nCluster: east-and-west-godavari-refractories-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: coal.\nAnnual savings Rs 6.23 lakh, energy saved 1350 t/yr, investment Rs 17.00 lakh, payback 2.73 years.\nInputs: existing coal annual 1350 t/yr; coal consumption per batch 45 t/batch; coal consumption per batch operating record 15 t; coal calorific value 4200 kcal/kg; coal price 4500 rs; kiln heat losses 55 %; dd kiln efficiency 10.2 %; excess air 30 %",
+      "source_id": "dpr-east-and-west-godavari-refractories-cluster-01-biomass-gasifier-system-up-to-50ton-capacity-kiln-godavari-refr-cluster",
+      "source_type": "dpr",
+      "cluster": "east-and-west-godavari-refractories-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03178,
+      "calculator_name": "fuel_switch",
+      "source_document": "East_and_West_Godavari_refractories_cluster/01_Biomass_gasifier_system_up_to_50ton_capacity_kiln_Godavari_Refr_cluster.pdf",
+      "source_pages": [
+       11,
+       15,
+       16,
+       17,
+       20,
+       22,
+       24,
+       25,
+       28,
+       31
+      ]
+     },
+     {
+      "chunk_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-biomass-gasifier-for-coal-based-furnaces",
+      "text": "Biomass Gasifier by Replacing Coal Furnace for Galvanizing\nCluster: howrah-galvinising-and-wire-drawing-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: coal.\nAnnual savings Rs 11.84 lakh, energy saved 840 tonne/yr, investment Rs 44.17 lakh, payback 3.73 years.\nInputs: coal consumption furnace 600 tonne/yr; coal consumption drying 240 tonne/yr; coal consumption total 840 tonne/yr; coal consumption annual kg 840000 kg/yr; coal consumption hourly 233 kg/hr; operating days 300 days/yr; operating hours per day 12 hours/day; coal cost 6 rs/kg",
+      "source_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-biomass-gasifier-for-coal-based-furnaces",
+      "source_type": "dpr",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.02929,
+      "calculator_name": "fuel_switch",
+      "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_Biomass_Gasifier_for_Coal_Based_Furnaces.pdf",
+      "source_pages": [
+       11,
+       22,
+       23,
+       24,
+       25,
+       28,
+       29,
+       30,
+       32,
+       33,
+       35,
+       36,
+       38,
+       40,
+       42
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Tea dryer and withering fuel type, quantity (kg/day or t/yr) and cost (Rs/kg)",
+     "Dryer hours per year and number of dryers",
+     "Current firewood or coal calorific value",
+     "Gasifier output (kcal/hr) available after power generation"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "The unit has no energy bills (energy_bills is empty), so the baseline rests on spot readings. Check: the 70% grid and 30% DG split at Rs 5.50 and Rs 12.00 gives a blended Rs 7.45/kWh, matching unit:spot_readings[0]. Proposed spec: 50 kW x 3,600 h = 180,000 kWh and 50 kg/h x 3,600 h = 180,000 kg, both consistent. Priority data needed: 12-month electricity and DG fuel bills (unit:energy_bills), the actual tea-unit load in kW, and the thermal fuel used in drying."
+  ]
+ },
+ "seconds": 67.77827850030735,
+ "cost_usd": 0.0120631
+}

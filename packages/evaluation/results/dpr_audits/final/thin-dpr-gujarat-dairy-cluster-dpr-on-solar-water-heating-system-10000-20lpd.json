@@ -1,0 +1,557 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-gujarat-dairy-cluster-dpr-on-solar-water-heating-system-10000-20lpd",
+  "cluster": "gujarat-dairy-cluster",
+  "technology": "solar_renewable",
+  "calculator_name": "solar_water_heating",
+  "baseline_fields": {
+   "ambient_water_temperature": 27.0,
+   "calorific_value": 10500.0,
+   "boiler_efficiency": 65.0,
+   "existing_fo_consumption": 1702260.0,
+   "existing_fo_consumption_daily": 4729.0,
+   "existing_electricity_consumption": 18469296.0,
+   "existing_ng_consumption": 7175208.0
+  },
+  "formula": "fuel_saving_per_day_kg = heat_energy_saved/(calorific_value*boiler_efficiency/100)\nannual_fuel_saving_kg = fuel_saving_per_day_kg*working_days\nannual_savings_rs = annual_fuel_saving_kg*fuel_cost\nannual_savings = annual_savings_rs/100000",
+  "annual_savings_value": 567000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 1187000.0,
+  "payback_years": 2.1,
+  "irr": 0.3265,
+  "npv": 990000.0,
+  "co2_savings_tonnes_per_year": 63.0,
+  "source_document": "Gujarat_dairy_cluster/DPR_on_Solar_Water_Heating_System_10000%20LPD.pdf",
+  "source_page": 11,
+  "measure_title": "Renewable Energy Harnessing (10000 LPD Solar Water Heater) Technology",
+  "energy_source": "fuel_oil",
+  "roi": 0.2637,
+  "dscr": 2.03,
+  "annual_energy_savings_value": 18900.0,
+  "annual_energy_savings_unit": "kg/yr",
+  "inputs": [
+   {
+    "name": "installed_capacity",
+    "value": 10000.0,
+    "unit": "LPD",
+    "role": "proposed",
+    "page": 41,
+    "quote": "Installed Capacity LPD 10000",
+    "value_max": null
+   },
+   {
+    "name": "hot_water_outlet_temperature",
+    "value": 70.0,
+    "unit": "\u00b0C",
+    "role": "proposed",
+    "page": 23,
+    "quote": "70 to 85\u00b0C",
+    "value_max": 85.0
+   },
+   {
+    "name": "ambient_water_temperature",
+    "value": 27.0,
+    "unit": "\u00b0C",
+    "role": "baseline",
+    "page": 23,
+    "quote": "(Considering ambient 27\u00b0C)",
+    "value_max": null
+   },
+   {
+    "name": "heat_energy_saved",
+    "value": 430000.0,
+    "unit": "Kcal/Day",
+    "role": "operating",
+    "page": 39,
+    "quote": "Heat energy saved by providing solar water heater (10000 Ltrs/Day ... Kcal/Day 430000",
+    "value_max": null
+   },
+   {
+    "name": "calorific_value",
+    "value": 10500.0,
+    "unit": "Kcal/Kg",
+    "role": "baseline",
+    "page": 39,
+    "quote": "Calorific Value of currently used fuel Kcal/Kg 10500",
+    "value_max": null
+   },
+   {
+    "name": "boiler_efficiency",
+    "value": 65.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 39,
+    "quote": "hot water generator eff. Of 65%",
+    "value_max": null
+   },
+   {
+    "name": "specific_gravity_fuel",
+    "value": 0.9,
+    "unit": "ratio",
+    "role": "other",
+    "page": 39,
+    "quote": "Specific Gravity Considered for Fuel 0.9",
+    "value_max": null
+   },
+   {
+    "name": "fuel_cost",
+    "value": 30.0,
+    "unit": "Rs/Kg",
+    "role": "price",
+    "page": 39,
+    "quote": "Cost of Fuel on day of computation Rs./Kg 30",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 300.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 41,
+    "quote": "No of working days Days 300",
+    "value_max": null
+   },
+   {
+    "name": "shifts_per_day",
+    "value": 1.0,
+    "unit": "shifts",
+    "role": "operating",
+    "page": 41,
+    "quote": "No of Shifts per day Shifts 1",
+    "value_max": null
+   },
+   {
+    "name": "existing_fo_consumption",
+    "value": 1702260.0,
+    "unit": "kg/yr",
+    "role": "baseline",
+    "page": 23,
+    "quote": "FO consumption is 1702260 Kg/Annum",
+    "value_max": null
+   },
+   {
+    "name": "existing_fo_consumption_daily",
+    "value": 4729.0,
+    "unit": "kg/day",
+    "role": "baseline",
+    "page": 23,
+    "quote": "Existing actual consumption if FO is 4729 kg/day",
+    "value_max": null
+   },
+   {
+    "name": "existing_electricity_consumption",
+    "value": 18469296.0,
+    "unit": "kWh/yr",
+    "role": "baseline",
+    "page": 23,
+    "quote": "Currently per annum 18469296 kWh are consumed",
+    "value_max": null
+   },
+   {
+    "name": "existing_ng_consumption",
+    "value": 7175208.0,
+    "unit": "Scm/yr",
+    "role": "baseline",
+    "page": 23,
+    "quote": "NG consumption is 7175208 Scm/Annum",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff",
+    "value": 6.12,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 22,
+    "quote": "total electricity Charges ... is Rs. 6.12 per kWh",
+    "value_max": null
+   },
+   {
+    "name": "Cost of Retrofit/Additional Plant & Machinery for Energy Saving",
+    "value": 10.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "Cost of Retrofit/Additional Plan & Machinery For Energy Saving ( Rs. in Lacs) 10.5",
+    "value_max": null
+   },
+   {
+    "name": "Detail Engineering, Design & related expenses",
+    "value": 0.3,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "Detail Engineering, Design & related expenses ( Rs. in Lacs) 0.3",
+    "value_max": null
+   },
+   {
+    "name": "Erection & Commissioning cost",
+    "value": 0.8,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "Erection & Commissioning cost ( Rs. in Lacs) 0.8",
+    "value_max": null
+   },
+   {
+    "name": "Cost of civil work",
+    "value": 0.15,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "Cost of civil work ( Rs. in Lacs) 0.15",
+    "value_max": null
+   },
+   {
+    "name": "Custom Clearance & Transportation Charges",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "Custom Clearance & Transportation Charges ( Rs. in Lacs) 0",
+    "value_max": null
+   },
+   {
+    "name": "Import duty",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "Import duty ( Rs. in Lacs) 0",
+    "value_max": null
+   },
+   {
+    "name": "Other charges (Including Contingency 10%)",
+    "value": 0.12,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 34,
+    "quote": "Other charges (Including Contingency 10%) ( Rs. in Lacs) 0.12",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 34,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 41,
+    "quote": "Interest Rate %age 10.00% SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 41,
+    "quote": "Loan Tenure Years 5.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 41,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 2.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 41,
+    "quote": "O & M Costs % on Plant & Equip 2.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 41,
+    "quote": "Annual Escalation %age 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 41,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 41,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 41,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "The Net present value of the investment at 10% works out to be 9.90 lakh",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 35,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "fuel_saving_per_day_kg",
+    "expression": "heat_energy_saved/(calorific_value*boiler_efficiency/100)",
+    "stated_result": 63.0,
+    "unit": "kg/Day",
+    "page": 39
+   },
+   {
+    "output": "annual_fuel_saving_kg",
+    "expression": "fuel_saving_per_day_kg*working_days",
+    "stated_result": 18900.0,
+    "unit": "kg/Annum",
+    "page": 39
+   },
+   {
+    "output": "annual_savings_rs",
+    "expression": "annual_fuel_saving_kg*fuel_cost",
+    "stated_result": 567000.0,
+    "unit": "Rs/Annum",
+    "page": 39
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_savings_rs/100000",
+    "stated_result": 5.67,
+    "unit": "lakh",
+    "page": 35
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "solar_water_heating",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "fuel_type": "furnace_oil",
+   "fuel_calorific_value_kcal": 10500.0,
+   "heater_efficiency_pct": 65.0,
+   "fuel_cost_per_unit": 30.0,
+   "litres_per_day": 10000.0,
+   "temperature_rise_c": 43.0,
+   "days_per_year": 300.0,
+   "solar_fraction_pct": 100.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "thin",
+ "unit": {
+  "unit_name": "Unit from dpr-gujarat-dairy-cluster-dpr-on-solar-water-heating-system-10000-20lpd",
+  "sector": "dairy",
+  "cluster": "gujarat-dairy-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "electricity_tariff",
+    "value": 6.12,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 6.12,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-gujarat-dairy-cluster-dpr-on-solar-water-heating-system-10000-20lpd",
+  "measures": [
+   {
+    "title": "Solar water heating system for dairy process hot water (approx. 10,000 LPD)",
+    "technology": "solar_renewable",
+    "calculator_name": null,
+    "description": "Install a solar water heating system to supply process hot water (cleaning-in-place, washing, pasteurisation make-up) that is currently heated by a fuel-fired heater or electric heating. The unit name indicates a 10,000 LPD scale. Precedents show solar hot water systems of 500 to 2000 LPD replacing wood, kerosene or steam heating of process water, with paybacks of about 2 to 3 years at small scale and about 7 to 8 years for 20 to 50 KLD systems. Savings cannot be quantified because the unit record lacks the existing heating fuel, heater efficiency, fuel cost, daily hot-water demand, temperature rise, operating days and achievable solar fraction.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-1000lpd",
+      "text": "Solar Water Heating System (1000 LPD) for dyeing and soaping in Solapur textile cluster\nCluster: solapur-textile-cluster. Family: solar_renewable (calculator solar_water_heating). Energy source: kerosene.\nAnnual savings Rs 61,000, energy saved 1500 litre/annum, investment Rs 1.61 lakh, payback 2.64 years.\nInputs: kerosene consumption existing 1500 litre/annum; operating hours 8 hours; operating days 240 days; kerosene cost 40.66 Rs/litre; stove efficiency 10 %; hot water quantity 400 litre; initial water temp 30 deg C; final water temp 80 deg C",
+      "source_id": "dpr-solapur-textile-cluster-dpr-1000lpd",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "solar_renewable",
+      "score": 0.03078,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Solapur_Textile_Cluster/dpr_1000LPD.pdf",
+      "source_pages": [
+       10,
+       18,
+       22,
+       23,
+       25,
+       27,
+       28,
+       30,
+       34
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-500lpd",
+      "text": "Solar Water Heating System (500 LPD) replacing wood-fired conventional chulhas for dyeing/soaping hot water, Solapur textile cluster\nCluster: solapur-textile-cluster. Family: solar_renewable (calculator solar_water_heating). Energy source: wood.\nAnnual savings Rs 49,000, energy saved 19.6 tonne/yr, investment Rs 1.04 lakh, payback 2.12 years.\nInputs: wood saving 19.6 tonne/annum; existing wood consumption 19.6 tonne/annum; typical unit wood consumption 22 Tonne; operating hours 8 hour; operating days 251 Days; wood cost 2500 `/Tonne; calorific value wood 3200 kCal/kg; hot water quantity test 350 litre",
+      "source_id": "dpr-solapur-textile-cluster-dpr-500lpd",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "solar_renewable",
+      "score": 0.03078,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Solapur_Textile_Cluster/dpr_500LPD.pdf",
+      "source_pages": [
+       10,
+       12,
+       23,
+       24,
+       26,
+       27,
+       28,
+       29,
+       31,
+       35,
+       36
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-2000lpd",
+      "text": "Solar Water Heating System (2000 LPD)\nCluster: solapur-textile-cluster. Family: solar_renewable (calculator solar_water_heating). Energy source: wood.\nAnnual savings Rs 1.26 lakh, energy saved 42 tonnes/year, investment Rs 3.47 lakh, payback 2.75 years.\nInputs: wood consumption existing 42 tonnes/annum; operating hours 8 hours; operating days 240 Days; operating days financial 250 Days; wood cost 3000 `/Tonne; chulha efficiency 5.04 %; wood calorific value 3200 kCal/kg; hot water generated burgul 350 litre",
+      "source_id": "dpr-solapur-textile-cluster-dpr-2000lpd",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "solar_renewable",
+      "score": 0.0315,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Solapur_Textile_Cluster/dpr_2000LPD.pdf",
+      "source_pages": [
+       23,
+       24,
+       25,
+       26,
+       27,
+       28,
+       29,
+       31,
+       36
+      ]
+     },
+     {
+      "chunk_id": "manual-warangal-rice-mills-cluster-04-solar-hot-water-system-for-boiler-feed-w",
+      "text": "Solar hot water system for boiler feed water/soaking (50 KLD, chapter case)\nCluster manual: warangal-rice-mills-cluster. Family: solar_renewable (calculator solar_water_heating). Existing: Steam heating of boiler feed water and soaking water. Proposed: 50 KLD concentric/tube type solar hot water system.\nFigures are for one unit: annual savings Rs 4.35 lakh, investment Rs 30.00 lakh, payback 6.90 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg",
+      "source_id": "manual-warangal-rice-mills-cluster-04-solar-hot-water-system-for-boiler-feed-w",
+      "source_type": "manual",
+      "cluster": "warangal-rice-mills-cluster",
+      "technology": "solar_renewable",
+      "score": 0.03178,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Warangal_rice_mills_cluster/Warangal_Rice.pdf",
+      "source_pages": [
+       57,
+       58,
+       59
+      ]
+     },
+     {
+      "chunk_id": "manual-warangal-rice-mills-cluster-06-solar-hot-water-system-40-kld-summary-ro",
+      "text": "Solar hot water system (40 KLD, summary row)\nCluster manual: warangal-rice-mills-cluster. Family: solar_renewable (calculator solar_water_heating). Existing: Steam heating of boiler feed/soaking water. Proposed: 40 KLD solar hot water system.\nFigures are for one unit: annual savings n/a, investment Rs 65.00 lakh, payback 8.10 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg",
+      "source_id": "manual-warangal-rice-mills-cluster-06-solar-hot-water-system-40-kld-summary-ro",
+      "source_type": "manual",
+      "cluster": "warangal-rice-mills-cluster",
+      "technology": "solar_renewable",
+      "score": 0.03078,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Warangal_rice_mills_cluster/Warangal_Rice.pdf",
+      "source_pages": [
+       74
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Existing hot-water heating fuel or energy source (electricity, LPG, diesel, wood, or steam from boiler) and its calorific value or unit tariff",
+     "Heater or boiler efficiency (%) for the existing hot-water supply",
+     "Fuel cost per unit (Rs/kg, Rs/litre, or Rs/kWh; the electricity tariff of Rs 6.12/kWh is available)",
+     "Actual daily hot-water consumption in litres per day (the unit name suggests 10,000 LPD; confirm)",
+     "Inlet (cold-water) and required outlet hot-water temperatures, giving the temperature rise in deg C",
+     "Operating days per year for the hot-water demand",
+     "Achievable solar fraction (% of hot-water demand met by solar), from a site survey or vendor design",
+     "Installed cost quote for the solar system and any available subsidy"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "The unit record is almost empty: energy_bills and equipment are empty, and the only spot reading and tariff is an electricity rate of Rs 6.12/kWh from a state discom (no power factor incentive, no time-of-day slabs). No baseline energy consumption, fuel use, operating hours or equipment list was provided, so no savings, cost or payback figures were calculated. The sector is dairy, but the precedent corpus contains no dairy solar-water-heating case; the nearest matches are textile, rice-mill and coir clusters. Electricity tariff is recorded at tariffs[0].energy_rate_per_kwh; the spot reading is at spot_readings[0].value. Obtain the energy bills, equipment list and operating schedule before the audit can be completed."
+  ]
+ },
+ "seconds": 14.523704417049885,
+ "cost_usd": 0.00284038
+}

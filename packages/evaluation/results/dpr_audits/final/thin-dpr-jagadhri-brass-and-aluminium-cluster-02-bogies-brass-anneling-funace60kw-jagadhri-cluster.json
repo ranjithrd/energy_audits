@@ -1,0 +1,630 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-jagadhri-brass-and-aluminium-cluster-02-bogies-brass-anneling-funace60kw-jagadhri-cluster",
+  "cluster": "jagadhri-brass-and-aluminium-cluster",
+  "technology": "furnace_efficiency",
+  "calculator_name": "boiler_combustion",
+  "baseline_fields": {
+   "baseline_wood_per_batch": 737.0,
+   "baseline_wood_annual": 221.1,
+   "existing_furnace_efficiency": 11.0,
+   "wood_calorific_value": 3200.0
+  },
+  "formula": "fuel_cost_per_batch = baseline_wood_per_batch*wood_cost\nelectricity_cost_per_batch = electricity_per_batch*electricity_tariff\nmonetary_savings_per_batch = fuel_cost_per_batch-electricity_cost_per_batch\nsavings_per_tonne = monetary_savings_per_batch/(batch_quantity/1000)\nannual_production = batches_per_day*working_days*batch_quantity/1000\nco2_wood = baseline_wood_annual*1.64\nco2_electricity = electricity_consumption_annual/1000*0.81\nco2_net = co2_wood-co2_electricity\nannual_savings = savings_per_tonne*annual_production/100000",
+  "annual_savings_value": 455000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 925000.0,
+  "payback_years": 2.03,
+  "irr": 0.3185,
+  "npv": 738000.0,
+  "co2_savings_tonnes_per_year": 265.4,
+  "source_document": "Jagadhri_brass_and_aluminium_cluster/02_Bogies_Brass_anneling_funace60kW_Jagadhri_cluster.pdf",
+  "source_page": 11,
+  "measure_title": "Bogies Brass Annealing Furnace (60 kW)",
+  "energy_source": "electricity",
+  "roi": 0.2618,
+  "dscr": 2.0,
+  "annual_energy_savings_value": 221.1,
+  "annual_energy_savings_unit": "tonne/year",
+  "inputs": [
+   {
+    "name": "batch_quantity",
+    "value": 4000.0,
+    "unit": "kg/batch",
+    "role": "operating",
+    "page": 18,
+    "quote": "Quantity of Brass annealed kg/ batch 4000",
+    "value_max": null
+   },
+   {
+    "name": "baseline_wood_per_batch",
+    "value": 737.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Average wood consumption kg/ batch 737",
+    "value_max": null
+   },
+   {
+    "name": "baseline_wood_annual",
+    "value": 221.1,
+    "unit": "tonne/year",
+    "role": "baseline",
+    "page": 11,
+    "quote": "Annual Wood Consumption in base case Tonne / year 221.1",
+    "value_max": null
+   },
+   {
+    "name": "existing_furnace_efficiency",
+    "value": 11.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Efficiency of the pit furnace % age 11",
+    "value_max": null
+   },
+   {
+    "name": "furnace_temperature",
+    "value": 600.0,
+    "unit": "\u00b0C",
+    "role": "operating",
+    "page": 18,
+    "quote": "Temperature maintained 600",
+    "value_max": null
+   },
+   {
+    "name": "wood_calorific_value",
+    "value": 3200.0,
+    "unit": "kcal/kg",
+    "role": "baseline",
+    "page": 30,
+    "quote": "Calorific value of fire wood kcal/kg 3,200",
+    "value_max": null
+   },
+   {
+    "name": "specific_heat_brass",
+    "value": 0.092,
+    "unit": "kCal/kg oC",
+    "role": "other",
+    "page": 30,
+    "quote": "specific heat of brass kCal/kg oC 0.092",
+    "value_max": null
+   },
+   {
+    "name": "connected_load",
+    "value": 60.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 21,
+    "quote": "Connected Load 60 kW",
+    "value_max": null
+   },
+   {
+    "name": "electricity_per_batch",
+    "value": 400.0,
+    "unit": "kWh/batch",
+    "role": "proposed",
+    "page": 33,
+    "quote": "Electricity consumption for bogie furnace (8 hrs/batch) kWh/batch 400",
+    "value_max": null
+   },
+   {
+    "name": "electricity_consumption_annual",
+    "value": 120000.0,
+    "unit": "kWh/Year",
+    "role": "proposed",
+    "page": 11,
+    "quote": "Electricity Consumption in proposed case kWh/ Year 120000",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 8.0,
+    "unit": "hours/day",
+    "role": "operating",
+    "page": 35,
+    "quote": "No of operating hours Hours/day 8",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 300.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 33,
+    "quote": "No. of days of operation per annum days 300",
+    "value_max": null
+   },
+   {
+    "name": "batches_per_day",
+    "value": 1.0,
+    "unit": "no.",
+    "role": "operating",
+    "page": 33,
+    "quote": "No. batches per day no. 1",
+    "value_max": null
+   },
+   {
+    "name": "annual_production_tonnes",
+    "value": 1200.0,
+    "unit": "tons",
+    "role": "operating",
+    "page": 33,
+    "quote": "Total production per annum Tons 1200",
+    "value_max": null
+   },
+   {
+    "name": "wood_cost",
+    "value": 4.5,
+    "unit": "rs/kg",
+    "role": "price",
+    "page": 33,
+    "quote": "Cost of wood `/kg 4.5",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff",
+    "value": 4.5,
+    "unit": "rs/batch",
+    "role": "price",
+    "page": 33,
+    "quote": "Cost of electricity `/batch 4.5",
+    "value_max": null
+   },
+   {
+    "name": "Bogie furnace - Brass annealing",
+    "value": 8.75,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Bogie furnace - Brass annealing ` in lakh 8.75",
+    "value_max": null
+   },
+   {
+    "name": "Civil works, cabling, panel, controls, erection and commissioning",
+    "value": 0.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Civil Works, cabling, panel, controls etc and Erection & Commissioning ` in lakh 0.50",
+    "value_max": null
+   },
+   {
+    "name": "Interest during implementation",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 27,
+    "quote": "Interest During Implementation ` in lakh 0.00",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "Interest Rate %age 10.00% SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 35,
+    "quote": "Loan Tenure years 5.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 35,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "O & M Costs % on Plant & Equip 4.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "Annual Escalation %age 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 35,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "The Net present value of the investment at 10.0% interest rate",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "fuel_cost_per_batch",
+    "expression": "baseline_wood_per_batch*wood_cost",
+    "stated_result": 3316.0,
+    "unit": "rs/batch",
+    "page": 33
+   },
+   {
+    "output": "electricity_cost_per_batch",
+    "expression": "electricity_per_batch*electricity_tariff",
+    "stated_result": 1800.0,
+    "unit": "rs/batch",
+    "page": 33
+   },
+   {
+    "output": "monetary_savings_per_batch",
+    "expression": "fuel_cost_per_batch-electricity_cost_per_batch",
+    "stated_result": 1516.0,
+    "unit": "rs/batch",
+    "page": 33
+   },
+   {
+    "output": "savings_per_tonne",
+    "expression": "monetary_savings_per_batch/(batch_quantity/1000)",
+    "stated_result": 379.0,
+    "unit": "rs/tonne",
+    "page": 33
+   },
+   {
+    "output": "annual_production",
+    "expression": "batches_per_day*working_days*batch_quantity/1000",
+    "stated_result": 1200.0,
+    "unit": "tons",
+    "page": 33
+   },
+   {
+    "output": "co2_wood",
+    "expression": "baseline_wood_annual*1.64",
+    "stated_result": 362.6,
+    "unit": "tCO2",
+    "page": 26
+   },
+   {
+    "output": "co2_electricity",
+    "expression": "electricity_consumption_annual/1000*0.81",
+    "stated_result": 97.2,
+    "unit": "tCO2",
+    "page": 26
+   },
+   {
+    "output": "co2_net",
+    "expression": "co2_wood-co2_electricity",
+    "stated_result": 265.4,
+    "unit": "t/yr",
+    "page": 26
+   },
+   {
+    "output": "annual_savings",
+    "expression": "savings_per_tonne*annual_production/100000",
+    "stated_result": 4.55,
+    "unit": "lakh",
+    "page": 33
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "wood",
+   "s1_unit": "kg",
+   "s1_annual_before": 221100.0,
+   "s1_annual_after": 0.0,
+   "s1_price_per_unit": 4.5,
+   "s2_carrier": "electricity",
+   "s2_unit": "kWh",
+   "s2_annual_before": 0.0,
+   "s2_annual_after": 120000.0,
+   "s2_price_per_unit": 4.5
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "thin",
+ "unit": {
+  "unit_name": "Unit from dpr-jagadhri-brass-and-aluminium-cluster-02-bogies-brass-anneling-funace60kw-jagadhri-cluster",
+  "sector": "jagadhri brass and aluminium",
+  "cluster": "jagadhri-brass-and-aluminium-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "furnace",
+    "type": "furnace",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 2400.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 8.0,
+    "unit": "hours/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "wood_cost",
+    "value": 4.5,
+    "unit": "rs/kg",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-jagadhri-brass-and-aluminium-cluster-02-bogies-brass-anneling-funace60kw-jagadhri-cluster",
+  "measures": [
+   {
+    "title": "Replace wood-fired annealing furnace heat with biomass gasifier producer gas",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "The unit's 60 kW annealing furnace runs about 2,400 h/yr (8 h/day) and its spot reading gives wood at Rs 4.5/kg. Wood is a costly fuel for this duty. A wood-based gasifier supplying producer gas to the furnace burner can deliver the same useful heat at lower fuel cost, as the Howrah cluster showed when it replaced furnace oil on galvanizing furnaces. Its cost saving is not quantified because the unit gives no wood consumption, heater efficiency or calorific value, and no bill to check against.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-biomass-gasifier-for-fo-based-furnaces",
+      "text": "Replacing furnace oil with biomass gasifier producer gas for galvanizing furnaces (Howrah Galvanizing and Wire Drawing Cluster)\nCluster: howrah-galvinising-and-wire-drawing-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: furnace oil replaced by wood-based producer gas (biomass).\nAnnual savings Rs 28.07 lakh, energy saved 162000 l/yr, investment Rs 40.71 lakh, payback 1.45 years.\nInputs: fo consumption rate 90 l/hr; fo consumption l per yr 162000 l/yr; zinc vat temperature 490 deg C; furnace efficiency baseline 17.16 %; existing electricity kwh per yr 38410 kWh/yr; fo price 32 Rs/l; electricity tariff 5.6 Rs/kWh; wood price 2.5 Rs/kg",
+      "source_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-biomass-gasifier-for-fo-based-furnaces",
+      "source_type": "dpr",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03532,
+      "calculator_name": "fuel_switch",
+      "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_Biomass_Gasifier_for_FO_Based_Furnaces.pdf",
+      "source_pages": [
+       11,
+       21,
+       22,
+       23,
+       28,
+       29,
+       30,
+       31,
+       32,
+       33,
+       40
+      ]
+     },
+     {
+      "chunk_id": "manual-howrah-galvinising-and-wire-drawing-cluster-13-using-biomass-instead-of-coal-and-instal",
+      "text": "Using biomass instead of coal and installing gasifiers\nCluster manual: howrah-galvinising-and-wire-drawing-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: Coal-fired furnace. Proposed: Biomass fuel with gasifier.\nFigures are cluster-wide or unstated: annual savings Rs 15.00 lakh, investment Rs 1.00 lakh, payback 0.67 years.\nInputs: units galvanizing 50 units; units wire drawing 51 units; operating hours per day 10 hours/day; working days per year galvanizing 240 days; electricity price galvanizing 4.59 rs/kWh; electricity price wire drawing 4.98 rs/kWh; furnace oil price 29.75 rs/l; coal price 4.7 rs/kg",
+      "source_id": "manual-howrah-galvinising-and-wire-drawing-cluster-13-using-biomass-instead-of-coal-and-instal",
+      "source_type": "manual",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03619,
+      "calculator_name": "fuel_switch",
+      "source_document": "Howrah_galvanizing_and_wire_drawing_cluster/Howrah_Galvanizing_&_Wire_Drawing.pdf",
+      "source_pages": [
+       79,
+       96,
+       97
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Annual wood consumption (kg/yr) or wood use per batch and batches per year",
+     "Current furnace heater efficiency (%) and wood calorific value (kcal/kg)",
+     "Gasifier and burner capital cost quote and expected gas efficiency (%)",
+     "Annual wood and electricity bills with the tariff (Rs/kWh) for the furnace",
+     "Confirmation of current fuel type (wood vs other) and the furnace's heating method"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Flue-gas air pre-heater on the annealing furnace",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Hot flue gas leaving the annealing furnace can preheat combustion air, cutting fuel use. Howrah galvanizing and annealing furnace DPRs recorded air pre-heater savings and paybacks in a similar range. The unit gives no flue gas temperature, air flow or fuel rate, so the saving is not quantified and no precedent percentage is borrowed.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-air-pre-heater-and-drying-bed-for-galvanizing-and-annealing-furnaces",
+      "text": "Air Pre-Heater and Drying Bed for Galvanizing and Annealing Furnaces\nCluster: howrah-galvinising-and-wire-drawing-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: furnace_oil.\nAnnual savings Rs 5.72 lakh, energy saved 19083 litre/yr, investment Rs 5.32 lakh, payback 0.93 years.\nInputs: air mass flow 657 kg/hr; flue in temp 574 deg C; flue out temp 464 deg C; air in temp 30 deg C; air out temp 120 deg C; aph fuel saving pct 4.8 %; drying bed saving pct 17.6 %; fo cost annual basis 2.55585e+06 rs/yr",
+      "source_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-air-pre-heater-and-drying-bed-for-galvanizing-and-annealing-furnaces",
+      "source_type": "dpr",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03557,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_AIR_PRE-HEATER_AND_DRYING_BED_FOR_GALVANIZING_AND_ANNEALING_FURNACES.pdf",
+      "source_pages": [
+       11,
+       23,
+       24,
+       26,
+       28,
+       31,
+       32,
+       34,
+       35,
+       38,
+       40,
+       49
+      ]
+     },
+     {
+      "chunk_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-air-pre-heater-heat-pipe-heat-exchangers-for-galvanizing-and-annealing-furnaces",
+      "text": "Air Pre-heater using Heat Pipe Heat Exchangers (APHHPHE) for Galvanizing and Annealing Furnaces\nCluster: howrah-galvinising-and-wire-drawing-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: furnace oil.\nAnnual savings Rs 1.68 lakh, energy saved 4935 litre/yr, investment Rs 3.73 lakh, payback 2.22 years.\nInputs: furnace oil consumption 120480 litre/yr; flue gas temp inlet 300 deg C; flue gas temp outlet 190 deg C; air inlet temp 30 deg C; air outlet temp 140 deg C; furnace oil firing rate 42 litre/hr; zinc vat temperature 480 deg C; operating hours per day 12 hr/day",
+      "source_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-air-pre-heater-heat-pipe-heat-exchangers-for-galvanizing-and-annealing-furnaces",
+      "source_type": "dpr",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03872,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_Air_Pre-heater_Heat_Pipe_Heat_Exchangers_for_Galvanizing_and_Annealing_Furnaces.pdf",
+      "source_pages": [
+       11,
+       16,
+       21,
+       22,
+       23,
+       26,
+       27,
+       28,
+       30,
+       31,
+       34,
+       35,
+       37,
+       39
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas temperature at furnace outlet and at the chimney (deg C)",
+     "Combustion air flow (m3/hr or kg/hr) and ambient air temperature",
+     "Fuel firing rate (kg/hr or litre/hr) and annual fuel consumption",
+     "Furnace operating hours per day and days per year (only 8 h/day is given)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Switch furnace heating to gas-fired radiant elements (if the furnace is electric)",
+    "technology": "furnace_efficiency",
+    "calculator_name": null,
+    "description": "The unit's furnace is listed as 60 kW, which suggests an electric resistance furnace. If so, a gas-fired radiation furnace for annealing is a precedent switch: the Howrah case cut electricity use sharply (about 99,600 kWh/yr replaced by a small residual load) at a payback near 2.5 years. Whether it applies depends on the current fuel, which the unit does not state, so no saving is quantified here.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-lpg-gas-fired-radiation-furnace-for-annealing",
+      "text": "Gas Fired Radiation Furnace for Annealing (replacing electric annealing furnace), Howrah Galvanizing and Wire Drawing Cluster\nCluster: howrah-galvinising-and-wire-drawing-cluster. Family: furnace_efficiency (calculator boiler_combustion). Energy source: electricity.\nAnnual savings Rs 5.87 lakh, energy saved 99600 kWh/yr, investment Rs 14.42 lakh, payback 2.46 years.\nInputs: furnace rating kw 66 kW; existing furnace temperature 500 deg C; existing batch capacity 600 kg per batch; existing efficiency 21 %; kwh per batch 166 kWh/batch; batches per day 2 batch/day; operating days 300 days/yr; operating hours per day 12 hrs",
+      "source_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-lpg-gas-fired-radiation-furnace-for-annealing",
+      "source_type": "dpr",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "furnace_efficiency",
+      "score": 0.03934,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_LPG_Gas_Fired_Radiation_Furnace_for_Annealing.pdf",
+      "source_pages": [
+       10,
+       19,
+       21,
+       24,
+       26,
+       29,
+       31,
+       32,
+       34,
+       37,
+       39
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Confirmation of the furnace's energy source (electric resistance or fuel-fired)",
+     "Annual electricity consumption of the furnace (kWh/yr) and the electricity tariff (Rs/kWh)",
+     "Batches per day and kWh per batch, or the measured load",
+     "Local LPG or gas price (Rs/kg) if gas is the proposed fuel"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data gaps: the unit has no energy bills, no tariffs, and no fuel quantities. The only operating data are 60 kW rating, 2,400 h/yr (consistent with 8 h/day x 300 days), and a wood price of Rs 4.5/kg. No calculator could be run without borrowing precedent figures, so all measures are indicative until the unit supplies consumption, efficiency and tariff data."
+  ]
+ },
+ "seconds": 35.55842991708778,
+ "cost_usd": 0.0068027
+}

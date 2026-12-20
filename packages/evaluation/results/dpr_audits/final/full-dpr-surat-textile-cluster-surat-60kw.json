@@ -1,0 +1,921 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-surat-textile-cluster-surat-60kw",
+  "cluster": "surat-textile-cluster",
+  "technology": "cogeneration_power",
+  "calculator_name": "captive_generation",
+  "baseline_fields": {
+   "boiler_steam_pressure": 7.0,
+   "process_steam_pressure": 2.5,
+   "contract_demand": 400.0,
+   "typical_plant_electricity_consumption": 1272.0,
+   "typical_unit_grid_electricity": 1078.0,
+   "typical_unit_production": 175.0
+  },
+  "formula": "annual_energy_savings_kwh = rated_capacity * operating_hours_per_day * operating_days * load_factor / 100\nco2_reduction_tonnes = annual_energy_savings_kwh / 1000 * grid_emission_factor\nom_cost_year1 = om_cost_pct / 100 * 41.50\nsimple_payback = 41.50 / annual_savings\nannual_savings = annual_energy_savings_kwh * electricity_cost / 100000",
+  "annual_savings_value": 2540000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 4150000.0,
+  "payback_years": 1.64,
+  "irr": 0.4328,
+  "npv": 5212000.0,
+  "co2_savings_tonnes_per_year": 385.0,
+  "source_document": "Surat_Textile_Cluster/surat_60kW.pdf",
+  "source_page": 10,
+  "measure_title": "Energy Conservation Turbine (60 kW) for captive power generation from steam pressure reduction",
+  "energy_source": "electricity",
+  "roi": 0.2694,
+  "dscr": 2.59,
+  "annual_energy_savings_value": 453600.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "rated_capacity",
+    "value": 60.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Rated Capacity of the turbine alternator kW 60",
+    "value_max": null
+   },
+   {
+    "name": "steam_inlet_pressure",
+    "value": 10.7,
+    "unit": "kg/cm2",
+    "role": "operating",
+    "page": 20,
+    "quote": "Steam Inlet pressure to turbine kg/cm2 10.7",
+    "value_max": null
+   },
+   {
+    "name": "steam_outlet_pressure",
+    "value": 3.5,
+    "unit": "kg/ cm2",
+    "role": "operating",
+    "page": 20,
+    "quote": "Steam outlet pressure of turbine kg/ cm2 3.5",
+    "value_max": null
+   },
+   {
+    "name": "steam_flow",
+    "value": 4.0,
+    "unit": "TPH",
+    "role": "operating",
+    "page": 20,
+    "quote": "Steam Inlet Flow to turbine TPH 4",
+    "value_max": null
+   },
+   {
+    "name": "turbine_voltage",
+    "value": 433.0,
+    "unit": "Volt",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Voltage Volt 433",
+    "value_max": null
+   },
+   {
+    "name": "boiler_steam_pressure",
+    "value": 7.0,
+    "unit": "kg/cm2",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Steam is generated in the boilers at pressure of 7 to 10.7 kg/cm2",
+    "value_max": 10.7
+   },
+   {
+    "name": "process_steam_pressure",
+    "value": 2.5,
+    "unit": "kg/cm2",
+    "role": "baseline",
+    "page": 18,
+    "quote": "steam at lower pressure of 2.5 kg/cm2 to 3.0 kg/cm2",
+    "value_max": 3.0
+   },
+   {
+    "name": "contract_demand",
+    "value": 400.0,
+    "unit": "kVA",
+    "role": "baseline",
+    "page": 18,
+    "quote": "has maximum contract demand of 400 kVA",
+    "value_max": null
+   },
+   {
+    "name": "typical_plant_electricity_consumption",
+    "value": 1272.0,
+    "unit": "MWh",
+    "role": "baseline",
+    "page": 18,
+    "quote": "The present electricity consumption and connected load of a typical plant in the cluster units is 1272 MWh",
+    "value_max": null
+   },
+   {
+    "name": "typical_unit_grid_electricity",
+    "value": 1078.0,
+    "unit": "MWh/annum",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Grid Electricity consumption MWh/annum 1078",
+    "value_max": null
+   },
+   {
+    "name": "typical_unit_production",
+    "value": 175.0,
+    "unit": "Lakh mt/annum",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Production (quantity processed) Lakh mt/annum 175",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 24.0,
+    "unit": "hours",
+    "role": "operating",
+    "page": 18,
+    "quote": "the plants are operated for 24 hrs and 350 days in a year",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 350.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 33,
+    "quote": "No of working days Days 350",
+    "value_max": null
+   },
+   {
+    "name": "load_factor",
+    "value": 90.0,
+    "unit": "%",
+    "role": "operating",
+    "page": 23,
+    "quote": "at 90% turbine load fraction",
+    "value_max": null
+   },
+   {
+    "name": "electricity_cost",
+    "value": 5.6,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 23,
+    "quote": "The average unit cost is ` 5.60",
+    "value_max": null
+   },
+   {
+    "name": "grid_emission_factor",
+    "value": 0.85,
+    "unit": "tonne of CO2 per MWh",
+    "role": "other",
+    "page": 24,
+    "quote": "grid emission factor is considered at 0.85 tonne of CO2 per MWh",
+    "value_max": null
+   },
+   {
+    "name": "om_cost_pct",
+    "value": 4.0,
+    "unit": "% on Plant & Equip",
+    "role": "operating",
+    "page": 33,
+    "quote": "O & M Costs % on Plant & Equip 4.00",
+    "value_max": null
+   },
+   {
+    "name": "Turbine and Generator",
+    "value": 39.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Turbine and Generator ` (in Lakh) 39.00",
+    "value_max": null
+   },
+   {
+    "name": "Panel, switch & cabling, Elec. modi etc",
+    "value": 2.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Panel, switch & cabling, Elec. modi etc ` (in Lakh) 2.50",
+    "value_max": null
+   },
+   {
+    "name": "Investment without IDC",
+    "value": 41.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Investment without IDC ` (in Lakh) 41.50",
+    "value_max": null
+   },
+   {
+    "name": "Interest During Implementation",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Interest During Implementation ` (in Lakh) 0.00",
+    "value_max": null
+   },
+   {
+    "name": "Total Investment",
+    "value": 41.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Total Investment ` (in Lakh) 41.50",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The term loan is 75% of the total project",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The entrepreneur\u2019s contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Interest Rate % 10.00 SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 33,
+    "quote": "Loan Tenure years 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 33,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "O & M Costs % on Plant & Equip 4.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Annual Escalation % 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "The Net present value of the investment at 10.0% interest rate",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 11,
+    "quote": "increases to ` 95.47 lakh at the end of eighth year",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "annual_energy_savings_kwh",
+    "expression": "rated_capacity * operating_hours_per_day * operating_days * load_factor / 100",
+    "stated_result": 453600.0,
+    "unit": "kWh/yr",
+    "page": 23
+   },
+   {
+    "output": "co2_reduction_tonnes",
+    "expression": "annual_energy_savings_kwh / 1000 * grid_emission_factor",
+    "stated_result": 385.0,
+    "unit": "t/yr",
+    "page": 24
+   },
+   {
+    "output": "om_cost_year1",
+    "expression": "om_cost_pct / 100 * 41.50",
+    "stated_result": 1.66,
+    "unit": "lakh",
+    "page": 34
+   },
+   {
+    "output": "simple_payback",
+    "expression": "41.50 / annual_savings",
+    "stated_result": 1.64,
+    "unit": "years",
+    "page": 26
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_energy_savings_kwh * electricity_cost / 100000",
+    "stated_result": 25.4,
+    "unit": "lakh",
+    "page": 23
+   }
+  ],
+  "flags": [
+   "note: conflict process_downtime: 1.0 not on page 22",
+   "report: cost items sum to 8.3e+06, investment is 4.15e+06"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 453600.0,
+   "s1_annual_after": 0.0,
+   "s1_price_per_unit": 5.6
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-surat-textile-cluster-surat-60kw",
+  "sector": "surat textile",
+  "cluster": "surat-textile-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "power supply",
+    "type": "power_supply",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 8400.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "boiler_steam_pressure",
+    "value": 7.0,
+    "unit": "kg/cm2",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "process_steam_pressure",
+    "value": 2.5,
+    "unit": "kg/cm2",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "contract_demand",
+    "value": 400.0,
+    "unit": "kVA",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "typical_plant_electricity_consumption",
+    "value": 1272.0,
+    "unit": "MWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "typical_unit_grid_electricity",
+    "value": 1078.0,
+    "unit": "MWh/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "typical_unit_production",
+    "value": 175.0,
+    "unit": "Lakh mt/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_cost",
+    "value": 5.6,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.6,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-surat-textile-cluster-surat-60kw",
+  "measures": [
+   {
+    "title": "Boiler economiser / air preheater for flue-gas heat recovery",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The unit runs a steam boiler at 7 kg/cm2 (unit:spot_readings[0].value). Precedents in the Pali and Solapur textile clusters recover flue-gas heat through an economiser or air preheater to preheat feed water or combustion air. Savings depend on the boiler's flue-gas temperature, fuel and operating hours, which the unit has not supplied. Quantify with waste_heat_recovery once measured.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-15-waste-heat-recovery-from-thermopak-flue-",
+      "text": "Waste heat recovery from thermopak flue gas (economiser)\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Flue gas leaving thermopak at 220 to 300 C. Proposed: Economiser for waste heat recovery.\nFigures are for one unit: annual savings Rs 9.36 lakh, investment Rs 3.00 lakh, payback 0.32 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-15-waste-heat-recovery-from-thermopak-flue-",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03585,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       115,
+       164
+      ]
+     },
+     {
+      "chunk_id": "manual-pali-textile-cluster-05-air-preheater-and-waste-heat-recovery-in",
+      "text": "Air preheater and waste heat recovery in boiler\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Air preheater removed during RPC conversion; high flue gas temperature. Proposed: Air preheater / economiser for waste heat recovery.\nFigures are for one unit: annual savings Rs 3.26 lakh, investment Rs 3.00 lakh, payback 0.92 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-05-air-preheater-and-waste-heat-recovery-in",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03291,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       101,
+       163
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-economizer-boiler",
+      "text": "Waste Heat Recovery Through Economizer from Boiler (Solapur Textile Cluster)\nCluster: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: wood.\nAnnual savings Rs 1.14 lakh, energy saved 38 tonnes/yr, investment Rs 1.56 lakh, payback 1.37 years.\nInputs: installed capacity 2 tonne per hour; steam generated existing 1800 Kg/day; boiler operating hours 8 hr; id fan motor 10 hp; feed water pump 7.5 hp; wood consumption existing 480 Tonne per year; production 216 Tonne per year; wood consumption daily case1 800 kg/day",
+      "source_id": "dpr-solapur-textile-cluster-economizer-boiler",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03385,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_Textile_Cluster/economizer_boiler.pdf",
+      "source_pages": [
+       10,
+       15,
+       16,
+       21,
+       23,
+       24,
+       26,
+       27,
+       29,
+       31
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Boiler fuel type and annual fuel consumption (kg or tonne per year)",
+     "Boiler flue-gas temperature at outlet and ambient temperature",
+     "Boiler operating hours per year",
+     "Feed water inlet temperature and steam generation (kg/hr)",
+     "Boiler rated capacity and current thermal efficiency"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Condensate recovery to boiler feed water",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Process steam is supplied at 2.5 kg/cm2 (unit:spot_readings[1].value) from a boiler at 7 kg/cm2 (unit:spot_readings[0].value). Process condensate is usually lost or not returned to the boiler in textile dyeing and finishing. Precedents recover condensate with a pump and return line, cutting make-up water heating and fuel use. Quantify once the condensate return fraction and steam flow are known.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-10-condensate-recovery-from-jet-dyeing-mach",
+      "text": "Condensate recovery from jet dyeing machines\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Condensate not returned to boiler. Proposed: Condensate pump and recovery system for 3 jet dyeing machines.\nFigures are cluster-wide or unstated: annual savings Rs 1.62 lakh, investment Rs 3.50 lakh, payback 2.16 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-10-condensate-recovery-from-jet-dyeing-mach",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03842,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       103,
+       104,
+       163
+      ]
+     },
+     {
+      "chunk_id": "manual-pali-textile-cluster-12-condensate-recovery-from-decatising-and-",
+      "text": "Condensate recovery from decatising and felt finishing machines\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Condensate not recovered. Proposed: Condensate recovery system.\nFigures are cluster-wide or unstated: annual savings Rs 1.80 lakh, investment Rs 3.50 lakh, payback 1.95 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-12-condensate-recovery-from-decatising-and-",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.037,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       105,
+       163
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Current condensate return percentage to the boiler",
+     "Steam generation rate (kg/hr or tonne/day) and operating hours",
+     "Make-up water flow and temperature",
+     "Fuel type and calorific value and boiler efficiency",
+     "Number and type of steam-using process machines"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Flash steam recovery from high-pressure condensate",
+    "technology": "boiler_thermal",
+    "calculator_name": null,
+    "description": "The boiler operates at 7 kg/cm2 while process steam is used at 2.5 kg/cm2 (unit:spot_readings[0-1]). Condensate discharged from the higher-pressure header flashes at the lower pressure. The flash steam can be recovered for process use, reducing boiler steam demand. Precedents show this in textile decatising, felt finishing and jet dyeing machines. Quantify with the recovered_heat or boiler_combustion calculator once the condensate flow and pressure data are available.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-09-flash-steam-recovery-from-jet-dyeing-mac",
+      "text": "Flash steam recovery from jet dyeing machines\nCluster manual: pali-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Existing: No flash steam or condensate recovery on jet dyeing machines. Proposed: Flash steam recovery system for 3 jet dyeing machines.\nFigures are cluster-wide or unstated: annual savings Rs 1.92 lakh, investment Rs 1.50 lakh, payback 0.78 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-09-flash-steam-recovery-from-jet-dyeing-mac",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.0364,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       103,
+       163
+      ]
+     },
+     {
+      "chunk_id": "manual-pali-textile-cluster-11-flash-steam-recovery-from-decatising-and",
+      "text": "Flash steam recovery from decatising and felt finishing machines\nCluster manual: pali-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Existing: No flash steam recovery on decatising / felt finishing machines. Proposed: Flash steam recovery system.\nFigures are cluster-wide or unstated: annual savings Rs 2.13 lakh, investment Rs 1.50 lakh, payback 0.70 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-11-flash-steam-recovery-from-decatising-and",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03644,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       105,
+       163
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Condensate flow rate (kg/hr) from the high-pressure user and its discharge pressure",
+     "Number of steam-using machines and their operating hours",
+     "Boiler fuel type, calorific value and efficiency",
+     "Annual fuel consumption of the boiler"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "VFD on fans and pumps (flow-controlled loads)",
+    "technology": "vfd",
+    "calculator_name": null,
+    "description": "Fans and pumps in textile units (stenter exhaust/blower fans, ID/FD fans, jet dyeing circulation pumps) are often throttled with dampers or valves or run as soft starters. Matching speed to required flow through a VFD cuts motor power under the affinity laws. The unit's fan and pump ratings and flow profile are not recorded, so the saving cannot be calculated. Quantify with pump_fan_affinity once the motor kW and flow data are supplied. Do not use a generic percentage.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-24-stenter-vfd-on-fans-and-energy-efficient",
+      "text": "Stenter VFD on fans and energy efficient fans\nCluster manual: pali-textile-cluster. Family: vfd (calculator pump_fan_affinity). Existing: Fans at high speed in all chambers; VFDs used only as soft starters. Proposed: VFD on stenter fans with slow speed in 4th and 5th chambers.\nFigures are for one unit: annual savings Rs 3.31 lakh, investment Rs 2.50 lakh, payback 0.76 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-24-stenter-vfd-on-fans-and-energy-efficient",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "vfd",
+      "score": 0.0375,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       129,
+       130,
+       131,
+       165
+      ]
+     },
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pal-txt2",
+      "text": "Blower Speed Optimization in Stenters (VFD on stenter fans)\nCluster: pali-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 3.31 lakh, energy saved 72000 kWh/yr, investment Rs 2.60 lakh, payback 0.83 years.\nInputs: fan power high speed 4.2 kW; fan power slow speed 1.7 kW; fans slowed 4 fans; total operating hours per day 24 days; working days 300 days; electricity tariff 4.6 rs/kWh; fan motor rating 7.5 HP; fans per stenter 10 fans",
+      "source_id": "dpr-pali-textile-cluster-pal-txt2",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03637,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Pali_Textile_Cluster/PAL_TXT2.pdf",
+      "source_pages": [
+       11,
+       22,
+       37,
+       38,
+       44,
+       49
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-vfd-idfan",
+      "text": "Variable Frequency Drives for FD & ID Fans (Solapur Textile Cluster)\nCluster: solapur-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 20,000, energy saved 8250 kWh/yr, investment Rs 32,000, payback 1.90 years.\nInputs: present id fan consumption 33000 kWh/annum; operating hours 12 hours/day; operating days 300 days/annum; vfd power saving pct 25 %; electricity tariff 2.42 rs/kWh; flow utilization pct 50 %; motor rating kw 2.2 kW; motor rating hp 3 HP",
+      "source_id": "dpr-solapur-textile-cluster-vfd-idfan",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "vfd",
+      "score": 0.0353,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Solapur_Textile_Cluster/VFD_IDfan.pdf",
+      "source_pages": [
+       10,
+       12,
+       16,
+       21,
+       22,
+       23,
+       25,
+       26,
+       28,
+       33
+      ]
+     },
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pali-vfd-jet",
+      "text": "Installation of VFD in Jet Dyeing Machine Pumps\nCluster: pali-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 1.27 lakh, energy saved 27600 kWh/yr, investment Rs 1.05 lakh, payback 0.83 years.\nInputs: pump motor hp 10 HP; design head m 40 M; dyeing cycle hours 3 hours; pressure required minutes 55 min; pressure before kg cm2 3.5 kg/cm2; pressure after kg cm2 1.5 kg/cm2; power before kw 8 kW; power after kw 2.25 kW",
+      "source_id": "dpr-pali-textile-cluster-pali-vfd-jet",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03504,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Pali_Textile_Cluster/pali_VFD_jet.pdf",
+      "source_pages": [
+       11,
+       22,
+       23,
+       26,
+       29,
+       33,
+       34,
+       42,
+       47,
+       51
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Motor rated kW and measured input kW for each fan and pump",
+     "Current and required flow percentage for each load",
+     "Annual operating hours of each fan and pump",
+     "Current control method (damper, valve, or soft starter)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Energy-efficient motor replacement on plant motors",
+    "technology": "efficient_motor",
+    "calculator_name": null,
+    "description": "The unit draws about 1,078 MWh/yr of grid electricity (unit:spot_readings[4].value) at 8,400 h/yr. Standard-efficiency motors are common in textile plants. Replacing them with IE3 or Eff-1 motors gives a saving that depends on the efficiency gain and load factor of each motor. The unit has not listed its motors, so the measure cannot be calculated. Quantify with motor_input_power or efficient_motor for each motor.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-morbi-cermaic-cluster-mrv-crm3",
+      "text": "Energy conservation in polishing section: replacement of existing polishing machine motors with energy efficient motors (Morbi ceramic cluster)\nCluster: morbi-cermaic-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 20.37 lakh, energy saved 502.9 MWh/year, investment Rs 25.79 lakh, payback 1.26 years.\nInputs: existing electricity kwh 2.10881e+06 kWh/year; existing electricity range 2.10881e+06 kWh/year; proposed electricity kwh 1.6059e+06 kWh/year; electricity saving kwh 502908 kWh/year; installed connected load kw 971.12 kW; existing motor efficiency pct 70 %; proposed motor efficiency pct 86.4 %; cost of electricity 4.05 rs/kWh",
+      "source_id": "dpr-morbi-cermaic-cluster-mrv-crm3",
+      "source_type": "dpr",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02996,
+      "calculator_name": "efficient_motor",
+      "source_document": "Morbi_Cermaic_Cluster/MRV_CRM3.pdf",
+      "source_pages": [
+       10,
+       19,
+       25,
+       26,
+       32,
+       33,
+       35
+      ]
+     },
+     {
+      "chunk_id": "manual-bangalore-machine-tools-cluster-06-replacement-of-old-inefficient-motors-wi",
+      "text": "Replacement of old, inefficient motors with energy efficient motors\nCluster manual: bangalore-machine-tools-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Old standard efficiency motors (60-80% efficiency, low loading). Proposed: Energy efficient (Eff-1) motors.\nFigures are cluster-wide or unstated: annual savings Rs 48,000, investment Rs 1.20 lakh, payback 2.50 years.\nInputs: units studied 30 Nos.; annual electrical energy 2.26791e+07 kWh/year; annual total energy 85196 GJ/Year; annual diesel consumption 99376 Lt/Year; electricity tariff average 4.57 rs; energy cost share of production cost 5 %; plant load factor 55 %; contract demand 100 kVA",
+      "source_id": "manual-bangalore-machine-tools-cluster-06-replacement-of-old-inefficient-motors-wi",
+      "source_type": "manual",
+      "cluster": "bangalore-machine-tools-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03002,
+      "calculator_name": "efficient_motor",
+      "source_document": "Bangalore_machine_tool_cluster/Bangalore_machine_tools_pcra.pdf",
+      "source_pages": [
+       54,
+       55,
+       98
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Motor inventory: rated kW, poles, age and efficiency for each motor",
+     "Measured input kW and load factor for the largest motors",
+     "Operating hours per motor",
+     "Electricity tariff (unit:tariffs[0].energy_rate_per_kwh is 5.6 Rs/kWh)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Boiler combustion and excess-air optimisation",
+    "technology": "boiler_thermal",
+    "calculator_name": null,
+    "description": "The boiler runs at 7 kg/cm2 with a combustion efficiency not recorded. Precedents show textile-cluster boilers at 22 to 32% efficiency, where tuning excess air and improving combustion control gives a fuel saving. The unit's efficiency and fuel use are not known, so the saving cannot be calculated. Quantify with boiler_combustion once efficiency and annual fuel are measured.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-600-a",
+      "text": "Replacement of conventional wood-fired boiler with energy efficient 600 kg/hr wood-fired boiler (Solapur textile cluster)\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 5.18 lakh, energy saved 207 Tonne/yr, investment Rs 5.91 lakh, payback 1.14 years.\nInputs: wood consumption existing 480 Tonne/annum; wood consumption proposed 273 Tonne/annum; operating hours 8 Hours; operating days 240 Days; wood cost 2500 `/tonne; boiler capacity proposed 600 kg/hr; fuel consumption proposed 34.2 kg/hr; thermal efficiency proposed 65 %",
+      "source_id": "dpr-solapur-textile-cluster-dpr-600-a",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03583,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/dpr_600_a.pdf",
+      "source_pages": [
+       10,
+       24,
+       27,
+       29,
+       30,
+       32,
+       34,
+       36
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-200-a",
+      "text": "Replacement of conventional wood-fired boiler with 200 kg/hr energy efficient boiler\nCluster: solapur-textile-cluster. Family: boiler_thermal (calculator boiler_combustion). Energy source: wood.\nAnnual savings Rs 80,000, energy saved 32 tonnes/annum, investment Rs 2.97 lakh, payback 3.70 years.\nInputs: wood consumption existing 72 tonnes/annum; wood consumption proposed 40 tonnes/annum; wood saving 32 tonnes/annum; wood cost 2500 rs/tonne; operational hours 8 hours; operational days 240 days; existing boiler efficiency 32.6 %; existing steam pressure 5 kg/cm2",
+      "source_id": "dpr-solapur-textile-cluster-dpr-200-a",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "boiler_thermal",
+      "score": 0.03758,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Solapur_Textile_Cluster/dpr_200_a.pdf",
+      "source_pages": [
+       10,
+       24,
+       27,
+       28,
+       29,
+       30,
+       32,
+       34,
+       36
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Boiler fuel type, annual fuel consumption, and fuel cost per unit",
+     "Measured flue-gas O2, CO2 and stack temperature",
+     "Current boiler thermal efficiency",
+     "Boiler operating hours per year"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflicts and gaps for unit 'Unit from dpr-surat-textile-cluster-surat-60kw': (1) unit:spot_readings[3].value gives typical plant electricity of 1272 MWh, while unit:spot_readings[4].value gives grid electricity of 1078 MWh/yr. The 194 MWh difference is unexplained (possibly captive or non-grid supply). (2) unit:energy_bills is empty, so no bill-based baseline or tariff check is possible. (3) The only equipment entry is a 'power supply' at 8,400 h/yr with no rating, so the record does not describe the plant's motors, fans, pumps or boiler. (4) unit:spot_readings[6].value gives an electricity cost of 5.6 Rs/kWh, consistent with unit:tariffs[0].energy_rate_per_kwh. The tariff has no power-factor incentive and no time-of-day slabs. (5) Boiler fuel type is not recorded."
+  ]
+ },
+ "seconds": 32.480204958003014,
+ "cost_usd": 0.00645809
+}

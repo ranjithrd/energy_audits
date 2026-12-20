@@ -1,0 +1,689 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-jorhat-tea-cluster-04-tech-upgradation-with-coal-gasification-for-thermal-100kva-captive-generation-jorhat",
+  "cluster": "jorhat-tea-cluster",
+  "technology": "cogeneration_power",
+  "calculator_name": "captive_generation",
+  "baseline_fields": {
+   "drier_capacity": 280.0,
+   "coal_consumed_baseline": 238.0,
+   "calorific_value_coal": 4500.0,
+   "heat_required_per_kg_tea": 950.0,
+   "existing_thermal_efficiency": 24.84
+  },
+  "formula": "coal_saving_per_hour = coal_consumed_baseline - proposed_coal_consumption\ncoal_savings_per_year = coal_saving_per_hour * hours_per_year\nactual_kw = generator_kva * power_factor\nelectricity_savings_kwh = actual_kw_generation * hours_per_year\nelectricity_monetary = electricity_savings_kwh * electricity_unit_cost\ncoal_monetary = coal_savings_per_year * coal_price\ntotal_monetary = electricity_monetary + coal_monetary\ndiesel_annual_litres = diesel_per_hour * hours_per_year\ndiesel_cost = diesel_annual_litres * diesel_price\nannual_savings = total_monetary - diesel_cost",
+  "annual_savings_value": 1625000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 1872000.0,
+  "payback_years": 1.15,
+  "irr": 0.6906,
+  "npv": 4354000.0,
+  "co2_savings_tonnes_per_year": 410.42,
+  "source_document": "Jorhat_tea_cluster/04_Tech_upgradation_with_coal_gasification_for_thermal_100kva_captive_generation_Jorhat.pdf",
+  "source_page": 11,
+  "measure_title": "Technological upgradation with coal gasification for thermal and 63 kVA captive generation, Jorhat Tea Cluster",
+  "energy_source": "coal",
+  "roi": 0.2822,
+  "dscr": 3.73,
+  "annual_energy_savings_value": 136.8,
+  "annual_energy_savings_unit": "tonne/yr",
+  "inputs": [
+   {
+    "name": "drier_capacity",
+    "value": 280.0,
+    "unit": "kg of made tea/hour",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Capacity of the Driers Kg of made tea/ Hour 280",
+    "value_max": null
+   },
+   {
+    "name": "coal_consumed_baseline",
+    "value": 238.0,
+    "unit": "kg of coal/hour",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Coal Consumed Kg of coal/ Hour 238",
+    "value_max": null
+   },
+   {
+    "name": "calorific_value_coal",
+    "value": 4500.0,
+    "unit": "kcal/kg of coal",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Calorific value of coal Kcal/ kg of coal 4500",
+    "value_max": null
+   },
+   {
+    "name": "heat_required_per_kg_tea",
+    "value": 950.0,
+    "unit": "kcal/kg of made tea",
+    "role": "baseline",
+    "page": 18,
+    "quote": "heat required per kg of made tea for moisture reduction 950",
+    "value_max": null
+   },
+   {
+    "name": "existing_thermal_efficiency",
+    "value": 24.84,
+    "unit": "%",
+    "role": "baseline",
+    "page": 18,
+    "quote": "overall efficiency of the system % 24.84",
+    "value_max": null
+   },
+   {
+    "name": "hours_per_year",
+    "value": 3600.0,
+    "unit": "Hours/Year",
+    "role": "operating",
+    "page": 18,
+    "quote": "Hours of operation per year Hours/ Year 3600",
+    "value_max": null
+   },
+   {
+    "name": "days_per_year",
+    "value": 300.0,
+    "unit": "Days/Year",
+    "role": "operating",
+    "page": 18,
+    "quote": "Number of days of operation of the coal heater Days/ Year 300",
+    "value_max": null
+   },
+   {
+    "name": "proposed_coal_consumption",
+    "value": 200.0,
+    "unit": "kg of coal/hour",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Expected coal Consumption after implementation of this proposed technology 200",
+    "value_max": null
+   },
+   {
+    "name": "generator_kva",
+    "value": 63.0,
+    "unit": "kVA",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Installed capacity of the dual fuel mode Generator set kVA 63",
+    "value_max": null
+   },
+   {
+    "name": "power_factor",
+    "value": 0.8,
+    "unit": "ratio",
+    "role": "operating",
+    "page": 26,
+    "quote": "Expected generating Power factor Ratio 0.8",
+    "value_max": null
+   },
+   {
+    "name": "actual_kw_generation",
+    "value": 50.4,
+    "unit": "kW/Hr",
+    "role": "operating",
+    "page": 26,
+    "quote": "Actual kW generation kW/ Hr 50.4",
+    "value_max": null
+   },
+   {
+    "name": "diesel_per_hour",
+    "value": 2.5,
+    "unit": "Liters/Hour",
+    "role": "operating",
+    "page": 26,
+    "quote": "Diesel Consumption for operating the dual fuel mode Diesel Generator Liters/ Hour 2.5",
+    "value_max": null
+   },
+   {
+    "name": "electricity_unit_cost",
+    "value": 7.45,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 27,
+    "quote": "Cost of Electricity `/ kWh 7.45",
+    "value_max": null
+   },
+   {
+    "name": "coal_price",
+    "value": 4.5,
+    "unit": "rs/kg",
+    "role": "price",
+    "page": 27,
+    "quote": "Cost of Coal `/ kg 4.50",
+    "value_max": null
+   },
+   {
+    "name": "diesel_price",
+    "value": 38.0,
+    "unit": "rs/liter",
+    "role": "price",
+    "page": 27,
+    "quote": "Cost of Diesel `/ liter 38.00",
+    "value_max": null
+   },
+   {
+    "name": "grid_unit_cost",
+    "value": 5.5,
+    "unit": "rs/unit",
+    "role": "price",
+    "page": 17,
+    "quote": "Average cost of grid power `5.5 per unit",
+    "value_max": null
+   },
+   {
+    "name": "dg_unit_cost",
+    "value": 12.0,
+    "unit": "rs/unit",
+    "role": "price",
+    "page": 17,
+    "quote": "Average cost of DG `12 per unit",
+    "value_max": null
+   },
+   {
+    "name": "grid_share",
+    "value": 70.0,
+    "unit": "%",
+    "role": "other",
+    "page": 17,
+    "quote": "Grid Availability 70%",
+    "value_max": null
+   },
+   {
+    "name": "gasifier_capacity",
+    "value": 100.0,
+    "unit": "kWe",
+    "role": "proposed",
+    "page": 23,
+    "quote": "Capacity 100 kWe",
+    "value_max": null
+   },
+   {
+    "name": "gasifier_coal_intake",
+    "value": 200.0,
+    "unit": "kg per hour",
+    "role": "proposed",
+    "page": 23,
+    "quote": "Coal Requirement per hour 200 kg per hour",
+    "value_max": null
+   },
+   {
+    "name": "equipment_life",
+    "value": 15.0,
+    "unit": "years",
+    "role": "other",
+    "page": 25,
+    "quote": "Life of the equipment is about 15 years.",
+    "value_max": null
+   },
+   {
+    "name": "Cost of coal gasification plant",
+    "value": 10.3,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 29,
+    "quote": "Cost of Coal gasification plant ` (in Lacs) 10.30",
+    "value_max": null
+   },
+   {
+    "name": "Modification of DG set to dual fuel with waste heat recovery",
+    "value": 1.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 29,
+    "quote": "Modification of existing DG set to dual fuel mode ... ` (in Lacs) 1.50",
+    "value_max": null
+   },
+   {
+    "name": "Erection & commissioning",
+    "value": 0.6,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 29,
+    "quote": "Erection & Commissioning cost ` (in Lacs) 0.60",
+    "value_max": null
+   },
+   {
+    "name": "Civil work",
+    "value": 3.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 29,
+    "quote": "Cost of civil work ` (in Lacs) 3.50",
+    "value_max": null
+   },
+   {
+    "name": "Transportation charges",
+    "value": 0.8,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 29,
+    "quote": "Transportation Charges ` (in Lacs) 0.80",
+    "value_max": null
+   },
+   {
+    "name": "EPC cost",
+    "value": 0.84,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 29,
+    "quote": "EPC cost ` (in Lacs) 0.84",
+    "value_max": null
+   },
+   {
+    "name": "Other charges including contingency 10%",
+    "value": 1.18,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 29,
+    "quote": "Other charges (Including Contingency @ 10% on 1&2) ` (in Lacs) 1.18",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 18.72,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 29,
+    "quote": "Total cost ` (in Lacs) 18.72",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "Interest Rate %age 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 38,
+    "quote": "Loan Tenure Years 5.00",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 38,
+    "quote": "Moratorium Period Months 6.00",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 2.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "O & M Costs % on Plant & Equip 2.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "Annual Escalation %age 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "St. line Depn. %age 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "IT Depreciation %age 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "Income Tax %age 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "The Net present value of the investment at 10% works out to be ` 43.54 lakh.",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 39,
+    "quote": "Projected Profitability Particulars / Years 1 2 3 4 5 6 7 8",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "coal_saving_per_hour",
+    "expression": "coal_consumed_baseline - proposed_coal_consumption",
+    "stated_result": 38.0,
+    "unit": "kg of coal/hour",
+    "page": 26
+   },
+   {
+    "output": "coal_savings_per_year",
+    "expression": "coal_saving_per_hour * hours_per_year",
+    "stated_result": 136800.0,
+    "unit": "kg of coal/year",
+    "page": 26
+   },
+   {
+    "output": "actual_kw",
+    "expression": "generator_kva * power_factor",
+    "stated_result": 50.4,
+    "unit": "kW",
+    "page": 26
+   },
+   {
+    "output": "electricity_savings_kwh",
+    "expression": "actual_kw_generation * hours_per_year",
+    "stated_result": 181440.0,
+    "unit": "kWh/year",
+    "page": 26
+   },
+   {
+    "output": "electricity_monetary",
+    "expression": "electricity_savings_kwh * electricity_unit_cost",
+    "stated_result": 1351728.0,
+    "unit": "rs/year",
+    "page": 27
+   },
+   {
+    "output": "coal_monetary",
+    "expression": "coal_savings_per_year * coal_price",
+    "stated_result": 615600.0,
+    "unit": "rs/year",
+    "page": 27
+   },
+   {
+    "output": "total_monetary",
+    "expression": "electricity_monetary + coal_monetary",
+    "stated_result": 1967328.0,
+    "unit": "rs/year",
+    "page": 27
+   },
+   {
+    "output": "diesel_annual_litres",
+    "expression": "diesel_per_hour * hours_per_year",
+    "stated_result": 9000.0,
+    "unit": "liters/year",
+    "page": 26
+   },
+   {
+    "output": "diesel_cost",
+    "expression": "diesel_annual_litres * diesel_price",
+    "stated_result": 342000.0,
+    "unit": "rs/year",
+    "page": 27
+   },
+   {
+    "output": "annual_savings",
+    "expression": "total_monetary - diesel_cost",
+    "stated_result": 1625328.0,
+    "unit": "rs/year",
+    "page": 27
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "coal",
+   "s1_unit": "kg",
+   "s1_annual_before": 856800.0,
+   "s1_annual_after": 720000.0,
+   "s1_price_per_unit": 4.5,
+   "s2_carrier": "electricity",
+   "s2_unit": "kWh",
+   "s2_annual_before": 181440.0,
+   "s2_annual_after": 0.0,
+   "s2_price_per_unit": 7.45,
+   "s3_carrier": "diesel",
+   "s3_unit": "litre",
+   "s3_annual_before": 0.0,
+   "s3_annual_after": 9000.0,
+   "s3_price_per_unit": 38.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-jorhat-tea-cluster-04-tech-upgradation-with-coal-gasification-for-thermal-100kva-captive-generation-jorhat",
+  "sector": "tea_processing",
+  "cluster": "jorhat-tea-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "power supply, 50.4 kW",
+    "type": "power_supply",
+    "nameplate_kw": 50.4,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 3600.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "drier_capacity",
+    "value": 280.0,
+    "unit": "kg of made tea/hour",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coal_consumed_baseline",
+    "value": 238.0,
+    "unit": "kg of coal/hour",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "calorific_value_coal",
+    "value": 4500.0,
+    "unit": "kcal/kg of coal",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "heat_required_per_kg_tea",
+    "value": 950.0,
+    "unit": "kcal/kg of made tea",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_thermal_efficiency",
+    "value": 24.84,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "hours_per_year",
+    "value": 3600.0,
+    "unit": "Hours/Year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "days_per_year",
+    "value": 300.0,
+    "unit": "Days/Year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "power_factor",
+    "value": 0.8,
+    "unit": "ratio",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "diesel_per_hour",
+    "value": 2.5,
+    "unit": "Liters/Hour",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coal_price",
+    "value": 4.5,
+    "unit": "rs/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "diesel_price",
+    "value": 38.0,
+    "unit": "rs/liter",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-jorhat-tea-cluster-04-tech-upgradation-with-coal-gasification-for-thermal-100kva-captive-generation-jorhat",
+  "measures": [
+   {
+    "title": "Coal gasifier fuel switch for drier furnace (producer gas replacing direct coal firing)",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "The drier is heated by direct coal combustion at 238 kg/h, 4,500 kcal/kg, and 24.84% thermal efficiency, delivering 266,000 kcal/h of useful heat (280 kg/h made tea at 950 kcal/kg). The project title describes a tech upgrade with coal gasification. Replacing direct coal firing with a gasifier producing lower-cost gas would deliver the same heat at a lower fuel cost, and possibly a higher system efficiency. This cannot be quantified yet: the gasifier efficiency, producer-gas calorific value per unit of coal, gas cost per kg of coal equivalent, and the investment are not in the unit data. Quantify with the fuel_switch calculator once they are provided.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Gasifier (new system) overall efficiency in %, on the same heating-value basis as the coal",
+     "Producer gas or fuel calorific value per kg of coal (or per unit of fuel fed), kcal/kg",
+     "Fuel cost per unit of the new fuel (coal price is Rs 4.5/kg as a baseline)",
+     "Annual baseline fuel: 238 kg/h x 3,600 h = about 856,800 kg/yr (confirm operating hours)",
+     "Added annual running cost of the gasifier (power, labour, O&M)",
+     "Investment cost of the gasifier and gas-fired drier conversion"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Captive power generation from the 50.4 kW set (grid purchase avoided)",
+    "technology": "cogeneration_power",
+    "calculator_name": null,
+    "description": "The unit has a 50.4 kW power supply (captive set, 3,600 h/yr, power factor 0.8) that could be run as captive generation to displace purchased grid power. Savings depend on the average output (measured kW, not nameplate), the grid tariff, and the cost per kWh of self-generation, none of which are in the unit data. Quantify with the captive_generation calculator once these are measured.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured average output of the 50.4 kW set in kW, and its load profile",
+     "Grid tariff per kWh (energy and demand charges) for the unit",
+     "Generation cost per kWh of the set, including fuel (diesel or gas) and O&M",
+     "Annual electricity bills (kWh and kVA demand) for the unit",
+     "Confirm the set's fuel and its run-hours (3,600 h/yr listed)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Drier heat-demand and furnace efficiency improvement (raising 24.84% thermal efficiency)",
+    "technology": "furnace_efficiency",
+    "calculator_name": null,
+    "description": "The drier furnace converts only 24.84% of the coal's heat into useful drying heat. Improvements in combustion (grate, air control, insulation of the hot-air ducts and drier body, reduced excess air) and in drier design could cut the coal per kg of made tea at the same 280 kg/h output. This cannot be quantified: no target efficiency or measured flue-gas data is in the unit. Quantify with the furnace or boiler calculator once a target efficiency and flue-gas readings are known.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured flue-gas O2 and CO2 and flue temperature, for an excess-air check",
+     "Target efficiency achievable after the upgrade (% on the coal calorific-value basis)",
+     "Drier and duct surface areas and surface temperatures, for insulation heat losses",
+     "Annual coal consumption in kg (confirm 238 kg/h x 3,600 h)",
+     "Coal price per kg (Rs 4.5/kg given)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Energy bills and tariffs are empty, so no bill-based check can be run. Spot readings are internally consistent: 238 kg/h coal x 4,500 kcal/kg = 1,071,000 kcal/h input, against 280 kg/h x 950 kcal/kg = 266,000 kcal/h useful heat, which gives the stated 24.84% thermal efficiency. Diesel is listed at 2.5 L/h over 3,600 h, which is about 9,000 L/yr. That is very low for a 50.4 kW set at meaningful load (a typical diesel genset uses roughly 3 to 4 kWh per litre at high load), so confirm whether the diesel runs the set, only starts it, or serves another use before using any diesel saving."
+  ]
+ },
+ "seconds": 29.75624558283016,
+ "cost_usd": 0.004242485000000001
+}

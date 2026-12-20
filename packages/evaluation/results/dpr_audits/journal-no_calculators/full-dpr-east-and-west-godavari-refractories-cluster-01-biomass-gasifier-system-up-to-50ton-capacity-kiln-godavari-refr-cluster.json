@@ -1,0 +1,955 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-east-and-west-godavari-refractories-cluster-01-biomass-gasifier-system-up-to-50ton-capacity-kiln-godavari-refr-cluster",
+  "cluster": "east-and-west-godavari-refractories-cluster",
+  "technology": "fuel_switch_gasifier",
+  "calculator_name": "fuel_switch",
+  "baseline_fields": {
+   "existing_coal_annual": 1350.0,
+   "coal_consumption_per_batch": 45.0,
+   "coal_consumption_per_batch_operating_record": 15.0,
+   "coal_calorific_value": 4200.0,
+   "kiln_heat_losses": 55.0,
+   "dd_kiln_efficiency": 10.2,
+   "kiln_design_capacity": 50.0,
+   "grid_electricity_existing": 25371.0
+  },
+  "formula": "annual_coal_saving = coal_consumption_per_batch*batches_per_year\nannual_wood_consumption = wood_consumption_per_batch*batches_per_year\nfuel_cost_per_batch = coal_consumption_per_batch*coal_price/100000\nwood_cost_per_batch = wood_consumption_per_batch*wood_price/100000\ntotal_energy_cost_per_batch = wood_cost_per_batch+electricity_cost_per_batch\nsaving_per_batch = fuel_cost_per_batch-total_energy_cost_per_batch\nannual_savings = saving_per_batch*batches_per_year",
+  "annual_savings_value": 623000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 1700000.0,
+  "payback_years": 2.73,
+  "irr": 0.192,
+  "npv": 541000.0,
+  "co2_savings_tonnes_per_year": 2430.0,
+  "source_document": "East_and_West_Godavari_refractories_cluster/01_Biomass_gasifier_system_up_to_50ton_capacity_kiln_Godavari_Refr_cluster.pdf",
+  "source_page": 11,
+  "measure_title": "Biomass gasifier system (up to 50 ton/batch) for heat supply to down draft kiln, East & West Godavari Refractories Cluster",
+  "energy_source": "coal",
+  "roi": 0.2444,
+  "dscr": 1.47,
+  "annual_energy_savings_value": 1350.0,
+  "annual_energy_savings_unit": "t/yr",
+  "inputs": [
+   {
+    "name": "existing_coal_annual",
+    "value": 1350.0,
+    "unit": "t/yr",
+    "role": "baseline",
+    "page": 11,
+    "quote": "Coal consumption in existing scenario Tons/annum 1350",
+    "value_max": null
+   },
+   {
+    "name": "coal_consumption_per_batch",
+    "value": 45.0,
+    "unit": "t/batch",
+    "role": "baseline",
+    "page": 28,
+    "quote": "Coal consumption during rapid firing Tons/batch 45",
+    "value_max": null
+   },
+   {
+    "name": "coal_consumption_per_batch_operating_record",
+    "value": 15.0,
+    "unit": "t",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Coal consumption : 15 tons",
+    "value_max": null
+   },
+   {
+    "name": "coal_calorific_value",
+    "value": 4200.0,
+    "unit": "kcal/kg",
+    "role": "baseline",
+    "page": 28,
+    "quote": "Coal Calorific Value kcal/kg 4200",
+    "value_max": null
+   },
+   {
+    "name": "coal_price",
+    "value": 4500.0,
+    "unit": "rs",
+    "role": "price",
+    "page": 28,
+    "quote": "Cost of coal ./Ton 4500",
+    "value_max": null
+   },
+   {
+    "name": "kiln_heat_losses",
+    "value": 55.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 28,
+    "quote": "Total Heat Losses % 55",
+    "value_max": null
+   },
+   {
+    "name": "dd_kiln_efficiency",
+    "value": 10.2,
+    "unit": "%",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Coal Consumption (Tons/annum) ... DD Kiln Efficiency (%) ... Dwarka Refractories 914 25371 10.2",
+    "value_max": null
+   },
+   {
+    "name": "excess_air",
+    "value": 30.0,
+    "unit": "%",
+    "role": "operating",
+    "page": 17,
+    "quote": "Excess air measured : 30%",
+    "value_max": null
+   },
+   {
+    "name": "production_per_batch",
+    "value": 35.0,
+    "unit": "t",
+    "role": "operating",
+    "page": 17,
+    "quote": "Production : 35 tons",
+    "value_max": null
+   },
+   {
+    "name": "kiln_design_capacity",
+    "value": 50.0,
+    "unit": "t",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Designed capacity :50Tons",
+    "value_max": null
+   },
+   {
+    "name": "batch_duration_days",
+    "value": 8.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 16,
+    "quote": "Duration of the batch : 8 days",
+    "value_max": null
+   },
+   {
+    "name": "batches_per_year",
+    "value": 30.0,
+    "unit": "batches/yr",
+    "role": "operating",
+    "page": 28,
+    "quote": "No. of batches batches/year 30",
+    "value_max": null
+   },
+   {
+    "name": "grid_electricity_existing",
+    "value": 25371.0,
+    "unit": "kWh/yr",
+    "role": "baseline",
+    "page": 15,
+    "quote": "Dwaraka Refractories 914 25371 110",
+    "value_max": null
+   },
+   {
+    "name": "gasifier_rated_output",
+    "value": 500000.0,
+    "unit": "kCal/hr",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Rated output 500000 kCal/hr",
+    "value_max": null
+   },
+   {
+    "name": "gasifier_capacity_utilization",
+    "value": 90.0,
+    "unit": "%",
+    "role": "operating",
+    "page": 28,
+    "quote": "Capacity Utilization factor % 90%",
+    "value_max": null
+   },
+   {
+    "name": "wood_consumption_per_batch",
+    "value": 72.0,
+    "unit": "t/batch",
+    "role": "proposed",
+    "page": 28,
+    "quote": "Total Wood Required in gasifier Tons/Batch 72.00",
+    "value_max": null
+   },
+   {
+    "name": "wood_consumption_per_day",
+    "value": 9.0,
+    "unit": "t/day",
+    "role": "proposed",
+    "page": 28,
+    "quote": "Wood consumption required in gasifier tons/Day 9.00",
+    "value_max": null
+   },
+   {
+    "name": "wood_consumption_annual",
+    "value": 2160.0,
+    "unit": "t/yr",
+    "role": "proposed",
+    "page": 22,
+    "quote": "total biomass consumption would be 2160 tons per year",
+    "value_max": null
+   },
+   {
+    "name": "wood_calorific_value",
+    "value": 2000.0,
+    "unit": "kcal/kg",
+    "role": "proposed",
+    "page": 28,
+    "quote": "Wood Calorific Value kcal/kg 2000",
+    "value_max": null
+   },
+   {
+    "name": "wood_price",
+    "value": 2500.0,
+    "unit": "rs",
+    "role": "price",
+    "page": 28,
+    "quote": "Cost of wood ./batch 2500",
+    "value_max": null
+   },
+   {
+    "name": "wood_moisture_content",
+    "value": 15.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Moisture content of fuel 15%",
+    "value_max": null
+   },
+   {
+    "name": "hopper_capacity",
+    "value": 800.0,
+    "unit": "kg",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Hopper Holding Capacity 800 Kg (Approx.)",
+    "value_max": null
+   },
+   {
+    "name": "auxiliary_power",
+    "value": 6.0,
+    "unit": "HP",
+    "role": "operating",
+    "page": 20,
+    "quote": "Auxiliary Power 6 HP",
+    "value_max": null
+   },
+   {
+    "name": "electricity_cost_per_batch",
+    "value": 0.02,
+    "unit": "lakh",
+    "role": "price",
+    "page": 28,
+    "quote": "Electricity cost for Operation of gasifier ` In lakhs/batch 0.02",
+    "value_max": null
+   },
+   {
+    "name": "electricity_cost_per_year",
+    "value": 0.6,
+    "unit": "lakh",
+    "role": "price",
+    "page": 22,
+    "quote": "Total electricity cost would be ` 0.60 lakh/year.",
+    "value_max": null
+   },
+   {
+    "name": "Cost of wood gasifier, gas burner and wood dryer, pipe lines, wood chipper, etc",
+    "value": 14.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Cost of wood gasifier, gas burner and wood dryer, pipe lines, wood chipper, etc `in lakh 14.00",
+    "value_max": null
+   },
+   {
+    "name": "Civil Works, Erection and Commissioning",
+    "value": 1.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Civil Works, Erection and Commissioning `in lakh 1.00",
+    "value_max": null
+   },
+   {
+    "name": "Applicable taxes",
+    "value": 2.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Applicable taxes `in lakh 2.00",
+    "value_max": null
+   },
+   {
+    "name": "Total Investment",
+    "value": 17.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Total Investment `in lakh 17. 00",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "The interest rate is considered at 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 24,
+    "quote": "The loan tenure is 5 years and the moratorium period is 6 months.",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 31,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "O& M Costs %( on Plant & Equip) 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "Annual Escalation % 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "St. line Depreciation % 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "IT Depreciation % 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "Income Tax % 33.99 Income Tax Act 2008-09",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The Net present value of the investment at 10.00% interest rate works out to be",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 28,
+    "quote": "netcash accruals starting with 3.47 lakhs in first year operation and 15.13 lakhs at the end of eighth year",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "annual_coal_saving",
+    "expression": "coal_consumption_per_batch*batches_per_year",
+    "stated_result": 1350.0,
+    "unit": "t/yr",
+    "page": 22
+   },
+   {
+    "output": "annual_wood_consumption",
+    "expression": "wood_consumption_per_batch*batches_per_year",
+    "stated_result": 2160.0,
+    "unit": "t/yr",
+    "page": 22
+   },
+   {
+    "output": "fuel_cost_per_batch",
+    "expression": "coal_consumption_per_batch*coal_price/100000",
+    "stated_result": 2.03,
+    "unit": "lakh/batch",
+    "page": 28
+   },
+   {
+    "output": "wood_cost_per_batch",
+    "expression": "wood_consumption_per_batch*wood_price/100000",
+    "stated_result": 1.8,
+    "unit": "lakh/batch",
+    "page": 28
+   },
+   {
+    "output": "total_energy_cost_per_batch",
+    "expression": "wood_cost_per_batch+electricity_cost_per_batch",
+    "stated_result": 1.82,
+    "unit": "lakh/batch",
+    "page": 28
+   },
+   {
+    "output": "saving_per_batch",
+    "expression": "fuel_cost_per_batch-total_energy_cost_per_batch",
+    "stated_result": 0.21,
+    "unit": "lakh/batch",
+    "page": 28
+   },
+   {
+    "output": "annual_savings",
+    "expression": "saving_per_batch*batches_per_year",
+    "stated_result": 6.23,
+    "unit": "lakh/yr",
+    "page": 28
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "coal",
+   "s1_unit": "t",
+   "s1_annual_before": 1350.0,
+   "s1_annual_after": 0.0,
+   "s1_price_per_unit": 4500.0,
+   "s2_carrier": "wood",
+   "s2_unit": "t",
+   "s2_annual_before": 0.0,
+   "s2_annual_after": 2160.0,
+   "s2_price_per_unit": 2500.0,
+   "s3_carrier": "electricity cost of gasifier system",
+   "s3_unit": "lakh",
+   "s3_annual_before": 0.0,
+   "s3_annual_after": 0.6,
+   "s3_price_per_unit": 100000.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-east-and-west-godavari-refractories-cluster-01-biomass-gasifier-system-up-to-50ton-capacity-kiln-godavari-refr-cluster",
+  "sector": "east and west godavari refractories",
+  "cluster": "east-and-west-godavari-refractories-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "existing_coal_annual",
+    "value": 1350.0,
+    "unit": "t/yr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coal_consumption_per_batch",
+    "value": 45.0,
+    "unit": "t/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coal_consumption_per_batch_operating_record",
+    "value": 15.0,
+    "unit": "t",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coal_calorific_value",
+    "value": 4200.0,
+    "unit": "kcal/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coal_price",
+    "value": 4500.0,
+    "unit": "rs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "kiln_heat_losses",
+    "value": 55.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dd_kiln_efficiency",
+    "value": 10.2,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "excess_air",
+    "value": 30.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "production_per_batch",
+    "value": 35.0,
+    "unit": "t",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "kiln_design_capacity",
+    "value": 50.0,
+    "unit": "t",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "batch_duration_days",
+    "value": 8.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "batches_per_year",
+    "value": 30.0,
+    "unit": "batches/yr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "grid_electricity_existing",
+    "value": 25371.0,
+    "unit": "kWh/yr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_cost_per_batch",
+    "value": 0.02,
+    "unit": "lakh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_cost_per_year",
+    "value": 0.6,
+    "unit": "lakh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-east-and-west-godavari-refractories-cluster-01-biomass-gasifier-system-up-to-50ton-capacity-kiln-godavari-refr-cluster",
+  "measures": [
+   {
+    "title": "Biomass gasifier replacing coal firing in the kiln",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "The unit burns about 1,350 t/yr of coal (4,200 kcal/kg, Rs 4,500/t, spot_readings.existing_coal_annual, coal_calorific_value, coal_price). Replacing it with wood producer gas (2,250 kcal/kg, Rs 2.5/kg in the precedent) would need about 2,520 t/yr of wood at equal efficiency. That costs about Rs 63 lakh against about Rs 60.75 lakh of coal, before gasifier power and manpower. Coal is therefore cheaper per kcal than wood at these prices (about 933 vs 900 kcal per rupee), and the switch pays back only if the gasifier lifts kiln efficiency well above the 10.2% baseline, or if local wood is much cheaper. The Howrah case's savings came from a large coal price gap (Rs 6/kg vs Rs 2.5 wood) that does not hold here. Quantification needs the local wood or biomass price, the proposed gasifier's rated kW and wood consumption, and the expected kiln efficiency with gas firing. Investment is not estimable from the case, since its Rs 44 lakh figure is for a smaller furnace (840 t/yr coal).",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-biomass-gasifier-for-coal-based-furnaces",
+      "text": "Biomass Gasifier by Replacing Coal Furnace for Galvanizing\nCluster: howrah-galvinising-and-wire-drawing-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: coal.\nAnnual savings Rs 11.84 lakh, energy saved 840 tonne/yr, investment Rs 44.17 lakh, payback 3.73 years.\nInputs: coal consumption furnace 600 tonne/yr; coal consumption drying 240 tonne/yr; coal consumption total 840 tonne/yr; coal consumption annual kg 840000 kg/yr; coal consumption hourly 233 kg/hr; operating days 300 days/yr; operating hours per day 12 hours/day; coal cost 6 rs/kg",
+      "source_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-biomass-gasifier-for-coal-based-furnaces",
+      "source_type": "dpr",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03721,
+      "calculator_name": "fuel_switch",
+      "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_Biomass_Gasifier_for_Coal_Based_Furnaces.pdf",
+      "source_pages": [
+       11,
+       22,
+       23,
+       24,
+       25,
+       28,
+       29,
+       30,
+       32,
+       33,
+       35,
+       36,
+       38,
+       40,
+       42
+      ]
+     },
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-10-wood-gasifier-aluminium-800kg-jagadhri-cluster",
+      "text": "Wood Gasifier for Aluminium Melting (800 kg)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: furnace oil replaced by wood (biomass); electricity increases.\nAnnual savings Rs 17.69 lakh, energy saved 132 kilolitre/year, investment Rs 16.70 lakh, payback 0.94 years.\nInputs: batch capacity kg 800 kg/batch; fo per batch 110 litre/batch; fo consumption base annual 132 kilolitre/year; pit furnace efficiency 11.4 %; melting temperature 690 oC; grid electricity baseline 133 MWh/annum; typical unit wood consumption 750 tonne/annum; production tonnes per year 960 tonne/annum",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-10-wood-gasifier-aluminium-800kg-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03526,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/10_Wood_gasifier_aluminium_800kg_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       16,
+       18,
+       21,
+       24,
+       26,
+       27,
+       29,
+       32,
+       33,
+       35,
+       36
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Local delivered price of wood/biomass chips (Rs/kg) and its calorific value",
+     "Proposed gasifier rated thermal output, wood consumption (kg/hr) and auxiliary electrical load (kW)",
+     "Expected kiln efficiency with producer gas firing, measured against the 10.2% baseline",
+     "Gasifier and gas-burner vendor quote (Rs)",
+     "Actual electricity tariff (Rs/kWh) and operating hours per batch"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Kiln refractory and insulation upgrade to cut the 55% heat loss",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "The unit reports kiln_heat_losses of 55% of heat input, the largest single loss in the balance. Re-lining or upgrading the kiln walls, roof and hot faces with better refractory and insulation (ceramic fibre or lightweight insulating castables, plus repair of cracks and gaps) would cut conductive and radiant losses and so reduce coal per batch. The Morbi kiln insulation case (heat loss 20.28%) gained about 2% of fuel and was paid back in about 13 months, but that is a tunnel kiln on natural gas and cannot be used as a percentage here. Savings are therefore indicative until the unit's loss split (walls, roof, door, car or hearth) is known. Precedent investments: Morbi kiln insulation Rs 2-30 lakh per unit; Jamnagar coal-fired melting furnace relining Rs 0.3 lakh with a 0.3-year payback; Howrah furnace rebuild Rs 6 lakh within a Rs 44 lakh project.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-05-improvement-in-kiln-insulation",
+      "text": "Improvement in kiln insulation\nCluster manual: morbi-cermaic-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Kiln surface heat loss due to poor insulation (20.28% of heat supplied). Proposed: Improved kiln, spray dryer and hot surface insulation.\nFigures are for one unit: annual savings Rs 60,000 to Rs 15.00 lakh, investment Rs 2.00 lakh to Rs 30.00 lakh, payback 1.67 years to 3.00 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-05-improvement-in-kiln-insulation",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "insulation",
+      "score": 0.03903,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       59,
+       75,
+       80
+      ]
+     },
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-05-improving-the-insulation-of-coal-fired-b",
+      "text": "Improving the insulation of coal fired brass melting furnace\nCluster manual: jamnagar-brass-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Coal fired pit melting furnace with existing insulation. Proposed: Suitable refractory lining and insulation system for melting furnace.\nFigures are for one unit: annual savings Rs 1.02 lakh, investment Rs 30,000, payback 0.30 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-05-improving-the-insulation-of-coal-fired-b",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "insulation",
+      "score": 0.03565,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       51,
+       52,
+       68
+      ]
+     },
+     {
+      "chunk_id": "manual-sundergarh-secondary-steel-cluster-13-improved-insulation-and-better-refractor",
+      "text": "Improved insulation and better refractory lining in rotary kiln\nCluster manual: sundergarh-secondary-steel-cluster. Family: insulation (calculator insulation_heat_loss). Existing: existing rotary kiln refractory lining. Proposed: improved insulation and better refractory material.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of industries 87 industries; total energy consumption 1.85 mtoe; total co2 emissions 8.46 mtCO2; dri sponge iron production 2.5 mt; pig iron production 0.9 mt; eif production 1 mt; srrm production 0.5 mt; ferro alloy production 0.014 mt",
+      "source_id": "manual-sundergarh-secondary-steel-cluster-13-improved-insulation-and-better-refractor",
+      "source_type": "manual",
+      "cluster": "sundergarh-secondary-steel-cluster",
+      "technology": "insulation",
+      "score": 0.03903,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Sundergarh_secondary_steel_cluster/Cluster%20Profile%20report%20-%20Sundergarh%20sec%20steel%20cluster.pdf",
+      "source_pages": [
+       38
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Surface temperatures and dimensions of kiln walls, roof and doors, to split the 55% loss",
+     "Existing refractory and insulation thickness and material",
+     "Coal per batch before and after the upgrade (confirm 45 vs 15 t)",
+     "Vendor quote for re-lining and insulation (Rs)",
+     "Kiln outside wall area and ambient conditions"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Waste heat recovery from kiln flue gas for combustion-air or raw-material preheating",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The kiln exhausts hot flue gas during the 8-day batch cycle. A recuperator or air preheater can recover that heat for combustion air, or for drying and preheating the next batch's refractory raw material. Precedents show recuperators in Morbi ceramic kilns (preheating combustion air from the 250 C flue) and in Warangal boilers (air preheater on 170 C flue gas). The unit gives no flue-gas temperature, flow or exhaust duration, so the saving cannot be calculated. It is sized indicatively against the coal use (1,350 t/yr). The 10.2% kiln efficiency suggests a large exhaust loss, which makes this worth measuring.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-08-preheating-of-combustion-air-by-kiln-smo",
+      "text": "Preheating of combustion air by kiln smoke air through recuperator (ceramic tiles)\nCluster manual: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Kiln flue gas at about 250 C discharged to atmosphere. Proposed: Recuperator (stainless steel) preheating combustion air.\nFigures are for one unit: annual savings Rs 2.00 lakh to Rs 40.00 lakh, investment Rs 2.50 lakh to Rs 24.00 lakh, payback 0.42 years to 2.50 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-08-preheating-of-combustion-air-by-kiln-smo",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03252,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       60,
+       61,
+       76,
+       81
+      ]
+     },
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-14-recuperator-in-tunnel-kiln-preheating-co",
+      "text": "Recuperator in tunnel kiln preheating combustion air with smoke air (sanitary wares)\nCluster manual: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Tunnel kiln smoke air exhausted to atmosphere. Proposed: Recuperator preheating combustion air.\nFigures are for one unit: annual savings Rs 50,000 to Rs 4.50 lakh, investment Rs 89,000 to Rs 5.30 lakh, payback 0.58 years to 1.17 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-14-recuperator-in-tunnel-kiln-preheating-co",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03202,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       64,
+       77,
+       85
+      ]
+     },
+     {
+      "chunk_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "text": "Waste heat recovery from flue gas by air pre-heater (3 TPH, chapter and summary row)\nCluster manual: warangal-rice-mills-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Boiler flue gas exhausted at 170 C to chimney. Proposed: Air pre-heater recovering flue gas heat for combustion air.\nFigures are for one unit: annual savings Rs 97,237, investment Rs 2.00 lakh, payback 2.00 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg",
+      "source_id": "manual-warangal-rice-mills-cluster-10-waste-heat-recovery-from-flue-gas-by-air",
+      "source_type": "manual",
+      "cluster": "warangal-rice-mills-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03258,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Warangal_rice_mills_cluster/Warangal_Rice.pdf",
+      "source_pages": [
+       63,
+       64,
+       65,
+       73
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas temperature at the kiln chimney and during the batch cycle",
+     "Flue gas flow rate (Nm3/h) and firing hours per batch",
+     "Excess air (spot reading 30%) and combustion air temperature",
+     "Whether a batch-kiln recuperator or a raw-material dryer is practical given the batch cycle",
+     "Recuperator vendor quote (Rs)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Raise batch loading toward kiln design capacity (35 t vs 50 t)",
+    "technology": "kiln_process_change",
+    "calculator_name": null,
+    "description": "Each batch yields 35 t against a 50 t design capacity (spot_readings.production_per_batch, kiln_design_capacity), so the kiln runs at about 70% of its designed loading. Because the batch heat-up and hold are largely fixed per cycle, filling closer to capacity would cut coal per tonne of product. Precedents show process changes that cut specific fuel use per unit of output (Morbi low-thermal-mass kiln cars, Batala DBC cupola), but none is a loading-utilisation case. The saving can only be estimated once the coal-per-batch split between fixed and load-dependent heat is measured, and once the 45 vs 15 t/batch conflict is settled. Annual production is currently 1,050 t/yr at 30 batches.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-morbi-cermaic-cluster-mrv-crm10",
+      "text": "Use of Low Thermal Mass Cars in Tunnel Kiln\nCluster: morbi-cermaic-cluster. Family: kiln_process_change (calculator specific_energy_reduction). Energy source: natural_gas.\nAnnual savings Rs 7.51 lakh, energy saved 50076 SCM/year, investment Rs 21.96 lakh, payback 2.92 years.\nInputs: kiln car weight existing 465 kg; kiln car weight proposed 358 kg; gas consumption car existing 680 SCM/day; gas consumption car proposed 524 SCM/day; working days 321 days/year; gross calorific value 8800 kCal/SCM; specific heat combustion air 0.22 kCal/kg0C; heat gain car existing 5.98455e+06 kCal/day",
+      "source_id": "dpr-morbi-cermaic-cluster-mrv-crm10",
+      "source_type": "dpr",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "kiln_process_change",
+      "score": 0.03252,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Morbi_Cermaic_Cluster/MRV_CRM10.pdf",
+      "source_pages": [
+       10,
+       22,
+       23,
+       24,
+       25,
+       27,
+       29,
+       30
+      ]
+     },
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-13-low-thermal-mass-kiln-cars-in-tunnel-kil",
+      "text": "Low thermal mass kiln cars in tunnel kiln (sanitary wares)\nCluster manual: morbi-cermaic-cluster. Family: kiln_process_change (calculator specific_energy_reduction). Existing: Heavy refractory brick kiln cars. Proposed: Low thermal mass cars (weight reduced by 23-24%).\nFigures are for one unit: annual savings Rs 5.50 lakh to Rs 6.80 lakh, investment Rs 16.00 lakh to Rs 20.00 lakh, payback 0.58 years to 2.67 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-13-low-thermal-mass-kiln-cars-in-tunnel-kil",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "kiln_process_change",
+      "score": 0.0315,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       64,
+       76,
+       85
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Coal per batch at 35 t and at higher loads, to split fixed and load-dependent heat",
+     "Market demand and rejection rate that would support larger batches",
+     "Kiln internal volume and loading density (t/m3)",
+     "Confirmed coal per batch (45 t vs 15 t operating record)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Electrical auxiliaries (fans, blowers, motors) on the kiln and gasifier",
+    "technology": "efficient_motor",
+    "calculator_name": null,
+    "description": "The unit draws 25,371 kWh/yr of grid electricity (about Rs 0.6 lakh/yr) for kiln auxiliaries. The equipment list is empty, so the motors, fans and blowers cannot be identified. Precedents show that efficient motors and fan or blower controls cut auxiliary power. A gasifier would add its own electrical load (the Howrah gasifier uses about 23 kW), so an efficient-motor or VFD check matters more if the switch proceeds. The saving is small against the coal bill and cannot be sized without a motor and fan inventory.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-biomass-gasifier-for-coal-based-furnaces",
+      "text": "Biomass Gasifier by Replacing Coal Furnace for Galvanizing\nCluster: howrah-galvinising-and-wire-drawing-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: coal.\nAnnual savings Rs 11.84 lakh, energy saved 840 tonne/yr, investment Rs 44.17 lakh, payback 3.73 years.\nInputs: coal consumption furnace 600 tonne/yr; coal consumption drying 240 tonne/yr; coal consumption total 840 tonne/yr; coal consumption annual kg 840000 kg/yr; coal consumption hourly 233 kg/hr; operating days 300 days/yr; operating hours per day 12 hours/day; coal cost 6 rs/kg",
+      "source_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-biomass-gasifier-for-coal-based-furnaces",
+      "source_type": "dpr",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03721,
+      "calculator_name": "fuel_switch",
+      "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_Biomass_Gasifier_for_Coal_Based_Furnaces.pdf",
+      "source_pages": [
+       11,
+       22,
+       23,
+       24,
+       25,
+       28,
+       29,
+       30,
+       32,
+       33,
+       35,
+       36,
+       38,
+       40,
+       42
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Equipment list with motor and fan kW ratings and running hours",
+     "Measured kW of the kiln combustion fan and any blowers",
+     "Actual electricity tariff (Rs/kWh)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflicts. (1) Coal per batch is 45 t in spot_readings.coal_consumption_per_batch (x30 batches = 1350 t/yr, matching existing_coal_annual) but 15 t in coal_consumption_per_batch_operating_record. The audit uses 45 t/batch, which matches the annual total; the operating record needs confirming. (2) Heat balance: dd_kiln_efficiency 10.2% plus kiln_heat_losses 55% leaves about 35% unaccounted, so the heat balance needs checking. (3) electricity_cost_per_year (0.6 lakh) over grid_electricity_existing (25,371 kWh) implies about Rs 2.36/kWh, well below typical industrial tariffs; the tariff is needed. (4) coal_price 4500 is taken as Rs/t (Rs 4.5/kg). (5) energy_bills and equipment lists are empty, and no tariff record is given, so no equipment-level measure can be sized. [dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-biomass-gasifier-for-coal-based-furnaces]"
+  ]
+ },
+ "seconds": 53.34749387484044,
+ "cost_usd": 0.008787900000000001
+}

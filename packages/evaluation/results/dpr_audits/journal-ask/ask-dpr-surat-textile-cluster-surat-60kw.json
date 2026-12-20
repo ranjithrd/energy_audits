@@ -1,0 +1,858 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-surat-textile-cluster-surat-60kw",
+  "cluster": "surat-textile-cluster",
+  "technology": "cogeneration_power",
+  "calculator_name": "captive_generation",
+  "baseline_fields": {
+   "boiler_steam_pressure": 7.0,
+   "process_steam_pressure": 2.5,
+   "contract_demand": 400.0,
+   "typical_plant_electricity_consumption": 1272.0,
+   "typical_unit_grid_electricity": 1078.0,
+   "typical_unit_production": 175.0
+  },
+  "formula": "annual_energy_savings_kwh = rated_capacity * operating_hours_per_day * operating_days * load_factor / 100\nco2_reduction_tonnes = annual_energy_savings_kwh / 1000 * grid_emission_factor\nom_cost_year1 = om_cost_pct / 100 * 41.50\nsimple_payback = 41.50 / annual_savings\nannual_savings = annual_energy_savings_kwh * electricity_cost / 100000",
+  "annual_savings_value": 2540000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 4150000.0,
+  "payback_years": 1.64,
+  "irr": 0.4328,
+  "npv": 5212000.0,
+  "co2_savings_tonnes_per_year": 385.0,
+  "source_document": "Surat_Textile_Cluster/surat_60kW.pdf",
+  "source_page": 10,
+  "measure_title": "Energy Conservation Turbine (60 kW) for captive power generation from steam pressure reduction",
+  "energy_source": "electricity",
+  "roi": 0.2694,
+  "dscr": 2.59,
+  "annual_energy_savings_value": 453600.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "rated_capacity",
+    "value": 60.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Rated Capacity of the turbine alternator kW 60",
+    "value_max": null
+   },
+   {
+    "name": "steam_inlet_pressure",
+    "value": 10.7,
+    "unit": "kg/cm2",
+    "role": "operating",
+    "page": 20,
+    "quote": "Steam Inlet pressure to turbine kg/cm2 10.7",
+    "value_max": null
+   },
+   {
+    "name": "steam_outlet_pressure",
+    "value": 3.5,
+    "unit": "kg/ cm2",
+    "role": "operating",
+    "page": 20,
+    "quote": "Steam outlet pressure of turbine kg/ cm2 3.5",
+    "value_max": null
+   },
+   {
+    "name": "steam_flow",
+    "value": 4.0,
+    "unit": "TPH",
+    "role": "operating",
+    "page": 20,
+    "quote": "Steam Inlet Flow to turbine TPH 4",
+    "value_max": null
+   },
+   {
+    "name": "turbine_voltage",
+    "value": 433.0,
+    "unit": "Volt",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Voltage Volt 433",
+    "value_max": null
+   },
+   {
+    "name": "boiler_steam_pressure",
+    "value": 7.0,
+    "unit": "kg/cm2",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Steam is generated in the boilers at pressure of 7 to 10.7 kg/cm2",
+    "value_max": 10.7
+   },
+   {
+    "name": "process_steam_pressure",
+    "value": 2.5,
+    "unit": "kg/cm2",
+    "role": "baseline",
+    "page": 18,
+    "quote": "steam at lower pressure of 2.5 kg/cm2 to 3.0 kg/cm2",
+    "value_max": 3.0
+   },
+   {
+    "name": "contract_demand",
+    "value": 400.0,
+    "unit": "kVA",
+    "role": "baseline",
+    "page": 18,
+    "quote": "has maximum contract demand of 400 kVA",
+    "value_max": null
+   },
+   {
+    "name": "typical_plant_electricity_consumption",
+    "value": 1272.0,
+    "unit": "MWh",
+    "role": "baseline",
+    "page": 18,
+    "quote": "The present electricity consumption and connected load of a typical plant in the cluster units is 1272 MWh",
+    "value_max": null
+   },
+   {
+    "name": "typical_unit_grid_electricity",
+    "value": 1078.0,
+    "unit": "MWh/annum",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Grid Electricity consumption MWh/annum 1078",
+    "value_max": null
+   },
+   {
+    "name": "typical_unit_production",
+    "value": 175.0,
+    "unit": "Lakh mt/annum",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Production (quantity processed) Lakh mt/annum 175",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 24.0,
+    "unit": "hours",
+    "role": "operating",
+    "page": 18,
+    "quote": "the plants are operated for 24 hrs and 350 days in a year",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 350.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 33,
+    "quote": "No of working days Days 350",
+    "value_max": null
+   },
+   {
+    "name": "load_factor",
+    "value": 90.0,
+    "unit": "%",
+    "role": "operating",
+    "page": 23,
+    "quote": "at 90% turbine load fraction",
+    "value_max": null
+   },
+   {
+    "name": "electricity_cost",
+    "value": 5.6,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 23,
+    "quote": "The average unit cost is ` 5.60",
+    "value_max": null
+   },
+   {
+    "name": "grid_emission_factor",
+    "value": 0.85,
+    "unit": "tonne of CO2 per MWh",
+    "role": "other",
+    "page": 24,
+    "quote": "grid emission factor is considered at 0.85 tonne of CO2 per MWh",
+    "value_max": null
+   },
+   {
+    "name": "om_cost_pct",
+    "value": 4.0,
+    "unit": "% on Plant & Equip",
+    "role": "operating",
+    "page": 33,
+    "quote": "O & M Costs % on Plant & Equip 4.00",
+    "value_max": null
+   },
+   {
+    "name": "Turbine and Generator",
+    "value": 39.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Turbine and Generator ` (in Lakh) 39.00",
+    "value_max": null
+   },
+   {
+    "name": "Panel, switch & cabling, Elec. modi etc",
+    "value": 2.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Panel, switch & cabling, Elec. modi etc ` (in Lakh) 2.50",
+    "value_max": null
+   },
+   {
+    "name": "Investment without IDC",
+    "value": 41.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Investment without IDC ` (in Lakh) 41.50",
+    "value_max": null
+   },
+   {
+    "name": "Interest During Implementation",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Interest During Implementation ` (in Lakh) 0.00",
+    "value_max": null
+   },
+   {
+    "name": "Total Investment",
+    "value": 41.5,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Total Investment ` (in Lakh) 41.50",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The term loan is 75% of the total project",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The entrepreneur\u2019s contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Interest Rate % 10.00 SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 33,
+    "quote": "Loan Tenure years 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 33,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "O & M Costs % on Plant & Equip 4.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Annual Escalation % 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 33,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "The Net present value of the investment at 10.0% interest rate",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 11,
+    "quote": "increases to ` 95.47 lakh at the end of eighth year",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "annual_energy_savings_kwh",
+    "expression": "rated_capacity * operating_hours_per_day * operating_days * load_factor / 100",
+    "stated_result": 453600.0,
+    "unit": "kWh/yr",
+    "page": 23
+   },
+   {
+    "output": "co2_reduction_tonnes",
+    "expression": "annual_energy_savings_kwh / 1000 * grid_emission_factor",
+    "stated_result": 385.0,
+    "unit": "t/yr",
+    "page": 24
+   },
+   {
+    "output": "om_cost_year1",
+    "expression": "om_cost_pct / 100 * 41.50",
+    "stated_result": 1.66,
+    "unit": "lakh",
+    "page": 34
+   },
+   {
+    "output": "simple_payback",
+    "expression": "41.50 / annual_savings",
+    "stated_result": 1.64,
+    "unit": "years",
+    "page": 26
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_energy_savings_kwh * electricity_cost / 100000",
+    "stated_result": 25.4,
+    "unit": "lakh",
+    "page": 23
+   }
+  ],
+  "flags": [
+   "note: conflict process_downtime: 1.0 not on page 22",
+   "report: cost items sum to 8.3e+06, investment is 4.15e+06"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 453600.0,
+   "s1_annual_after": 0.0,
+   "s1_price_per_unit": 5.6
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "ask",
+ "unit": {
+  "unit_name": "Unit from dpr-surat-textile-cluster-surat-60kw",
+  "sector": "surat textile",
+  "cluster": "surat-textile-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "power supply",
+    "type": "power_supply",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 8400.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "contract_demand",
+    "value": 400.0,
+    "unit": "kVA",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_cost",
+    "value": 5.6,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.6,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [
+  {
+   "parameter": "typical_unit_production",
+   "value": 175.0,
+   "unit": "Lakh mt/annum",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "questions": [
+  "What is the measured or average electricity consumption (kWh per month or per year) from the energy bills? The energy_bills list is empty.",
+  "What is the measured average or maximum demand (kW or kVA) at the incomer, and the connected load in kW? The name suggests about 60 kW but no measured value is recorded.",
+  "What is the measured power factor at the main incomer (and is there any existing capacitor bank or APFC panel)?",
+  "What electrical equipment makes up the load (motors with kW ratings and count, pumps, fans, compressors, lighting, process machines such as looms, dyeing or stenter), and what are their operating hours and load factors?",
+  "What is the tariff structure beyond the energy rate: demand charge per kVA, power factor penalty or incentive, and any time-of-day slabs?",
+  "Please provide the last 12 months' electricity bills: total kWh, maximum demand (kVA), and any power factor penalty or incentive amount per month.",
+  "What is the measured power factor at the incomer, and what is the demand charge rate (Rs per kVA per month) on the discom tariff?",
+  "What motors and drives are installed: for each, the rated kW, count, load factor, and hours (for example looms, stenter, dyeing machines, compressors, pumps, fans, DG sets)?",
+  "Do the stenters, dyeing or processing machines use steam or hot water from a boiler or thermic fluid heater, and what fuel (coal, pet coke, RPC, gas) is burned and at what annual quantity?"
+ ],
+ "answers": [
+  {
+   "parameter": "typical_plant_electricity_consumption",
+   "value": 1272.0,
+   "unit": "MWh",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "typical_unit_grid_electricity",
+   "value": 1078.0,
+   "unit": "MWh/annum",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "boiler_steam_pressure",
+   "value": 7.0,
+   "unit": "kg/cm2",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "process_steam_pressure",
+   "value": 2.5,
+   "unit": "kg/cm2",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "report": {
+  "unit_name": "Unit from dpr-surat-textile-cluster-surat-60kw",
+  "measures": [
+   {
+    "title": "Power factor correction with capacitor bank / APFC panel",
+    "technology": "power_factor",
+    "calculator_name": null,
+    "description": "Install an APFC capacitor bank at the main incomer and load points to lift the power factor (likely from about 0.9-0.95 to near unity), cutting kVA demand and any PF penalty. Precedents show payback under one year. Not quantified: the unit has no measured PF, bill, or penalty data.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-01-power-factor-improvement-with-capacitors",
+      "text": "Power factor improvement with capacitors\nCluster manual: pali-textile-cluster. Family: power_factor (calculator bill_based_checks). Existing: PF maintained around 0.95 in Mandia Road Industrial Area. Proposed: Capacitor bank (45 KVAR) to raise PF from 0.95 to 0.995.\nFigures are for one unit: annual savings Rs 1.62 lakh, investment Rs 1.00 lakh, payback 0.62 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-01-power-factor-improvement-with-capacitors",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "power_factor",
+      "score": 0.03842,
+      "calculator_name": "bill_based_checks",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       80,
+       81,
+       163
+      ]
+     },
+     {
+      "chunk_id": "manual-warangal-rice-mills-cluster-18-power-factor-improvement-by-installing-c",
+      "text": "Power factor improvement by installing capacitors\nCluster manual: warangal-rice-mills-cluster. Family: power_factor (calculator bill_based_checks). Existing: Power factor 0.9 with connected load 140 kW. Proposed: Capacitor banks to achieve unity power factor.\nFigures are for one unit: annual savings Rs 2.39 lakh, investment Rs 50,000, payback 0.25 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg",
+      "source_id": "manual-warangal-rice-mills-cluster-18-power-factor-improvement-by-installing-c",
+      "source_type": "manual",
+      "cluster": "warangal-rice-mills-cluster",
+      "technology": "power_factor",
+      "score": 0.03126,
+      "calculator_name": "bill_based_checks",
+      "source_document": "Warangal_rice_mills_cluster/Warangal_Rice.pdf",
+      "source_pages": [
+       71
+      ]
+     },
+     {
+      "chunk_id": "manual-bangalore-machine-tools-cluster-21-power-factor-improvement-and-installatio",
+      "text": "Power factor improvement and installation of APFC panel\nCluster manual: bangalore-machine-tools-cluster. Family: power_factor (calculator bill_based_checks). Existing: Power factor about 0.73 at main incomer. Proposed: 20 kVAr capacitor bank / APFC panel.\nFigures are for one unit: annual savings Rs 18,000, investment Rs 11,000, payback 0.61 years.\nInputs: units studied 30 Nos.; annual electrical energy 2.26791e+07 kWh/year; annual total energy 85196 GJ/Year; annual diesel consumption 99376 Lt/Year; electricity tariff average 4.57 rs; energy cost share of production cost 5 %; plant load factor 55 %; contract demand 100 kVA",
+      "source_id": "manual-bangalore-machine-tools-cluster-21-power-factor-improvement-and-installatio",
+      "source_type": "manual",
+      "cluster": "bangalore-machine-tools-cluster",
+      "technology": "power_factor",
+      "score": 0.03016,
+      "calculator_name": "bill_based_checks",
+      "source_document": "Bangalore_machine_tool_cluster/Bangalore_machine_tools_pcra.pdf",
+      "source_pages": [
+       73,
+       100
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured power factor at the incomer (kW and kVAr, or the bill's PF reading)",
+     "Monthly bills for 12 months: kWh, kVA maximum demand, and any PF penalty or incentive",
+     "Existing capacitor bank or APFC panel rating, if any",
+     "Demand charge rate (Rs/kVA/month)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Contract demand optimisation with maximum demand controller",
+    "technology": "demand_control",
+    "calculator_name": null,
+    "description": "The unit holds a 400 kVA contract demand. If recorded maximum demand stays well below this (the implied average load from the stated consumption is about 128-151 kW), the contract can be reduced to the real requirement, and a maximum demand controller can shed non-critical loads at peaks. Precedents show reduction from 100 kVA to 55 kVA with payback under 0.3 years. Not quantified: the maximum demand and demand charge rate are missing.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-bangalore-machine-tools-cluster-08-optimisation-of-contract-demand-and-inst",
+      "text": "Optimisation of contract demand and installation of MD controller\nCluster manual: bangalore-machine-tools-cluster. Family: demand_control (calculator bill_based_checks). Existing: Contract demand 100 kVA. Proposed: Contract demand 55 kVA with demand controller.\nFigures are for one unit: annual savings Rs 75,600, investment Rs 22,000, payback 0.29 years.\nInputs: units studied 30 Nos.; annual electrical energy 2.26791e+07 kWh/year; annual total energy 85196 GJ/Year; annual diesel consumption 99376 Lt/Year; electricity tariff average 4.57 rs; energy cost share of production cost 5 %; plant load factor 55 %; contract demand 100 kVA",
+      "source_id": "manual-bangalore-machine-tools-cluster-08-optimisation-of-contract-demand-and-inst",
+      "source_type": "manual",
+      "cluster": "bangalore-machine-tools-cluster",
+      "technology": "demand_control",
+      "score": 0.03252,
+      "calculator_name": "bill_based_checks",
+      "source_document": "Bangalore_machine_tool_cluster/Bangalore_machine_tools_pcra.pdf",
+      "source_pages": [
+       57,
+       98
+      ]
+     },
+     {
+      "chunk_id": "manual-howrah-galvinising-and-wire-drawing-cluster-07-maximum-demand-controller-to-shut-down-m",
+      "text": "Maximum demand controller to shut down machines when contract demand is crossed\nCluster manual: howrah-galvinising-and-wire-drawing-cluster. Family: demand_control (calculator bill_based_checks). Existing: Units exceed contract demand, paying penalty every month. Proposed: Maximum demand controller switching off less important loads.\nFigures are for one unit: annual savings Rs 1.00 lakh, investment Rs 50,000, payback 0.50 years.\nInputs: units galvanizing 50 units; units wire drawing 51 units; operating hours per day 10 hours/day; working days per year galvanizing 240 days; electricity price galvanizing 4.59 rs/kWh; electricity price wire drawing 4.98 rs/kWh; furnace oil price 29.75 rs/l; coal price 4.7 rs/kg",
+      "source_id": "manual-howrah-galvinising-and-wire-drawing-cluster-07-maximum-demand-controller-to-shut-down-m",
+      "source_type": "manual",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "demand_control",
+      "score": 0.032,
+      "calculator_name": "bill_based_checks",
+      "source_document": "Howrah_galvanizing_and_wire_drawing_cluster/Howrah_Galvanizing_&_Wire_Drawing.pdf",
+      "source_pages": [
+       64,
+       65,
+       97
+      ]
+     },
+     {
+      "chunk_id": "manual-kochi-seafood-processing-cluster-09-surrender-of-contract-demand-and-reducti",
+      "text": "Surrender of contract demand and reduction of kVA charges\nCluster manual: kochi-seafood-processing-cluster. Family: demand_control (calculator bill_based_checks). Existing: Contract demand of 200-300 kVA with recorded demand well below 75% threshold. Proposed: Surrender of additional kVA contract demand.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: units in cluster 35 units; units studied 30 units; monthly electricity consumption average 87943 units per month; monthly electricity consumption range 11731 units per month; annual energy consumption total 2.69073e+06 kWh; annual electricity bill total 1.42724e+07 rs; average electrical energy cost 5.3 rs; specific energy consumption 375.1 kW/ton",
+      "source_id": "manual-kochi-seafood-processing-cluster-09-surrender-of-contract-demand-and-reducti",
+      "source_type": "manual",
+      "cluster": "kochi-seafood-processing-cluster",
+      "technology": "demand_control",
+      "score": 0.03227,
+      "calculator_name": "bill_based_checks",
+      "source_document": "Kochi_seafood_processing_cluster/Kochi_See_Food_Processing.pdf",
+      "source_pages": [
+       59,
+       79
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "12 months of billed maximum demand (kVA) and monthly contract demand charges",
+     "Demand charge rate (Rs/kVA/month) and billing basis",
+     "Any MD penalties paid in the past year",
+     "Connected load list to define sheddable loads"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Economiser waste-heat recovery on boiler / thermic fluid heater flue gas",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The unit runs a boiler (process steam at 2.5 kg/cm\u00b2, boiler at 7 kg/cm\u00b2). Installing an economiser or air preheater to recover flue-gas heat for feed-water or combustion-air preheating reduces fuel use. Precedents from the Solapur, Pali and Tirupur textile clusters show payback of roughly 0.3-1.8 years. Not quantified: flue-gas temperature, feed-water flow, and fuel quantity are missing.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-15-waste-heat-recovery-from-thermopak-flue-",
+      "text": "Waste heat recovery from thermopak flue gas (economiser)\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Flue gas leaving thermopak at 220 to 300 C. Proposed: Economiser for waste heat recovery.\nFigures are for one unit: annual savings Rs 9.36 lakh, investment Rs 3.00 lakh, payback 0.32 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-15-waste-heat-recovery-from-thermopak-flue-",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03723,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       115,
+       164
+      ]
+     },
+     {
+      "chunk_id": "manual-solapur-textile-cluster-03-installation-of-economizer-waste-heat-re",
+      "text": "Installation of economizer (waste heat recovery) in boilers and thermic fluid heaters\nCluster manual: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Wood-fired boilers and thermic fluid heaters discharging flue gas at 260-360 C without heat recovery. Proposed: Economizer for hot water generation / boiler feed water preheating.\nFigures are for one unit: annual savings Rs 42,500, investment Rs 75,000, payback 1.76 years.\nInputs: cluster units 600 units; units surveyed 51 units; annual production cluster 54000 tons; annual production surveyed units 6288 tonnes; production capacity per unit 150 kgs/day; operating hours per day 8 hours/day; operating days per week 6 days/week; electricity tariff subsidised 1.5 rs",
+      "source_id": "manual-solapur-textile-cluster-03-installation-of-economizer-waste-heat-re",
+      "source_type": "manual",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03903,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_textile_cluster/Solapur_textile_cluster.pdf",
+      "source_pages": [
+       45,
+       46,
+       47,
+       58,
+       59,
+       60,
+       65,
+       66,
+       71,
+       72
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-economizer-boiler",
+      "text": "Waste Heat Recovery Through Economizer from Boiler (Solapur Textile Cluster)\nCluster: solapur-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: wood.\nAnnual savings Rs 1.14 lakh, energy saved 38 tonnes/yr, investment Rs 1.56 lakh, payback 1.37 years.\nInputs: installed capacity 2 tonne per hour; steam generated existing 1800 Kg/day; boiler operating hours 8 hr; id fan motor 10 hp; feed water pump 7.5 hp; wood consumption existing 480 Tonne per year; production 216 Tonne per year; wood consumption daily case1 800 kg/day",
+      "source_id": "dpr-solapur-textile-cluster-economizer-boiler",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03614,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Solapur_Textile_Cluster/economizer_boiler.pdf",
+      "source_pages": [
+       10,
+       15,
+       16,
+       21,
+       23,
+       24,
+       26,
+       27,
+       29,
+       31
+      ]
+     },
+     {
+      "chunk_id": "manual-tirupur-textiles-cluster-05-waste-heat-recovery-system-from-boiler-f",
+      "text": "Waste heat recovery system from boiler flue gases (economizer or air pre-heater)\nCluster manual: tirupur-textiles-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Flue gases at 220 C vented to atmosphere without heat recovery. Proposed: Waste heat recovery system for pre-heating feed water or combustion air.\nFigures are for one unit: annual savings Rs 46,080, investment Rs 50,000, payback 1.10 years.\nInputs: units total 3200 units; dyeing units 570 units; capacity utilization 80 %; cluster total energy 817965 toe; dyeing specific power 0.71 kWh/kg; dyeing specific fuel 4 kg/kg; compacting specific power 0.05 kWh/kg; power tariff 4.7 Rs/kWh",
+      "source_id": "manual-tirupur-textiles-cluster-05-waste-heat-recovery-system-from-boiler-f",
+      "source_type": "manual",
+      "cluster": "tirupur-textiles-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03128,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Tirupur_textiles_cluster/Tirupur_Textile_Industries.pdf",
+      "source_pages": [
+       32,
+       38,
+       46,
+       47,
+       50
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Boiler/thermic fluid heater fuel type and annual fuel consumption",
+     "Flue-gas temperature at the stack and at the exit of the boiler",
+     "Feed-water or combustion-air mass flow and inlet temperature",
+     "Boiler rated capacity (tonnes/hr) and operating hours"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "VFD on stenter/process fans and thermic fluid or dyeing pumps",
+    "technology": "vfd",
+    "calculator_name": null,
+    "description": "Fit VFDs to fan and pump motors whose flow varies with the process (stenter exhaust fans, thermic fluid circulation pumps, jet dyeing pumps, ID/FD fans). Precedents show savings from matching speed to flow, with paybacks of 0.5-1.9 years. Not quantified: the unit lists only a generic power supply, with no motor kW, flow or duty data.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pal-txt2",
+      "text": "Blower Speed Optimization in Stenters (VFD on stenter fans)\nCluster: pali-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 3.31 lakh, energy saved 72000 kWh/yr, investment Rs 2.60 lakh, payback 0.83 years.\nInputs: fan power high speed 4.2 kW; fan power slow speed 1.7 kW; fans slowed 4 fans; total operating hours per day 24 days; working days 300 days; electricity tariff 4.6 rs/kWh; fan motor rating 7.5 HP; fans per stenter 10 fans",
+      "source_id": "dpr-pali-textile-cluster-pal-txt2",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03583,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Pali_Textile_Cluster/PAL_TXT2.pdf",
+      "source_pages": [
+       11,
+       22,
+       37,
+       38,
+       44,
+       49
+      ]
+     },
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pali-thermopac",
+      "text": "Provision of VFD in Thermic Fluid Pump of Thermopac\nCluster: pali-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 3.57 lakh, energy saved 77578 kWh/yr, investment Rs 1.75 lakh, payback 0.50 years.\nInputs: pump rated power 20 kW; pump drawn power range 16 kW; pump power drawn 23 kW; rated flow 120 m3/hr; proposed flow 96 m3/hr; flow ratio 1.25 ratio; present electricity consumption 165600 kWh/year; pump saving affinity law 80812 kWh/year",
+      "source_id": "dpr-pali-textile-cluster-pali-thermopac",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03721,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Pali_Textile_Cluster/pali_thermopac.pdf",
+      "source_pages": [
+       11,
+       28,
+       31,
+       33,
+       34,
+       39,
+       44
+      ]
+     },
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pali-vfd-jet",
+      "text": "Installation of VFD in Jet Dyeing Machine Pumps\nCluster: pali-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 1.27 lakh, energy saved 27600 kWh/yr, investment Rs 1.05 lakh, payback 0.83 years.\nInputs: pump motor hp 10 HP; design head m 40 M; dyeing cycle hours 3 hours; pressure required minutes 55 min; pressure before kg cm2 3.5 kg/cm2; pressure after kg cm2 1.5 kg/cm2; power before kw 8 kW; power after kw 2.25 kW",
+      "source_id": "dpr-pali-textile-cluster-pali-vfd-jet",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03758,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Pali_Textile_Cluster/pali_VFD_jet.pdf",
+      "source_pages": [
+       11,
+       22,
+       23,
+       26,
+       29,
+       33,
+       34,
+       42,
+       47,
+       51
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-vfd-idfan",
+      "text": "Variable Frequency Drives for FD & ID Fans (Solapur Textile Cluster)\nCluster: solapur-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 20,000, energy saved 8250 kWh/yr, investment Rs 32,000, payback 1.90 years.\nInputs: present id fan consumption 33000 kWh/annum; operating hours 12 hours/day; operating days 300 days/annum; vfd power saving pct 25 %; electricity tariff 2.42 rs/kWh; flow utilization pct 50 %; motor rating kw 2.2 kW; motor rating hp 3 HP",
+      "source_id": "dpr-solapur-textile-cluster-vfd-idfan",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03872,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Solapur_Textile_Cluster/VFD_IDfan.pdf",
+      "source_pages": [
+       10,
+       12,
+       16,
+       21,
+       22,
+       23,
+       25,
+       26,
+       28,
+       33
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Inventory of fan and pump motors: rated kW, count, and operating hours",
+     "Measured input kW and flow or load range (current_flow_pct) for each fan or pump",
+     "Whether flow or speed varies over the process cycle"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflict: the unit's consumption is given as 1272 MWh (typical plant electricity consumption) and 1078 MWh/yr (typical unit grid electricity). At 8400 h/yr these imply about 151 kW and 128 kW average load, against a 60 kW figure in the unit name. Measured kW, bills and the metered power factor are still missing, so no measure can yet be sized on the unit's own data."
+  ]
+ },
+ "seconds": 42.68292612489313,
+ "cost_usd": 0.006838975
+}

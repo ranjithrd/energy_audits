@@ -1,0 +1,62 @@
+{
+  "unit_name": "Shree Oil Mill (sample)",
+  "generated_by": "agent",
+  "measures": [
+    {
+      "title": "Upgrade boiler burner with O2 trim control",
+      "technology": "boiler",
+      "description": "Flue gas O2 reading of 8.5% indicates excess air; a burner upgrade with O2 trim can lift combustion efficiency from ~72% to ~82%.",
+      "annual_savings_value": 145000,
+      "annual_savings_unit": "currency_per_year",
+      "investment": 380000,
+      "payback_years": 2.6,
+      "irr": 0.34,
+      "co2_savings_tonnes_per_year": 9.8,
+      "cited_cases": [
+        {
+          "chunk_id": "dpr-pali-boiler-001-c1",
+          "text": "Replacing the burner and adding O2 trim control raised combustion efficiency from 71% to 83%, saving 12% of annual fuel cost.",
+          "source_id": "dpr-pali-boiler-001",
+          "source_type": "dpr",
+          "cluster": "pali",
+          "technology": "boiler"
+        }
+      ],
+      "calculation": {
+        "calculator_name": "boiler_combustion",
+        "inputs": {
+          "fuel_type": "furnace_oil",
+          "annual_fuel_consumption": 95000,
+          "fuel_cost_per_unit": 55,
+          "baseline_efficiency_pct": 72,
+          "target_efficiency_pct": 82
+        },
+        "outputs": {
+          "annual_fuel_savings": 2636,
+          "annual_cost_savings": 145000
+        },
+        "trace": [
+          "excess_air_fraction = f(flue_gas_o2=8.5%) = 0.68",
+          "efficiency_gain = target_efficiency_pct - baseline_efficiency_pct = 10 pct points",
+          "annual_fuel_savings = annual_fuel_consumption * (1 - baseline/target) = 2636 units",
+          "annual_cost_savings = annual_fuel_savings * fuel_cost_per_unit = 145000"
+        ]
+      },
+      "missing_inputs": []
+    },
+    {
+      "title": "Right-size the compressed air system",
+      "technology": "compressed_air",
+      "description": "Estimated 20% leak rate on the compressor; a leak survey and VFD retrofit would cut compressor energy use.",
+      "annual_savings_value": 61000,
+      "annual_savings_unit": "currency_per_year",
+      "investment": 210000,
+      "payback_years": 3.4,
+      "irr": 0.25,
+      "co2_savings_tonnes_per_year": 4.1,
+      "cited_cases": [],
+      "calculation": null,
+      "missing_inputs": ["measured_leak_pct", "measured_system_pressure_bar"]
+    }
+  ]
+}

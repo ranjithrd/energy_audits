@@ -1,0 +1,945 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-ahmedabad-chemical-cluster-ah-400",
+  "cluster": "ahmedabad-chemical-cluster",
+  "technology": "boiler_thermal",
+  "calculator_name": "boiler_combustion",
+  "baseline_fields": {
+   "existing_trays": 200.0,
+   "existing_fans": 4.0,
+   "existing_fan_motor_rating": 1.0,
+   "existing_heat_input": 30000.0,
+   "feed_weight_per_batch": 800.0,
+   "moisture_content_inlet": 0.43,
+   "moisture_content_outlet": 0.03,
+   "existing_drying_time_hours": 48.0,
+   "existing_wood_consumption_kg_per_hr": 36.0,
+   "existing_thermal_energy_input": 19511539.0,
+   "existing_efficiency_pct": 5.9,
+   "existing_specific_fuel_kg_per_tray": 8.64
+  },
+  "formula": "fuel_saving_per_batch_kg = (existing_specific_fuel_kg_per_tray - proposed_specific_fuel_kg_per_tray) * proposed_trays\nannual_wood_saving_t = fuel_saving_per_batch_kg * batches_per_year / 1000\nannual_savings = (annual_wood_saving_t * wood_cost_rs_per_t - electricity_increase_kwh * electricity_cost_rs_per_kwh) / 100000",
+  "annual_savings_value": 708000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 1139000.0,
+  "payback_years": 1.61,
+  "irr": 0.4634,
+  "npv": 1581000.0,
+  "co2_savings_tonnes_per_year": 254.0,
+  "source_document": "Ahmedabad_Chemical_Cluster/Ah_400.pdf",
+  "source_page": 11,
+  "measure_title": "Energy Efficient Tray Dryer (400 Trays), Ahmedabad Chemical Cluster",
+  "energy_source": "wood (thermal, fuel for hot air generator) and electricity",
+  "roi": 0.2737,
+  "dscr": 2.64,
+  "annual_energy_savings_value": 274.89,
+  "annual_energy_savings_unit": "tonnes/year",
+  "inputs": [
+   {
+    "name": "existing_trays",
+    "value": 200.0,
+    "unit": "Nos.",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Number of trays | Nos. | 200",
+    "value_max": null
+   },
+   {
+    "name": "existing_fans",
+    "value": 4.0,
+    "unit": "Nos.",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Number of fans | Nos. | 4",
+    "value_max": null
+   },
+   {
+    "name": "existing_fan_motor_rating",
+    "value": 1.0,
+    "unit": "HP",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Rating of motor fans | HP | 1",
+    "value_max": null
+   },
+   {
+    "name": "existing_heat_input",
+    "value": 30000.0,
+    "unit": "kCal/hr",
+    "role": "baseline",
+    "page": 34,
+    "quote": "Heat input required to the tray dryers | kCal/hr | 30000",
+    "value_max": null
+   },
+   {
+    "name": "feed_weight_per_batch",
+    "value": 800.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 35,
+    "quote": "wt. of feed material @ 4kg/tray | kg/batch | 800",
+    "value_max": null
+   },
+   {
+    "name": "moisture_content_inlet",
+    "value": 0.43,
+    "unit": "Kg of moisture/kg of bone dry product",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Moisture content in feed @inlet | 0.43",
+    "value_max": null
+   },
+   {
+    "name": "moisture_content_outlet",
+    "value": 0.03,
+    "unit": "Kg of moisture/kg of bone dry product",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Moisture content in feed @outlet | 0.03",
+    "value_max": null
+   },
+   {
+    "name": "existing_drying_time_hours",
+    "value": 48.0,
+    "unit": "Hr/batch",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Drying time in conventional tray dryer | Hr/batch | 48",
+    "value_max": null
+   },
+   {
+    "name": "existing_wood_consumption_kg_per_hr",
+    "value": 36.0,
+    "unit": "Kg/hr",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Wood consumption in HAG | Kg/hr | 36",
+    "value_max": null
+   },
+   {
+    "name": "existing_thermal_energy_input",
+    "value": 19511539.0,
+    "unit": "KJ/batch",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Thermal energy input to dryer in existing system | KJ/batch | 19511539",
+    "value_max": null
+   },
+   {
+    "name": "existing_efficiency_pct",
+    "value": 5.9,
+    "unit": "% age",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Efficiency of the existing system | % age | 5.9",
+    "value_max": null
+   },
+   {
+    "name": "existing_specific_fuel_kg_per_tray",
+    "value": 8.64,
+    "unit": "kg/tray",
+    "role": "baseline",
+    "page": 38,
+    "quote": "Specific fuel consumption in existing tray dryers | kg/tray | 8.64",
+    "value_max": null
+   },
+   {
+    "name": "proposed_trays",
+    "value": 400.0,
+    "unit": "No.",
+    "role": "proposed",
+    "page": 26,
+    "quote": "No. of trays | No. | 400",
+    "value_max": null
+   },
+   {
+    "name": "proposed_units",
+    "value": 2.0,
+    "unit": "No.",
+    "role": "proposed",
+    "page": 25,
+    "quote": "No of unit | No. | 2",
+    "value_max": null
+   },
+   {
+    "name": "proposed_heat_input_per_unit",
+    "value": 30000.0,
+    "unit": "kCal/hr",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Heat input to dryer | kCal/hr | 30,000 x 2",
+    "value_max": null
+   },
+   {
+    "name": "proposed_fan_motor_rating",
+    "value": 1.0,
+    "unit": "H.P",
+    "role": "proposed",
+    "page": 26,
+    "quote": "Motor ratings of fans | H.P | 1",
+    "value_max": null
+   },
+   {
+    "name": "proposed_drying_time_hours",
+    "value": 30.0,
+    "unit": "Hr/batch",
+    "role": "proposed",
+    "page": 35,
+    "quote": "Drying time in Energy efficient tray dryer | Hr/batch | 30",
+    "value_max": null
+   },
+   {
+    "name": "proposed_efficiency_pct",
+    "value": 9.5,
+    "unit": "% age",
+    "role": "proposed",
+    "page": 35,
+    "quote": "Efficiency of the energy efficient system | % age | 9.50",
+    "value_max": null
+   },
+   {
+    "name": "proposed_specific_fuel_kg_per_tray",
+    "value": 3.35,
+    "unit": "kg/tray",
+    "role": "proposed",
+    "page": 38,
+    "quote": "Specific fuel consumption in new energy efficient tray dryers | kg/tray | 3.35",
+    "value_max": null
+   },
+   {
+    "name": "specific_heat_water",
+    "value": 4.18,
+    "unit": "KJ/kg K",
+    "role": "other",
+    "page": 35,
+    "quote": "Specific heat of water | KJ/kg K | 4.18",
+    "value_max": null
+   },
+   {
+    "name": "latent_heat_exhaust",
+    "value": 2278.0,
+    "unit": "KJ/Kg",
+    "role": "other",
+    "page": 35,
+    "quote": "Latent heat of evaporation of water@ exhaust temp. | KJ/Kg | 2278",
+    "value_max": null
+   },
+   {
+    "name": "batches_per_year",
+    "value": 130.0,
+    "unit": "Batches",
+    "role": "operating",
+    "page": 38,
+    "quote": "Total nos. of batch per year | Batches | 130",
+    "value_max": null
+   },
+   {
+    "name": "electricity_increase_kwh",
+    "value": 23275.0,
+    "unit": "kWh/year",
+    "role": "operating",
+    "page": 38,
+    "quote": "Total electricity consumption | kWh/year | 23275",
+    "value_max": null
+   },
+   {
+    "name": "total_connected_load",
+    "value": 8.0,
+    "unit": "HP",
+    "role": "operating",
+    "page": 38,
+    "quote": "Total connected load | HP | 8",
+    "value_max": null
+   },
+   {
+    "name": "wood_cost_rs_per_t",
+    "value": 3000.0,
+    "unit": "`/tonne",
+    "role": "price",
+    "page": 38,
+    "quote": "Cost of wood | `/tonne | 3000",
+    "value_max": null
+   },
+   {
+    "name": "electricity_cost_rs_per_kwh",
+    "value": 5.0,
+    "unit": "`/kWh",
+    "role": "price",
+    "page": 38,
+    "quote": "Cost of electricity | `/kWh | 5",
+    "value_max": null
+   },
+   {
+    "name": "Equipment cost",
+    "value": 10.26,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Equipment cost | ` (in Lakh) | 10.26",
+    "value_max": null
+   },
+   {
+    "name": "Erection & commissioning cost",
+    "value": 1.03,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Erection & Commissioning cost | ` (in Lakh) | 1.03",
+    "value_max": null
+   },
+   {
+    "name": "Other misc. cost",
+    "value": 0.1,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Other misc. cost | ` (in Lakh) | 0.10",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 11.39,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 31,
+    "quote": "Total cost | ` (in Lakh) | 11.39",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "75% of the project cost would be available as term loan",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "entrepreneur's contribution is 25%",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Interest Rate | % | 10.00",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 39,
+    "quote": "Loan Tenure | Years | 5",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 39,
+    "quote": "Moratorium Period | Months | 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 2.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "O& M Costs | %( on Plant & Equip) 2.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Annual Escalation | % | 4.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "St. line Depreciation | % | 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "IT Depreciation | % | 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 39,
+    "quote": "Income Tax | % | 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 32,
+    "quote": "The Net present value of the investment on project is at @10.00% interest",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 32,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "fuel_saving_per_batch_kg",
+    "expression": "(existing_specific_fuel_kg_per_tray - proposed_specific_fuel_kg_per_tray) * proposed_trays",
+    "stated_result": 2114.5,
+    "unit": "kg/batch",
+    "page": 38
+   },
+   {
+    "output": "annual_wood_saving_t",
+    "expression": "fuel_saving_per_batch_kg * batches_per_year / 1000",
+    "stated_result": 274.89,
+    "unit": "tonnes/year",
+    "page": 38
+   },
+   {
+    "output": "annual_savings",
+    "expression": "(annual_wood_saving_t * wood_cost_rs_per_t - electricity_increase_kwh * electricity_cost_rs_per_kwh) / 100000",
+    "stated_result": 7.08,
+    "unit": "lakh",
+    "page": 38
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "wood",
+   "s1_unit": "tonne",
+   "s1_annual_before": 449.28,
+   "s1_annual_after": 174.2,
+   "s1_price_per_unit": 3000.0,
+   "s2_carrier": "electricity",
+   "s2_unit": "kWh",
+   "s2_annual_before": 0.0,
+   "s2_annual_after": 23275.0,
+   "s2_price_per_unit": 5.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-ahmedabad-chemical-cluster-ah-400",
+  "sector": "ahmedabad chemical",
+  "cluster": "ahmedabad-chemical-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "existing_trays",
+    "value": 200.0,
+    "unit": "Nos.",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_fans",
+    "value": 4.0,
+    "unit": "Nos.",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_fan_motor_rating",
+    "value": 1.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_heat_input",
+    "value": 30000.0,
+    "unit": "kCal/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "feed_weight_per_batch",
+    "value": 800.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "moisture_content_inlet",
+    "value": 0.43,
+    "unit": "Kg of moisture/kg of bone dry product",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "moisture_content_outlet",
+    "value": 0.03,
+    "unit": "Kg of moisture/kg of bone dry product",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_drying_time_hours",
+    "value": 48.0,
+    "unit": "Hr/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_wood_consumption_kg_per_hr",
+    "value": 36.0,
+    "unit": "Kg/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_thermal_energy_input",
+    "value": 19511539.0,
+    "unit": "KJ/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_efficiency_pct",
+    "value": 5.9,
+    "unit": "% age",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_specific_fuel_kg_per_tray",
+    "value": 8.64,
+    "unit": "kg/tray",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "batches_per_year",
+    "value": 130.0,
+    "unit": "Batches",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "wood_cost_rs_per_t",
+    "value": 3000.0,
+    "unit": "`/tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_cost_rs_per_kwh",
+    "value": 5.0,
+    "unit": "`/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.0,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-ahmedabad-chemical-cluster-ah-400",
+  "measures": [
+   {
+    "title": "Raise wood-fired tray dryer thermal efficiency from 5.9% to ~25%",
+    "technology": "boiler_thermal",
+    "calculator_name": "boiler_combustion",
+    "description": "The wood-fired hot-air heater for the 200-tray batch dryer runs at about 5.9% efficiency (spot reading). Useful heat per batch is unchanged; a better combustion chamber, air control and heat transfer design would lift efficiency to about 25%, cutting wood use from 224,640 kg/yr (36 kg/hr x 48 h x 130 batches) to about 52,900 kg/yr. Target 25% is borrowed from a wood-fired heater precedent and must be confirmed with the equipment vendor.",
+    "annual_savings_value": 514874.88,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": 240.27494399999995,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-chulha-b",
+      "text": "Energy Efficient Chulha replacing conventional open-fired chulha for hot water generation in Solapur textile cluster units\nCluster: solapur-textile-cluster. Family: process_equipment (calculator specific_energy_reduction). Energy source: wood.\nAnnual savings Rs 45,000, energy saved 18 tonne/year, investment Rs 53,000, payback 1.18 years.\nInputs: baseline wood consumption 36 tonne/annum; proposed wood consumption 18 tonne/annum; operating hours per day 8 hours/day; operating days per year 240 days/annum; wood cost per kg 2.5 `/kg; existing thermal efficiency 6.25 %age; proposed thermal efficiency 25 %age; calorific value wood 3200 kCal/kg",
+      "source_id": "dpr-solapur-textile-cluster-dpr-chulha-b",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "process_equipment",
+      "score": 0.03202,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Solapur_Textile_Cluster/dpr_chulha_b.pdf",
+      "source_pages": [
+       10,
+       16,
+       20,
+       21,
+       23,
+       25,
+       28,
+       32
+      ]
+     },
+     {
+      "chunk_id": "manual-solapur-textile-cluster-05-use-of-energy-efficient-improved-chulhas",
+      "text": "Use of energy efficient improved chulhas\nCluster manual: solapur-textile-cluster. Family: process_equipment (calculator specific_energy_reduction). Existing: Conventional open-firing chulha at 5-10% efficiency. Proposed: Smokeless improved chulha with air circulation, damper and chimney.\nFigures are for one unit: annual savings Rs 50,000, investment Rs 25,000, payback 0.50 years.\nInputs: cluster units 600 units; units surveyed 51 units; annual production cluster 54000 tons; annual production surveyed units 6288 tonnes; production capacity per unit 150 kgs/day; operating hours per day 8 hours/day; operating days per week 6 days/week; electricity tariff subsidised 1.5 rs",
+      "source_id": "manual-solapur-textile-cluster-05-use-of-energy-efficient-improved-chulhas",
+      "source_type": "manual",
+      "cluster": "solapur-textile-cluster",
+      "technology": "process_equipment",
+      "score": 0.03102,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Solapur_textile_cluster/Solapur_textile_cluster.pdf",
+      "source_pages": [
+       39,
+       49,
+       50,
+       51,
+       59,
+       60,
+       65,
+       68,
+       72,
+       73
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "boiler_combustion",
+     "inputs": {
+      "fuel_type": "wood",
+      "annual_fuel_consumption": 224640.0,
+      "fuel_cost_per_unit": 3.0,
+      "baseline_efficiency_pct": 5.9,
+      "target_efficiency_pct": 25.0
+     },
+     "outputs": {
+      "annual_fuel_savings": 171624.96,
+      "annual_cost_savings": 514874.88
+     },
+     "trace": [
+      "Assume constant annual useful heat, unchanged fuel and heating-value basis, and consistent fuel quantity/cost units (kg or litres).",
+      "fuel_type = wood; annual_fuel_consumption = 224640.0 fuel units/year; fuel_cost_per_unit = 3.0 currency/fuel unit",
+      "fuel_savings_fraction = 1 - baseline_efficiency_pct / target_efficiency_pct = 1 - 5.9 / 25.0 = 0.764",
+      "annual_fuel_savings = annual_fuel_consumption * fuel_savings_fraction = 224640.0 * 0.764 = 171624.96 fuel units/year",
+      "annual_cost_savings = annual_fuel_savings * fuel_cost_per_unit = 171624.96 * 3.0 = 514874.88 currency/year",
+      "Negative savings indicate increased fuel use and cost; no improvement is assumed."
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "fuel_type": "constant:wood_fuel_label",
+     "annual_fuel_consumption": "derived:{unit:spot_readings[8].value} * {unit:spot_readings[7].value} * {unit:spot_readings[12].value}",
+     "fuel_cost_per_unit": "derived:{unit:spot_readings[13].value} / 1000",
+     "baseline_efficiency_pct": "unit:spot_readings[10].value",
+     "target_efficiency_pct": "case:dpr-solapur-textile-cluster-dpr-chulha-b"
+    },
+    "missing_inputs": [
+     "Investment cost for the new heater (no precedent of comparable scale; Solapur chulha Rs 53,000 is for a much smaller unit)",
+     "Vendor-confirmed post-retrofit efficiency (25% borrowed from case)",
+     "Measured wood consumption and heater efficiency (spot readings only)",
+     "Electricity and fuel-bill data (energy_bills empty)"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Variable speed drive on dryer fans to match airflow to drying stage",
+    "technology": "fan_blower",
+    "calculator_name": null,
+    "description": "Four 1 HP dryer fans run at fixed speed for 48 h per batch (about 6,240 h/yr). A VFD or speed control would match airflow to the moisture-removal stage, reducing fan power. Quantification needs the required airflow profile and measured fan kW; a precedent flow-reduction percentage is not borrowed for this different equipment.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jorhat-tea-cluster-06-energy-efficient-withering-air-blowing-s",
+      "text": "Energy efficient withering air blowing system with FRP fan blades\nCluster manual: jorhat-tea-cluster. Family: fan_blower (calculator pump_fan_affinity). Existing: Inefficient axial withering fans with Al/steel blades, damper-controlled airflow. Proposed: Energy efficient fans, aerodynamic inlet/outlet, FRP blades, VFD airflow control.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: made tea production 100 million kgs; electricity unit cost total 7.45 rs; grid electricity unit cost 5.5 rs; grid availability 70 %; coal calorific value 4500 kcal/kg; coal price 4.5 rs; natural gas price 8.3 rs; hsd price 38 rs",
+      "source_id": "manual-jorhat-tea-cluster-06-energy-efficient-withering-air-blowing-s",
+      "source_type": "manual",
+      "cluster": "jorhat-tea-cluster",
+      "technology": "fan_blower",
+      "score": 0.03279,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Jorhat_tea_cluster/Jorhat_Tea.pdf",
+      "source_pages": [
+       71,
+       72,
+       73,
+       92
+      ]
+     },
+     {
+      "chunk_id": "manual-surat-textile-cluster-08-online-flue-gas-oxygen-monitoring-with-f",
+      "text": "Online flue gas oxygen monitoring with FD fan integration\nCluster manual: surat-textile-cluster. Family: fan_blower (calculator pump_fan_affinity). Existing: Excess air not monitored; manual air control in boilers. Proposed: Online oxygen analyzer controlling ID/FD fan speed.\nFigures are for one unit: annual savings Rs 5.47 lakh, investment Rs 5.00 lakh, payback 1.00 years.\nInputs: units in cluster 400 units; average production capacity 280 lakh meters per day; electricity tariff 5.6 rs; natural gas price 11.5 rs; lignite price 2500 rs; imported coal price 3500 rs; biomass price 3500 rs; total electricity consumption 725.7 GWh",
+      "source_id": "manual-surat-textile-cluster-08-online-flue-gas-oxygen-monitoring-with-f",
+      "source_type": "manual",
+      "cluster": "surat-textile-cluster",
+      "technology": "fan_blower",
+      "score": 0.03128,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Surat_textile_cluster/Surat_textile_cluster.pdf",
+      "source_pages": [
+       67,
+       68,
+       85,
+       86,
+       87
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured kW of each of the four fans",
+     "Airflow (m3/hr) at full and reduced drying stages",
+     "Fan curve or damper position data",
+     "Fan run pattern within each 48 h batch"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Preheat dryer combustion or drying air with waste heat from the stack or dryer exhaust",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Hot exhaust from the wood heater and humid dryer exhaust are vented to atmosphere. A heat exchanger preheating combustion or fresh drying air would reduce wood use. Precedents show combustion-air preheating and heat-pump recovery from dryer exhaust at similar temperatures. Quantification needs exhaust temperature, mass flow and the temperature gain achieved.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-morbi-cermaic-cluster-mrv-crm5",
+      "text": "Briquette Fired Hot Air Generator for combustion air preheating in spray dryer and dryer (Morbi Ceramic Cluster)\nCluster: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: natural_gas.\nAnnual savings Rs 36.10 lakh, energy saved 671700 SCM/year, investment Rs 53.01 lakh, payback 1.47 years.\nInputs: spray dryer gas consumption present 18000 SCM/day; dryer gas consumption present 600 SCM/day; spray dryer gas saving 2096 SCM/day; dryer gas saving 143 SCM/day; spray dryer briquette consumption 5765 kg/day; dryer briquette consumption 393 kg/day; total operating hours 24 hr/days; working days 300 days",
+      "source_id": "dpr-morbi-cermaic-cluster-mrv-crm5",
+      "source_type": "dpr",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03041,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Cermaic_Cluster/MRV_CRM5.pdf",
+      "source_pages": [
+       10,
+       19,
+       22,
+       25,
+       27,
+       31,
+       33,
+       35
+      ]
+     },
+     {
+      "chunk_id": "manual-jorhat-tea-cluster-12-heat-pump-for-heat-recovery-from-dryer-e",
+      "text": "Heat pump for heat recovery from dryer exhaust\nCluster manual: jorhat-tea-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Dryer hot exhaust vented to atmosphere at 80-90 deg C. Proposed: Heat pump pre-heating inlet air to dryer heater.\nFigures are for one unit: annual savings n/a, investment Rs 4.62 lakh, payback 2.00 years.\nInputs: made tea production 100 million kgs; electricity unit cost total 7.45 rs; grid electricity unit cost 5.5 rs; grid availability 70 %; coal calorific value 4500 kcal/kg; coal price 4.5 rs; natural gas price 8.3 rs; hsd price 38 rs",
+      "source_id": "manual-jorhat-tea-cluster-12-heat-pump-for-heat-recovery-from-dryer-e",
+      "source_type": "manual",
+      "cluster": "jorhat-tea-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03279,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Jorhat_tea_cluster/Jorhat_Tea.pdf",
+      "source_pages": [
+       82,
+       92
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Exhaust gas temperature and flow at the heater stack",
+     "Dryer exhaust temperature and humidity",
+     "Fresh air temperature and flow for drying",
+     "Available space and duct routing"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Insulate the dryer chamber, hot-air ducts and heater casing",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "The hot dryer chamber, ducting and heater casing lose heat to the shop floor. Economical-thickness insulation and sealing of leaks would reduce the heat that must be supplied each batch. Precedents report insulation paybacks of 1 to 3 years on hot surfaces. Quantification needs surface area and temperatures.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-05-improvement-in-kiln-insulation",
+      "text": "Improvement in kiln insulation\nCluster manual: morbi-cermaic-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Kiln surface heat loss due to poor insulation (20.28% of heat supplied). Proposed: Improved kiln, spray dryer and hot surface insulation.\nFigures are for one unit: annual savings Rs 60,000 to Rs 15.00 lakh, investment Rs 2.00 lakh to Rs 30.00 lakh, payback 1.67 years to 3.00 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-05-improvement-in-kiln-insulation",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "insulation",
+      "score": 0.03252,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       59,
+       75,
+       80
+      ]
+     },
+     {
+      "chunk_id": "manual-gujarat-dairy-cluster-02-improvement-of-steam-and-hot-water-pipe-",
+      "text": "Improvement of steam and hot water pipe line insulation\nCluster manual: gujarat-dairy-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Damaged or inadequate insulation on steam and hot water pipelines, fittings and pump casings. Proposed: Economical-thickness insulation and repair of steam and hot water pipelines.\nFigures are for one unit: annual savings Rs 18,000, investment Rs 28,000, payback 1.56 years.\nInputs: number of units audited 22 units; annual electricity consumption 3.54468e+07 kWh/year; annual total energy consumption 391369 GJ/year; average specific energy consumption 15.7 kWh/Ton; electricity tariff lt 5.05 Rs./kWh; electricity tariff ht 5.65 Rs./kWh; wood price 2 Rs./kg; fo price 28 Rs./kg",
+      "source_id": "manual-gujarat-dairy-cluster-02-improvement-of-steam-and-hot-water-pipe-",
+      "source_type": "manual",
+      "cluster": "gujarat-dairy-cluster",
+      "technology": "insulation",
+      "score": 0.032,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Gujarat_dairy_cluster/Gujarat_Dairy.pdf",
+      "source_pages": [
+       46,
+       47,
+       88
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Surface area of dryer walls, ducts and heater casing",
+     "Surface temperatures",
+     "Ambient temperature",
+     "Existing insulation type and thickness"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Switch to a wood-gasifier or briquette-fired hot air generator for the dryer",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "Replacing the batch wood heater with a gasifier or briquette-fired hot air generator, which burns the same biomass with cleaner, more controlled combustion, can raise efficiency and lower wood cost per unit of heat. Precedents show gasifier and briquette hot-air systems with paybacks of about 1 to 2 years. This overlaps with the efficiency measure above and should be evaluated as an alternative to it, not added to it.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-08-wood-gasifier-aluminium-400kg-jagadhri-cluster",
+      "text": "Wood Gasifier (400 kg) for Aluminium Melting\nCluster: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: furnace oil replaced by wood chips (biomass); grid electricity for auxiliaries.\nAnnual savings Rs 9.69 lakh, energy saved 76.8 kilolitre/year, investment Rs 16.38 lakh, payback 1.69 years.\nInputs: batch size kg 400 kg/batch; fo per batch 64 litre/batch; fo price 25 `/litre; wood per batch 224 kg/batch; wood price 3 `/kg; electricity cost per batch 41 `/batch; manpower cost per batch 80 `/batch; batches per day 5 batch/day",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-08-wood-gasifier-aluminium-400kg-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03058,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/08_Wood_gasifier_aluminium_400kg_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       16,
+       18,
+       21,
+       24,
+       26,
+       27,
+       32,
+       33,
+       35,
+       36
+      ]
+     },
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-09-installation-of-briquette-fired-hot-air-",
+      "text": "Installation of briquette fired hot air generator for kiln, dryer and spray dryer\nCluster manual: morbi-cermaic-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: Natural gas used for combustion air in kiln, dryer and spray dryer. Proposed: Briquette fired hot air generator supplying about 300 C combustion air.\nFigures are for one unit: annual savings Rs 12.00 lakh to Rs 40.00 lakh, investment Rs 10.00 lakh to Rs 30.00 lakh, payback 0.83 years to 1.00 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-09-installation-of-briquette-fired-hot-air-",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03009,
+      "calculator_name": "fuel_switch",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       61,
+       62,
+       76,
+       82
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Gasifier or briquette price quotes",
+     "Briquette and wood calorific values and prices at the site",
+     "Proposed efficiency of the new generator (vendor spec)",
+     "Existing dryer heat load and temperature set point"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflict: existing_thermal_energy_input (19,511,539 KJ/batch) does not reconcile with the wood burned per batch (1,728 kg x 3,200 kcal/kg, about 23 million kJ) at 5.9% efficiency, nor with the stated heat input of 30,000 kcal/hr over 48 h (about 6 million kJ/batch). Heat-input and wood figures should be measured before the efficiency saving is finalised. The unit also reports no energy bills, equipment list or tariff slabs; electricity is at Rs 5/kWh and wood at Rs 3/kg as given.",
+   "Correction to the efficiency measure description: the residual wood figure I wrote there was approximate arithmetic. The authoritative saving is the run1 output (annual fuel saved, and cost at Rs 3/kg), and CO2 is run2. Residual wood use equals baseline wood minus run1's annual fuel saving."
+  ]
+ },
+ "seconds": 92.66930637485348,
+ "cost_usd": 0.016120569999999997
+}

@@ -1,0 +1,820 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-bhimavaram-ice-making-cluster-tube-ice-plant-20-tpd-bhimavrm-imc",
+  "cluster": "bhimavaram-ice-making-cluster",
+  "technology": "refrigeration",
+  "calculator_name": "refrigeration_efficiency",
+  "baseline_fields": {
+   "baseline_avg_daily_production": 16.0,
+   "existing_grid_electricity_gamini": 504735.0,
+   "existing_compressor_power_gamini": 39.88,
+   "present_installed_capacity": 40.0,
+   "present_loading": 30.0,
+   "present_annual_production": 4300.0,
+   "baseline_sp_energy": 115.0
+  },
+  "formula": "sp_energy_saving = baseline_sp_energy - proposed_sp_energy\nenergy_savings = sp_energy_saving * present_annual_production\nannual_savings = energy_savings * power_cost / 100000",
+  "annual_savings_value": 719000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 1715000.0,
+  "payback_years": 2.39,
+  "irr": 0.269,
+  "npv": 1045000.0,
+  "co2_savings_tonnes_per_year": 155.0,
+  "source_document": "Bhimavaram_ice_making_cluster/Tube_ice_plant_20_TPD_Bhimavrm_IMC.pdf",
+  "source_page": 11,
+  "measure_title": "Replacement of conventional ammonia block-ice plant with 20 TPD tube ice plant (Bhimavaram Ice Making Cluster)",
+  "energy_source": "electricity",
+  "roi": 0.2574,
+  "dscr": 1.78,
+  "annual_energy_savings_value": 191689.0,
+  "annual_energy_savings_unit": "kWh/annum",
+  "inputs": [
+   {
+    "name": "baseline_avg_daily_production",
+    "value": 16.0,
+    "unit": "TPD",
+    "role": "baseline",
+    "page": 15,
+    "quote": "The average production of a typical ice making unit is 16 Tons per day.",
+    "value_max": null
+   },
+   {
+    "name": "existing_grid_electricity_gamini",
+    "value": 504735.0,
+    "unit": "kWh/annum",
+    "role": "baseline",
+    "page": 15,
+    "quote": "Gamini Ice factory 504735 5903 16",
+    "value_max": null
+   },
+   {
+    "name": "existing_compressor_power_gamini",
+    "value": 39.88,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Gamini Ice factory 39.88 3.50 4.04 2.19 49.61 504735",
+    "value_max": null
+   },
+   {
+    "name": "present_installed_capacity",
+    "value": 40.0,
+    "unit": "TPD",
+    "role": "baseline",
+    "page": 29,
+    "quote": "Installed Capacity TPD 40 20",
+    "value_max": null
+   },
+   {
+    "name": "present_loading",
+    "value": 30.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 29,
+    "quote": "Average Loading of system %age 30 85",
+    "value_max": null
+   },
+   {
+    "name": "present_annual_production",
+    "value": 4300.0,
+    "unit": "TPY",
+    "role": "baseline",
+    "page": 29,
+    "quote": "Annual production TPY 4300 5950",
+    "value_max": null
+   },
+   {
+    "name": "baseline_sp_energy",
+    "value": 115.0,
+    "unit": "kWh/Ton",
+    "role": "baseline",
+    "page": 29,
+    "quote": "Sp. Energy Consumption in base case scenario kWh/Ton 115",
+    "value_max": null
+   },
+   {
+    "name": "working_days",
+    "value": 350.0,
+    "unit": "Day/year",
+    "role": "operating",
+    "page": 29,
+    "quote": "No of Working Days Day/year 350 350",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours",
+    "value": 24.0,
+    "unit": "Hrs",
+    "role": "operating",
+    "page": 32,
+    "quote": "No of operating hours Hrs 24",
+    "value_max": null
+   },
+   {
+    "name": "proposed_capacity",
+    "value": 20.0,
+    "unit": "TPD",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Installed Capacity TPD 40 20",
+    "value_max": null
+   },
+   {
+    "name": "proposed_loading",
+    "value": 85.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Average Loading of system %age 30 85",
+    "value_max": null
+   },
+   {
+    "name": "proposed_annual_production",
+    "value": 5950.0,
+    "unit": "TPY",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Annual production TPY 4300 5950",
+    "value_max": null
+   },
+   {
+    "name": "batch_time",
+    "value": 20.0,
+    "unit": "min",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Total batch time required min 20",
+    "value_max": null
+   },
+   {
+    "name": "proposed_power_consumption",
+    "value": 58.52,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Power consumption in Tube Ice Plant at 85% loading kW 58.52",
+    "value_max": null
+   },
+   {
+    "name": "production_per_batch",
+    "value": 277.0,
+    "unit": "kg/batch",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Production of ice per batch kg/batch 277",
+    "value_max": null
+   },
+   {
+    "name": "time_per_ton",
+    "value": 1.2,
+    "unit": "hour",
+    "role": "operating",
+    "page": 29,
+    "quote": "Time required for production of one ton of Ice hour 1.20",
+    "value_max": null
+   },
+   {
+    "name": "proposed_sp_energy",
+    "value": 70.42,
+    "unit": "kWh/Ton",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Sp. Energy Consumption in proposed case kWh/Ton 70.42",
+    "value_max": null
+   },
+   {
+    "name": "power_saving_per_ton",
+    "value": 44.58,
+    "unit": "kWh/Ton",
+    "role": "other",
+    "page": 29,
+    "quote": "Power saving kWh/Ton 44.58",
+    "value_max": null
+   },
+   {
+    "name": "power_cost",
+    "value": 3.75,
+    "unit": "/kWh",
+    "role": "price",
+    "page": 32,
+    "quote": "power cost /kWh 3.75",
+    "value_max": null
+   },
+   {
+    "name": "proposed_motor_hp",
+    "value": 75.0,
+    "unit": "HP",
+    "role": "proposed",
+    "page": 21,
+    "quote": "75HP electric motors",
+    "value_max": null
+   },
+   {
+    "name": "proposed_tube_count",
+    "value": 135.0,
+    "unit": "nos",
+    "role": "proposed",
+    "page": 21,
+    "quote": "Ice machine with 135 no's 1 1/2\" O.D. 10' stainless steel tubes",
+    "value_max": null
+   },
+   {
+    "name": "Ice Plant and Motor",
+    "value": 17.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Ice Plant and Motor ( in lakh) 17.00",
+    "value_max": null
+   },
+   {
+    "name": "Panel, switch & cabling, nitrogen gas, ammonia gas, conveyer, ice storage etc",
+    "value": 0.15,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Panel, switch & cabling, nitrogen gas, ammonia gas, conveyer, ice storage etc ( in lakh) 0.15",
+    "value_max": null
+   },
+   {
+    "name": "Total cost of project",
+    "value": 17.15,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Total cost of project ( in lakh) 17.15",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "The term loan is 75% of the total project cost, which is 12.86 lakhs.",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "The entrepreneur's contribution is 25% of total project cost, which works out at 4.29 lakhs.",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 32,
+    "quote": "Interest Rate % 10 SIDBI EE Lending Rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 32,
+    "quote": "Loan Tenure Years 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 32,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 2.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 32,
+    "quote": "O & M Costs % on Plant & Equip 2 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 32,
+    "quote": "Annual Escalation % 5 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 32,
+    "quote": "St. line Depn. % 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 32,
+    "quote": "IT Depreciation % 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 32,
+    "quote": "Income Tax % 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The Net present value of the investment at 10.0% interest rate works out to be 10.45 lakhs",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "sp_energy_saving",
+    "expression": "baseline_sp_energy - proposed_sp_energy",
+    "stated_result": 44.58,
+    "unit": "kWh/Ton",
+    "page": 29
+   },
+   {
+    "output": "energy_savings",
+    "expression": "sp_energy_saving * present_annual_production",
+    "stated_result": 191689.0,
+    "unit": "kWh/year",
+    "page": 29
+   },
+   {
+    "output": "annual_savings",
+    "expression": "energy_savings * power_cost / 100000",
+    "stated_result": 7.19,
+    "unit": "lakh/year",
+    "page": 29
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "specific_energy_reduction",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "energy_unit": "kWh",
+   "output_unit": "tonne",
+   "baseline_energy_per_output": 115.0,
+   "proposed_energy_per_output": 70.42,
+   "annual_output": 4300.0,
+   "energy_cost_per_unit": 3.75
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-bhimavaram-ice-making-cluster-tube-ice-plant-20-tpd-bhimavrm-imc",
+  "sector": "bhimavaram ice making",
+  "cluster": "bhimavaram-ice-making-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "refrigeration, 55.95 kW",
+    "type": "refrigeration",
+    "nameplate_kw": 55.95,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": null
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "baseline_avg_daily_production",
+    "value": 16.0,
+    "unit": "TPD",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_grid_electricity_gamini",
+    "value": 504735.0,
+    "unit": "kWh/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_compressor_power_gamini",
+    "value": 39.88,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "present_installed_capacity",
+    "value": 40.0,
+    "unit": "TPD",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "present_loading",
+    "value": 30.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "present_annual_production",
+    "value": 4300.0,
+    "unit": "TPY",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "baseline_sp_energy",
+    "value": 115.0,
+    "unit": "kWh/Ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "working_days",
+    "value": 350.0,
+    "unit": "Day/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours",
+    "value": 24.0,
+    "unit": "Hrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "power_cost",
+    "value": 3.75,
+    "unit": "/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_capacity",
+    "value": 20.0,
+    "unit": "TPD",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_loading",
+    "value": 85.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_annual_production",
+    "value": 5950.0,
+    "unit": "TPY",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: batch_time",
+    "value": 20.0,
+    "unit": "min",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_power_consumption",
+    "value": 58.52,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: production_per_batch",
+    "value": 277.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: time_per_ton",
+    "value": 1.2,
+    "unit": "hour",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_sp_energy",
+    "value": 70.42,
+    "unit": "kWh/Ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_motor_hp",
+    "value": 75.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_tube_count",
+    "value": 135.0,
+    "unit": "nos",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 3.75,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-bhimavaram-ice-making-cluster-tube-ice-plant-20-tpd-bhimavrm-imc",
+  "measures": [
+   {
+    "title": "Replace 40 TPD tube ice plant at 30% loading with 20 TPD high-efficiency tube ice plant (70.42 kWh/t)",
+    "technology": "process_equipment",
+    "calculator_name": "specific_energy_reduction",
+    "description": "Current plant: 40 TPD installed, running at 30% loading, producing about 4,300 TPY at a baseline of 115 kWh/t (grid use 504,735 kWh/yr, consistent with that SEC). Proposed: 20 TPD tube ice plant (135 tubes, 75 HP motor, 58.52 kW) at 85% loading, batch 20 min, 277 kg/batch, 70.42 kWh/t. Savings are computed on the same 4,300 t/yr output at the proposed SEC: 44.58 kWh/t x 4,300 t = 191,694 kWh/yr at Rs 3.75/kWh. Investment is not given in the unit data and must be obtained from vendor quotes before a payback is calculated.",
+    "annual_savings_value": 718852.5,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": 136.10273999999998,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-surat-textile-cluster-surat-6chamber",
+      "text": "Replacement of conventional 6-chamber stenter with energy efficient Hot Air Stenter Machine (6 chamber), Surat textile cluster\nCluster: surat-textile-cluster. Family: process_equipment (calculator specific_energy_reduction). Energy source: electricity.\nAnnual savings Rs 22.58 lakh, energy saved 403200 kWh/yr, investment Rs 56.56 lakh, payback 2.50 years.\nInputs: connected load kw 156 kW; baseline power kw 130 kW; proposed power kw 82 kW; proposed connected load kw 117 kW; number of chambers 6 chambers; operating hours per day 24 hours; operating days per year 350 days; baseline capacity meters per day 80000 meters/day",
+      "source_id": "dpr-surat-textile-cluster-surat-6chamber",
+      "source_type": "dpr",
+      "cluster": "surat-textile-cluster",
+      "technology": "process_equipment",
+      "score": 0.02912,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Surat_Textile_Cluster/surat_6Chamber.pdf",
+      "source_pages": [
+       11,
+       17,
+       26,
+       27,
+       29,
+       31
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "specific_energy_reduction",
+     "inputs": {
+      "energy_unit": "kWh",
+      "output_unit": "tonne",
+      "baseline_energy_per_output": 115.0,
+      "proposed_energy_per_output": 70.42,
+      "annual_output": 4300.0,
+      "energy_cost_per_unit": 3.75
+     },
+     "outputs": {
+      "annual_energy_savings": 191694.0,
+      "annual_cost_savings": 718852.5
+     },
+     "trace": [
+      "saving_per_tonne = 115.0 - 70.42 = 44.58 kWh",
+      "annual_energy_savings = 44.58 * annual_output 4300.0 = 191694.0 kWh/year",
+      "annual_cost_savings = 191694.0 * 3.75 = 718852.5 currency/year"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "energy_unit": "constant:kcal_per_kwh",
+     "output_unit": "constant:kcal_per_kwh",
+     "baseline_energy_per_output": "unit:spot_readings[6].value",
+     "proposed_energy_per_output": "unit:spot_readings[17].value",
+     "annual_output": "unit:spot_readings[5].value",
+     "energy_cost_per_unit": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Investment cost of the 20 TPD tube ice plant (vendor quote)",
+     "Vendor confirmation of 70.42 kWh/t at 85% loading under site ambient conditions",
+     "Tariff structure check: current flat Rs 3.75/kWh assumed for all hours"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Condenser and cooling-water system maintenance and fan control",
+    "technology": "refrigeration",
+    "calculator_name": null,
+    "description": "Clean the ice plant condenser coils and the cooling-tower water circuit (scale and algae reduce heat rejection and raise head pressure), and fit timers or water-temperature control to the cooling-tower fans so they run only when needed. Precedents report recovered condenser efficiency and fan on/off savings. No condenser temperature, head pressure or fan kW was provided, so the saving cannot be calculated.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-kochi-seafood-processing-cluster-01-proper-maintenance-of-condenser-coils",
+      "text": "Proper maintenance of condenser coils\nCluster manual: kochi-seafood-processing-cluster. Family: refrigeration (calculator refrigeration_efficiency). Existing: Condenser coils with algae and scale formation. Proposed: Cleaning of condenser coils.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: units in cluster 35 units; units studied 30 units; monthly electricity consumption average 87943 units per month; monthly electricity consumption range 11731 units per month; annual energy consumption total 2.69073e+06 kWh; annual electricity bill total 1.42724e+07 rs; average electrical energy cost 5.3 rs; specific energy consumption 375.1 kW/ton",
+      "source_id": "manual-kochi-seafood-processing-cluster-01-proper-maintenance-of-condenser-coils",
+      "source_type": "manual",
+      "cluster": "kochi-seafood-processing-cluster",
+      "technology": "refrigeration",
+      "score": 0.03279,
+      "calculator_name": "refrigeration_efficiency",
+      "source_document": "Kochi_seafood_processing_cluster/Kochi_See_Food_Processing.pdf",
+      "source_pages": [
+       56,
+       79
+      ]
+     },
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-12-installation-of-timers-in-cooling-towers",
+      "text": "Installation of timers in cooling towers\nCluster manual: jamnagar-brass-cluster. Family: fan_blower (calculator pump_fan_affinity). Existing: Cooling tower fans operating continuously irrespective of water temperature. Proposed: Timers switching cooling tower fans on/off based on water temperature.\nFigures are for one unit: annual savings Rs 15,000, investment Rs 10,000, payback 0.67 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-12-installation-of-timers-in-cooling-towers",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "fan_blower",
+      "score": 0.03175,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       61,
+       62,
+       69
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Condenser / cooling-water inlet and outlet temperatures and condensing pressure (kg/cm2) at present loading",
+     "Cooling tower fan motor kW and running hours",
+     "Measured compressor kW at present and at 85% loading"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Insulation of brine/ammonia lines and freezing cans and tank surfaces",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "Repair and complete insulation on refrigerant and brine lines and on the ice-can brine tank and header surfaces, to cut heat gain into cold circuits that the compressor must re-pump. Precedent cluster audit found damaged insulation with ice accumulation on ammonia lines.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-kochi-seafood-processing-cluster-03-proper-insulation-of-damaged-insulation-",
+      "text": "Proper insulation of damaged insulation areas on ammonia lines\nCluster manual: kochi-seafood-processing-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Poor or damaged insulation on ammonia lines with ice accumulation. Proposed: Complete and proper insulation of ammonia lines.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: units in cluster 35 units; units studied 30 units; monthly electricity consumption average 87943 units per month; monthly electricity consumption range 11731 units per month; annual energy consumption total 2.69073e+06 kWh; annual electricity bill total 1.42724e+07 rs; average electrical energy cost 5.3 rs; specific energy consumption 375.1 kW/ton",
+      "source_id": "manual-kochi-seafood-processing-cluster-03-proper-insulation-of-damaged-insulation-",
+      "source_type": "manual",
+      "cluster": "kochi-seafood-processing-cluster",
+      "technology": "insulation",
+      "score": 0.03069,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Kochi_seafood_processing_cluster/Kochi_See_Food_Processing.pdf",
+      "source_pages": [
+       57,
+       79
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Length and diameter of uninsulated suction and brine lines, and the brine tank surface area",
+     "Surface temperature and ambient temperature at those surfaces",
+     "Existing insulation thickness and condition"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Off-peak thermal storage / ice-bank charging to use time-of-day tariff",
+    "technology": "refrigeration",
+    "calculator_name": null,
+    "description": "Run the refrigeration plant at night to charge a brine or ice-bank thermal store, then supply daytime ice demand from storage, which can shift part of the load to off-peak tariff slabs. The unit's tariff shows a single flat rate of Rs 3.75/kWh with no time-of-day slabs, so the benefit is unquantified. Precedents show the saving only once the TOD tariff is confirmed.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-kochi-seafood-processing-cluster-10-thermal-storage-system-to-benefit-from-o",
+      "text": "Thermal storage system to benefit from off-peak tariff for ice making\nCluster manual: kochi-seafood-processing-cluster. Family: refrigeration (calculator refrigeration_efficiency). Existing: Refrigerant plant operated 14-18 hours a day with separate compressor for ice plant. Proposed: Thermal storage using chiller at night with ethylene glycol in daytime.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: units in cluster 35 units; units studied 30 units; monthly electricity consumption average 87943 units per month; monthly electricity consumption range 11731 units per month; annual energy consumption total 2.69073e+06 kWh; annual electricity bill total 1.42724e+07 rs; average electrical energy cost 5.3 rs; specific energy consumption 375.1 kW/ton",
+      "source_id": "manual-kochi-seafood-processing-cluster-10-thermal-storage-system-to-benefit-from-o",
+      "source_type": "manual",
+      "cluster": "kochi-seafood-processing-cluster",
+      "technology": "refrigeration",
+      "score": 0.03626,
+      "calculator_name": "refrigeration_efficiency",
+      "source_document": "Kochi_seafood_processing_cluster/Kochi_See_Food_Processing.pdf",
+      "source_pages": [
+       59,
+       79
+      ]
+     },
+     {
+      "chunk_id": "manual-gujarat-dairy-cluster-12-thermal-energy-storage-system-in-place-o",
+      "text": "Thermal energy storage system in place of conventional ice bank tank (IBT)\nCluster manual: gujarat-dairy-cluster. Family: refrigeration (calculator refrigeration_efficiency). Existing: Conventional concrete IBT tank with agitators, open wooden plank cover, leakage losses 8%. Proposed: Compact thermal storage system with 4 hours storage capacity and TOD tariff benefit.\nFigures are for one unit: annual savings Rs 1.02 lakh, investment Rs 6.30 lakh, payback 6.16 years.\nInputs: number of units audited 22 units; annual electricity consumption 3.54468e+07 kWh/year; annual total energy consumption 391369 GJ/year; average specific energy consumption 15.7 kWh/Ton; electricity tariff lt 5.05 Rs./kWh; electricity tariff ht 5.65 Rs./kWh; wood price 2 Rs./kg; fo price 28 Rs./kg",
+      "source_id": "manual-gujarat-dairy-cluster-12-thermal-energy-storage-system-in-place-o",
+      "source_type": "manual",
+      "cluster": "gujarat-dairy-cluster",
+      "technology": "refrigeration",
+      "score": 0.03288,
+      "calculator_name": "refrigeration_efficiency",
+      "source_document": "Gujarat_dairy_cluster/Gujarat_Dairy.pdf",
+      "source_pages": [
+       56,
+       57,
+       91,
+       96,
+       97
+      ]
+     },
+     {
+      "chunk_id": "dpr-gujarat-dairy-cluster-dpr-on-energy-efficient-thermal-storage-system-65-trh",
+      "text": "Low Loss & Compact Thermal Storage Technology (65 TRH) replacing conventional Ice Bank Tank (IBT) cooling storage\nCluster: gujarat-dairy-cluster. Family: refrigeration (calculator refrigeration_efficiency). Energy source: electricity.\nAnnual savings Rs 1.03 lakh, energy saved 18720 kWh/yr, investment Rs 3.24 lakh, payback 3.14 years.\nInputs: installed capacity 65 TRH; storage tank max capacity 65 TR-HR; total rated refrigeration capacity 35 TR; refrigeration working hours per day 24 Hours; actual refrigeration tr generated 28.7 TR; actual electricity consumption 21.7 kW; specific power consumption 0.76 kW/TR; expected tes capacity hours 3 Hrs/Day",
+      "source_id": "dpr-gujarat-dairy-cluster-dpr-on-energy-efficient-thermal-storage-system-65-trh",
+      "source_type": "dpr",
+      "cluster": "gujarat-dairy-cluster",
+      "technology": "refrigeration",
+      "score": 0.03664,
+      "calculator_name": "refrigeration_efficiency",
+      "source_document": "Gujarat_dairy_cluster/DPR_on_Energy_Efficient_Thermal_Storage_System_65_TRH.pdf",
+      "source_pages": [
+       11,
+       19,
+       25,
+       26,
+       39,
+       46,
+       47,
+       51,
+       52,
+       54
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Utility time-of-day / peak-off-peak tariff schedule and slab rates",
+     "Daily ice demand profile and plant run hours",
+     "Storage tank volume and brine/ice-bank capacity, plus storage investment quote"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data check: baseline 16 TPD and 4,300 TPY do not agree with 30% loading of 40 TPD (12 TPD, about 4,200-4,300 TPY over 350 days). The 4,300 TPY figure was used because it ties to the 504,735 kWh/yr grid reading (about 117 kWh/t). The energy bill list is empty, and the 39.88 kW compressor reading over 24 h x 350 days gives about 335 MWh/yr, below the 504,735 kWh/yr grid figure, so the gap (auxiliaries, pumps, tube-filling and harvesting drives) should be confirmed with a metered check."
+  ]
+ },
+ "seconds": 70.7594171250239,
+ "cost_usd": 0.012782455
+}

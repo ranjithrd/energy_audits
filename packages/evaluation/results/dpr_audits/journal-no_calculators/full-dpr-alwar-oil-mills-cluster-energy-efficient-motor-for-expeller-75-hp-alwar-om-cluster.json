@@ -1,0 +1,632 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-alwar-oil-mills-cluster-energy-efficient-motor-for-expeller-75-hp-alwar-om-cluster",
+  "cluster": "alwar-oil-mills-cluster",
+  "technology": "efficient_motor",
+  "calculator_name": "efficient_motor",
+  "baseline_fields": {
+   "motor_rated_hp": 75.0,
+   "motor_power_kw": 56.0,
+   "eff_existing": 85.0,
+   "existing_rated_current": 130.0,
+   "existing_speed": 1485.0
+  },
+  "formula": "proposed_power_kwh = motor_power_kw*eff_existing/eff_new\npower_saving_kw = motor_power_kw-proposed_power_kwh\nannual_energy_savings_kwh = power_saving_kw*operating_hours_per_day*operating_days\nannual_savings = annual_energy_savings_kwh*electricity_tariff/100000",
+  "annual_savings_value": 126000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 188000.0,
+  "payback_years": 1.49,
+  "irr": 0.4797,
+  "npv": 272000.0,
+  "co2_savings_tonnes_per_year": 21.0,
+  "source_document": "Alwar_oil_mills_cluster/Energy_efficient_motor_for_expeller_75_HP_Alwar_OM_cluster.pdf",
+  "source_page": 11,
+  "measure_title": "Energy Efficient Motor for Expeller (75 HP), Alwar Oil Mill Cluster",
+  "energy_source": "electricity",
+  "roi": 0.2729,
+  "dscr": 2.63,
+  "annual_energy_savings_value": 26252.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "motor_rated_hp",
+    "value": 75.0,
+    "unit": "HP",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Rated HP 75",
+    "value_max": null
+   },
+   {
+    "name": "motor_power_kw",
+    "value": 56.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 17,
+    "quote": "The present power consumption of a motor is 56 kW.",
+    "value_max": null
+   },
+   {
+    "name": "eff_existing",
+    "value": 85.0,
+    "unit": "% age",
+    "role": "baseline",
+    "page": 28,
+    "quote": "Efficiency of existing motor % age 85",
+    "value_max": null
+   },
+   {
+    "name": "eff_new",
+    "value": 94.2,
+    "unit": "% age",
+    "role": "proposed",
+    "page": 28,
+    "quote": "Efficiency of energy efficient motor % age 94.2",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 16.0,
+    "unit": "hrs",
+    "role": "operating",
+    "page": 17,
+    "quote": "operated continuously for 16 hours in a day",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 300.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 17,
+    "quote": "for 300 days in a year",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff",
+    "value": 4.8,
+    "unit": "` per kWh",
+    "role": "price",
+    "page": 29,
+    "quote": "Monetary savings per annum (@ `.4.80 per kWh)",
+    "value_max": null
+   },
+   {
+    "name": "existing_rated_current",
+    "value": 130.0,
+    "unit": "Amps",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Rated Amps 130",
+    "value_max": null
+   },
+   {
+    "name": "existing_speed",
+    "value": 1485.0,
+    "unit": "RPM",
+    "role": "baseline",
+    "page": 17,
+    "quote": "RPM 1485",
+    "value_max": null
+   },
+   {
+    "name": "proposed_rated_current",
+    "value": 93.5,
+    "unit": "Amps",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Rated Current Amps 93.5",
+    "value_max": null
+   },
+   {
+    "name": "proposed_speed",
+    "value": 1480.0,
+    "unit": "RPM",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Speed RPM 1480",
+    "value_max": null
+   },
+   {
+    "name": "proposed_power_factor",
+    "value": 0.87,
+    "unit": "% age",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Power Factor % age 0.87",
+    "value_max": null
+   },
+   {
+    "name": "new_energy_efficient_motor",
+    "value": 1.58,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "New Energy Efficient motor ` in lakh 1.58",
+    "value_max": null
+   },
+   {
+    "name": "applicable_taxes",
+    "value": 0.2,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Applicable taxes ` in lakh 0.20",
+    "value_max": null
+   },
+   {
+    "name": "panel_switch_cabling_modifications",
+    "value": 0.1,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Panel, Switch & Cabling, Elec. and Modifications etc. ` in lakh 0.10",
+    "value_max": null
+   },
+   {
+    "name": "total_investment",
+    "value": 1.88,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Total Investment ` in lakh 1.88",
+    "value_max": null
+   },
+   {
+    "name": "plant_and_machinery_annex3",
+    "value": 1.73,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 29,
+    "quote": "Plant & Machinery ` (in lakh) 1.73",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The term loan is 75% of the total project",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Interest Rate %age 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 29,
+    "quote": "Loan Tenure Years 5.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 29,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "O & M Costs % on Plant & Equip 5.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Annual Escalation %age 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "St. line Depn. %age 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "IT Depreciation %age 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Income Tax %age 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "The Net present value of the investment at 10.0% interest rate",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 11,
+    "quote": "increases to ` 4.72 at the end of eighth year",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "proposed_power_kwh",
+    "expression": "motor_power_kw*eff_existing/eff_new",
+    "stated_result": 50.53,
+    "unit": "kWh",
+    "page": 28
+   },
+   {
+    "output": "power_saving_kw",
+    "expression": "motor_power_kw-proposed_power_kwh",
+    "stated_result": 5.47,
+    "unit": "kW",
+    "page": 28
+   },
+   {
+    "output": "annual_energy_savings_kwh",
+    "expression": "power_saving_kw*operating_hours_per_day*operating_days",
+    "stated_result": 26252.0,
+    "unit": "kWh",
+    "page": 28
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_energy_savings_kwh*electricity_tariff/100000",
+    "stated_result": 1.26,
+    "unit": "lakh",
+    "page": 28
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "motor_input_power",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "measured_input_kw": 56.0,
+   "baseline_efficiency_pct": 85.0,
+   "target_efficiency_pct": 94.2,
+   "operating_hours_per_year": 4800.0,
+   "energy_rate_per_kwh": 4.8
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-alwar-oil-mills-cluster-energy-efficient-motor-for-expeller-75-hp-alwar-om-cluster",
+  "sector": "edible_oil",
+  "cluster": "alwar-oil-mills-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "motor, 55.95 kW",
+    "type": "motor",
+    "nameplate_kw": 55.95,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4800.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "motor_rated_hp",
+    "value": 75.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "motor_power_kw",
+    "value": 56.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "eff_existing",
+    "value": 85.0,
+    "unit": "% age",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 16.0,
+    "unit": "hrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 300.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_tariff",
+    "value": 4.8,
+    "unit": "` per kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_rated_current",
+    "value": 130.0,
+    "unit": "Amps",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_speed",
+    "value": 1485.0,
+    "unit": "RPM",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 4.8,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-alwar-oil-mills-cluster-energy-efficient-motor-for-expeller-75-hp-alwar-om-cluster",
+  "measures": [
+   {
+    "title": "Replace existing 75 HP expeller motor with energy efficient motor",
+    "technology": "efficient_motor",
+    "calculator_name": null,
+    "description": "Replace the existing 75 HP (55.95 kW) expeller drive motor, currently at about 85% efficiency, with an EFF1-class energy efficient motor of about 94% efficiency. The motor runs 16 h/day for 300 days (4,800 h/yr). Savings are taken from the Bhimavaram 75 HP case, which has the same rating, the same 130 A rated current and the same 1485 rpm speed. That case gives a 3.47 kW power reduction, which is 3.47 x 4,800 = 16,656 kWh/yr at Rs 4.8/kWh (about Rs 79,950/yr). Investment is the case's Rs 1.88 lakh (motor plus panel, cabling and electrical modifications). Confirm the measured input kW and load factor before procurement, since savings scale with the actual load.",
+    "annual_savings_value": 79950.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 188000.0,
+    "payback_years": 2.35,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-bhimavaram-ice-making-cluster-energy-efficient-motor-for-compressor-75-hp-bhimavrm-imc",
+      "text": "Energy Efficient Motor for Compressor (75 HP)\nCluster: bhimavaram-ice-making-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 1.09 lakh, energy saved 29147 kWh/yr, investment Rs 1.88 lakh, payback 1.72 years.\nInputs: installed hp 75 HP; existing rated voltage 415 V; existing rated amps 130 Amps; existing speed 1485 RPM; base power kw 52.72 kW; base power kw sai ratna 54.4 kW; base power kw krishna teja 53.31 kW; existing efficiency 88 %",
+      "source_id": "dpr-bhimavaram-ice-making-cluster-energy-efficient-motor-for-compressor-75-hp-bhimavrm-imc",
+      "source_type": "dpr",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02957,
+      "calculator_name": "efficient_motor",
+      "source_document": "Bhimavaram_ice_making_cluster/Energy_efficient_motor_for_compressor_75_HP_Bhimavrm_IMC.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       20,
+       24,
+       25,
+       27,
+       29
+      ]
+     },
+     {
+      "chunk_id": "dpr-bhimavaram-ice-making-cluster-energy-efficient-motor-for-compressor-150-hp-bhimavrm-imc",
+      "text": "Energy Efficient Motor for Compressor (150 HP), Bhimavaram Ice Making Cluster\nCluster: bhimavaram-ice-making-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 1.90 lakh, energy saved 50698 kWh/yr, investment Rs 3.32 lakh, payback 1.75 years.\nInputs: rated hp existing 150 HP; existing motor rpm 1000 RPM; baseline power consumption 103.7 kW; existing motor efficiency 89 %; ee motor efficiency 94.5 %; proposed power consumption 97.66 kWh; power savings kw 6.04 kW; operating hours 24 hrs",
+      "source_id": "dpr-bhimavaram-ice-making-cluster-energy-efficient-motor-for-compressor-150-hp-bhimavrm-imc",
+      "source_type": "dpr",
+      "cluster": "bhimavaram-ice-making-cluster",
+      "technology": "efficient_motor",
+      "score": 0.02878,
+      "calculator_name": "efficient_motor",
+      "source_document": "Bhimavaram_ice_making_cluster/Energy_efficient_motor_for_compressor_150_HP_Bhimavrm_IMC.pdf",
+      "source_pages": [
+       15,
+       16,
+       19,
+       20,
+       22,
+       24,
+       25,
+       27,
+       29,
+       30
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Replace V-belt drive with cogged or synchronous belt on expeller drive",
+    "technology": "transmission_drive",
+    "calculator_name": null,
+    "description": "If the expeller is belt-driven from the motor, a cogged or synchronous belt on the same pulleys can improve transmission efficiency by about 2% (precedent gain). Indicative saving would be about 2% of the motor input over 4,800 h/yr, at Rs 4.8/kWh. Investment is about Rs 8,610 per drive based on the precedent. Not quantified because the unit does not state the drive type, belt condition or measured input power.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-gujarat-dairy-cluster-04-replacing-conventional-v-belt-with-cogge",
+      "text": "Replacing conventional V-belt with cogged belt on chiller compressor drives\nCluster manual: gujarat-dairy-cluster. Family: transmission_drive (calculator percentage_saving). Existing: Conventional V-belt drives on chiller compressors. Proposed: Cogged belts on the same pulleys.\nFigures are for one unit: annual savings Rs 15,840, investment Rs 8,610, payback 0.54 years.\nInputs: number of units audited 22 units; annual electricity consumption 3.54468e+07 kWh/year; annual total energy consumption 391369 GJ/year; average specific energy consumption 15.7 kWh/Ton; electricity tariff lt 5.05 Rs./kWh; electricity tariff ht 5.65 Rs./kWh; wood price 2 Rs./kg; fo price 28 Rs./kg",
+      "source_id": "manual-gujarat-dairy-cluster-04-replacing-conventional-v-belt-with-cogge",
+      "source_type": "manual",
+      "cluster": "gujarat-dairy-cluster",
+      "technology": "transmission_drive",
+      "score": 0.03252,
+      "calculator_name": "percentage_saving",
+      "source_document": "Gujarat_dairy_cluster/Gujarat_Dairy.pdf",
+      "source_pages": [
+       48,
+       49,
+       89
+      ]
+     },
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-11-replacement-of-conventional-v-belts-with",
+      "text": "Replacement of conventional V belts with synchronous belts in various drives\nCluster manual: jamnagar-brass-cluster. Family: transmission_drive (calculator percentage_saving). Existing: Conventional V belt drives (about 93% transmission efficiency). Proposed: Synchronous transmission belts (about 98% transmission efficiency).\nFigures are for one unit: annual savings Rs 10,000, investment Rs 10,000, payback 1.00 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-11-replacement-of-conventional-v-belts-with",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "transmission_drive",
+      "score": 0.03227,
+      "calculator_name": "percentage_saving",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       60,
+       61,
+       69
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Drive type between motor and expeller (V-belt, flat, synchronous, direct coupling)",
+     "Belt type, number of belts and pulley sizes",
+     "Measured motor input kW at the expeller",
+     "Belt slip or tension condition"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Measure expeller motor load and check motor sizing",
+    "technology": "efficient_motor",
+    "calculator_name": null,
+    "description": "The 75 HP motor's actual loading is not known. The spot reading (56 kW) matches the nameplate output, not a measured input. Motor savings from an energy efficient motor depend on load. If the motor runs well below rating, a right-sized EE motor may save more, or the saving may be smaller. Measure input kW, voltage, current and power factor over a full crushing cycle before the motor is bought. Precedents show rewound or derated motors, and the Ganjam 50 HP case showed a 83.3% derated efficiency against 92.3% initial.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+      "text": "Replacement of old, rewound common-shaft main motor (50 HP) with energy efficient motor, Ganjam rice mill cluster\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 33,000, energy saved 7900 kWh/yr, investment Rs 93,000, payback 2.82 years.\nInputs: rated hp existing 50 HP; rated kw existing 37.5 kW; rated voltage existing 415 V; rated amps existing 67 A; frequency existing 50 Hz; rpm existing 1440 rpm; measured power kw 21.18 kW; existing efficiency initial 92.3 %",
+      "source_id": "dpr-ganjam-rice-mill-cluster-03-energy-efficient-motor-50-hp-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03008,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/03_Energy_efficient_motor_50_hp_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       18,
+       21,
+       25,
+       26,
+       27,
+       29,
+       31
+      ]
+     },
+     {
+      "chunk_id": "dpr-jodhpur-lime-kiln-cluster-11-energy-cost-reduction-with-energy-efficient-motor-40hp-jodhpur-cluster",
+      "text": "Replacement of old 40 HP pulveriser motor with energy efficient motor (Jodhpur Limestone SME Cluster)\nCluster: jodhpur-lime-kiln-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 90,000, energy saved n/a, investment Rs 1.90 lakh, payback 1.75 years.\nInputs: motor rating hp 40 hp; actual power consumption hp 28.5 hp; measured voltage v 405 Volt; measured current a 40 Amps; measured current range a 38 A; measured power range kw 25 KW; rated power present kw 40 kW; efficiency present pct 85 %",
+      "source_id": "dpr-jodhpur-lime-kiln-cluster-11-energy-cost-reduction-with-energy-efficient-motor-40hp-jodhpur-cluster",
+      "source_type": "dpr",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03132,
+      "calculator_name": "efficient_motor",
+      "source_document": "Jodhpur_lime_kiln_cluster/11_Energy_cost_reduction_with_energy_efficient_motor_40HP_Jodhpur_cluster.pdf",
+      "source_pages": [
+       11,
+       12,
+       20,
+       26,
+       27,
+       29,
+       30,
+       31
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured input kW (3-phase power analyser reading over a crushing cycle)",
+     "Measured voltage, current and power factor",
+     "Actual running hours and expeller throughput (kg/h of seed)",
+     "Motor nameplate efficiency and rewind history"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "No energy bills were supplied, so the audit cannot be checked against the unit's actual electricity spend. The 56 kW spot reading equals the 75 HP nameplate output (55.95 kW), so it may not be a measured input. The stated saving assumes the precedent's 3.47 kW reduction applies at this load and must be confirmed by measurement. [dpr-bhimavaram-ice-making-cluster-energy-efficient-motor-for-compressor-75-hp-bhimavrm-imc]"
+  ]
+ },
+ "seconds": 44.80383612494916,
+ "cost_usd": 0.008904755
+}

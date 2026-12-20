@@ -1,0 +1,949 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-jamnagar-brass-cluster-dpr-on-energy-efficient-gas-fired-reheating-furnace-2000-kg",
+  "cluster": "jamnagar-brass-cluster",
+  "technology": "furnace_efficiency",
+  "calculator_name": "boiler_combustion",
+  "baseline_fields": {
+   "existing_furnace_capacity": 2.0,
+   "existing_operational_hours": 2000.0,
+   "existing_furnace_efficiency_indirect": 18.73,
+   "existing_furnace_efficiency_stated": 18.0,
+   "existing_furnace_efficiency_direct": 20.44,
+   "spec_oil_consumption": 37.03,
+   "calorific_value_oil": 9800.0,
+   "specific_gravity_oil": 0.88,
+   "total_oil_consumption_base": 148120.0,
+   "test_material_fed": 661.0,
+   "test_fuel_fed": 25.0
+  },
+  "formula": "oil_saved = spec_oil_consumption * annual_production\ngas_consumed = spec_gas_consumption * annual_production\noil_cost_per_tonne = oil_price * spec_oil_consumption\ngas_cost_per_tonne = gas_price * spec_gas_consumption\ngross_fuel_saving = savings_in_specific_fuel_cost * annual_production / 100000\nelectricity_cost = electricity_increase * electricity_tariff / 100000\nannual_savings = gross_fuel_saving - electricity_cost",
+  "annual_savings_value": 1633000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 1870000.0,
+  "payback_years": 1.15,
+  "irr": 0.6765,
+  "npv": 4229000.0,
+  "co2_savings_tonnes_per_year": 253.0,
+  "source_document": "Jamnagar_brass_cluster/DPR_on_Energy_Efficient_Gas_Fired_Reheating_Furnace_2000_Kg.pdf",
+  "source_page": 11,
+  "measure_title": "Energy Efficient Gas Fired Reheating Furnace (2000 kg/hr) replacing conventional oil-fired reheating furnace",
+  "energy_source": "natural gas (replacing furnace oil)",
+  "roi": 0.2811,
+  "dscr": 3.59,
+  "annual_energy_savings_value": 148120.0,
+  "annual_energy_savings_unit": "litre/yr",
+  "inputs": [
+   {
+    "name": "existing_furnace_capacity",
+    "value": 2.0,
+    "unit": "TPH",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Capacity ... TPH ... 2.0",
+    "value_max": null
+   },
+   {
+    "name": "existing_operational_hours",
+    "value": 2000.0,
+    "unit": "Hrs/year",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Operational hours ... Hrs/year ... 2000",
+    "value_max": null
+   },
+   {
+    "name": "existing_furnace_efficiency_indirect",
+    "value": 18.73,
+    "unit": "%",
+    "role": "baseline",
+    "page": 34,
+    "quote": "reheating furnace efficiency- Indirect method ... 18.73",
+    "value_max": null
+   },
+   {
+    "name": "existing_furnace_efficiency_stated",
+    "value": 18.0,
+    "unit": "% age",
+    "role": "baseline",
+    "page": 37,
+    "quote": "Efficiency of existing reheating furnace ... % age ... 18",
+    "value_max": null
+   },
+   {
+    "name": "existing_furnace_efficiency_direct",
+    "value": 20.44,
+    "unit": "% age",
+    "role": "baseline",
+    "page": 34,
+    "quote": "Furnace efficiency ... % age ... 20.44",
+    "value_max": null
+   },
+   {
+    "name": "spec_oil_consumption",
+    "value": 37.03,
+    "unit": "litre/tonne",
+    "role": "baseline",
+    "page": 27,
+    "quote": "specific fuel consumption was found out to be 37.03 litre/tonne",
+    "value_max": null
+   },
+   {
+    "name": "oil_price",
+    "value": 28.0,
+    "unit": "Rs/litre",
+    "role": "price",
+    "page": 37,
+    "quote": "Specific fuel cost (Oil) in existing furnace @ ` 28 /liter ... 1036.84",
+    "value_max": null
+   },
+   {
+    "name": "annual_production",
+    "value": 4000.0,
+    "unit": "tonne",
+    "role": "operating",
+    "page": 37,
+    "quote": "Annual production capacity ... tonne ... 4000",
+    "value_max": null
+   },
+   {
+    "name": "calorific_value_oil",
+    "value": 9800.0,
+    "unit": "kCal/kg",
+    "role": "baseline",
+    "page": 34,
+    "quote": "Calorific value of fuel ... kCal/kg ... 9800",
+    "value_max": null
+   },
+   {
+    "name": "specific_gravity_oil",
+    "value": 0.88,
+    "unit": "---",
+    "role": "baseline",
+    "page": 34,
+    "quote": "Specific gravity of fuel ... 0.88",
+    "value_max": null
+   },
+   {
+    "name": "proposed_capacity",
+    "value": 2000.0,
+    "unit": "kg/hr",
+    "role": "proposed",
+    "page": 24,
+    "quote": "Capacity ... kg/hr ... 2000",
+    "value_max": null
+   },
+   {
+    "name": "blower_motor",
+    "value": 2.0,
+    "unit": "HP",
+    "role": "proposed",
+    "page": 24,
+    "quote": "Blower motor ... HP ... 2",
+    "value_max": null
+   },
+   {
+    "name": "proposed_furnace_efficiency",
+    "value": 29.0,
+    "unit": "% age",
+    "role": "proposed",
+    "page": 37,
+    "quote": "Efficiency of energy efficient reheating furnace ... % age ... 29.00",
+    "value_max": null
+   },
+   {
+    "name": "spec_gas_consumption",
+    "value": 26.0,
+    "unit": "Nm3/tonne",
+    "role": "proposed",
+    "page": 27,
+    "quote": "specific gas consumption with proposed energy efficient gas fired reheating furnace is 26 Nm3/tonne",
+    "value_max": null
+   },
+   {
+    "name": "gas_price",
+    "value": 24.0,
+    "unit": "Rs/Nm3",
+    "role": "price",
+    "page": 37,
+    "quote": "Specific fuel cost (gas) in proposed furnace @ ` 24 /Nm3 ... 624",
+    "value_max": null
+   },
+   {
+    "name": "connected_load",
+    "value": 1.492,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 37,
+    "quote": "Total connected load ... HP/kW ... 2/1.492",
+    "value_max": null
+   },
+   {
+    "name": "electricity_increase",
+    "value": 3000.0,
+    "unit": "kWh per year",
+    "role": "operating",
+    "page": 27,
+    "quote": "increase electricity consumption of about 3000 kWh per year",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff",
+    "value": 5.0,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 37,
+    "quote": "Annual electricity consumption cost @ ` 5/kWh ... 0.15",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "hours",
+    "role": "operating",
+    "page": 31,
+    "quote": "based on 12 hours and 300 days working",
+    "value_max": null
+   },
+   {
+    "name": "operating_days_per_year",
+    "value": 300.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 31,
+    "quote": "based on 12 hours and 300 days working",
+    "value_max": null
+   },
+   {
+    "name": "savings_in_specific_fuel_cost",
+    "value": 412.0,
+    "unit": "Rs/tonne",
+    "role": "price",
+    "page": 37,
+    "quote": "Savings in specific fuel cost ... Rs/tons ... 412",
+    "value_max": null
+   },
+   {
+    "name": "total_oil_consumption_base",
+    "value": 148120.0,
+    "unit": "Liter/year",
+    "role": "baseline",
+    "page": 37,
+    "quote": "Total oil consumption in base case ... Liter/year ... 148120",
+    "value_max": null
+   },
+   {
+    "name": "total_gas_consumption_proposed",
+    "value": 104000.0,
+    "unit": "Nm3/year",
+    "role": "proposed",
+    "page": 37,
+    "quote": "Total gas consumption in proposed case ... Nm3/year ... 104000",
+    "value_max": null
+   },
+   {
+    "name": "test_material_fed",
+    "value": 661.0,
+    "unit": "kg",
+    "role": "baseline",
+    "page": 33,
+    "quote": "Total material fed ... kg ... 661",
+    "value_max": null
+   },
+   {
+    "name": "test_fuel_fed",
+    "value": 25.0,
+    "unit": "Ltrs",
+    "role": "baseline",
+    "page": 33,
+    "quote": "Total fuel fed ... Ltrs ... 25",
+    "value_max": null
+   },
+   {
+    "name": "Equipment cost",
+    "value": 17.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Equipment cost ... 17.0",
+    "value_max": null
+   },
+   {
+    "name": "Erection & commissioning cost",
+    "value": 1.7,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Erection & Commissioning cost ... 1.70",
+    "value_max": null
+   },
+   {
+    "name": "Other misc. cost",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Other misc. cost ... 0.00",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 18.7,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 30,
+    "quote": "Total cost ... 18.70",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "75% of the project cost would be available as term loan",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "promoter's contribution works out to 25% of the project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "Interest Rate ... % ... 10.00",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 31,
+    "quote": "The loan tenure is 5 years",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 31,
+    "quote": "excluding initial moratorium period is 6 months",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "O& M Costs %( on Plant & Equip) 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "Annual Escalation % 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "St. line Depreciation % 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "IT Depreciation % 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "Income Tax % 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "The Net present value of the investment on project is at @10.00% interest",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 31,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "oil_saved",
+    "expression": "spec_oil_consumption * annual_production",
+    "stated_result": 148120.0,
+    "unit": "litre/yr",
+    "page": 27
+   },
+   {
+    "output": "gas_consumed",
+    "expression": "spec_gas_consumption * annual_production",
+    "stated_result": 104000.0,
+    "unit": "Nm3/yr",
+    "page": 27
+   },
+   {
+    "output": "oil_cost_per_tonne",
+    "expression": "oil_price * spec_oil_consumption",
+    "stated_result": 1036.84,
+    "unit": "Rs/tonne",
+    "page": 37
+   },
+   {
+    "output": "gas_cost_per_tonne",
+    "expression": "gas_price * spec_gas_consumption",
+    "stated_result": 624.0,
+    "unit": "Rs/tonne",
+    "page": 37
+   },
+   {
+    "output": "gross_fuel_saving",
+    "expression": "savings_in_specific_fuel_cost * annual_production / 100000",
+    "stated_result": null,
+    "unit": "lakh",
+    "page": 37
+   },
+   {
+    "output": "electricity_cost",
+    "expression": "electricity_increase * electricity_tariff / 100000",
+    "stated_result": 0.15,
+    "unit": "lakh",
+    "page": 37
+   },
+   {
+    "output": "annual_savings",
+    "expression": "gross_fuel_saving - electricity_cost",
+    "stated_result": 16.33,
+    "unit": "lakh",
+    "page": 37
+   }
+  ],
+  "flags": [
+   "note: conflict annual_operating_hours: 3600.0 not on page 31"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "furnace oil",
+   "s1_unit": "litre",
+   "s1_annual_before": 148120.0,
+   "s1_annual_after": 0.0,
+   "s1_price_per_unit": 28.0,
+   "s2_carrier": "natural gas",
+   "s2_unit": "Nm3",
+   "s2_annual_before": 0.0,
+   "s2_annual_after": 104000.0,
+   "s2_price_per_unit": 24.0,
+   "s3_carrier": "electricity",
+   "s3_unit": "kWh",
+   "s3_annual_before": 0.0,
+   "s3_annual_after": 3000.0,
+   "s3_price_per_unit": 5.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-jamnagar-brass-cluster-dpr-on-energy-efficient-gas-fired-reheating-furnace-2000-kg",
+  "sector": "jamnagar brass",
+  "cluster": "jamnagar-brass-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "furnace",
+    "type": "furnace",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 3600.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "existing_furnace_capacity",
+    "value": 2.0,
+    "unit": "TPH",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_operational_hours",
+    "value": 2000.0,
+    "unit": "Hrs/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_furnace_efficiency_indirect",
+    "value": 18.73,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_furnace_efficiency_stated",
+    "value": 18.0,
+    "unit": "% age",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_furnace_efficiency_direct",
+    "value": 20.44,
+    "unit": "% age",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "spec_oil_consumption",
+    "value": 37.03,
+    "unit": "litre/tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "oil_price",
+    "value": 28.0,
+    "unit": "Rs/litre",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "annual_production",
+    "value": 4000.0,
+    "unit": "tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "calorific_value_oil",
+    "value": 9800.0,
+    "unit": "kCal/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "specific_gravity_oil",
+    "value": 0.88,
+    "unit": "---",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_tariff",
+    "value": 5.0,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "hours",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days_per_year",
+    "value": 300.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "total_oil_consumption_base",
+    "value": 148120.0,
+    "unit": "Liter/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "test_material_fed",
+    "value": 661.0,
+    "unit": "kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "test_fuel_fed",
+    "value": 25.0,
+    "unit": "Ltrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_capacity",
+    "value": 2000.0,
+    "unit": "kg/hr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: blower_motor",
+    "value": 2.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_furnace_efficiency",
+    "value": 29.0,
+    "unit": "% age",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: spec_gas_consumption",
+    "value": 26.0,
+    "unit": "Nm3/tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: gas_price",
+    "value": 24.0,
+    "unit": "Rs/Nm3",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: connected_load",
+    "value": 1.492,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: electricity_increase",
+    "value": 3000.0,
+    "unit": "kWh per year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: total_gas_consumption_proposed",
+    "value": 104000.0,
+    "unit": "Nm3/year",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.0,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-jamnagar-brass-cluster-dpr-on-energy-efficient-gas-fired-reheating-furnace-2000-kg",
+  "measures": [
+   {
+    "title": "Switch reheating furnace from furnace oil to natural gas (proposed spec)",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": "consumption_change",
+    "description": "Replace furnace oil firing (148,120 L/yr) with natural gas at 104,000 Nm3/yr per the proposed spec, which also adds about 3,000 kWh/yr of electricity for the blower (2 HP, 1.492 kW connected load). Net saving is the oil cost avoided less the gas and electricity added. Oil at Rs 28/L, gas at Rs 24/Nm3, electricity at Rs 5/kWh (discom tariff). The proposed furnace efficiency is 29% against 18-20% existing. Investment is not stated in the unit data and must be confirmed before a payback can be given.",
+    "annual_savings_value": 1636360.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jagadhri-brass-and-aluminium-cluster-14-wood-gasifier-for-oil-fired-brass-melting-furnace-jagadhri-cluster",
+      "text": "Wood gasifier replacing furnace oil in brass melting pit furnace (600 kg/batch)\nCluster: jagadhri-brass-and-aluminium-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Energy source: furnace oil (replaced by wood chips).\nAnnual savings Rs 6.28 lakh, energy saved 62.4 tonne/annum, investment Rs 16.38 lakh, payback 2.61 years.\nInputs: pit furnace capacity 600 kg/batch; brass melted per batch 600 kg/batch; furnace oil per batch 65 kg/batch; melting temperature 970 \u00b0C; pit furnace efficiency 10.81 % age; furnace oil calorific value 10500 kCal/kg; heat output baseline 72888 kCal/Batch; heat input baseline 674265 kCal/Batch",
+      "source_id": "dpr-jagadhri-brass-and-aluminium-cluster-14-wood-gasifier-for-oil-fired-brass-melting-furnace-jagadhri-cluster",
+      "source_type": "dpr",
+      "cluster": "jagadhri-brass-and-aluminium-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03871,
+      "calculator_name": "fuel_switch",
+      "source_document": "Jagadhri_brass_and_aluminium_cluster/14_wood_gasifier_for_oil_fired_Brass_melting_furnace_Jagadhri_cluster.pdf",
+      "source_pages": [
+       11,
+       19,
+       22,
+       25,
+       27,
+       28,
+       31,
+       33,
+       34,
+       36
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "consumption_change",
+     "inputs": {
+      "s1_carrier": "furnace oil",
+      "s1_unit": "litre",
+      "s1_annual_before": 148120.0,
+      "s1_annual_after": 0.0,
+      "s1_price_per_unit": 28.0,
+      "s2_carrier": "natural gas",
+      "s2_unit": "Nm3",
+      "s2_annual_before": 0.0,
+      "s2_annual_after": 104000.0,
+      "s2_price_per_unit": 24.0,
+      "s3_carrier": "electricity",
+      "s3_unit": "kWh",
+      "s3_annual_before": 0.0,
+      "s3_annual_after": 3000.0,
+      "s3_price_per_unit": 5.0
+     },
+     "outputs": {
+      "annual_cost_savings": 1636360.0,
+      "annual_energy_savings_kwh": -3000.0
+     },
+     "trace": [
+      "furnace oil: (148120.0 - 0.0) litre/yr x 28.0 per litre = 4147360.0 per year",
+      "natural gas: (0.0 - 104000.0) Nm3/yr x 24.0 per Nm3 = -2496000.0 per year",
+      "electricity: (0.0 - 3000.0) kWh/yr x 5.0 per kWh = -15000.0 per year",
+      "annual_cost_savings = sum of streams = 1636360.0 (negative streams are added costs)"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "s1_carrier": "constant:none",
+     "s1_unit": "constant:none",
+     "s1_annual_before": "unit:spot_readings[13].value",
+     "s1_annual_after": "derived:{unit:spot_readings[13].value} - {unit:spot_readings[13].value}",
+     "s1_price_per_unit": "unit:spot_readings[6].value",
+     "s2_carrier": "constant:none",
+     "s2_unit": "constant:none",
+     "s2_annual_before": "derived:{unit:spot_readings[23].value} - {unit:spot_readings[23].value}",
+     "s2_annual_after": "unit:spot_readings[23].value",
+     "s2_price_per_unit": "unit:spot_readings[20].value",
+     "s3_carrier": "constant:none",
+     "s3_unit": "constant:none",
+     "s3_annual_before": "derived:{unit:spot_readings[22].value} - {unit:spot_readings[22].value}",
+     "s3_annual_after": "unit:spot_readings[22].value",
+     "s3_price_per_unit": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Investment cost of gas burner conversion, gas train and blower (needed for payback/NPV)",
+     "Confirmation that proposed gas consumption 104,000 Nm3/yr is a vendor/design figure",
+     "Gas tariff and any fixed charges from the local gas distributor"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Recuperator for combustion-air preheating on the reheating furnace",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Fit a recuperator on the flue gas to preheat combustion air. The unit's existing efficiency of 18-20% indicates substantial flue heat loss. Precedents show recuperator-equipped reheating furnaces cutting fuel use sharply, with the Bhubaneshwar 100 kg furnace moving from 1.38% to 15% efficiency. Quantifying needs the flue gas temperature and flow, and the air-preheat temperature gain, which the unit does not state.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-energy-efficient-re-heating-furnace-100kg",
+      "text": "Energy Efficient Reheating Furnace (100 kg) with recuperator, Bhubaneshwar Brass Cluster\nCluster: bhubaneshwar-brass-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: charcoal.\nAnnual savings Rs 2.78 lakh, energy saved 12421 kg/year, investment Rs 3.10 lakh, payback 1.12 years.\nInputs: batch capacity 100 kg; electricity consumption baseline 432 kWh/year; hard coke consumption 10080 kg/year; charcoal baseline 13680 kg/year; production 14400 kg/year; reheating furnace temperature 800 oC; batch operation time 5 Hours; batches per year 144 Nos./year",
+      "source_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-energy-efficient-re-heating-furnace-100kg",
+      "source_type": "dpr",
+      "cluster": "bhubaneshwar-brass-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.037,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Bhubaneshwar_brass_cluster/DPR_on_Energy_Efficient_Re-Heating_Furnace_100kg.pdf",
+      "source_pages": [
+       10,
+       20,
+       21,
+       26,
+       27,
+       28,
+       29,
+       31,
+       33,
+       35,
+       37
+      ]
+     },
+     {
+      "chunk_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-energy-efficient-re-heating-furnace-60kg",
+      "text": "Energy Efficient Reheating Furnace (60 kg) for Bhubaneshwar Brass Cluster\nCluster: bhubaneshwar-brass-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: charcoal.\nAnnual savings Rs 1.76 lakh, energy saved 7880 kg/year, investment Rs 2.45 lakh, payback 1.39 years.\nInputs: furnace capacity 60 kg; existing electricity consumption 430 kWh/year; hard coke consumption 7200 kg/year; present charcoal consumption 8640 kg/year; production 8640 kg/year; reheating temperature 800 oC; batch operation hours 6 Hours; total batches 144 Nos./year",
+      "source_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-energy-efficient-re-heating-furnace-60kg",
+      "source_type": "dpr",
+      "cluster": "bhubaneshwar-brass-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03269,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Bhubaneshwar_brass_cluster/DPR_on_Energy_Efficient_Re-Heating_Furnace_60kg.pdf",
+      "source_pages": [
+       10,
+       20,
+       21,
+       23,
+       26,
+       27,
+       28,
+       29,
+       31,
+       35
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas exit temperature and mass/volume flow at the furnace stack",
+     "Combustion air flow (Nm3/hr) and the preheat temperature achievable",
+     "Measured fuel input rate (L/hr or Nm3/hr) at the furnace",
+     "Investment quote for recuperator and blower"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Furnace wall and door insulation / refractory improvement",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "Reduce the reheating furnace's outer-wall and door heat loss with improved refractory or ceramic-fibre insulation, bringing surface temperatures toward about 60 deg C. Precedents report large furnace-wall heat loss cut by insulation on oil-fired furnaces. Quantifying needs measured wall surface temperatures and areas, which the unit does not give.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-furnace-insulation-improvement",
+      "text": "Improvement in Furnace Insulation (furnace and drying bed walls, duct line)\nCluster: howrah-galvinising-and-wire-drawing-cluster. Family: insulation (calculator insulation_heat_loss). Energy source: furnace_oil.\nAnnual savings Rs 3.37 lakh, energy saved 9903 Litre/year, investment Rs 3.01 lakh, payback 0.89 years.\nInputs: fo consumption hourly 41 l/hr; annual fo consumption 105000 l/yr; north wall temp 92 deg C; east wall temp 121 deg C; west wall temp 54 deg C; south wall temp 69 deg C; drying bed temp 200 deg C; target wall temp 60 deg C",
+      "source_id": "dpr-howrah-galvinising-and-wire-drawing-cluster-dpr-on-furnace-insulation-improvement",
+      "source_type": "dpr",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "insulation",
+      "score": 0.03279,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Howrah_galvinising_and_wire_drawing_cluster/DPR_on_Furnace_Insulation_Improvement.pdf",
+      "source_pages": [
+       10,
+       27,
+       29,
+       33,
+       34,
+       35,
+       42,
+       43,
+       45
+      ]
+     },
+     {
+      "chunk_id": "manual-howrah-galvinising-and-wire-drawing-cluster-05-improving-furnace-insulation-to-bring-ou",
+      "text": "Improving furnace insulation to bring outside surface temperature to 60 deg C\nCluster manual: howrah-galvinising-and-wire-drawing-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Furnace walls at 70 to 175 deg C surface temperature with present insulation. Proposed: Ceramic insulation blocks (5 mm, about Rs 500/m2) bringing surface to 60 deg C.\nFigures are for one unit: annual savings Rs 25.84 lakh, investment Rs 54,116, payback 0.02 years.\nInputs: units galvanizing 50 units; units wire drawing 51 units; operating hours per day 10 hours/day; working days per year galvanizing 240 days; electricity price galvanizing 4.59 rs/kWh; electricity price wire drawing 4.98 rs/kWh; furnace oil price 29.75 rs/l; coal price 4.7 rs/kg",
+      "source_id": "manual-howrah-galvinising-and-wire-drawing-cluster-05-improving-furnace-insulation-to-bring-ou",
+      "source_type": "manual",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "insulation",
+      "score": 0.03151,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Howrah_galvanizing_and_wire_drawing_cluster/Howrah_Galvanizing_&_Wire_Drawing.pdf",
+      "source_pages": [
+       60,
+       61,
+       62,
+       97
+      ]
+     },
+     {
+      "chunk_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-en-cost-reduction-with-insulation-improvemt-by-insulation-paint-coatgs-batala-jlndr-ludh-fdry-cluster",
+      "text": "Insulation Paint on the Outer Surface of Rotary Furnace\nCluster: batala-jalandhar-ludhiana-foundry-cluster. Family: insulation (calculator insulation_heat_loss). Energy source: furnace oil.\nAnnual savings Rs 20,029, energy saved 715 Lit/Year, investment Rs 21,000, payback 1.06 years.\nInputs: skin temp existing 120 0C; ambient temp 40 0C; surface area 5 M2; surface heat loss existing 4371 Kcal/Hr.; calorific value existing 10500 Kcal/lit; fuel wastage existing hr 0.44 kg/ hr; operating hours 2000 hrs; fuel rate 28 `/ Lit",
+      "source_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-en-cost-reduction-with-insulation-improvemt-by-insulation-paint-coatgs-batala-jlndr-ludh-fdry-cluster",
+      "source_type": "dpr",
+      "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+      "technology": "insulation",
+      "score": 0.03175,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/En_cost_reduction_with_insulation_improvemt_by_insulation_paint_coatgs_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+      "source_pages": [
+       18,
+       24,
+       25,
+       26,
+       27,
+       30,
+       32
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Outer wall, roof and door surface temperatures and areas of the reheating furnace",
+     "Ambient temperature and wall construction (thickness, material)",
+     "Current insulation type and thickness",
+     "Installation cost quote"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: the existing furnace efficiency is given three ways (indirect 18.73%, stated 18%, direct 20.44%). The gas-switch saving does not depend on which is right, but the baseline should be fixed before the proposed 29% efficiency is claimed. The unit's own figures also agree: 37.03 L/t x 4000 t = 148,120 L/yr. The unit has no energy bill or gas tariff, so the Rs 28/L oil and Rs 24/Nm3 gas prices are taken from the unit's spot readings. The CO2 saving was not calculated because the corpus has no emission factor for furnace oil or natural gas, and the unit gives none."
+  ]
+ },
+ "seconds": 62.13987654191442,
+ "cost_usd": 0.012764395
+}

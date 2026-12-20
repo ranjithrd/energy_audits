@@ -1,0 +1,607 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-east-and-west-godavari-refractories-cluster-13-ee-motor-for-brick-press-10hp",
+  "cluster": "east-and-west-godavari-refractories-cluster",
+  "technology": "efficient_motor",
+  "calculator_name": "efficient_motor",
+  "baseline_fields": {
+   "rated_hp": 10.0,
+   "voltage_v": 440.0,
+   "rated_current_existing_a": 15.0,
+   "existing_efficiency_pct": 80.0,
+   "actual_power_kw": 6.0,
+   "present_rated_kw": 7.46
+  },
+  "formula": "input_power_existing_kw = present_rated_kw / (existing_efficiency_pct / 100)\npower_same_loading_new_kw = actual_power_kw * existing_efficiency_pct / new_efficiency_pct\npower_savings_kw = actual_power_kw - power_same_loading_new_kw\npower_savings_per_annum_kwh = power_savings_kw * operating_hours\nmonetary_savings_lakh = power_savings_per_annum_kwh * tariff_rs_per_kwh / 100000\npayback_years = 0.206 / (power_savings_per_annum_kwh * tariff_rs_per_kwh / 100000)",
+  "annual_savings_value": 11000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 20600.0,
+  "payback_years": 1.96,
+  "irr": 0.3137,
+  "npv": 13000.0,
+  "co2_savings_tonnes_per_year": 2.0,
+  "source_document": "East_and_West_Godavari_refractories_cluster/13_EE_Motor_for_Brick_Press_10HP.pdf",
+  "source_page": 11,
+  "measure_title": "Energy Efficient Motor for Brick Press -10HP",
+  "energy_source": "electricity",
+  "roi": 0.3181,
+  "dscr": 1.76,
+  "annual_energy_savings_value": 2800.0,
+  "annual_energy_savings_unit": "kWh/annum",
+  "inputs": [
+   {
+    "name": "rated_hp",
+    "value": 10.0,
+    "unit": "HP",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Rated HP 10",
+    "value_max": null
+   },
+   {
+    "name": "voltage_v",
+    "value": 440.0,
+    "unit": "V",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Voltage (V) 440",
+    "value_max": null
+   },
+   {
+    "name": "rated_current_existing_a",
+    "value": 15.0,
+    "unit": "Amps",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Rated Amps (I) 15",
+    "value_max": null
+   },
+   {
+    "name": "existing_efficiency_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Efficiency (%age) 80",
+    "value_max": null
+   },
+   {
+    "name": "actual_power_kw",
+    "value": 6.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Power Consumption (kW) 6.0",
+    "value_max": null
+   },
+   {
+    "name": "present_rated_kw",
+    "value": 7.46,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 27,
+    "quote": "Present rated kW 7.46",
+    "value_max": null
+   },
+   {
+    "name": "percent_loading",
+    "value": 64.34,
+    "unit": "%",
+    "role": "operating",
+    "page": 27,
+    "quote": "% Loading 64.34",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "hours",
+    "role": "operating",
+    "page": 17,
+    "quote": "These motor is operated for 12 hours in a day and 350 days per year.",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 350.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 17,
+    "quote": "350 days per year.",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours",
+    "value": 4200.0,
+    "unit": "Hrs",
+    "role": "operating",
+    "page": 27,
+    "quote": "Total operating hours Hrs 4200",
+    "value_max": null
+   },
+   {
+    "name": "new_efficiency_pct",
+    "value": 90.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Efficiency 90",
+    "value_max": null
+   },
+   {
+    "name": "rated_current_new_a",
+    "value": 14.1,
+    "unit": "Amps",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Rated Current Amps 14.10",
+    "value_max": null
+   },
+   {
+    "name": "speed_rpm",
+    "value": 1445.0,
+    "unit": "RPM",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Speed RPM 1445",
+    "value_max": null
+   },
+   {
+    "name": "power_factor_new",
+    "value": 0.82,
+    "unit": "%age",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Power Factor % age 0.82",
+    "value_max": null
+   },
+   {
+    "name": "tariff_rs_per_kwh",
+    "value": 3.75,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 22,
+    "quote": "Monetary saving @ ` 3.75/kWh",
+    "value_max": null
+   },
+   {
+    "name": "New energy efficient motor",
+    "value": 0.201,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "New Energy Efficient motor ` in lakh 0.201",
+    "value_max": null
+   },
+   {
+    "name": "Panel, switch, cabling, electrical and modifications",
+    "value": 0.005,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Panel, Switch & Cabling, Elec. and Modifications etc. ` in lakh 0.005",
+    "value_max": null
+   },
+   {
+    "name": "Total investment",
+    "value": 0.206,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Total Investment ` in lakh 0.206",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Interest Rate % 10 SIDBI Lending Rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 3.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 29,
+    "quote": "Loan Tenure Years 3 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 3.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 29,
+    "quote": "Moratorium Period Months 3 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 2.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "O & M Costs % on Plant & Equip 2 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Annual Escalation % 5 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "St. line Depn. % 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "IT Depreciation % 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Income Tax % 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The Net present value of the investment at 10.0% interest rate",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 6.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 24,
+    "quote": "net cash accruals ... increases to ` 0.27 lakh at the end of 6rd year",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "input_power_existing_kw",
+    "expression": "present_rated_kw / (existing_efficiency_pct / 100)",
+    "stated_result": 9.33,
+    "unit": "kW",
+    "page": 27
+   },
+   {
+    "output": "power_same_loading_new_kw",
+    "expression": "actual_power_kw * existing_efficiency_pct / new_efficiency_pct",
+    "stated_result": 5.33,
+    "unit": "kW",
+    "page": 27
+   },
+   {
+    "output": "power_savings_kw",
+    "expression": "actual_power_kw - power_same_loading_new_kw",
+    "stated_result": 0.67,
+    "unit": "kW",
+    "page": 27
+   },
+   {
+    "output": "power_savings_per_annum_kwh",
+    "expression": "power_savings_kw * operating_hours",
+    "stated_result": 2800.0,
+    "unit": "kWh",
+    "page": 27
+   },
+   {
+    "output": "monetary_savings_lakh",
+    "expression": "power_savings_per_annum_kwh * tariff_rs_per_kwh / 100000",
+    "stated_result": 0.11,
+    "unit": "lakh",
+    "page": 27
+   },
+   {
+    "output": "payback_years",
+    "expression": "0.206 / (power_savings_per_annum_kwh * tariff_rs_per_kwh / 100000)",
+    "stated_result": 1.96,
+    "unit": "years",
+    "page": 27
+   }
+  ],
+  "flags": [
+   "report: step monetary_savings_lakh: working gives 0.105, report prints 0.11",
+   "report: DSCR recomputes to 1.42, 1.68, 1.63, report states 1.76"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "motor_input_power",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "measured_input_kw": 6.0,
+   "baseline_efficiency_pct": 80.0,
+   "target_efficiency_pct": 90.0,
+   "operating_hours_per_year": 4200.0,
+   "energy_rate_per_kwh": 3.75
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "ask",
+ "unit": {
+  "unit_name": "Unit from dpr-east-and-west-godavari-refractories-cluster-13-ee-motor-for-brick-press-10hp",
+  "sector": "east and west godavari refractories",
+  "cluster": "east-and-west-godavari-refractories-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "motor, 6 kW",
+    "type": "motor",
+    "nameplate_kw": 6.0,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 4200.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "rated_hp",
+    "value": 10.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "rated_current_existing_a",
+    "value": 15.0,
+    "unit": "Amps",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "present_rated_kw",
+    "value": 7.46,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 12.0,
+    "unit": "hours",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 350.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours",
+    "value": 4200.0,
+    "unit": "Hrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "tariff_rs_per_kwh",
+    "value": 3.75,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 3.75,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [
+  {
+   "parameter": "voltage_v",
+   "value": 440.0,
+   "unit": "V",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "questions": [
+  "Which motor rating is correct: the equipment entry says 6.0 kW, but the spot readings give 10 HP (7.46 kW) with 15 A rated current. Please confirm the nameplate kW.",
+  "What is the measured input power (kW) or measured load factor (% of rated) of the brick press motor under normal operation?",
+  "What is the existing motor's efficiency (nameplate or measured, %), and what efficiency is the proposed energy-efficient motor (IE3/Eff1 spec, %)?",
+  "What is the quoted investment (Rs) for the replacement energy-efficient motor?",
+  "Is there a proposed spec for the new motor (rating, rated current, efficiency)?"
+ ],
+ "answers": [
+  {
+   "parameter": "existing_efficiency_pct",
+   "value": 80.0,
+   "unit": "%",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "actual_power_kw",
+   "value": 6.0,
+   "unit": "kW",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "percent_loading",
+   "value": 64.34,
+   "unit": "%",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "report": {
+  "unit_name": "Unit from dpr-east-and-west-godavari-refractories-cluster-13-ee-motor-for-brick-press-10hp",
+  "measures": [
+   {
+    "title": "Replace brick press motor with energy-efficient motor",
+    "technology": "efficient_motor",
+    "calculator_name": "motor_input_power",
+    "description": "Replace the existing 10 HP (7.46 kW) standard motor on the brick press (measured input 6.0 kW, 64% loading, 80% efficiency) with an energy-efficient motor at 92.9% efficiency. Same shaft output draws 6.0 x 80/92.9 kW, saving about 0.83 kW over 4,200 h/yr. Investment figure borrowed from the 10 HP rotary-furnace motor precedent (Rs 52,000). Confirm the target efficiency, investment and tariff.",
+    "annual_savings_value": 13122.174381054907,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 52000.0,
+    "payback_years": 3.962757885238503,
+    "irr": 0.18930266885106195,
+    "co2_savings_tonnes_per_year": 2.4844650161463955,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+      "text": "Replacement of old rewound 40 HP common-shaft drive motor with energy efficient motor (Ganjam Rice Mill Cluster)\nCluster: ganjam-rice-mill-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 27,000, energy saved 6382 kWh/yr, investment Rs 73,000, payback 2.70 years.\nInputs: existing rated hp 40 HP; existing rated amps 52 A; existing speed 1440 rpm; existing efficiency 82.1 %; present power consumption 18.3 kW; proposed rated hp 40 HP; proposed rated amps 50 A; proposed speed 2955 rpm",
+      "source_id": "dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+      "source_type": "dpr",
+      "cluster": "ganjam-rice-mill-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03226,
+      "calculator_name": "efficient_motor",
+      "source_document": "Ganjam_rice_mill_cluster/02_Energy_efficient_motor_40_hp_Ganjam_Rice_mill.pdf",
+      "source_pages": [
+       11,
+       16,
+       17,
+       21,
+       25,
+       26,
+       29,
+       31
+      ]
+     },
+     {
+      "chunk_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-efficient-motor-in-rotary-furnace-10-hp-batala-jlndr-ludh-fdry-cluster",
+      "text": "Energy Efficient Motor in Rotary Furnace (10 HP)\nCluster: batala-jalandhar-ludhiana-foundry-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 19,000, energy saved 3783.3 kWh/yr, investment Rs 52,000, payback 2.74 years.\nInputs: rated power hp 10 HP; rated power kw 7.5 kW; existing efficiency 80 %; proposed efficiency 90.1 %; operating hours per year 4500 hrs; operating hours per day 15 Hr. / Day; operating days 300 Days / Year; existing measured power 7.5 kWh/ Hour",
+      "source_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-efficient-motor-in-rotary-furnace-10-hp-batala-jlndr-ludh-fdry-cluster",
+      "source_type": "dpr",
+      "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03154,
+      "calculator_name": "efficient_motor",
+      "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/Energy_efficient_motor_in_rotary_furnace_10_HP_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+      "source_pages": [
+       11,
+       18,
+       19,
+       23,
+       25,
+       27,
+       28,
+       32
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "motor_input_power",
+     "inputs": {
+      "measured_input_kw": 6.0,
+      "baseline_efficiency_pct": 80.0,
+      "target_efficiency_pct": 92.9,
+      "operating_hours_per_year": 4200.0,
+      "energy_rate_per_kwh": 3.75
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 3499.246501614642,
+      "annual_cost_savings": 13122.174381054907
+     },
+     "trace": [
+      "new input = 6.0 kW x 80.0 / 92.9 = 5.166846071044133 kW (same shaft output)",
+      "saved = 0.8331539289558672 kW x 4200.0 h = 3499.246501614642 kWh/yr",
+      "annual_cost_savings = 3499.246501614642 kWh x 3.75 = 13122.174381054907"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 52000.0,
+      "annual_savings": 13122.174381054907,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 18005.831878936937,
+      "payback_years": 3.962757885238503,
+      "irr": 0.18930266885106195
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 52000.0 currency; annual_savings = 13122.174381054907 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 70005.83187893694 - 52000.0 = 18005.831878936937 currency",
+      "payback_years = investment / annual_savings = 52000.0 / 13122.174381054907 = 3.962757885238503 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.18930266885106195 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "measured_input_kw": "unit:spot_readings[8].value",
+     "baseline_efficiency_pct": "unit:spot_readings[7].value",
+     "target_efficiency_pct": "case:dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill",
+     "operating_hours_per_year": "unit:equipment[0].operating_hours_per_year",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "target efficiency of replacement motor (92.9% borrowed from Ganjam 40 HP case)",
+     "investment Rs 52,000 (borrowed from Batala 10 HP case)",
+     "confirmation of 6.0 kW measured input and 4,200 h/yr operation"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflict: equipment entry gives motor nameplate 6.0 kW, while spot readings give rated 10 HP (7.46 kW) and 15 A. The measured input of 6.0 kW (64% loading) was used for the saving. No energy bills were supplied, so the saving was costed at the Rs 3.75/kWh tariff. The Rs 52,000 investment and 92.9% target efficiency are borrowed from precedents and need confirmation. [dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-efficient-motor-in-rotary-furnace-10-hp-batala-jlndr-ludh-fdry-cluster, dpr-ganjam-rice-mill-cluster-02-energy-efficient-motor-40-hp-ganjam-rice-mill]"
+  ]
+ },
+ "seconds": 30.448604499921203,
+ "cost_usd": 0.006839835000000001
+}

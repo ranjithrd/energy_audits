@@ -1,0 +1,868 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-surat-textile-cluster-surat-7chamber",
+  "cluster": "surat-textile-cluster",
+  "technology": "process_equipment",
+  "calculator_name": "specific_energy_reduction",
+  "baseline_fields": {
+   "existing_connected_load_hp": 230.0,
+   "existing_connected_load_kw": 173.0,
+   "existing_actual_load_kw": 140.0,
+   "baseline_specific_power_consumption": 35.0,
+   "gupta_power_consumption": 3900.0,
+   "jay_mata_power_consumption": 3750.0
+  },
+  "formula": "existing_annual_kwh = existing_actual_load_kw*operating_hours_per_day*operating_days_per_year\nproposed_annual_kwh = proposed_actual_load_kw*operating_hours_per_day*operating_days_per_year\nannual_energy_savings_kwh = existing_annual_kwh-proposed_annual_kwh\nannual_savings = annual_energy_savings_kwh*electricity_tariff/100000",
+  "annual_savings_value": 2311000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 6060000.0,
+  "payback_years": 2.6,
+  "irr": 0.2034,
+  "npv": 2196000.0,
+  "co2_savings_tonnes_per_year": 350.0,
+  "source_document": "Surat_Textile_Cluster/surat_7Chamber.pdf",
+  "source_page": 11,
+  "measure_title": "Replacement of conventional 7-chamber stenter with energy efficient hot air stenter (Surat textile cluster)",
+  "energy_source": "electricity",
+  "roi": 0.2487,
+  "dscr": 1.57,
+  "annual_energy_savings_value": 412608.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "existing_connected_load_hp",
+    "value": 230.0,
+    "unit": "HP",
+    "role": "baseline",
+    "page": 17,
+    "quote": "The connected load for the stenter is 230 HP",
+    "value_max": null
+   },
+   {
+    "name": "existing_connected_load_kw",
+    "value": 173.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 28,
+    "quote": "Connected load 173 kW 136 kW",
+    "value_max": null
+   },
+   {
+    "name": "existing_actual_load_kw",
+    "value": 140.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 28,
+    "quote": "Actual load 140 kW 90.88 kW",
+    "value_max": null
+   },
+   {
+    "name": "proposed_connected_load_kw",
+    "value": 136.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 28,
+    "quote": "Connected load 173 kW 136 kW",
+    "value_max": null
+   },
+   {
+    "name": "proposed_actual_load_kw",
+    "value": 90.88,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 28,
+    "quote": "Actual load 140 kW 90.88 kW",
+    "value_max": null
+   },
+   {
+    "name": "power_reduction_pct",
+    "value": 36.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 28,
+    "quote": "The new stenter will reduce 36% power consumption than the existing stenter",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours_per_day",
+    "value": 24.0,
+    "unit": "hours/day",
+    "role": "operating",
+    "page": 28,
+    "quote": "Total operating hours 24",
+    "value_max": null
+   },
+   {
+    "name": "operating_days_per_year",
+    "value": 350.0,
+    "unit": "days/yr",
+    "role": "operating",
+    "page": 28,
+    "quote": "Total operating days 350",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff",
+    "value": 5.6,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 28,
+    "quote": "Cost of electricity ` 5.6/kWh",
+    "value_max": null
+   },
+   {
+    "name": "baseline_specific_power_consumption",
+    "value": 35.0,
+    "unit": "kWh per 1000 meter",
+    "role": "baseline",
+    "page": 17,
+    "quote": "The baseline specific power consumption of the stenter machine is 35-40 kWh per 1000 meter",
+    "value_max": 40.0
+   },
+   {
+    "name": "gupta_power_consumption",
+    "value": 3900.0,
+    "unit": "kWh/day",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Gupta Dye & Ptg Mills 1,00,000 3900 39.00",
+    "value_max": null
+   },
+   {
+    "name": "jay_mata_power_consumption",
+    "value": 3750.0,
+    "unit": "kWh/day",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Jay Mata Di Dyeing & Printing Mills (P) Ltd 1,00,000 3750 37.50",
+    "value_max": null
+   },
+   {
+    "name": "installed_capacity",
+    "value": 100000.0,
+    "unit": "meters/day",
+    "role": "operating",
+    "page": 30,
+    "quote": "Installed Capacity Meters per day 100000",
+    "value_max": null
+   },
+   {
+    "name": "number_of_chambers",
+    "value": 7.0,
+    "unit": "nos",
+    "role": "proposed",
+    "page": 20,
+    "quote": "No. of chamber 7",
+    "value_max": null
+   },
+   {
+    "name": "blowers_per_chamber",
+    "value": 2.0,
+    "unit": "nos",
+    "role": "proposed",
+    "page": 20,
+    "quote": "Type of blower High efficiency radial fans 2 Nos. per chamber",
+    "value_max": null
+   },
+   {
+    "name": "equipment_operating_life",
+    "value": 15.0,
+    "unit": "years",
+    "role": "other",
+    "page": 22,
+    "quote": "The operational life of the energy efficient stenter is considered to be15 years.",
+    "value_max": null
+   },
+   {
+    "name": "Plant equipment and machinery and electrical works",
+    "value": 60.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Plant equipment and machinery and electrical works 60.00",
+    "value_max": null
+   },
+   {
+    "name": "Erection & Commissioning",
+    "value": 0.6,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Erection & Commissioning 0.60",
+    "value_max": null
+   },
+   {
+    "name": "Interest during implementation (preliminary & pre-operative expenses)",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Interest during implementation (preliminary & pre- operative expenses) 0.00",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The term loan is 75% of the total project",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "Interest Rate % 10.00 SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 30,
+    "quote": "Loan Tenure years 5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 30,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "O & M Cost % on Plant & Equip 4 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "Annual Escalation % 5 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "The Net present value of the investment at 10.00% interest rate",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 26,
+    "quote": "increases to ` 60.40 lakh at the end of eight year",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "existing_annual_kwh",
+    "expression": "existing_actual_load_kw*operating_hours_per_day*operating_days_per_year",
+    "stated_result": 1176000.0,
+    "unit": "kWh/yr",
+    "page": 23
+   },
+   {
+    "output": "proposed_annual_kwh",
+    "expression": "proposed_actual_load_kw*operating_hours_per_day*operating_days_per_year",
+    "stated_result": 763392.0,
+    "unit": "kWh/yr",
+    "page": 23
+   },
+   {
+    "output": "annual_energy_savings_kwh",
+    "expression": "existing_annual_kwh-proposed_annual_kwh",
+    "stated_result": 412608.0,
+    "unit": "kWh/yr",
+    "page": 23
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_energy_savings_kwh*electricity_tariff/100000",
+    "stated_result": 23.11,
+    "unit": "lakh",
+    "page": 28
+   }
+  ],
+  "flags": [],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 1176000.0,
+   "s1_annual_after": 763392.0,
+   "s1_price_per_unit": 5.6
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-surat-textile-cluster-surat-7chamber",
+  "sector": "surat textile",
+  "cluster": "surat-textile-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "process machine",
+    "type": "process_machine",
+    "nameplate_kw": null,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": 8400.0
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "existing_connected_load_hp",
+    "value": 230.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_connected_load_kw",
+    "value": 173.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_actual_load_kw",
+    "value": 140.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours_per_day",
+    "value": 24.0,
+    "unit": "hours/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days_per_year",
+    "value": 350.0,
+    "unit": "days/yr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_tariff",
+    "value": 5.6,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "baseline_specific_power_consumption",
+    "value": 35.0,
+    "unit": "kWh per 1000 meter",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "gupta_power_consumption",
+    "value": 3900.0,
+    "unit": "kWh/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "jay_mata_power_consumption",
+    "value": 3750.0,
+    "unit": "kWh/day",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "installed_capacity",
+    "value": 100000.0,
+    "unit": "meters/day",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.6,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-surat-textile-cluster-surat-7chamber",
+  "measures": [
+   {
+    "title": "Replace process machine drive motor with higher-efficiency motor",
+    "technology": "efficient_motor",
+    "calculator_name": "motor_input_power",
+    "description": "Replace the existing process machine motor (measured input 140 kW, 8,400 h/yr) with a high-efficiency motor. Efficiency moves from 70% to 86.4%, taken from the Morbi motor precedent, so the same shaft output draws about 113.4 kW. Saving is 26.6 kW over 8,400 h. Investment, motor rating and the unit's actual motor efficiency still need confirmation.",
+    "annual_savings_value": 1250044.4444444445,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": 158.48777777777778,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-morbi-cermaic-cluster-mrv-crm3",
+      "text": "Energy conservation in polishing section: replacement of existing polishing machine motors with energy efficient motors (Morbi ceramic cluster)\nCluster: morbi-cermaic-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 20.37 lakh, energy saved 502.9 MWh/year, investment Rs 25.79 lakh, payback 1.26 years.\nInputs: existing electricity kwh 2.10881e+06 kWh/year; existing electricity range 2.10881e+06 kWh/year; proposed electricity kwh 1.6059e+06 kWh/year; electricity saving kwh 502908 kWh/year; installed connected load kw 971.12 kW; existing motor efficiency pct 70 %; proposed motor efficiency pct 86.4 %; cost of electricity 4.05 rs/kWh",
+      "source_id": "dpr-morbi-cermaic-cluster-mrv-crm3",
+      "source_type": "dpr",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03083,
+      "calculator_name": "efficient_motor",
+      "source_document": "Morbi_Cermaic_Cluster/MRV_CRM3.pdf",
+      "source_pages": [
+       10,
+       19,
+       25,
+       26,
+       32,
+       33,
+       35
+      ]
+     },
+     {
+      "chunk_id": "dpr-jodhpur-lime-kiln-cluster-05-en-cost-reduction-with-energy-efficient-motor-75hp-jodhpur-cluster",
+      "text": "Replacement of old 7.5 HP elevator motor with energy efficient motor\nCluster: jodhpur-lime-kiln-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 19,000, energy saved n/a, investment Rs 48,000, payback 2.50 years.\nInputs: rated power existing 7.5 kW; rated power proposed 5 kW; efficiency existing 85 %; efficiency proposed 94 %; running hours 16 Hrs/day; power saving 1 kW; monetary saving 19000 Rs/yr; actual power consumption 2.5 KW",
+      "source_id": "dpr-jodhpur-lime-kiln-cluster-05-en-cost-reduction-with-energy-efficient-motor-75hp-jodhpur-cluster",
+      "source_type": "dpr",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03202,
+      "calculator_name": "efficient_motor",
+      "source_document": "Jodhpur_lime_kiln_cluster/05_En_cost_reduction_with_energy_efficient_motor_75hp_Jodhpur_cluster.pdf",
+      "source_pages": [
+       22,
+       26,
+       27,
+       28,
+       30,
+       31,
+       32
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "motor_input_power",
+     "inputs": {
+      "measured_input_kw": 140.0,
+      "baseline_efficiency_pct": 70.0,
+      "target_efficiency_pct": 86.4,
+      "operating_hours_per_year": 8400.0,
+      "energy_rate_per_kwh": 5.6
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 223222.22222222225,
+      "annual_cost_savings": 1250044.4444444445
+     },
+     "trace": [
+      "new input = 140.0 kW x 70.0 / 86.4 = 113.42592592592592 kW (same shaft output)",
+      "saved = 26.574074074074076 kW x 8400.0 h = 223222.22222222225 kWh/yr",
+      "annual_cost_savings = 223222.22222222225 kWh x 5.6 = 1250044.4444444445"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "measured_input_kw": "unit:spot_readings[2].value",
+     "baseline_efficiency_pct": "case:dpr-morbi-cermaic-cluster-mrv-crm3",
+     "target_efficiency_pct": "case:dpr-morbi-cermaic-cluster-mrv-crm3",
+     "operating_hours_per_year": "unit:equipment[0].operating_hours_per_year",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Actual existing motor nameplate efficiency (70% borrowed from Morbi precedent)",
+     "Proposed motor efficiency (86.4% borrowed from Morbi precedent)",
+     "Motor installed cost for this rating (no investment given; finance not run)",
+     "Measured load factor and confirmed 140 kW input (taken from spot reading)"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Variable frequency drive on the process machine drive",
+    "technology": "vfd",
+    "calculator_name": null,
+    "description": "Fit a VFD to the process machine drive so motor speed follows the required line speed or flow, not running at full speed. Precedents show VFD fan and pump savings in Surat and Pali textile units. A centrifugal flow-target percentage is needed before quantifying, so the saving cannot be calculated from this unit's data.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-vfd-idfan",
+      "text": "Variable Frequency Drives for FD & ID Fans (Solapur Textile Cluster)\nCluster: solapur-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 20,000, energy saved 8250 kWh/yr, investment Rs 32,000, payback 1.90 years.\nInputs: present id fan consumption 33000 kWh/annum; operating hours 12 hours/day; operating days 300 days/annum; vfd power saving pct 25 %; electricity tariff 2.42 rs/kWh; flow utilization pct 50 %; motor rating kw 2.2 kW; motor rating hp 3 HP",
+      "source_id": "dpr-solapur-textile-cluster-vfd-idfan",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03903,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Solapur_Textile_Cluster/VFD_IDfan.pdf",
+      "source_pages": [
+       10,
+       12,
+       16,
+       21,
+       22,
+       23,
+       25,
+       26,
+       28,
+       33
+      ]
+     },
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pal-txt2",
+      "text": "Blower Speed Optimization in Stenters (VFD on stenter fans)\nCluster: pali-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 3.31 lakh, energy saved 72000 kWh/yr, investment Rs 2.60 lakh, payback 0.83 years.\nInputs: fan power high speed 4.2 kW; fan power slow speed 1.7 kW; fans slowed 4 fans; total operating hours per day 24 days; working days 300 days; electricity tariff 4.6 rs/kWh; fan motor rating 7.5 HP; fans per stenter 10 fans",
+      "source_id": "dpr-pali-textile-cluster-pal-txt2",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03721,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Pali_Textile_Cluster/PAL_TXT2.pdf",
+      "source_pages": [
+       11,
+       22,
+       37,
+       38,
+       44,
+       49
+      ]
+     },
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pali-vfd-jet",
+      "text": "Installation of VFD in Jet Dyeing Machine Pumps\nCluster: pali-textile-cluster. Family: vfd (calculator pump_fan_affinity). Energy source: electricity.\nAnnual savings Rs 1.27 lakh, energy saved 27600 kWh/yr, investment Rs 1.05 lakh, payback 0.83 years.\nInputs: pump motor hp 10 HP; design head m 40 M; dyeing cycle hours 3 hours; pressure required minutes 55 min; pressure before kg cm2 3.5 kg/cm2; pressure after kg cm2 1.5 kg/cm2; power before kw 8 kW; power after kw 2.25 kW",
+      "source_id": "dpr-pali-textile-cluster-pali-vfd-jet",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "vfd",
+      "score": 0.03664,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Pali_Textile_Cluster/pali_VFD_jet.pdf",
+      "source_pages": [
+       11,
+       22,
+       23,
+       26,
+       29,
+       33,
+       34,
+       42,
+       47,
+       51
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Required flow or speed profile over the 24-hour cycle (% of full speed)",
+     "Whether the drive is a centrifugal pump or fan or a constant-torque process drive",
+     "Measured kW at reduced speed",
+     "VFD quotation (investment)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Process fabric temperature and humidity control on the machine",
+    "technology": "monitoring_control",
+    "calculator_name": null,
+    "description": "Install fabric temperature and exhaust-humidity control so the process only heats to the set point. Pali stenter precedents report about 5% electricity saving and an extra fuel benefit. The precedent's 5% is for stenters, not this unit's process machine, so the saving is not quantified here. The same percentage would be about 58,800 kWh/yr on 1.18 GWh/yr of machine consumption, but that is indicative only.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pal-txt8",
+      "text": "Installation of Fabric Temperature Control System in Stenters (Pali Textile Cluster)\nCluster: pali-textile-cluster. Family: monitoring_control (calculator percentage_saving). Energy source: electricity and residual pet coke (RPC) as thermal fuel.\nAnnual savings Rs 2.13 lakh, energy saved 18150 kWh/yr, investment Rs 2.20 lakh, payback 1.00 years.\nInputs: present speed 60 mtr/min; proposed speed 63 mtr/min; operating hours 22 hours/day; operating days 300 days/year; electricity load 55 kW; daily electricity consumption 1210 kWh; heat energy 300000 kCal/hr; thermal efficiency 70 %",
+      "source_id": "dpr-pali-textile-cluster-pal-txt8",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "monitoring_control",
+      "score": 0.03244,
+      "calculator_name": "percentage_saving",
+      "source_document": "Pali_Textile_Cluster/PAL_TXT8.pdf",
+      "source_pages": [
+       11,
+       39,
+       40,
+       44,
+       49
+      ]
+     },
+     {
+      "chunk_id": "dpr-pali-textile-cluster-pal-txt7",
+      "text": "Installation of Exhaust Humidity Measurement and Control System in Stenters (Pali Textile Cluster)\nCluster: pali-textile-cluster. Family: monitoring_control (calculator percentage_saving). Energy source: electricity and residual pet coke (RPC).\nAnnual savings Rs 1.83 lakh, energy saved 15120 kWh, investment Rs 3.65 lakh, payback 2.00 years.\nInputs: operating hours per day 24 hours; operating days 300 days; stenter speed 70 mtr/min; daily processing 100800 mtr; production increase pct 5 %; energy saving considered pct 5 %; electricity load 55 kW; daily electricity 1320 kWh",
+      "source_id": "dpr-pali-textile-cluster-pal-txt7",
+      "source_type": "dpr",
+      "cluster": "pali-textile-cluster",
+      "technology": "monitoring_control",
+      "score": 0.03609,
+      "calculator_name": "percentage_saving",
+      "source_document": "Pali_Textile_Cluster/PAL_TXT7.pdf",
+      "source_pages": [
+       11,
+       22,
+       39,
+       40,
+       44,
+       49
+      ]
+     },
+     {
+      "chunk_id": "manual-pali-textile-cluster-26-stenter-fabric-temperature-control",
+      "text": "Stenter fabric temperature control\nCluster manual: pali-textile-cluster. Family: monitoring_control (calculator percentage_saving). Existing: Chamber temperature control with overheating of fabric. Proposed: Fabric temperature and dwell time control instrumentation.\nFigures are for one unit: annual savings Rs 2.11 lakh, investment Rs 4.00 lakh, payback 1.92 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-26-stenter-fabric-temperature-control",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "monitoring_control",
+      "score": 0.03657,
+      "calculator_name": "percentage_saving",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       133,
+       165
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Confirm machine type (stenter, dyeing, or other)",
+     "Heat input (kCal/hr or kg/hr of fuel) and thermal efficiency",
+     "Measured electrical kW and operating hours per day",
+     "Trial or supplier evidence for the saving percentage on this machine"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Heat recovery from process exhaust to preheat process water or air",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Recover heat from the hot exhaust of the process machine and use it to preheat process water or combustion air, which reduces the thermal fuel drawn by the process. Surat and Pali precedents show this on stenter and dyeing exhaust. It needs exhaust flow and temperature data before it can be quantified.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-20-stenter-installation-of-vacuum-suction-s",
+      "text": "Stenter installation of vacuum suction slit\nCluster manual: pali-textile-cluster. Family: process_equipment (calculator specific_energy_reduction). Existing: Stenter drying with thermal evaporation only. Proposed: Vacuum suction slit before stenter entry.\nFigures are for one unit: annual savings Rs 4.57 lakh, investment Rs 2.00 lakh, payback 0.43 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-20-stenter-installation-of-vacuum-suction-s",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "process_equipment",
+      "score": 0.03526,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       123,
+       164
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-dpr-chulha-b",
+      "text": "Energy Efficient Chulha replacing conventional open-fired chulha for hot water generation in Solapur textile cluster units\nCluster: solapur-textile-cluster. Family: process_equipment (calculator specific_energy_reduction). Energy source: wood.\nAnnual savings Rs 45,000, energy saved 18 tonne/year, investment Rs 53,000, payback 1.18 years.\nInputs: baseline wood consumption 36 tonne/annum; proposed wood consumption 18 tonne/annum; operating hours per day 8 hours/day; operating days per year 240 days/annum; wood cost per kg 2.5 `/kg; existing thermal efficiency 6.25 %age; proposed thermal efficiency 25 %age; calorific value wood 3200 kCal/kg",
+      "source_id": "dpr-solapur-textile-cluster-dpr-chulha-b",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "process_equipment",
+      "score": 0.03526,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Solapur_Textile_Cluster/dpr_chulha_b.pdf",
+      "source_pages": [
+       10,
+       16,
+       20,
+       21,
+       23,
+       25,
+       28,
+       32
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Exhaust mass flow (kg/hr) and exhaust temperature",
+     "Process water or air flow and inlet temperature",
+     "Fuel type, calorific value and heater efficiency",
+     "Annual operating hours of the process (8,400 h stated)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Replace process machine with a higher-output, lower-specific-energy model",
+    "technology": "process_equipment",
+    "calculator_name": null,
+    "description": "Replace the existing machine with a newer, more efficient machine that makes the same metres per day with less energy per metre. The unit's baseline is 35 kWh per 1,000 m on 100,000 m/day installed capacity. Precedents show loom and process replacements with lower kWh per output. The proposed kWh per 1,000 m is not known, so no saving is calculated here.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-slp-txt1",
+      "text": "Replacement of conventional power looms with rapier/auto looms (4 Nos.) in Solapur textile cluster\nCluster: solapur-textile-cluster. Family: process_equipment (calculator specific_energy_reduction). Energy source: electricity.\nAnnual savings Rs 12.83 lakh, energy saved 18720 kWh/yr, investment Rs 27.68 lakh, payback 2.15 years.\nInputs: conv power per loom kwh day 8.4 kWh/day; conv total power kwh day 33.6 kWh/day; auto power kwh day 18 kWh/day; power loom consumption quoted 33.6 kWh; power loom motor hp 1 HP; rapier driving motor kw 1.5 kW; conv production kg day 48 kg/day; auto production kg day 50 kg/day",
+      "source_id": "dpr-solapur-textile-cluster-slp-txt1",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "process_equipment",
+      "score": 0.0381,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Solapur_Textile_Cluster/SLP_TXT1.pdf",
+      "source_pages": [
+       7,
+       9,
+       15,
+       18,
+       20,
+       22,
+       23,
+       26,
+       28,
+       31,
+       40,
+       43
+      ]
+     },
+     {
+      "chunk_id": "dpr-solapur-textile-cluster-slp-txt2",
+      "text": "Replacement of power looms with auto/rapier looms (8 Nos.), Solapur textile cluster\nCluster: solapur-textile-cluster. Family: process_equipment (calculator specific_energy_reduction). Energy source: electricity.\nAnnual savings Rs 25.66 lakh, energy saved 4680 kWh/year, investment Rs 49.81 lakh, payback 1.94 years.\nInputs: looms proposed 8 nos; power looms replaced 32 nos; baseline power per loom 33.6 kWh; motor rating 1 HP; conventional loom kwh per day 8.4 kWh/day; auto loom kwh per day 18 kWh/day; conventional looms per set 4 nos; operating hours per day 12 hours/day",
+      "source_id": "dpr-solapur-textile-cluster-slp-txt2",
+      "source_type": "dpr",
+      "cluster": "solapur-textile-cluster",
+      "technology": "process_equipment",
+      "score": 0.03229,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Solapur_Textile_Cluster/SLP_TXT2.pdf",
+      "source_pages": [
+       10,
+       16,
+       19,
+       21,
+       24,
+       25,
+       27,
+       29,
+       32,
+       41
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Vendor proposed specific energy (kWh per 1,000 m or per kg)",
+     "Actual annual output (metres or kg per year)",
+     "Investment quotation for the new machine",
+     "Baseline machine make and age"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data conflicts to resolve before the report is final. (1) Measured 140 kW x 24 h = 3,360 kWh/day, but the two spot readings give 3,900 kWh/day (Gupta) and 3,750 kWh/day (Jay Mata). (2) Baseline specific power is 35 kWh per 1,000 m, but 3,900 kWh/day over 100,000 m/day gives 39 kWh per 1,000 m and 3,750 gives 37.5. (3) No energy bills were supplied, so the tariff of Rs 5.6/kWh is the only price input. (4) The 140 kW measured load is used as the basis for motor and CO2 figures, and the actual load should be confirmed against meter data.",
+   "Correction to the fabric temperature and humidity control indicative measure: its description contains a figure for an illustrative electricity saving. That figure is not a report result and must be disregarded. The measure stays indicative until the data listed in it are obtained and a calculator run is recorded. [dpr-pali-textile-cluster-pal-txt8]"
+  ]
+ },
+ "seconds": 79.37924604211003,
+ "cost_usd": 0.013403185
+}

@@ -1,0 +1,827 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-ganjam-rice-mill-cluster-01-energy-efficient-motor30hp-ganjam-rice-mill",
+  "cluster": "ganjam-rice-mill-cluster",
+  "technology": "efficient_motor",
+  "calculator_name": "efficient_motor",
+  "baseline_fields": {
+   "existing_rated_hp": 30.0,
+   "existing_rated_kw": 22.0,
+   "existing_rated_amps": 40.0,
+   "existing_rpm": 1440.0,
+   "existing_power_kw": 14.6,
+   "existing_efficiency": 81.1,
+   "existing_motor_age": 25.0,
+   "ambica_annual_consumption": 45.0,
+   "specific_energy_consumption": 15.0
+  },
+  "formula": "kw_saving = existing_power_kw - proposed_power_kw\nannual_energy_savings = kw_saving * operating_hours * operating_days\nannual_savings = annual_energy_savings * electricity_tariff / 100000",
+  "annual_savings_value": 22000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 56000.0,
+  "payback_years": 2.55,
+  "irr": 0.2222,
+  "npv": 24000.0,
+  "co2_savings_tonnes_per_year": 4.0,
+  "source_document": "Ganjam_rice_mill_cluster/01_Energy_efficient_motor30hp_Ganjam_Rice_mill.pdf",
+  "source_page": 11,
+  "measure_title": "Energy Efficient Motor (30 HP) replacing old rewound common-shaft drive motor",
+  "energy_source": "electricity",
+  "roi": 0.2496,
+  "dscr": 1.59,
+  "annual_energy_savings_value": 5273.0,
+  "annual_energy_savings_unit": "kWh/annum",
+  "inputs": [
+   {
+    "name": "existing_rated_hp",
+    "value": 30.0,
+    "unit": "HP",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Rated HP/kW | 30/22",
+    "value_max": null
+   },
+   {
+    "name": "existing_rated_kw",
+    "value": 22.0,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Rated HP/kW | 30/22",
+    "value_max": null
+   },
+   {
+    "name": "existing_rated_amps",
+    "value": 40.0,
+    "unit": "A",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Rated Amps | 40",
+    "value_max": null
+   },
+   {
+    "name": "existing_rpm",
+    "value": 1440.0,
+    "unit": "rpm",
+    "role": "baseline",
+    "page": 17,
+    "quote": "RPM | 1440",
+    "value_max": null
+   },
+   {
+    "name": "existing_power_kw",
+    "value": 14.6,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Measured Power Consumption (kW) | 14.6",
+    "value_max": null
+   },
+   {
+    "name": "existing_efficiency",
+    "value": 81.1,
+    "unit": "%",
+    "role": "baseline",
+    "page": 29,
+    "quote": "Efficiency of existing motor | %age | 81.1",
+    "value_max": null
+   },
+   {
+    "name": "existing_motor_age",
+    "value": 25.0,
+    "unit": "years",
+    "role": "baseline",
+    "page": 27,
+    "quote": "M/s Ambica Rice Mill | 25 years",
+    "value_max": null
+   },
+   {
+    "name": "ambica_annual_consumption",
+    "value": 45.0,
+    "unit": "MWh/annum",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Electricity Consumption | MWh/annum | 45",
+    "value_max": null
+   },
+   {
+    "name": "specific_energy_consumption",
+    "value": 15.0,
+    "unit": "kWh/ton",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Electricity | kWh/ton | 15",
+    "value_max": null
+   },
+   {
+    "name": "production_rice",
+    "value": 3000.0,
+    "unit": "tonne/annum",
+    "role": "operating",
+    "page": 16,
+    "quote": "Production (Rice) | tonne/annum | 3000",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours",
+    "value": 10.0,
+    "unit": "hrs",
+    "role": "operating",
+    "page": 29,
+    "quote": "Total operating hours | hrs | 10",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 300.0,
+    "unit": "Days/year",
+    "role": "operating",
+    "page": 29,
+    "quote": "Total operating days | Days/year | 300",
+    "value_max": null
+   },
+   {
+    "name": "proposed_efficiency",
+    "value": 92.2,
+    "unit": "%",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Efficiency of proposed motor | %age | 92.2",
+    "value_max": null
+   },
+   {
+    "name": "proposed_power_kw",
+    "value": 12.84,
+    "unit": "kWh",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Power consumption in new energy efficient motor | kWh | 12.84",
+    "value_max": null
+   },
+   {
+    "name": "proposed_rated_hp",
+    "value": 30.0,
+    "unit": "HP",
+    "role": "proposed",
+    "page": 21,
+    "quote": "Rated Hp | 30",
+    "value_max": null
+   },
+   {
+    "name": "proposed_rated_amps",
+    "value": 37.5,
+    "unit": "A",
+    "role": "proposed",
+    "page": 21,
+    "quote": "Rated Amps | 37.5",
+    "value_max": null
+   },
+   {
+    "name": "proposed_speed",
+    "value": 2945.0,
+    "unit": "rpm",
+    "role": "proposed",
+    "page": 21,
+    "quote": "Speed | 2945 rpm",
+    "value_max": null
+   },
+   {
+    "name": "proposed_power_factor",
+    "value": 0.89,
+    "unit": "ratio",
+    "role": "proposed",
+    "page": 21,
+    "quote": "Power Factor | 0.89",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff",
+    "value": 4.2,
+    "unit": "Rs/kWh",
+    "role": "price",
+    "page": 29,
+    "quote": "Cost of electricity | ` /kWh | 4.2",
+    "value_max": null
+   },
+   {
+    "name": "motor",
+    "value": 0.51,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Motor | ` in lakh | 0.51",
+    "value_max": null
+   },
+   {
+    "name": "panel_switch_cabling_elec_modifications",
+    "value": 0.05,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Panel, switch & cabling, Elec. modifications etc | ` in lakh | 0.05",
+    "value_max": null
+   },
+   {
+    "name": "total_investment",
+    "value": 0.56,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 25,
+    "quote": "Total Investment | ` in lakh | 0.56",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "Interest Rate | %age | 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 31,
+    "quote": "Loan Tenure | Years | 5",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 31,
+    "quote": "Moratorium Period | Months | 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "O & M Costs | % on Plant & Equip | 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "Annual Escalation | %age | 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "St. line Depn. | %age | 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "IT Depreciation | %age | 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "Income Tax | %age | 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "The Net present value of the investment at 10.0% interest rate works out to be ` 0.24 lakh.",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 25,
+    "quote": "the net cash accruals ... increases to ` 0.59 lakh at the end of eighth year",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "kw_saving",
+    "expression": "existing_power_kw - proposed_power_kw",
+    "stated_result": 1.76,
+    "unit": "kWh",
+    "page": 29
+   },
+   {
+    "output": "annual_energy_savings",
+    "expression": "kw_saving * operating_hours * operating_days",
+    "stated_result": 5273.0,
+    "unit": "kWh/annum",
+    "page": 29
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_energy_savings * electricity_tariff / 100000",
+    "stated_result": 0.22,
+    "unit": "lakh",
+    "page": 29
+   }
+  ],
+  "flags": [
+   "note: conflict process_down_time: 1.0 not on page 22"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 43800.0,
+   "s1_annual_after": 38520.0,
+   "s1_price_per_unit": 4.2
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-ganjam-rice-mill-cluster-01-energy-efficient-motor30hp-ganjam-rice-mill",
+  "sector": "ganjam rice mill",
+  "cluster": "ganjam-rice-mill-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "motor, 22 kW",
+    "type": "motor",
+    "nameplate_kw": 22.0,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": null
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "existing_rated_hp",
+    "value": 30.0,
+    "unit": "HP",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_rated_kw",
+    "value": 22.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_rated_amps",
+    "value": 40.0,
+    "unit": "A",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_rpm",
+    "value": 1440.0,
+    "unit": "rpm",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_power_kw",
+    "value": 14.6,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_efficiency",
+    "value": 81.1,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "existing_motor_age",
+    "value": 25.0,
+    "unit": "years",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "ambica_annual_consumption",
+    "value": 45.0,
+    "unit": "MWh/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "specific_energy_consumption",
+    "value": 15.0,
+    "unit": "kWh/ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "production_rice",
+    "value": 3000.0,
+    "unit": "tonne/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours",
+    "value": 10.0,
+    "unit": "hrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 300.0,
+    "unit": "Days/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_tariff",
+    "value": 4.2,
+    "unit": "Rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 4.2,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-ganjam-rice-mill-cluster-01-energy-efficient-motor30hp-ganjam-rice-mill",
+  "measures": [
+   {
+    "title": "Replace existing motor with EFF1/high-efficiency motor (22 kW, 30 HP)",
+    "technology": "efficient_motor",
+    "calculator_name": "motor_input_power",
+    "description": "Replace the 25-year-old standard motor (nameplate 22 kW / 30 HP, 1440 rpm, 81.1% efficient) with a high-efficiency motor at 92.8%. Measured input 14.6 kW, 10 h/day x 300 days = 3000 h/yr, tariff Rs 4.2/kWh. Same shaft output draws 12.76 kW, saving about 5,522 kWh/yr. Investment of Rs 64,000 is borrowed from a comparable 30 HP Alwar expeller motor case and must be confirmed with a vendor quote. Right-sizing is worth checking: the motor runs at about 66% of nameplate kW.",
+    "annual_savings_value": 23193.23275862068,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 64000.0,
+    "payback_years": 2.7594255904758196,
+    "irr": 0.3240217352525143,
+    "co2_savings_tonnes_per_year": 3.9207607758620675,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-alwar-oil-mills-cluster-energy-efficient-motor-for-expeller-30-hp-alwar-om-cluster",
+      "text": "Energy Efficient Motor for Expeller (30 HP), Alwar Oil Mill Cluster\nCluster: alwar-oil-mills-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 30,000, energy saved 6259 kWh/annum, investment Rs 64,000, payback 2.13 years.\nInputs: rated hp 30 HP; existing power kw 22 kW; existing efficiency pct 84 % age; proposed efficiency pct 92.8 % age; proposed power factor 0.85 % age; existing rated amps 38 Amps; proposed rated amps 38.8 Amps; operating hours 10 hrs",
+      "source_id": "dpr-alwar-oil-mills-cluster-energy-efficient-motor-for-expeller-30-hp-alwar-om-cluster",
+      "source_type": "dpr",
+      "cluster": "alwar-oil-mills-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03634,
+      "calculator_name": "efficient_motor",
+      "source_document": "Alwar_oil_mills_cluster/Energy_efficient_motor_for_expeller_30_HP_Alwar_OM_cluster.pdf",
+      "source_pages": [
+       11,
+       17,
+       20,
+       25,
+       26,
+       28,
+       29
+      ]
+     },
+     {
+      "chunk_id": "manual-warangal-rice-mills-cluster-17-energy-efficient-motor-eff1-for-cone-18-",
+      "text": "Energy efficient motor (EFF1) for cone (18.5 kW)\nCluster manual: warangal-rice-mills-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Rewound / under-loaded standard motor, 18.5 kW cone motor. Proposed: EFF1 energy efficient motor 18.5 kW.\nFigures are for one unit: annual savings Rs 17,272, investment Rs 42,000, payback 2.00 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg",
+      "source_id": "manual-warangal-rice-mills-cluster-17-energy-efficient-motor-eff1-for-cone-18-",
+      "source_type": "manual",
+      "cluster": "warangal-rice-mills-cluster",
+      "technology": "efficient_motor",
+      "score": 0.0381,
+      "calculator_name": "efficient_motor",
+      "source_document": "Warangal_rice_mills_cluster/Warangal_Rice.pdf",
+      "source_pages": [
+       69,
+       70,
+       73
+      ]
+     },
+     {
+      "chunk_id": "manual-warangal-rice-mills-cluster-16-energy-efficient-motor-eff1-for-whitener",
+      "text": "Energy efficient motor (EFF1) for whitener (45 kW)\nCluster manual: warangal-rice-mills-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Rewound / under-loaded standard motor, 45 kW whitener motor. Proposed: EFF1 energy efficient motor 45 kW.\nFigures are for one unit: annual savings Rs 22,169, investment Rs 1.00 lakh, payback 5.00 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg",
+      "source_id": "manual-warangal-rice-mills-cluster-16-energy-efficient-motor-eff1-for-whitener",
+      "source_type": "manual",
+      "cluster": "warangal-rice-mills-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03872,
+      "calculator_name": "efficient_motor",
+      "source_document": "Warangal_rice_mills_cluster/Warangal_Rice.pdf",
+      "source_pages": [
+       69,
+       70,
+       73
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "motor_input_power",
+     "inputs": {
+      "measured_input_kw": 14.6,
+      "baseline_efficiency_pct": 81.1,
+      "target_efficiency_pct": 92.8,
+      "operating_hours_per_year": 3000.0,
+      "energy_rate_per_kwh": 4.2
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 5522.198275862067,
+      "annual_cost_savings": 23193.23275862068
+     },
+     "trace": [
+      "new input = 14.6 kW x 81.1 / 92.8 = 12.75926724137931 kW (same shaft output)",
+      "saved = 1.840732758620689 kW x 3000.0 h = 5522.198275862067 kWh/yr",
+      "annual_cost_savings = 5522.198275862067 kWh x 4.2 = 23193.23275862068"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 64000.0,
+      "annual_savings": 23193.23275862068,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 59734.18505801968,
+      "payback_years": 2.7594255904758196,
+      "irr": 0.3240217352525143
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 64000.0 currency; annual_savings = 23193.23275862068 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 123734.18505801968 - 64000.0 = 59734.18505801968 currency",
+      "payback_years = investment / annual_savings = 64000.0 / 23193.23275862068 = 2.7594255904758196 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.3240217352525143 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "measured_input_kw": "unit:spot_readings[4].value",
+     "baseline_efficiency_pct": "unit:spot_readings[5].value",
+     "target_efficiency_pct": "case:dpr-alwar-oil-mills-cluster-energy-efficient-motor-for-expeller-30-hp-alwar-om-cluster",
+     "operating_hours_per_year": "derived:{unit:spot_readings[10].value} * {unit:spot_readings[11].value}",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Investment cost for the 22 kW EFF1 motor (Rs 64,000 borrowed from Alwar 30 HP expeller case)",
+     "Target efficiency 92.8% borrowed from Alwar case; confirm with vendor nameplate",
+     "Motor load factor and power factor on site (not needed by motor_input_power, but needed to confirm right-sizing)",
+     "Electricity bills to confirm the Rs 4.2/kWh tariff and any demand charges"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Rice-mill process upgrade: mechanized paddy soaking/cooking and elevators",
+    "technology": "process_equipment",
+    "calculator_name": null,
+    "description": "Precedents from rice-mill clusters show that mechanized soaking and cooking units and lighter elevator buckets cut handling power and labour. The unit's specific energy is 15 kWh/tonne over 3000 t/yr (about 45 MWh/yr). A proposed machine energy per tonne would let specific_energy_reduction quantify it.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-vellore-rice-mills-cluster-08-mechanized-soaking-and-cooking-unit",
+      "text": "Mechanized soaking and cooking unit\nCluster manual: vellore-rice-mills-cluster. Family: process_equipment (calculator specific_energy_reduction). Existing: Manual handling of paddy during soaking and cooking, about 20 workers. Proposed: Mechanized soaking and cooking unit with elevators and SS tanks.\nFigures are cluster-wide or unstated: annual savings Rs 11.63 lakh, investment Rs 20.00 lakh, payback 1.80 years.\nInputs: number of units 340 units; units below 15 tpd 125 units; units above 15 tpd 215 units; energy cost share of processing cost 4 %; typical unit paddy processing 4950 tons; wood price 2500 rs; gn husk price 3500 rs; rice husk price 2500 rs",
+      "source_id": "manual-vellore-rice-mills-cluster-08-mechanized-soaking-and-cooking-unit",
+      "source_type": "manual",
+      "cluster": "vellore-rice-mills-cluster",
+      "technology": "process_equipment",
+      "score": 0.03934,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Vellore_rice_mills_cluster/Vellore_Rice_Millling.pdf",
+      "source_pages": [
+       42,
+       43,
+       44,
+       47,
+       68,
+       69,
+       70
+      ]
+     },
+     {
+      "chunk_id": "manual-vellore-rice-mills-cluster-04-plastic-buckets-for-elevators",
+      "text": "Plastic buckets for elevators\nCluster manual: vellore-rice-mills-cluster. Family: process_equipment (calculator specific_energy_reduction). Existing: Iron / MS elevator buckets (heavy). Proposed: Plastic buckets for elevators.\nFigures are cluster-wide or unstated: annual savings Rs 42.00 lakh, investment Rs 47.00 lakh, payback 1.10 years.\nInputs: number of units 340 units; units below 15 tpd 125 units; units above 15 tpd 215 units; energy cost share of processing cost 4 %; typical unit paddy processing 4950 tons; wood price 2500 rs; gn husk price 3500 rs; rice husk price 2500 rs",
+      "source_id": "manual-vellore-rice-mills-cluster-04-plastic-buckets-for-elevators",
+      "source_type": "manual",
+      "cluster": "vellore-rice-mills-cluster",
+      "technology": "process_equipment",
+      "score": 0.03602,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Vellore_rice_mills_cluster/Vellore_Rice_Millling.pdf",
+      "source_pages": [
+       36,
+       37,
+       44,
+       45,
+       47,
+       68,
+       69
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured kW of paddy elevators and soaking/cooking equipment",
+     "Proposed energy per tonne of the upgraded process (vendor data)",
+     "Investment quote for the mechanized unit",
+     "Annual paddy throughput in tonnes (confirm 3000 t/yr)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Right-size the drive motor to actual load",
+    "technology": "efficient_motor",
+    "calculator_name": null,
+    "description": "The 22 kW motor draws a measured 14.6 kW (about 66% of nameplate), so it is under-loaded. Warangal and Jamnagar precedents replaced under-loaded motors with a suitably rated energy-efficient motor, which saves more than an efficiency-only swap. Quantify once the measured load, the rated sizes available and the quotes are known.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-warangal-rice-mills-cluster-16-energy-efficient-motor-eff1-for-whitener",
+      "text": "Energy efficient motor (EFF1) for whitener (45 kW)\nCluster manual: warangal-rice-mills-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Rewound / under-loaded standard motor, 45 kW whitener motor. Proposed: EFF1 energy efficient motor 45 kW.\nFigures are for one unit: annual savings Rs 22,169, investment Rs 1.00 lakh, payback 5.00 years.\nInputs: units 110 units; annual production 600000 MT/yr; annual turnover 120 crore; electricity consumption 1.76469e+07 kWh/year; rice husk consumption 61800 MT/year; diesel consumption 35542 Liters/year; electricity tariff 3.3 rs/kWh; rice husk price 1.8 rs/kg",
+      "source_id": "manual-warangal-rice-mills-cluster-16-energy-efficient-motor-eff1-for-whitener",
+      "source_type": "manual",
+      "cluster": "warangal-rice-mills-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03872,
+      "calculator_name": "efficient_motor",
+      "source_document": "Warangal_rice_mills_cluster/Warangal_Rice.pdf",
+      "source_pages": [
+       69,
+       70,
+       73
+      ]
+     },
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+      "text": "Replacement of under loaded motors with suitable rating energy efficient motors in hydraulic press\nCluster manual: jamnagar-brass-cluster. Family: efficient_motor (calculator efficient_motor). Existing: Under loaded (40-60%) conventional motors on hydraulic press. Proposed: Energy efficient motor (Eff1) of suitable rating.\nFigures are for one unit: annual savings Rs 42,000, investment Rs 1.50 lakh, payback 3.57 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-10-replacement-of-under-loaded-motors-with-",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03202,
+      "calculator_name": "efficient_motor",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       59,
+       60,
+       68
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured load profile over a production day (kW, not just a spot reading)",
+     "Motor nameplate efficiency and power factor at the measured load",
+     "Rating options and vendor prices for a 15-18.5 kW EFF1 motor",
+     "Confirmation of the drive load (rice mill whitener or husker) and its peak demand"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Replace V-belts with flat or cogged/synthetic belts on the motor drive",
+    "technology": "transmission_drive",
+    "calculator_name": null,
+    "description": "Precedents in oil-mill and dairy clusters report a drive-power saving from replacing conventional V-belts with flat, cogged or synthetic energy-efficient belts. The unit's drive belt type and condition are not recorded. Quantify once the belt type and the drive's measured power are known.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-flat-belt-in-place-of-v-belt",
+      "text": "Energy cost reduction by replacing V-belts with flat belts on expeller motors in Alwar oil mill cluster\nCluster: alwar-oil-mills-cluster. Family: transmission_drive (calculator percentage_saving). Energy source: electricity.\nAnnual savings Rs 21,000, energy saved n/a, investment Rs 48,000, payback 2.20 years.\nInputs: expeller motor capacity 50 hp; power consumption 37 kW; voltage 405 V; power saving pct 4 %; power saving kw 1.5 kW; proposed power consumption 35.5 kW; running hours per day 10 hrs/day; operating days 300 days/yr",
+      "source_id": "dpr-alwar-oil-mills-cluster-energy-cost-reduction-with-flat-belt-in-place-of-v-belt",
+      "source_type": "dpr",
+      "cluster": "alwar-oil-mills-cluster",
+      "technology": "transmission_drive",
+      "score": 0.03813,
+      "calculator_name": "percentage_saving",
+      "source_document": "Alwar_oil_mills_cluster/Energy_cost_reduction_with_flat_belt_in_place_of_V_belt.pdf",
+      "source_pages": [
+       9,
+       10,
+       16,
+       22,
+       23,
+       25,
+       26
+      ]
+     },
+     {
+      "chunk_id": "manual-gujarat-dairy-cluster-04-replacing-conventional-v-belt-with-cogge",
+      "text": "Replacing conventional V-belt with cogged belt on chiller compressor drives\nCluster manual: gujarat-dairy-cluster. Family: transmission_drive (calculator percentage_saving). Existing: Conventional V-belt drives on chiller compressors. Proposed: Cogged belts on the same pulleys.\nFigures are for one unit: annual savings Rs 15,840, investment Rs 8,610, payback 0.54 years.\nInputs: number of units audited 22 units; annual electricity consumption 3.54468e+07 kWh/year; annual total energy consumption 391369 GJ/year; average specific energy consumption 15.7 kWh/Ton; electricity tariff lt 5.05 Rs./kWh; electricity tariff ht 5.65 Rs./kWh; wood price 2 Rs./kg; fo price 28 Rs./kg",
+      "source_id": "manual-gujarat-dairy-cluster-04-replacing-conventional-v-belt-with-cogge",
+      "source_type": "manual",
+      "cluster": "gujarat-dairy-cluster",
+      "technology": "transmission_drive",
+      "score": 0.03101,
+      "calculator_name": "percentage_saving",
+      "source_document": "Gujarat_dairy_cluster/Gujarat_Dairy.pdf",
+      "source_pages": [
+       48,
+       49,
+       89
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Belt type and condition of the motor drive (V-belt, number of belts, pulley alignment)",
+     "Measured kW before and after a belt change, or a vendor belt-loss figure",
+     "Investment quote for the belt set"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: energy_bills is empty, so the Rs 4.2/kWh tariff and the 3000 h/yr operating basis come from spot readings only. The stated 45 MWh/yr consumption agrees with 14.6 kW x 3000 h (43.8 MWh) and 15 kWh/t x 3000 t (45 MWh). The Rs 64,000 investment and the 92.8% target efficiency are borrowed from the Alwar 30 HP expeller DPR and must be confirmed. The payback and NPV in run2 use an 8-year life from the calculator's default, not the 10-year life requested.",
+   "Correction to the previous data-quality note: the finance run uses the standard project-life constant (8 years), not a 10-year life. The discount rate is the standard 10%. The payback and NPV figures therefore use the standard life and are not a separate assumption of this audit."
+  ]
+ },
+ "seconds": 51.93604245898314,
+ "cost_usd": 0.009441515
+}

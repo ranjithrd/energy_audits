@@ -1,0 +1,739 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-orissa-sponge-iron-cluster-raw-material-preheating-50-tpd-orissa",
+  "cluster": "orissa-sponge-iron-cluster",
+  "technology": "waste_heat_recovery",
+  "calculator_name": "waste_heat_recovery",
+  "baseline_fields": {
+   "kiln_capacity": 50.0,
+   "coal_consumption_existing_kiln": 90.0,
+   "flue_gas_flow": 12000.0,
+   "flue_gas_density": 1.31,
+   "flue_gas_temp_kiln_outlet": 900.0,
+   "flue_gas_temp_esp_inlet": 300.0,
+   "sp_heat_flue_gas": 0.3,
+   "coal_calorific_value": 3000.0
+  },
+  "formula": "actual_gas_flow = flue_gas_flow * flue_gas_density\nheat_available_flue_gas = actual_gas_flow * sp_heat_flue_gas * (flue_gas_temp_kiln_outlet - flue_gas_temp_esp_inlet)\nequivalent_coal_savings_kg_hr = heat_available_flue_gas / coal_calorific_value\ntotal_coal_savings_t_yr = equivalent_coal_savings_kg_hr * hours_per_day * days_per_year / 1000\ngross_monetary_savings_lakh = total_coal_savings_t_yr * coal_price / 100000\nelectricity_cost_lakh = electricity_consumption_preheat * days_per_year * power_tariff / 100000\nannual_savings = gross_monetary_savings_lakh - electricity_cost_lakh",
+  "annual_savings_value": 19200000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 16500000.0,
+  "payback_years": 0.9,
+  "irr": 0.9006,
+  "npv": 46524000.0,
+  "co2_savings_tonnes_per_year": null,
+  "source_document": "Orissa_sponge_iron_cluster/Raw_material_preheating_50_tpd_Orissa.pdf",
+  "source_page": 9,
+  "measure_title": "Raw Material Preheating - 50 TPD",
+  "energy_source": "coal",
+  "roi": 0.3138,
+  "dscr": 5.26,
+  "annual_energy_savings_value": 8251.0,
+  "annual_energy_savings_unit": "MT/Year",
+  "inputs": [
+   {
+    "name": "kiln_capacity",
+    "value": 50.0,
+    "unit": "TPD",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Installed Capacity of kiln TPD 50 50",
+    "value_max": null
+   },
+   {
+    "name": "coal_consumption_existing_kiln",
+    "value": 90.0,
+    "unit": "TPD",
+    "role": "baseline",
+    "page": 16,
+    "quote": "Coal Consumption TPD 90 90",
+    "value_max": null
+   },
+   {
+    "name": "flue_gas_flow",
+    "value": 12000.0,
+    "unit": "Nm3/Hr",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Total Flue Gas Generated in kiln Nm3/Hr 12000 12000",
+    "value_max": null
+   },
+   {
+    "name": "flue_gas_density",
+    "value": 1.31,
+    "unit": "kg/m3",
+    "role": "baseline",
+    "page": 27,
+    "quote": "Density of flue gas kg/m3 1.31 1.31",
+    "value_max": null
+   },
+   {
+    "name": "flue_gas_temp_kiln_outlet",
+    "value": 900.0,
+    "unit": "oC",
+    "role": "baseline",
+    "page": 27,
+    "quote": "Flue gas Temperature at kiln out let oC 900",
+    "value_max": null
+   },
+   {
+    "name": "flue_gas_temp_esp_inlet",
+    "value": 300.0,
+    "unit": "oC",
+    "role": "baseline",
+    "page": 27,
+    "quote": "Flue gas temperature at inlet to ESP oC 300",
+    "value_max": null
+   },
+   {
+    "name": "sp_heat_flue_gas",
+    "value": 0.3,
+    "unit": "kcal/kg C",
+    "role": "baseline",
+    "page": 27,
+    "quote": "Sp. heat of flue gas kcal/kg C 0.3",
+    "value_max": null
+   },
+   {
+    "name": "coal_calorific_value",
+    "value": 3000.0,
+    "unit": "kcal/kg",
+    "role": "baseline",
+    "page": 27,
+    "quote": "Coal Calorific Value kcal/kg 3000 3000",
+    "value_max": null
+   },
+   {
+    "name": "hours_per_day",
+    "value": 24.0,
+    "unit": "hrs/day",
+    "role": "operating",
+    "page": 27,
+    "quote": "No of hours operation hrs/day 24",
+    "value_max": null
+   },
+   {
+    "name": "days_per_year",
+    "value": 350.0,
+    "unit": "Days/year",
+    "role": "operating",
+    "page": 27,
+    "quote": "No of Days operation Days/year 350",
+    "value_max": null
+   },
+   {
+    "name": "electricity_consumption_preheat",
+    "value": 1200.0,
+    "unit": "kWh/Day",
+    "role": "proposed",
+    "page": 27,
+    "quote": "Electrical energy Consumption kWh/Day 1200",
+    "value_max": null
+   },
+   {
+    "name": "raw_material_temp_after_preheat",
+    "value": 800.0,
+    "unit": "C",
+    "role": "proposed",
+    "page": 19,
+    "quote": "Raw material temperature after pre heated C 800\u2014850",
+    "value_max": 850.0
+   },
+   {
+    "name": "power_tariff",
+    "value": 3.3,
+    "unit": "Rs per kWh",
+    "role": "price",
+    "page": 28,
+    "quote": "Here Rs.3.30 per kWh is taken for small capacity plants like 50TPD capacity",
+    "value_max": null
+   },
+   {
+    "name": "coal_price",
+    "value": 2500.0,
+    "unit": "Rs/ton",
+    "role": "price",
+    "page": 30,
+    "quote": "Coal Saving Cost Rs./ton 2500",
+    "value_max": null
+   },
+   {
+    "name": "capacity_utilisation_factor",
+    "value": 33.0,
+    "unit": "%",
+    "role": "operating",
+    "page": 30,
+    "quote": "Capacity Utilisation Factor % 33",
+    "value_max": null
+   },
+   {
+    "name": "shifts_per_day",
+    "value": 3.0,
+    "unit": "Shifts",
+    "role": "operating",
+    "page": 30,
+    "quote": "No of Shifts per day Shifts 3",
+    "value_max": null
+   },
+   {
+    "name": "Pre heating Kiln",
+    "value": 165.0,
+    "unit": "in lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Pre heating Kiln in lakh 165.00",
+    "value_max": null
+   },
+   {
+    "name": "Erection and Commissioning",
+    "value": 8.25,
+    "unit": "in lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Erection and Commissioning. in lakh 8.25",
+    "value_max": null
+   },
+   {
+    "name": "Cabling, civil works and Instrumentation",
+    "value": 8.25,
+    "unit": "In lakhs",
+    "role": "cost",
+    "page": 24,
+    "quote": "Cabling , civil works and Instrumentation In lakhs 8.25",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "The term loan is 75% of the total project, which is Rs.136.13 lakh.",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "The entrepreneur's contribution is 25% of total project cost, which works out at Rs. 45.38 lakh.",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 20,
+    "quote": "Interest Rate % 10 SIDBI Lending Rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.5,
+    "unit": "years",
+    "role": "financial",
+    "page": 30,
+    "quote": "Loan Tenure Years 5.5 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 20,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 5.0,
+    "unit": "% on Plant & Equip",
+    "role": "financial",
+    "page": 20,
+    "quote": "O & M Costs % on Plant & Equip 5 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 20,
+    "quote": "Annual Escalation % 5 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "St. line Depn. % 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "IT Depreciation % 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 30,
+    "quote": "Income Tax % 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The Net present value of the investment at 10.0% interest rate works out to be Rs.465.25 lakh.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "actual_gas_flow",
+    "expression": "flue_gas_flow * flue_gas_density",
+    "stated_result": 15742.0,
+    "unit": "kg/hr",
+    "page": 17
+   },
+   {
+    "output": "heat_available_flue_gas",
+    "expression": "actual_gas_flow * sp_heat_flue_gas * (flue_gas_temp_kiln_outlet - flue_gas_temp_esp_inlet)",
+    "stated_result": 2946828.0,
+    "unit": "kcal/hr",
+    "page": 17
+   },
+   {
+    "output": "equivalent_coal_savings_kg_hr",
+    "expression": "heat_available_flue_gas / coal_calorific_value",
+    "stated_result": 982.0,
+    "unit": "kg/hr",
+    "page": 17
+   },
+   {
+    "output": "total_coal_savings_t_yr",
+    "expression": "equivalent_coal_savings_kg_hr * hours_per_day * days_per_year / 1000",
+    "stated_result": 8251.0,
+    "unit": "Tons/year",
+    "page": 17
+   },
+   {
+    "output": "gross_monetary_savings_lakh",
+    "expression": "total_coal_savings_t_yr * coal_price / 100000",
+    "stated_result": 206.0,
+    "unit": "Rs.Lakhs/year",
+    "page": 17
+   },
+   {
+    "output": "electricity_cost_lakh",
+    "expression": "electricity_consumption_preheat * days_per_year * power_tariff / 100000",
+    "stated_result": 14.0,
+    "unit": "Rs.Lakhs/year",
+    "page": 17
+   },
+   {
+    "output": "annual_savings",
+    "expression": "gross_monetary_savings_lakh - electricity_cost_lakh",
+    "stated_result": 192.0,
+    "unit": "Rs.Lakhs/year",
+    "page": 17
+   }
+  ],
+  "flags": [
+   "note: conflict investment: 181.5 not on page 14",
+   "note: conflict investment: 182.0 not on page 15",
+   "note: conflict investment: 110.0 not on page 14",
+   "note: conflict annual_monetary_savings: 194.0 not on page 12",
+   "note: conflict annual_monetary_savings: 194.0 not on page 13",
+   "note: conflict annual_monetary_savings: 206.0 not on page 17",
+   "note: conflict coal_savings: 8194.0 not on page 12",
+   "note: conflict coal_savings: 8149.0 not on page 12",
+   "note: conflict payback_period: 0.9 not on page 15",
+   "note: conflict loan_tenure: 5.0 not on page 14",
+   "note: conflict loan_tenure: 5.5 not on page 20",
+   "note: conflict average_dscr: 1.22 not on page 15",
+   "note: conflict npv: 465.25 not on page 15",
+   "note: conflict cash_balance_year_5: 812.77 not on page 15",
+   "note: conflict cash_balance_year_5: 589.36 not on page 22",
+   "note: conflict flue_gas_temperature_kiln_outlet: 900.0 not on page 17",
+   "note: conflict flue_gas_temperature_kiln_outlet: 900.0 not on page 9",
+   "note: conflict flue_gas_temperature_kiln_outlet: 900.0 not on page 10",
+   "note: conflict raw_material_preheat_temperature: 800.0 not on page 10",
+   "note: conflict raw_material_preheat_temperature: 700.0 not on page 9",
+   "report: step heat_available_flue_gas: working gives 2.83356e+06, report prints 2946828.0",
+   "report: NPV from printed cash flows is 5.48738e+07, report states 4.6524e+07",
+   "report: IRR from cash flows is 101.3%, report states 90.06%",
+   "extract: no sensitivity rows extracted"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "recovered_heat",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "heat_recovered_kcal_per_hr": 2829600.0,
+   "operating_hours_per_year": 8400.0,
+   "fuel_type": "coal",
+   "fuel_calorific_value_kcal": 3000.0,
+   "heater_efficiency_pct": 100.0,
+   "fuel_cost_per_unit": 2.5,
+   "added_annual_cost": 1386000.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "ask",
+ "unit": {
+  "unit_name": "Unit from dpr-orissa-sponge-iron-cluster-raw-material-preheating-50-tpd-orissa",
+  "sector": "orissa sponge iron",
+  "cluster": "orissa-sponge-iron-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "kiln_capacity",
+    "value": 50.0,
+    "unit": "TPD",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "power_tariff",
+    "value": 3.3,
+    "unit": "Rs per kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coal_price",
+    "value": 2500.0,
+    "unit": "Rs/ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "capacity_utilisation_factor",
+    "value": 33.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 3.3,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [
+  {
+   "parameter": "flue_gas_density",
+   "value": 1.31,
+   "unit": "kg/m3",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "sp_heat_flue_gas",
+   "value": 0.3,
+   "unit": "kcal/kg C",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "shifts_per_day",
+   "value": 3.0,
+   "unit": "Shifts",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "questions": [
+  "Annual coal consumption of the kiln (tonnes/year) and coal calorific value (kcal/kg, as-fired)?",
+  "Operating hours per year of the kiln (or days of operation), given the 33% capacity utilisation factor?",
+  "Annual sponge iron output (tonnes/year) or specific coal consumption (kg coal per tonne of sponge iron)?",
+  "Kiln exhaust (flue gas) flow rate (kg/hr or Nm3/hr), temperature at kiln outlet / after existing preheater, and temperature after the proposed raw material preheater?",
+  "Annual electricity consumption (kWh/year) of the unit and the proposed WHR power generation or preheater electrical load, if any?",
+  "Proposed preheater or WHR system investment (Rs lakh) and its quoted efficiency or heat recovery figure, if a vendor quote exists?",
+  "Raw material (iron ore/coal charge) feed rate to the kiln in kg/hr, and the expected temperature rise of the charge after preheating (C) with the flue gas at 900 C / 300 C?",
+  "Kiln thermal efficiency or the heater efficiency used for coal energy accounting (%), and whether the coal price 2500 Rs/t is delivered as-fired at 3000 kcal/kg?",
+  "Kiln shell surface area (m2), average shell surface temperature (C) and existing refractory/insulation thickness (mm) for the rotary kiln?",
+  "Captive power: is a WHR boiler or turbine already installed on the kiln exhaust, and what is the average electrical load (kW) of the unit and its grid tariff already given (3.3 Rs/kWh)?"
+ ],
+ "answers": [
+  {
+   "parameter": "coal_consumption_existing_kiln",
+   "value": 90.0,
+   "unit": "TPD",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "flue_gas_flow",
+   "value": 12000.0,
+   "unit": "Nm3/Hr",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "flue_gas_temp_kiln_outlet",
+   "value": 900.0,
+   "unit": "oC",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "flue_gas_temp_esp_inlet",
+   "value": 300.0,
+   "unit": "oC",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "coal_calorific_value",
+   "value": 3000.0,
+   "unit": "kcal/kg",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "hours_per_day",
+   "value": 24.0,
+   "unit": "hrs/day",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "days_per_year",
+   "value": 350.0,
+   "unit": "Days/year",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "report": {
+  "unit_name": "Unit from dpr-orissa-sponge-iron-cluster-raw-material-preheating-50-tpd-orissa",
+  "measures": [
+   {
+    "title": "Raw material (iron ore/coal charge) preheating using kiln exit flue gas",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Install a preheater for the kiln charge (iron ore and coal feed) on the rotary kiln exit flue gas, which leaves the kiln at about 900 C and reaches the ESP at about 300 C (spot readings). The recovered heat reduces the coal needed to heat the kiln charge. The preheating DPR for this unit is the basis for this measure. Quantification needs the charge feed rate and the charge temperature gain, which the waste_heat_recovery calculator requires.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-sundergarh-secondary-steel-cluster-10-waste-heat-recovery-whr-system-for-capti",
+      "text": "Waste heat recovery (WHR) system for captive power generation and/or iron ore preheating in DRI plants\nCluster manual: sundergarh-secondary-steel-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: rotary kiln off-gases without WHR (about 60% of DRI plants have WHR-based power generation). Proposed: WHR system for captive power generation and/or iron ore preheating.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of industries 87 industries; total energy consumption 1.85 mtoe; total co2 emissions 8.46 mtCO2; dri sponge iron production 2.5 mt; pig iron production 0.9 mt; eif production 1 mt; srrm production 0.5 mt; ferro alloy production 0.014 mt",
+      "source_id": "manual-sundergarh-secondary-steel-cluster-10-waste-heat-recovery-whr-system-for-capti",
+      "source_type": "manual",
+      "cluster": "sundergarh-secondary-steel-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03934,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Sundergarh_secondary_steel_cluster/Cluster%20Profile%20report%20-%20Sundergarh%20sec%20steel%20cluster.pdf",
+      "source_pages": [
+       36,
+       38
+      ]
+     },
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-16-use-of-hot-air-of-final-cooling-zone-of-",
+      "text": "Use of hot air of final cooling zone of tunnel kiln for preheating input material\nCluster manual: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Hot air from final cooling zone (113-130 C) exhausted to atmosphere. Proposed: Small chamber where cooling zone hot air preheats kiln input material.\nFigures are for one unit: annual savings Rs 3.50 lakh to Rs 5.81 lakh, investment Rs 3.50 lakh to Rs 6.50 lakh, payback 0.58 years to 1.17 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-16-use-of-hot-air-of-final-cooling-zone-of-",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.02946,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       65,
+       66,
+       77,
+       86
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Raw material charge feed rate (kg/hr) to the kiln",
+     "Charge temperature before and after preheater (C)",
+     "Preheater investment quote (Rs) and heat recovery efficiency",
+     "Operating hours per year (reconcile 24 h x 350 d with 33% CUF)",
+     "Coal GCV as fired and annual coal consumption"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Waste heat recovery boiler on kiln exhaust for captive power generation",
+    "technology": "cogeneration_power",
+    "calculator_name": null,
+    "description": "Recover heat from the kiln off-gas (900 C at kiln outlet, 300 C at ESP inlet, 12,000 Nm3/hr) in a waste heat boiler and generate captive power with a turbine, offsetting grid purchases at 3.3 Rs/kWh. Sponge iron plants in the cluster commonly use kiln off-gas WHR for power. Captive output needs the boiler steam output or turbine rating and the operating hours before it can be quantified. Note that a preheater and a WHR boiler compete for the same off-gas heat, so only one can be fully credited.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-sundergarh-secondary-steel-cluster-10-waste-heat-recovery-whr-system-for-capti",
+      "text": "Waste heat recovery (WHR) system for captive power generation and/or iron ore preheating in DRI plants\nCluster manual: sundergarh-secondary-steel-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: rotary kiln off-gases without WHR (about 60% of DRI plants have WHR-based power generation). Proposed: WHR system for captive power generation and/or iron ore preheating.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of industries 87 industries; total energy consumption 1.85 mtoe; total co2 emissions 8.46 mtCO2; dri sponge iron production 2.5 mt; pig iron production 0.9 mt; eif production 1 mt; srrm production 0.5 mt; ferro alloy production 0.014 mt",
+      "source_id": "manual-sundergarh-secondary-steel-cluster-10-waste-heat-recovery-whr-system-for-capti",
+      "source_type": "manual",
+      "cluster": "sundergarh-secondary-steel-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03934,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Sundergarh_secondary_steel_cluster/Cluster%20Profile%20report%20-%20Sundergarh%20sec%20steel%20cluster.pdf",
+      "source_pages": [
+       36,
+       38
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "WHR boiler steam output (TPH) or turbine rating (kW) from a vendor quote",
+     "Average captive power output (kW) and operating hours per year",
+     "Existing grid electricity consumption (kWh/yr) and contract demand",
+     "Investment quote (Rs lakh)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Improved refractory lining and shell insulation of rotary kiln",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "Upgrade the rotary kiln refractory lining and outer shell insulation to cut radiation and shell heat loss, reducing coal per tonne of sponge iron. Quantification needs the kiln shell surface area, shell temperature, existing insulation thickness and conductivity, and operating hours.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-sundergarh-secondary-steel-cluster-13-improved-insulation-and-better-refractor",
+      "text": "Improved insulation and better refractory lining in rotary kiln\nCluster manual: sundergarh-secondary-steel-cluster. Family: insulation (calculator insulation_heat_loss). Existing: existing rotary kiln refractory lining. Proposed: improved insulation and better refractory material.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of industries 87 industries; total energy consumption 1.85 mtoe; total co2 emissions 8.46 mtCO2; dri sponge iron production 2.5 mt; pig iron production 0.9 mt; eif production 1 mt; srrm production 0.5 mt; ferro alloy production 0.014 mt",
+      "source_id": "manual-sundergarh-secondary-steel-cluster-13-improved-insulation-and-better-refractor",
+      "source_type": "manual",
+      "cluster": "sundergarh-secondary-steel-cluster",
+      "technology": "insulation",
+      "score": 0.03934,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Sundergarh_secondary_steel_cluster/Cluster%20Profile%20report%20-%20Sundergarh%20sec%20steel%20cluster.pdf",
+      "source_pages": [
+       38
+      ]
+     },
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-05-improvement-in-kiln-insulation",
+      "text": "Improvement in kiln insulation\nCluster manual: morbi-cermaic-cluster. Family: insulation (calculator insulation_heat_loss). Existing: Kiln surface heat loss due to poor insulation (20.28% of heat supplied). Proposed: Improved kiln, spray dryer and hot surface insulation.\nFigures are for one unit: annual savings Rs 60,000 to Rs 15.00 lakh, investment Rs 2.00 lakh to Rs 30.00 lakh, payback 1.67 years to 3.00 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-05-improvement-in-kiln-insulation",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "insulation",
+      "score": 0.032,
+      "calculator_name": "insulation_heat_loss",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       59,
+       75,
+       80
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Kiln shell surface area (m2) and average shell surface temperature (C)",
+     "Existing refractory/insulation thickness (mm) and material conductivity (W/mK)",
+     "Ambient temperature and operating hours per year",
+     "Quote for refractory/insulation upgrade (Rs)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Partial coal gasification for kiln fuel substitution",
+    "technology": "fuel_switch_gasifier",
+    "calculator_name": null,
+    "description": "Substitute part of the kiln coal with producer gas from a coal gasifier, which can give a cheaper useful-heat cost and better combustion control in a DRI rotary kiln. The precedent is cluster-level and gives no figures. Quantification needs the gasifier efficiency, the gas calorific value, and the substitution share, plus the current coal price (2,500 Rs/t is recorded) and the annual coal use.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-sundergarh-secondary-steel-cluster-11-coal-gasification-for-partial-substituti",
+      "text": "Coal gasification for partial substitution in DRI kiln\nCluster manual: sundergarh-secondary-steel-cluster. Family: fuel_switch_gasifier (calculator fuel_switch). Existing: coal-based rotary kiln. Proposed: coal gasification for partial substitution in kiln.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of industries 87 industries; total energy consumption 1.85 mtoe; total co2 emissions 8.46 mtCO2; dri sponge iron production 2.5 mt; pig iron production 0.9 mt; eif production 1 mt; srrm production 0.5 mt; ferro alloy production 0.014 mt",
+      "source_id": "manual-sundergarh-secondary-steel-cluster-11-coal-gasification-for-partial-substituti",
+      "source_type": "manual",
+      "cluster": "sundergarh-secondary-steel-cluster",
+      "technology": "fuel_switch_gasifier",
+      "score": 0.03611,
+      "calculator_name": "fuel_switch",
+      "source_document": "Sundergarh_secondary_steel_cluster/Cluster%20Profile%20report%20-%20Sundergarh%20sec%20steel%20cluster.pdf",
+      "source_pages": [
+       38
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Gasifier cold-gas efficiency (%) and producer gas GCV (kcal/Nm3) from a vendor quote",
+     "Annual coal consumption (t/yr) and coal GCV as fired",
+     "Share of coal to be substituted (%)",
+     "Investment quote (Rs)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data gaps: the unit has no energy bills and no equipment list. Spot readings give kiln capacity 50 TPD, coal 90 TPD (from auditor answer), flue gas 12,000 Nm3/hr at 900 C kiln outlet and 300 C ESP inlet, coal GCV 3000 kcal/kg, 24 h/day x 350 days, and capacity utilisation 33%. These conflict: 24 h x 350 days implies about 8,400 h/yr, while 33% utilisation implies about 2,900 h/yr. Coal of 90 TPD for 50 TPD output is about 1.8 t coal per t sponge iron (about 5.4 Gcal/t), at the top of the cluster SEC range of 4.81-5.32 Gcal/t, so the operating hours must be confirmed before any annual figure is used. No annual savings are stated here because the calculators lack the charge flow and temperature gain, shell surface data, and power load. [manual-sundergarh-secondary-steel-cluster-10-waste-heat-recovery-whr-system-for-capti]"
+  ]
+ },
+ "seconds": 61.81194412475452,
+ "cost_usd": 0.010650205
+}

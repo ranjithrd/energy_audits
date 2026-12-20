@@ -1,0 +1,603 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-medium-frequency-furnace-in-place-of-main-frequency-furnace-batala-jlndr-ludh-fdry-cluster",
+  "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+  "technology": "induction_furnace",
+  "calculator_name": "specific_energy_reduction",
+  "baseline_fields": {
+   "annual_production_t": 2250.0,
+   "base_specific_kwh_t": 690.0,
+   "base_case_power_consumption": 1552.5,
+   "specific_power_consumption_main_freq_range": 680.0
+  },
+  "formula": "specific_saving_kwh_t = base_specific_kwh_t - proposed_specific_kwh_t\nannual_energy_saving_mwh = annual_production_t * specific_saving_kwh_t / 1000\nannual_savings = annual_energy_saving_mwh * 1000 * electricity_rate_rs_per_kwh / 100000",
+  "annual_savings_value": 1013000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 3008000.0,
+  "payback_years": 2.97,
+  "irr": 0.1596,
+  "npv": 609000.0,
+  "co2_savings_tonnes_per_year": 164.0,
+  "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/Medium_frequency_furnace_in_place_of_main_frequency_furnace_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+  "source_page": 11,
+  "measure_title": "Medium Frequency Furnace in place of Main Frequency Furnace",
+  "energy_source": "electricity",
+  "roi": 0.238,
+  "dscr": 1.35,
+  "annual_energy_savings_value": 202.5,
+  "annual_energy_savings_unit": "MWh/Year",
+  "inputs": [
+   {
+    "name": "annual_production_t",
+    "value": 2250.0,
+    "unit": "tonne",
+    "role": "baseline",
+    "page": 28,
+    "quote": "Total annual production 2250 tonne",
+    "value_max": null
+   },
+   {
+    "name": "base_specific_kwh_t",
+    "value": 690.0,
+    "unit": "kWh/tonne",
+    "role": "baseline",
+    "page": 28,
+    "quote": "Power required in base case scenario kWh/tonne 690",
+    "value_max": null
+   },
+   {
+    "name": "proposed_specific_kwh_t",
+    "value": 600.0,
+    "unit": "kWh/tonne",
+    "role": "proposed",
+    "page": 28,
+    "quote": "Power required in proposed case scenario kWh/tonne 600",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 250.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 28,
+    "quote": "No. of operating days Days 250",
+    "value_max": null
+   },
+   {
+    "name": "electricity_rate_rs_per_kwh",
+    "value": 5.0,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 28,
+    "quote": "Rate of Electricity `/ kWh 5",
+    "value_max": null
+   },
+   {
+    "name": "base_case_power_consumption",
+    "value": 1552.5,
+    "unit": "MW",
+    "role": "baseline",
+    "page": 27,
+    "quote": "Total annual power consumption 1552.50 MW",
+    "value_max": null
+   },
+   {
+    "name": "proposed_case_power_consumption",
+    "value": 1350.0,
+    "unit": "MW/Year",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Power consumption in proposed case scenario 1350 MW/Year",
+    "value_max": null
+   },
+   {
+    "name": "rated_capacity",
+    "value": 250.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 29,
+    "quote": "Installed Capacity kW 250",
+    "value_max": null
+   },
+   {
+    "name": "specific_power_consumption_main_freq_range",
+    "value": 680.0,
+    "unit": "kWh/ton",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Specific power consumption 680-690 kWh/ton",
+    "value_max": 690.0
+   },
+   {
+    "name": "specific_power_consumption_medium_freq_range",
+    "value": 590.0,
+    "unit": "units/ton",
+    "role": "proposed",
+    "page": 19,
+    "quote": "Medium frequency induction furnace - 590 - 600 units /ton",
+    "value_max": 600.0
+   },
+   {
+    "name": "furnace_operating_temperature",
+    "value": 1400.0,
+    "unit": "deg C",
+    "role": "operating",
+    "page": 17,
+    "quote": "Temperature of molten metal 1400 \u2013 1600 OC",
+    "value_max": 1600.0
+   },
+   {
+    "name": "coal_price_rs_per_kg",
+    "value": 15.0,
+    "unit": "rs/kg",
+    "role": "price",
+    "page": 17,
+    "quote": "*Assuming Coal rate ` 15.0/kg",
+    "value_max": null
+   },
+   {
+    "name": "Power unit",
+    "value": 16.75,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Power Unit 16.75",
+    "value_max": null
+   },
+   {
+    "name": "Melting furnace",
+    "value": 8.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Melting Furnace 8.00",
+    "value_max": null
+   },
+   {
+    "name": "Optional (energy meter, switches)",
+    "value": 1.1,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Optional (Energy Meter, Switches) 1.10",
+    "value_max": null
+   },
+   {
+    "name": "Total equipment cost",
+    "value": 25.85,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Total Equipment cost 25.85",
+    "value_max": null
+   },
+   {
+    "name": "Excise duty @10%",
+    "value": 2.59,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Excise Duty @ 10% 2.59",
+    "value_max": null
+   },
+   {
+    "name": "Education cess on excise duty @2%",
+    "value": 0.05,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Education Cess on Excise duty @ 2% 0.05",
+    "value_max": null
+   },
+   {
+    "name": "Higher education cess on excise duty @1%",
+    "value": 0.03,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Higher Education Cess on Excise duty @ 1% 0.03",
+    "value_max": null
+   },
+   {
+    "name": "CST @2% against Form C",
+    "value": 0.57,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "CST @ 2% against Form 'C' 0.57",
+    "value_max": null
+   },
+   {
+    "name": "Applicable taxes",
+    "value": 3.23,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Applicable Taxes 3.23",
+    "value_max": null
+   },
+   {
+    "name": "Misc cost",
+    "value": 1.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Misc cost 1.00",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 30.08,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 24,
+    "quote": "Total Cost 30.08",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "Remaining 75% cost of the proposed project will be borrowed from bank",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 24,
+    "quote": "Entrepreneur will contribute 25% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Interest Rate %age 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 29,
+    "quote": "Loan Tenure Years 5.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 29,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "O & M Costs % on Plant & Equip 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Annual Escalation %age 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "St. line Depn. %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 25,
+    "quote": "The Net present value of the investment at 10% works out to be",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 25,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "specific_saving_kwh_t",
+    "expression": "base_specific_kwh_t - proposed_specific_kwh_t",
+    "stated_result": 90.0,
+    "unit": "kWh/tonne",
+    "page": 28
+   },
+   {
+    "output": "annual_energy_saving_mwh",
+    "expression": "annual_production_t * specific_saving_kwh_t / 1000",
+    "stated_result": 202.5,
+    "unit": "MWh/Year",
+    "page": 28
+   },
+   {
+    "output": "annual_savings",
+    "expression": "annual_energy_saving_mwh * 1000 * electricity_rate_rs_per_kwh / 100000",
+    "stated_result": 10.13,
+    "unit": "lakh",
+    "page": 28
+   }
+  ],
+  "flags": [
+   "report: cost items sum to 3.332e+06, investment is 3.008e+06"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "specific_energy_reduction",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "energy_unit": "kWh",
+   "output_unit": "tonne",
+   "baseline_energy_per_output": 690.0,
+   "proposed_energy_per_output": 600.0,
+   "annual_output": 2250.0,
+   "energy_cost_per_unit": 5.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "spec",
+ "unit": {
+  "unit_name": "Unit from dpr-batala-jalandhar-ludhiana-foundry-cluster-medium-frequency-furnace-in-place-of-main-frequency-furnace-batala-jlndr-ludh-fdry-cluster",
+  "sector": "batala jalandhar ludhiana foundry",
+  "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "annual_production_t",
+    "value": 2250.0,
+    "unit": "tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "base_specific_kwh_t",
+    "value": 690.0,
+    "unit": "kWh/tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 250.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_rate_rs_per_kwh",
+    "value": 5.0,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "base_case_power_consumption",
+    "value": 1552.5,
+    "unit": "MW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "specific_power_consumption_main_freq_range",
+    "value": 680.0,
+    "unit": "kWh/ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "furnace_operating_temperature",
+    "value": 1400.0,
+    "unit": "deg C",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_specific_kwh_t",
+    "value": 600.0,
+    "unit": "kWh/tonne",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: proposed_case_power_consumption",
+    "value": 1350.0,
+    "unit": "MW/Year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: rated_capacity",
+    "value": 250.0,
+    "unit": "kW",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: specific_power_consumption_medium_freq_range",
+    "value": 590.0,
+    "unit": "units/ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "proposed spec: coal_price_rs_per_kg",
+    "value": 15.0,
+    "unit": "rs/kg",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 5.0,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-batala-jalandhar-ludhiana-foundry-cluster-medium-frequency-furnace-in-place-of-main-frequency-furnace-batala-jlndr-ludh-fdry-cluster",
+  "measures": [
+   {
+    "title": "Replace main-frequency melting furnace with medium-frequency induction furnace",
+    "technology": "induction_furnace",
+    "calculator_name": "specific_energy_reduction",
+    "description": "Replace the existing main-frequency furnace with a medium-frequency induction furnace (proposed rated 250 kW). Specific consumption falls from 690 kWh/tonne (base) to 600 kWh/tonne (proposed spec) on 2,250 t/yr of output, a saving of 90 kWh/tonne (about 202.5 MWh/yr). Cost at Rs 5/kWh. Investment cost is not in the unit data, so payback is not computed.",
+    "annual_savings_value": 1012500.0,
+    "annual_savings_unit": "INR_per_year",
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": 143.775,
+    "cited_cases": [],
+    "calculation": {
+     "calculator_name": "specific_energy_reduction",
+     "inputs": {
+      "energy_unit": "kWh",
+      "output_unit": "tonne",
+      "baseline_energy_per_output": 690.0,
+      "proposed_energy_per_output": 600.0,
+      "annual_output": 2250.0,
+      "energy_cost_per_unit": 5.0
+     },
+     "outputs": {
+      "annual_energy_savings": 202500.0,
+      "annual_cost_savings": 1012500.0
+     },
+     "trace": [
+      "saving_per_tonne = 690.0 - 600.0 = 90.0 kWh",
+      "annual_energy_savings = 90.0 * annual_output 2250.0 = 202500.0 kWh/year",
+      "annual_cost_savings = 202500.0 * 5.0 = 1012500.0 currency/year"
+     ]
+    },
+    "finance": null,
+    "input_sources": {
+     "energy_unit": "constant:kwh",
+     "output_unit": "unit:spot_readings[0].unit",
+     "baseline_energy_per_output": "unit:spot_readings[1].value",
+     "proposed_energy_per_output": "unit:spot_readings[7].value",
+     "annual_output": "unit:spot_readings[0].value",
+     "energy_cost_per_unit": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Investment cost of the medium-frequency furnace (needed for finance_metrics payback, NPV, IRR)",
+     "Confirmation of the proposed 600 kWh/tonne vs the 590 kWh/tonne medium-frequency figure in the proposed spec (590 would give a larger saving)",
+     "Confirmation that the 690 kWh/tonne base is the measured specific consumption (spot reading 680 kWh/ton main-frequency range conflicts slightly)"
+    ],
+    "confidence": "calculated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Power factor correction for the induction melting furnace",
+    "technology": "power_factor",
+    "calculator_name": null,
+    "description": "Medium-frequency induction furnaces draw reactive power, so a capacitor bank or automatic PF correction at the furnace supply is a standard companion to the furnace change. The unit's tariff shows no power-factor incentive or penalty data, and no measured PF is given, so no saving is quantified.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured power factor and kVA demand at the furnace and main incomer, from a power analyser or the utility's monthly bills",
+     "Billing demand (kVA) and any PF surcharge or incentive in the discom tariff"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Waste heat recovery from furnace flue gas or cooling water",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Melting at 1400 \u00b0C produces hot flue gas and the induction coil and crucible cooling water carry heat. Recovering part of this for preheating charge material or combustion air, or for space heating, is a common option at foundries. No flow, temperature or fuel data is in the unit, so the saving cannot be calculated.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas or cooling water flow rate (kg/hr) and inlet/outlet temperatures",
+     "Operating hours of the furnace per year",
+     "Fuel used for any other heating (coal, oil, gas) with calorific value and efficiency, if any"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Unit labelling: base_case_power_consumption is given as 1552.5 MW and proposed_case_power_consumption as 1350 MW/Year. These match 690 kWh/t x 2,250 t = 1,552,500 kWh and 600 x 2,250 = 1,350,000 kWh, i.e. 1552.5 MWh and 1350 MWh per year, not MW. Figures were used as energy per year in kWh, not as power.",
+   "Data conflicts to resolve: the main-frequency specific consumption appears as 690 kWh/t (base) and 680 kWh/ton (main-frequency range); the medium-frequency specific consumption appears as 600 kWh/tonne (proposed_specific_kwh_t) and 590 units/ton. The 600 kWh/t proposed figure was used (the conservative value). The unit has no energy bills or equipment list, so the existing furnace baseline rests only on spot readings."
+  ]
+ },
+ "seconds": 25.050014792010188,
+ "cost_usd": 0.004407625
+}

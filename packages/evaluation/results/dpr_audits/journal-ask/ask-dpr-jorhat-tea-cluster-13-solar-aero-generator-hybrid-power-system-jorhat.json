@@ -1,0 +1,976 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-jorhat-tea-cluster-13-solar-aero-generator-hybrid-power-system-jorhat",
+  "cluster": "jorhat-tea-cluster",
+  "technology": "solar_renewable",
+  "calculator_name": "solar_water_heating",
+  "baseline_fields": {
+   "withering_fans_per_trough": 2.0,
+   "fan_motor_kw": 5.63,
+   "fan_motor_hp": 7.5,
+   "fan_blade_size_inch": 48.0,
+   "waste_air_speed_ms": 10.68,
+   "air_density": 1.3,
+   "wind_power_density_avg": 855.0,
+   "waste_air_potential_kwh_m2": 2394.0,
+   "withering_hours_per_day": 10.0,
+   "withering_days_per_year": 280.0
+  },
+  "formula": "total_cost_rs = 415000 + 16600\naero_overall_efficiency_pct = system_capacity_kw/(fan_motor_kw*withering_fans_per_trough)*100\nwind_power_density_sample = 0.5*air_density*9.54**3\nenergy_both_kwh_yr = days_both*kwh_per_day_both\nenergy_waste_only_kwh_yr = days_waste_only*kwh_per_day_waste\ntotal_energy_kwh_yr = energy_both_kwh_yr + energy_waste_only_kwh_yr\nsavings_rs = total_energy_kwh_yr*tariff_rs_per_kwh\nannual_savings = savings_rs/100000",
+  "annual_savings_value": 94000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 232000.0,
+  "payback_years": 2.47,
+  "irr": 0.2545,
+  "npv": 129000.0,
+  "co2_savings_tonnes_per_year": 12.97,
+  "source_document": "Jorhat_tea_cluster/13_Solar_aero_generator_hybrid_power_system_Jorhat.pdf",
+  "source_page": 11,
+  "measure_title": "Solar \u2013 Aero Generator Hybrid Power System (2 kW) for Jorhat Tea Cluster",
+  "energy_source": "electricity",
+  "roi": 0.2556,
+  "dscr": 2.21,
+  "annual_energy_savings_value": 12600.0,
+  "annual_energy_savings_unit": "kWh/yr",
+  "inputs": [
+   {
+    "name": "system_capacity_kw",
+    "value": 2.0,
+    "unit": "kW",
+    "role": "proposed",
+    "page": 36,
+    "quote": "Capacity of the solar \u2013 aero generator hybrid power system kW 2",
+    "value_max": null
+   },
+   {
+    "name": "battery_backup_hours",
+    "value": 14.0,
+    "unit": "hours",
+    "role": "proposed",
+    "page": 36,
+    "quote": "Battery back \u2013 up Hours 14",
+    "value_max": null
+   },
+   {
+    "name": "solar_panel_count",
+    "value": 12.0,
+    "unit": "Nos",
+    "role": "proposed",
+    "page": 26,
+    "quote": "12 numbers of 175 W (24 V) solar photovoltaic panels",
+    "value_max": null
+   },
+   {
+    "name": "solar_panel_rating_w",
+    "value": 175.0,
+    "unit": "W",
+    "role": "proposed",
+    "page": 24,
+    "quote": "similar to the normally available solar photovoltaic panels of 175 W (24 V)",
+    "value_max": null
+   },
+   {
+    "name": "aero_mechanical_efficiency_pct",
+    "value": 59.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 25,
+    "quote": "at the maximum 59% of the wind energy can be converted into mechanical energy",
+    "value_max": null
+   },
+   {
+    "name": "aero_electrical_efficiency_pct",
+    "value": 85.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 25,
+    "quote": "considering the efficiency of converting the mechanical energy ... as 85%",
+    "value_max": null
+   },
+   {
+    "name": "aero_overall_efficiency_pct",
+    "value": 17.76,
+    "unit": "%",
+    "role": "proposed",
+    "page": 25,
+    "quote": "the overall efficiency of the aero generator of this hybrid system works out to be 17.76%",
+    "value_max": null
+   },
+   {
+    "name": "withering_fans_per_trough",
+    "value": 2.0,
+    "unit": "Number",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Number of withering fan used to power a single wind turbine Number 02",
+    "value_max": null
+   },
+   {
+    "name": "fan_motor_kw",
+    "value": 5.63,
+    "unit": "kW",
+    "role": "baseline",
+    "page": 21,
+    "quote": "each withering trough has 02 (two) numbers of withering fans with each fan being powered by 5.63 kW induction motor",
+    "value_max": null
+   },
+   {
+    "name": "fan_motor_hp",
+    "value": 7.5,
+    "unit": "h. p.",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Rated capacity of the withering motor h. p. 7.5",
+    "value_max": null
+   },
+   {
+    "name": "fan_blade_size_inch",
+    "value": 48.0,
+    "unit": "Inch",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Size of Withering Fan blade Inch 48",
+    "value_max": null
+   },
+   {
+    "name": "waste_air_speed_ms",
+    "value": 10.68,
+    "unit": "m/s",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Average speed of the waste air coming out from enclosed trough m/s 10.68",
+    "value_max": null
+   },
+   {
+    "name": "air_density",
+    "value": 1.3,
+    "unit": "kg/m3",
+    "role": "baseline",
+    "page": 20,
+    "quote": "density of the moisture laden waste air as 1.30 kg/ m3",
+    "value_max": null
+   },
+   {
+    "name": "wind_power_density_avg",
+    "value": 855.0,
+    "unit": "Watt/ m2",
+    "role": "baseline",
+    "page": 20,
+    "quote": "Average Wind Power Density, Watt/ m2 855",
+    "value_max": null
+   },
+   {
+    "name": "waste_air_potential_kwh_m2",
+    "value": 2394.0,
+    "unit": "kWh/ m2 / year",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Average annual potential power generation from waste air. kWh/ m2 / year 2394",
+    "value_max": null
+   },
+   {
+    "name": "withering_hours_per_day",
+    "value": 10.0,
+    "unit": "Hours/ Day",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Hours of withering carried per day Hours/ Day 10",
+    "value_max": null
+   },
+   {
+    "name": "withering_days_per_year",
+    "value": 280.0,
+    "unit": "Days/ Year",
+    "role": "baseline",
+    "page": 35,
+    "quote": "Average operating days of withering Days/ Year 280",
+    "value_max": null
+   },
+   {
+    "name": "baseline_waste_air_days",
+    "value": 250.0,
+    "unit": "days/year",
+    "role": "operating",
+    "page": 18,
+    "quote": "Availability of both waste air and solar radiation for regeneration 250 days in a year",
+    "value_max": null
+   },
+   {
+    "name": "days_both",
+    "value": 250.0,
+    "unit": "days/year",
+    "role": "operating",
+    "page": 28,
+    "quote": "Both waste air and solar energy 250 48 12000",
+    "value_max": null
+   },
+   {
+    "name": "kwh_per_day_both",
+    "value": 48.0,
+    "unit": "kWh/day",
+    "role": "operating",
+    "page": 28,
+    "quote": "Both waste air and solar energy 250 48 12000",
+    "value_max": null
+   },
+   {
+    "name": "days_waste_only",
+    "value": 30.0,
+    "unit": "days/year",
+    "role": "operating",
+    "page": 28,
+    "quote": "Only waste air and no Solar energy 30 20 600",
+    "value_max": null
+   },
+   {
+    "name": "kwh_per_day_waste",
+    "value": 20.0,
+    "unit": "kWh/day",
+    "role": "operating",
+    "page": 28,
+    "quote": "Only waste air and no Solar energy 30 20 600",
+    "value_max": null
+   },
+   {
+    "name": "solar_only_days_annex2",
+    "value": 50.0,
+    "unit": "Days/ Year",
+    "role": "operating",
+    "page": 35,
+    "quote": "Average operating days of the system only on solar energy Days/ Year 50",
+    "value_max": null
+   },
+   {
+    "name": "hours_power_both",
+    "value": 24.0,
+    "unit": "Hours/ Day",
+    "role": "operating",
+    "page": 35,
+    "quote": "Hours of power supply available from the system when both solar as well as energy from waste air is harnessed Hours/ Day 24",
+    "value_max": null
+   },
+   {
+    "name": "hours_power_solar_only",
+    "value": 14.0,
+    "unit": "Hours/ Day",
+    "role": "operating",
+    "page": 35,
+    "quote": "Hours of power supply available from the system when only solar energy is harnessed Hours/ Day 14",
+    "value_max": null
+   },
+   {
+    "name": "tariff_rs_per_kwh",
+    "value": 7.45,
+    "unit": "rs/kWh",
+    "role": "price",
+    "page": 28,
+    "quote": "the cost of electricity per kWh is `7.45 is considered",
+    "value_max": null
+   },
+   {
+    "name": "Controller (2 kW)",
+    "value": 275000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 30,
+    "quote": "Controller 2 kW 1 Set 275000",
+    "value_max": null
+   },
+   {
+    "name": "Battery bank with 14 hours back up",
+    "value": 140000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 30,
+    "quote": "Battery Bank with 14 hours back up 140000",
+    "value_max": null
+   },
+   {
+    "name": "Sub-total",
+    "value": 415000.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 30,
+    "quote": "Sub \u2013 Total (Rupees) 415000",
+    "value_max": null
+   },
+   {
+    "name": "VAT/CST @4%",
+    "value": 16600.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 30,
+    "quote": "VAT/ CST @4% (Rupees) 16600",
+    "value_max": null
+   },
+   {
+    "name": "Total value for 2 kW system",
+    "value": 431600.0,
+    "unit": "rs",
+    "role": "cost",
+    "page": 30,
+    "quote": "Total Value for 2 kW System 431600",
+    "value_max": null
+   },
+   {
+    "name": "Solar-aero generator complete (investment without EPC)",
+    "value": 4.32,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 38,
+    "quote": "Solar - aero generator complete `In lakh 4.32",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "The balance capital requirement of 75% will be arranged by means of loans",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "The entrepreneur requires contributing 25% of the total capital investment",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "Interest Rate %age 10.00% SIDBI Lending rate",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 38,
+    "quote": "Loan Tenure Years 5.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 38,
+    "quote": "Moratorium Period Months 6.00 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 2.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "O & M Costs % on Plant & Equip 2.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "Annual Escalation %age 5.00 Feasibility Study",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "St. line Depreciation %age 5.28 Indian Companies Act",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "IT Depreciation %age 80.00 Income Tax Rules",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 38,
+    "quote": "Income Tax %age 33.99 Income Tax",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 32,
+    "quote": "The Net present value of the investment at 10% works out to be ` 1.29 lakh.",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 32,
+    "quote": "Profitability and cash flow statements have been worked out for a period of 8 years.",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "total_cost_rs",
+    "expression": "415000 + 16600",
+    "stated_result": 431600.0,
+    "unit": "rs",
+    "page": 30
+   },
+   {
+    "output": "aero_overall_efficiency_pct",
+    "expression": "system_capacity_kw/(fan_motor_kw*withering_fans_per_trough)*100",
+    "stated_result": 17.76,
+    "unit": "%",
+    "page": 25
+   },
+   {
+    "output": "wind_power_density_sample",
+    "expression": "0.5*air_density*9.54**3",
+    "stated_result": 564.0,
+    "unit": "Watt/ m2",
+    "page": 20
+   },
+   {
+    "output": "energy_both_kwh_yr",
+    "expression": "days_both*kwh_per_day_both",
+    "stated_result": 12000.0,
+    "unit": "kWh/year",
+    "page": 28
+   },
+   {
+    "output": "energy_waste_only_kwh_yr",
+    "expression": "days_waste_only*kwh_per_day_waste",
+    "stated_result": 600.0,
+    "unit": "kWh/year",
+    "page": 28
+   },
+   {
+    "output": "total_energy_kwh_yr",
+    "expression": "energy_both_kwh_yr + energy_waste_only_kwh_yr",
+    "stated_result": 12600.0,
+    "unit": "kWh/year",
+    "page": 28
+   },
+   {
+    "output": "savings_rs",
+    "expression": "total_energy_kwh_yr*tariff_rs_per_kwh",
+    "stated_result": 93870.0,
+    "unit": "rs",
+    "page": 29
+   },
+   {
+    "output": "annual_savings",
+    "expression": "savings_rs/100000",
+    "stated_result": 0.94,
+    "unit": "lakh",
+    "page": 11
+   }
+  ],
+  "flags": [
+   "report: cost items sum to 431600, investment is 232000",
+   "report: DSCR recomputes to 1.37, 1.71, 1.71, report states 2.21"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "electricity",
+   "s1_unit": "kWh",
+   "s1_annual_before": 12600.0,
+   "s1_annual_after": 0.0,
+   "s1_price_per_unit": 7.45
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "ask",
+ "unit": {
+  "unit_name": "Unit from dpr-jorhat-tea-cluster-13-solar-aero-generator-hybrid-power-system-jorhat",
+  "sector": "tea_processing",
+  "cluster": "jorhat-tea-cluster",
+  "energy_bills": [],
+  "equipment": [
+   {
+    "name": "water heater, 5.59 kW",
+    "type": "water_heater",
+    "nameplate_kw": 5.59,
+    "nameplate_capacity": null,
+    "capacity_unit": null,
+    "quantity": 1,
+    "age_years": null,
+    "operating_hours_per_year": null
+   }
+  ],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "fan_motor_hp",
+    "value": 7.5,
+    "unit": "h. p.",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "tariff_rs_per_kwh",
+    "value": 7.45,
+    "unit": "rs/kWh",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 7.45,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [
+  {
+   "parameter": "withering_fans_per_trough",
+   "value": 2.0,
+   "unit": "Number",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "fan_blade_size_inch",
+   "value": 48.0,
+   "unit": "Inch",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "waste_air_speed_ms",
+   "value": 10.68,
+   "unit": "m/s",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "air_density",
+   "value": 1.3,
+   "unit": "kg/m3",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "wind_power_density_avg",
+   "value": 855.0,
+   "unit": "Watt/ m2",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "waste_air_potential_kwh_m2",
+   "value": 2394.0,
+   "unit": "kWh/ m2 / year",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "baseline_waste_air_days",
+   "value": 250.0,
+   "unit": "days/year",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "questions": [
+  "Water heater (5.59 kW): operating hours per day and days per year it runs.",
+  "Water heater: hot water volume delivered per day (litres), supply water temperature and delivery temperature (C).",
+  "Water heater: is it electric resistance or a heat pump, and is there any existing solar thermal or aero-generator/PV on site (capacity in kW or m2)?",
+  "Fan motor (7.5 HP, about 5.59 kW): annual operating hours, measured input kW, and the flow/duty actually required versus the fan's rated flow (%).",
+  "Energy bills: annual electricity consumption (kWh) and annual bill (Rs), and any other fuel (firewood, LPG, diesel) with quantity and cost per year.",
+  "Tea processing stages: which dryer type (fluid bed/ rotary) and its fuel, and the approximate exhaust temperature and flow of the dryer/ firing system, if any."
+ ],
+ "answers": [
+  {
+   "parameter": "fan_motor_kw",
+   "value": 5.63,
+   "unit": "kW",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "withering_hours_per_day",
+   "value": 10.0,
+   "unit": "Hours/ Day",
+   "equipment_name": null,
+   "notes": null
+  },
+  {
+   "parameter": "withering_days_per_year",
+   "value": 280.0,
+   "unit": "Days/ Year",
+   "equipment_name": null,
+   "notes": null
+  }
+ ],
+ "report": {
+  "unit_name": "Unit from dpr-jorhat-tea-cluster-13-solar-aero-generator-hybrid-power-system-jorhat",
+  "measures": [
+   {
+    "title": "Replace withering fan motor (7.5 HP) with high-efficiency motor",
+    "technology": "efficient_motor",
+    "calculator_name": "motor_input_power",
+    "description": "Replace the standard-efficiency 7.5 HP withering fan motor (measured input 5.63 kW, about 85% efficient) with a high-efficiency motor (94%) delivering the same shaft output. Operating basis: 10 h/day x 280 days = 2,800 h/yr at Rs 7.45/kWh. Efficiency values and investment borrowed from precedent; confirm on site.",
+    "annual_savings_value": 11244.427659574467,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 48000.0,
+    "payback_years": 4.268781075676066,
+    "irr": 0.16541927864637387,
+    "co2_savings_tonnes_per_year": 1.0716165957446806,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jodhpur-lime-kiln-cluster-05-en-cost-reduction-with-energy-efficient-motor-75hp-jodhpur-cluster",
+      "text": "Replacement of old 7.5 HP elevator motor with energy efficient motor\nCluster: jodhpur-lime-kiln-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 19,000, energy saved n/a, investment Rs 48,000, payback 2.50 years.\nInputs: rated power existing 7.5 kW; rated power proposed 5 kW; efficiency existing 85 %; efficiency proposed 94 %; running hours 16 Hrs/day; power saving 1 kW; monetary saving 19000 Rs/yr; actual power consumption 2.5 KW",
+      "source_id": "dpr-jodhpur-lime-kiln-cluster-05-en-cost-reduction-with-energy-efficient-motor-75hp-jodhpur-cluster",
+      "source_type": "dpr",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03178,
+      "calculator_name": "efficient_motor",
+      "source_document": "Jodhpur_lime_kiln_cluster/05_En_cost_reduction_with_energy_efficient_motor_75hp_Jodhpur_cluster.pdf",
+      "source_pages": [
+       22,
+       26,
+       27,
+       28,
+       30,
+       31,
+       32
+      ]
+     },
+     {
+      "chunk_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-efficient-motor-for-blower-in-cupola-furnace-10-hp-batala-jlndr-ludh-fdry-cluster",
+      "text": "Energy Efficient Motor for blower in Cupola Furnace (10 HP)\nCluster: batala-jalandhar-ludhiana-foundry-cluster. Family: efficient_motor (calculator efficient_motor). Energy source: electricity.\nAnnual savings Rs 15,000, energy saved 3026.6 kWh/yr, investment Rs 52,000, payback 3.43 years.\nInputs: rated power 7.5 kW; existing efficiency 80 %; existing measured power 6 kWh/hour; loading 64 %; operating hours per day 15 hr/day; operating days 300 days/year; annual operating hours 4500 hrs; electricity cost 5 Rs/kWh",
+      "source_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-energy-efficient-motor-for-blower-in-cupola-furnace-10-hp-batala-jlndr-ludh-fdry-cluster",
+      "source_type": "dpr",
+      "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+      "technology": "efficient_motor",
+      "score": 0.03078,
+      "calculator_name": "efficient_motor",
+      "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/Energy_efficient_motor_for_blower_in_cupola_furnace_10_hp_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+      "source_pages": [
+       10,
+       17,
+       18,
+       22,
+       24,
+       25,
+       26,
+       27,
+       31
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "motor_input_power",
+     "inputs": {
+      "measured_input_kw": 5.63,
+      "baseline_efficiency_pct": 85.0,
+      "target_efficiency_pct": 94.0,
+      "operating_hours_per_year": 2800.0,
+      "energy_rate_per_kwh": 7.45
+     },
+     "outputs": {
+      "annual_energy_savings_kwh": 1509.31914893617,
+      "annual_cost_savings": 11244.427659574467
+     },
+     "trace": [
+      "new input = 5.63 kW x 85.0 / 94.0 = 5.090957446808511 kW (same shaft output)",
+      "saved = 0.5390425531914893 kW x 2800.0 h = 1509.31914893617 kWh/yr",
+      "annual_cost_savings = 1509.31914893617 kWh x 7.45 = 11244.427659574467"
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 48000.0,
+      "annual_savings": 11244.427659574467,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 11988.191701485157,
+      "payback_years": 4.268781075676066,
+      "irr": 0.16541927864637387
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 48000.0 currency; annual_savings = 11244.427659574467 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 59988.19170148516 - 48000.0 = 11988.191701485157 currency",
+      "payback_years = investment / annual_savings = 48000.0 / 11244.427659574467 = 4.268781075676066 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.16541927864637387 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "measured_input_kw": "unit:spot_readings[2].value",
+     "baseline_efficiency_pct": "case:dpr-jodhpur-lime-kiln-cluster-05-en-cost-reduction-with-energy-efficient-motor-75hp-jodhpur-cluster",
+     "target_efficiency_pct": "case:dpr-jodhpur-lime-kiln-cluster-05-en-cost-reduction-with-energy-efficient-motor-75hp-jodhpur-cluster",
+     "operating_hours_per_year": "derived:{unit:spot_readings[3].value} * {unit:spot_readings[4].value}",
+     "energy_rate_per_kwh": "unit:tariffs[0].energy_rate_per_kwh"
+    },
+    "missing_inputs": [
+     "Target efficiency 94% and baseline efficiency 85% borrowed from precedent (confirm nameplate)",
+     "Investment Rs 48,000 borrowed from 7.5 HP precedent (obtain vendor quote)",
+     "Fan load/flow requirement not measured"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Variable frequency drive on withering fan matched to required airflow",
+    "technology": "vfd",
+    "calculator_name": null,
+    "description": "The withering fan runs 10 h/day for 280 days at full speed. If the required airflow over the withering trough is below rated, a VFD or speed reduction would cut fan power by the affinity laws. Quantifying needs the required flow percentage versus current flow and the fan's operating hours (hours now known). Affinity-law savings are not borrowed as a percentage.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-orissa-sponge-iron-cluster-17-avoid-damper-loss-in-dust-collector-fan-",
+      "text": "Avoid damper loss in dust collector fan by reducing fan speed (V-pulley change)\nCluster manual: orissa-sponge-iron-cluster. Family: fan_blower (calculator pump_fan_affinity). Existing: Dust collector fan DE-6 with damper at 90% opening. Proposed: Fan speed reduced by 5% through V-pulley change, damper fully open.\nFigures are for one unit: annual savings Rs 2.00 lakh, investment Rs 20,000, payback 0.17 years.\nInputs: units studied 30 units; units cluster 107 units; production 1.37686e+06 TPA; turnover 1376 crore; employment 1800 No; electricity consumption 107 units 6177 lakh kWh/year; coal consumption 107 units 9.53561e+06 MT; electricity consumption 30 units 125.07 lakh kWh/year",
+      "source_id": "manual-orissa-sponge-iron-cluster-17-avoid-damper-loss-in-dust-collector-fan-",
+      "source_type": "manual",
+      "cluster": "orissa-sponge-iron-cluster",
+      "technology": "fan_blower",
+      "score": 0.03048,
+      "calculator_name": "pump_fan_affinity",
+      "source_document": "Odisha_sponge_iron_cluster/ODISHA_SPONGE_IRON_CLUSTER.pdf",
+      "source_pages": [
+       60,
+       61
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Required airflow (% of rated) at withering trough versus current damper or speed setting",
+     "Measured fan motor input kW at current operating point",
+     "Fan rated flow and pressure, or flow-measurement readings across the trough"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Solar water heating to displace the 5.59 kW electric water heater",
+    "technology": "solar_renewable",
+    "calculator_name": null,
+    "description": "The unit has a 5.59 kW water heater. A solar water heater could supply part of its hot water demand, cutting electric heating energy. The calculator is fuel-based, so this needs the daily hot-water volume, temperature rise, days of use, and a solar fraction before it can be calculated.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-gujarat-dairy-cluster-dpr-on-solar-water-heating-system-7000-lpd",
+      "text": "Renewable Energy Harnessing (7000 LPD Solar Water Heater) Technology\nCluster: gujarat-dairy-cluster. Family: solar_renewable (calculator solar_water_heating). Energy source: fuel oil (FO) displaced by solar thermal energy.\nAnnual savings Rs 3.97 lakh, energy saved 13230 Kg/Annum, investment Rs 8.56 lakh, payback 2.15 years.\nInputs: solar capacity lpd 7000 LPD; ambient water temp 27 \u00b0C; outlet hot water temp 70 \u00b0C; calorific value fuel 10500 kCal/Kg; specific gravity fuel 0.9 other; generator efficiency 65 %; fuel cost 30 Rs./Kg; working days 300 Days",
+      "source_id": "dpr-gujarat-dairy-cluster-dpr-on-solar-water-heating-system-7000-lpd",
+      "source_type": "dpr",
+      "cluster": "gujarat-dairy-cluster",
+      "technology": "solar_renewable",
+      "score": 0.03078,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Gujarat_dairy_cluster/DPR_on_Solar_Water_Heating_System_7000_LPD.pdf",
+      "source_pages": [
+       11,
+       23,
+       34,
+       35,
+       39,
+       41
+      ]
+     },
+     {
+      "chunk_id": "manual-gujarat-dairy-cluster-18-solar-water-heater-for-boiler-feed-water",
+      "text": "Solar water heater for boiler feed water pre-heating and hot water\nCluster manual: gujarat-dairy-cluster. Family: solar_renewable (calculator solar_water_heating). Existing: Hot water generator firing wood to heat process and cleaning water from 27 C. Proposed: Solar water heating system of 5000 l/day capacity giving 70 C hot water.\nFigures are for one unit: annual savings Rs 82,695, investment Rs 7.50 lakh, payback 9.07 years.\nInputs: number of units audited 22 units; annual electricity consumption 3.54468e+07 kWh/year; annual total energy consumption 391369 GJ/year; average specific energy consumption 15.7 kWh/Ton; electricity tariff lt 5.05 Rs./kWh; electricity tariff ht 5.65 Rs./kWh; wood price 2 Rs./kg; fo price 28 Rs./kg",
+      "source_id": "manual-gujarat-dairy-cluster-18-solar-water-heater-for-boiler-feed-water",
+      "source_type": "manual",
+      "cluster": "gujarat-dairy-cluster",
+      "technology": "solar_renewable",
+      "score": 0.032,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Gujarat_dairy_cluster/Gujarat_Dairy.pdf",
+      "source_pages": [
+       62,
+       63,
+       92
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Hot-water volume delivered per day (litres)",
+     "Supply and delivery temperatures (C)",
+     "Days per year of hot water use",
+     "Existing water heater operating hours per day",
+     "Achievable solar fraction (%) for the site"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Waste heat recovery from dryer or firing exhaust for combustion air or process air preheat",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "Tea drying and firing produce hot exhaust. Recovering that heat to preheat combustion or drying air cuts fuel use. Quantifying needs the exhaust temperature, flow, and the current fuel and its consumption. Precedents show payback under two years for stream preheat systems.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-pali-textile-cluster-23-stenter-waste-heat-recovery-from-exhaust",
+      "text": "Stenter waste heat recovery from exhaust (air to air and air to water)\nCluster manual: pali-textile-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Stenter exhaust at 120 to 140 C discharged. Proposed: Heat recovery exchanger for fresh air or process water.\nFigures are for one unit: annual savings Rs 5.64 lakh, investment Rs 10.00 lakh, payback 1.77 years.\nInputs: number of units 350 member industries; electricity consumption 2007 08 51 Crore Kwh; cluster daily production 5.5e+06 RM; power process unit daily production 40000 metres; rpc consumption power process unit 5 MT per day; electricity power process unit 3000 kwh per day; rpc landed price 7000 rs; steam coal landed price 4500 rs",
+      "source_id": "manual-pali-textile-cluster-23-stenter-waste-heat-recovery-from-exhaust",
+      "source_type": "manual",
+      "cluster": "pali-textile-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03016,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Pali_textiles_cluster/Pali_Textile.pdf",
+      "source_pages": [
+       128,
+       129,
+       165
+      ]
+     },
+     {
+      "chunk_id": "manual-tirupur-textiles-cluster-05-waste-heat-recovery-system-from-boiler-f",
+      "text": "Waste heat recovery system from boiler flue gases (economizer or air pre-heater)\nCluster manual: tirupur-textiles-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Flue gases at 220 C vented to atmosphere without heat recovery. Proposed: Waste heat recovery system for pre-heating feed water or combustion air.\nFigures are for one unit: annual savings Rs 46,080, investment Rs 50,000, payback 1.10 years.\nInputs: units total 3200 units; dyeing units 570 units; capacity utilization 80 %; cluster total energy 817965 toe; dyeing specific power 0.71 kWh/kg; dyeing specific fuel 4 kg/kg; compacting specific power 0.05 kWh/kg; power tariff 4.7 Rs/kWh",
+      "source_id": "manual-tirupur-textiles-cluster-05-waste-heat-recovery-system-from-boiler-f",
+      "source_type": "manual",
+      "cluster": "tirupur-textiles-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03058,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Tirupur_textiles_cluster/Tirupur_Textile_Industries.pdf",
+      "source_pages": [
+       32,
+       38,
+       46,
+       47,
+       50
+      ]
+     },
+     {
+      "chunk_id": "manual-morbi-cermaic-cluster-14-recuperator-in-tunnel-kiln-preheating-co",
+      "text": "Recuperator in tunnel kiln preheating combustion air with smoke air (sanitary wares)\nCluster manual: morbi-cermaic-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Tunnel kiln smoke air exhausted to atmosphere. Proposed: Recuperator preheating combustion air.\nFigures are for one unit: annual savings Rs 50,000 to Rs 4.50 lakh, investment Rs 89,000 to Rs 5.30 lakh, payback 0.58 years to 1.17 years.\nInputs: number of units 479 units; cluster production 4749 KT/Yr; cluster turnover 3529 crore; electricity tariff 4.92 rs; natural gas price 14 rs; natural gas calorific value 8800 Kcal/SCM; lignite price 1.5 rs; hsd price 35 rs",
+      "source_id": "manual-morbi-cermaic-cluster-14-recuperator-in-tunnel-kiln-preheating-co",
+      "source_type": "manual",
+      "cluster": "morbi-cermaic-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.02878,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Morbi_Ceramic_Cluster/Morbi_Ceramic_Cluster.pdf",
+      "source_pages": [
+       64,
+       77,
+       85
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Dryer or firing fuel type, annual consumption and calorific value",
+     "Exhaust gas temperature and flow (m3/hr)",
+     "Heater or dryer efficiency (%)",
+     "Operating hours per year"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Hybrid solar/wind or PV supply for the factory",
+    "technology": "solar_renewable",
+    "calculator_name": null,
+    "description": "The unit's DPR concerns a solar-aero-generator hybrid. Captive solar PV or wind would offset grid purchases at Rs 7.45/kWh. Its size and savings need the site's electricity consumption, roof or land area and resource data. No calculator covers PV or wind directly.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-sundergarh-secondary-steel-cluster-09-installation-of-solar-photovoltaic-syste",
+      "text": "Installation of solar photovoltaic system in pellet plants\nCluster manual: sundergarh-secondary-steel-cluster. Family: solar_renewable (calculator solar_water_heating). Existing: grid electricity. Proposed: solar photovoltaic (SPV) system.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of industries 87 industries; total energy consumption 1.85 mtoe; total co2 emissions 8.46 mtCO2; dri sponge iron production 2.5 mt; pig iron production 0.9 mt; eif production 1 mt; srrm production 0.5 mt; ferro alloy production 0.014 mt",
+      "source_id": "manual-sundergarh-secondary-steel-cluster-09-installation-of-solar-photovoltaic-syste",
+      "source_type": "manual",
+      "cluster": "sundergarh-secondary-steel-cluster",
+      "technology": "solar_renewable",
+      "score": 0.02872,
+      "calculator_name": "solar_water_heating",
+      "source_document": "Sundergarh_secondary_steel_cluster/Cluster%20Profile%20report%20-%20Sundergarh%20sec%20steel%20cluster.pdf",
+      "source_pages": [
+       29
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Annual electricity bill and consumption (kWh/yr)",
+     "Available roof or land area (m2) and wind-resource data",
+     "Proposed PV or wind system capacity and cost from vendor quote"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data quality: the unit has no energy bills, so annual electricity and fuel totals are unknown. Only one equipment item (5.59 kW water heater) and one spot reading for the fan (7.5 HP, measured 5.63 kW) are recorded. The tariff is Rs 7.45/kWh (state discom, no time-of-day slabs). Withering runs 10 h/day for 280 days. The 7.5 HP motor efficiency and investment figures are borrowed from precedent and must be confirmed before the measure is relied on."
+  ]
+ },
+ "seconds": 46.17011670814827,
+ "cost_usd": 0.00882151
+}

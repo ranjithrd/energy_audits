@@ -1,0 +1,819 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-jagadhri-brass-and-aluminium-cluster-06-induction-furnace-for-brass-750kg-jagadhri-cluster",
+  "cluster": "jagadhri-brass-and-aluminium-cluster",
+  "technology": "induction_furnace",
+  "calculator_name": "specific_energy_reduction",
+  "baseline_fields": {
+   "pit_capacity_kg_batch": 600.0,
+   "brass_melted_pit_kg_batch": 600.0,
+   "coke_per_batch_kg": 80.0,
+   "pit_melting_temperature": 1021.0,
+   "pit_flue_gas_temperature": 500.0,
+   "pit_unburnt_fuel_kg_batch": 20.0,
+   "pit_furnace_efficiency_ahuja": 11.4,
+   "coke_annual_ahuja": 96.0,
+   "coke_calorific_value": 6000.0
+  },
+  "formula": "coke_cost_per_batch = coke_per_batch_kg*coke_price_rs_per_kg\ncoke_cost_750kg = coke_cost_per_batch/pit_capacity_kg_batch*brass_per_batch_kg\nelectricity_cost_per_batch = electricity_per_batch_kwh*electricity_tariff_rs_per_kwh\nmonetary_savings_per_batch = coke_cost_750kg-electricity_cost_per_batch\nannual_savings = monetary_savings_per_batch*induction_batches_per_day*operating_days/100000",
+  "annual_savings_value": 1612000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 1985000.0,
+  "payback_years": 1.23,
+  "irr": 0.6193,
+  "npv": 4017000.0,
+  "co2_savings_tonnes_per_year": 104.0,
+  "source_document": "Jagadhri_brass_and_aluminium_cluster/06_Induction_furnace_for_brass_750kg_Jagadhri_cluster.pdf",
+  "source_page": 11,
+  "measure_title": "Induction Furnace for Brass Melting (750 kg Capacity)",
+  "energy_source": "electricity",
+  "roi": 0.2794,
+  "dscr": 3.37,
+  "annual_energy_savings_value": 150.0,
+  "annual_energy_savings_unit": "tonne/year",
+  "inputs": [
+   {
+    "name": "pit_capacity_kg_batch",
+    "value": 600.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Capacity of the pit furnace kg/ batch 600",
+    "value_max": null
+   },
+   {
+    "name": "brass_melted_pit_kg_batch",
+    "value": 600.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Quantity of brass melted kg/ batch 600",
+    "value_max": null
+   },
+   {
+    "name": "coke_per_batch_kg",
+    "value": 80.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Average coke consumption kg/batch 80",
+    "value_max": null
+   },
+   {
+    "name": "pit_melting_temperature",
+    "value": 1021.0,
+    "unit": "oC",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Melting temperature measured oC 1021",
+    "value_max": null
+   },
+   {
+    "name": "pit_flue_gas_temperature",
+    "value": 500.0,
+    "unit": "oC",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Temperature of waste flu gas oC 500 \u2013 550",
+    "value_max": 550.0
+   },
+   {
+    "name": "pit_unburnt_fuel_kg_batch",
+    "value": 20.0,
+    "unit": "kg/batch",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Quantity of unburnt fuel left after the process kg/batch 20",
+    "value_max": null
+   },
+   {
+    "name": "pit_furnace_efficiency_ahuja",
+    "value": 11.4,
+    "unit": "%",
+    "role": "baseline",
+    "page": 19,
+    "quote": "Ahuja Metal Industries 96 170 11.4",
+    "value_max": null
+   },
+   {
+    "name": "coke_annual_ahuja",
+    "value": 96.0,
+    "unit": "tonne/annum",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Coke Consumption tonne/annum 96",
+    "value_max": null
+   },
+   {
+    "name": "coke_calorific_value",
+    "value": 6000.0,
+    "unit": "kCal/kg",
+    "role": "baseline",
+    "page": 31,
+    "quote": "Calorific value of coke kCal/kg 6000",
+    "value_max": null
+   },
+   {
+    "name": "brass_per_batch_kg",
+    "value": 750.0,
+    "unit": "kg/batch",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Quantity of brass melting per batch kg/batch 750",
+    "value_max": null
+   },
+   {
+    "name": "electricity_per_batch_kwh",
+    "value": 250.0,
+    "unit": "kWh/batch",
+    "role": "proposed",
+    "page": 34,
+    "quote": "Electricity consumption for induction furnace kWh/batch 250",
+    "value_max": null
+   },
+   {
+    "name": "installed_capacity_kg",
+    "value": 750.0,
+    "unit": "Kg",
+    "role": "proposed",
+    "page": 37,
+    "quote": "Installed Capacity Kg 750",
+    "value_max": null
+   },
+   {
+    "name": "induction_batches_per_day",
+    "value": 5.0,
+    "unit": "batch/day",
+    "role": "operating",
+    "page": 34,
+    "quote": "No. of batches per day batch/day 5",
+    "value_max": null
+   },
+   {
+    "name": "operating_days",
+    "value": 300.0,
+    "unit": "days/annum",
+    "role": "operating",
+    "page": 34,
+    "quote": "No. of days of operation per annum days/annum 300",
+    "value_max": null
+   },
+   {
+    "name": "operating_hours",
+    "value": 12.0,
+    "unit": "Hrs",
+    "role": "operating",
+    "page": 37,
+    "quote": "No of operating hours Hrs 12",
+    "value_max": null
+   },
+   {
+    "name": "coke_price_rs_per_kg",
+    "value": 22.0,
+    "unit": "`/kg",
+    "role": "price",
+    "page": 34,
+    "quote": "Cost of coke `/kg 22",
+    "value_max": null
+   },
+   {
+    "name": "electricity_tariff_rs_per_kwh",
+    "value": 4.5,
+    "unit": "`/kWh",
+    "role": "price",
+    "page": 34,
+    "quote": "Cost of electricity `/kWh 4.5",
+    "value_max": null
+   },
+   {
+    "name": "annual_production_tonnes",
+    "value": 1125.0,
+    "unit": "tons",
+    "role": "other",
+    "page": 37,
+    "quote": "Annual production tons 1125",
+    "value_max": null
+   },
+   {
+    "name": "Cost of induction furnace and allied equipments",
+    "value": 18.6,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Cost of induction furnace and allied equipments Furnace 18.60",
+    "value_max": null
+   },
+   {
+    "name": "Erection and commissioning",
+    "value": 1.25,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Erection and Commissioning ` in lakh 1.25",
+    "value_max": null
+   },
+   {
+    "name": "Investment without IDC",
+    "value": 19.85,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Investment without IDC ` in lakh 19.85",
+    "value_max": null
+   },
+   {
+    "name": "Interest During Implementation",
+    "value": 0.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Interest During Implementation ` in lakh 0.00",
+    "value_max": null
+   },
+   {
+    "name": "Total Investment",
+    "value": 19.85,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 28,
+    "quote": "Total Investment ` in lakh 19.85",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "The term loan is 75% of the total project",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 28,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "Interest Rate %age 10.00%",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 5.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 37,
+    "quote": "Loan Tenure years 5",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 37,
+    "quote": "Moratorium Period Months 6",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "O & M Costs % on Plant & Equip 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "Annual Escalation %age 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "St. line Depn. %age 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "IT Depreciation %age 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 37,
+    "quote": "Income Tax %age 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 29,
+    "quote": "The Net present value of the investment at 10.0% interest rate",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 8.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 38,
+    "quote": "Projected Profitability (` in lakhs) Particulars / Years 1 2 3 4 5 6 7 8",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "coke_cost_per_batch",
+    "expression": "coke_per_batch_kg*coke_price_rs_per_kg",
+    "stated_result": 1760.0,
+    "unit": "`/batch",
+    "page": 34
+   },
+   {
+    "output": "coke_cost_750kg",
+    "expression": "coke_cost_per_batch/pit_capacity_kg_batch*brass_per_batch_kg",
+    "stated_result": 2200.0,
+    "unit": "`",
+    "page": 34
+   },
+   {
+    "output": "electricity_cost_per_batch",
+    "expression": "electricity_per_batch_kwh*electricity_tariff_rs_per_kwh",
+    "stated_result": 1125.0,
+    "unit": "`/batch",
+    "page": 34
+   },
+   {
+    "output": "monetary_savings_per_batch",
+    "expression": "coke_cost_750kg-electricity_cost_per_batch",
+    "stated_result": 1075.0,
+    "unit": "`/batch",
+    "page": 34
+   },
+   {
+    "output": "annual_savings",
+    "expression": "monetary_savings_per_batch*induction_batches_per_day*operating_days/100000",
+    "stated_result": 16.12,
+    "unit": "lakh",
+    "page": 34
+   }
+  ],
+  "flags": [
+   "report: cost items sum to 3.97e+06, investment is 1.985e+06"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "coke",
+   "s1_unit": "kg",
+   "s1_annual_before": 150000.0,
+   "s1_annual_after": 0.0,
+   "s1_price_per_unit": 22.0,
+   "s2_carrier": "electricity",
+   "s2_unit": "kWh",
+   "s2_annual_before": 0.0,
+   "s2_annual_after": 375000.0,
+   "s2_price_per_unit": 4.5
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-jagadhri-brass-and-aluminium-cluster-06-induction-furnace-for-brass-750kg-jagadhri-cluster",
+  "sector": "jagadhri brass and aluminium",
+  "cluster": "jagadhri-brass-and-aluminium-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "pit_capacity_kg_batch",
+    "value": 600.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "brass_melted_pit_kg_batch",
+    "value": 600.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coke_per_batch_kg",
+    "value": 80.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "pit_melting_temperature",
+    "value": 1021.0,
+    "unit": "oC",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "pit_flue_gas_temperature",
+    "value": 500.0,
+    "unit": "oC",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "pit_unburnt_fuel_kg_batch",
+    "value": 20.0,
+    "unit": "kg/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "pit_furnace_efficiency_ahuja",
+    "value": 11.4,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coke_annual_ahuja",
+    "value": 96.0,
+    "unit": "tonne/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coke_calorific_value",
+    "value": 6000.0,
+    "unit": "kCal/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_days",
+    "value": 300.0,
+    "unit": "days/annum",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "operating_hours",
+    "value": 12.0,
+    "unit": "Hrs",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coke_price_rs_per_kg",
+    "value": 22.0,
+    "unit": "`/kg",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": [
+   {
+    "utility": "state discom",
+    "sanctioned_demand_kva": null,
+    "contract_demand_kva": null,
+    "energy_rate_per_kwh": 4.5,
+    "demand_rate_per_kva": null,
+    "power_factor_incentive": false,
+    "time_of_day_slabs": {}
+   }
+  ]
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-jagadhri-brass-and-aluminium-cluster-06-induction-furnace-for-brass-750kg-jagadhri-cluster",
+  "measures": [
+   {
+    "title": "Raise pit furnace efficiency from 11.4% (coke-fired pit) to 17%",
+    "technology": "furnace_efficiency",
+    "calculator_name": "boiler_combustion",
+    "description": "Replace the conventional coke-fired brass pit furnace with an energy-efficient pit/melting furnace (or equivalent burner and refractory upgrade) lifting thermal efficiency from the measured 11.4% to about 17%. Baseline: 96 t/yr coke at 6000 kcal/kg and Rs 22/kg (spot readings). Saving is the fuel reduction for the same useful heat (boiler_combustion formula). Target efficiency borrowed from Jamnagar brass pit-furnace precedent; confirm with vendor guarantee.",
+    "annual_savings_value": 695717.6470588235,
+    "annual_savings_unit": "INR_per_year",
+    "investment": 1265000.0,
+    "payback_years": 1.818266369047619,
+    "irr": 0.5318339349766172,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-jamnagar-brass-cluster-dpr-on-energy-efficient-gas-fired-pit-furnace-200-20kg",
+      "text": "Energy Efficient Gas Fired Pit Furnace (200 kg/hr) replacing conventional coal fired pit furnace, Jamnagar Brass Cluster\nCluster: jamnagar-brass-cluster. Family: furnace_efficiency (calculator boiler_combustion). Energy source: coal.\nAnnual savings Rs 3.50 lakh, energy saved 76.86 tons/year, investment Rs 12.65 lakh, payback 3.61 years.\nInputs: annual production 400 tons; operating hours 2000 hrs; installed capacity 200 kg/hr; specific fuel consumption existing 192.16 kg/tonne; existing furnace efficiency unit2 9.71 %; existing furnace efficiency unit1 12.77 %; coal calorific value 6500 kcal/kg; proposed furnace efficiency 17 %",
+      "source_id": "dpr-jamnagar-brass-cluster-dpr-on-energy-efficient-gas-fired-pit-furnace-200-20kg",
+      "source_type": "dpr",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "furnace_efficiency",
+      "score": 0.03751,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Jamnagar_brass_cluster/DPR_on_Energy_Efficient_Gas_Fired_Pit_Furnace_200%20kg.pdf",
+      "source_pages": [
+       11,
+       17,
+       18,
+       30,
+       31,
+       33,
+       34,
+       37,
+       39
+      ]
+     },
+     {
+      "chunk_id": "manual-jamnagar-brass-cluster-06-replacement-of-conventional-coal-fired-f",
+      "text": "Replacement of conventional coal fired furnace with gas fired furnace\nCluster manual: jamnagar-brass-cluster. Family: furnace_efficiency (calculator boiler_combustion). Existing: Conventional coal fired brass melting furnace (about 11% efficiency). Proposed: Energy efficient gas fired melting furnace.\nFigures are for one unit: annual savings Rs 3.40 lakh, investment Rs 2.50 lakh, payback 0.74 years.\nInputs: number of units 3500 units; number of foundry units 900 units; number of machining units 2100 units; number of electroplating units 350 units; number of extrusion units 150 units; total annual energy consumption 50770 MTOE; cluster electricity consumption 1.86531e+08 kWh/annum; cluster coal consumption 44132 tpa",
+      "source_id": "manual-jamnagar-brass-cluster-06-replacement-of-conventional-coal-fired-f",
+      "source_type": "manual",
+      "cluster": "jamnagar-brass-cluster",
+      "technology": "furnace_efficiency",
+      "score": 0.03723,
+      "calculator_name": "boiler_combustion",
+      "source_document": "Jamnagar_Brass_cluster/Brass_cluster_Jamnagar.pdf",
+      "source_pages": [
+       53,
+       54,
+       65,
+       68
+      ]
+     }
+    ],
+    "calculation": {
+     "calculator_name": "boiler_combustion",
+     "inputs": {
+      "fuel_type": "coke",
+      "annual_fuel_consumption": 96000.0,
+      "fuel_cost_per_unit": 22.0,
+      "baseline_efficiency_pct": 11.4,
+      "target_efficiency_pct": 17.0
+     },
+     "outputs": {
+      "annual_fuel_savings": 31623.529411764706,
+      "annual_cost_savings": 695717.6470588235
+     },
+     "trace": [
+      "Assume constant annual useful heat, unchanged fuel and heating-value basis, and consistent fuel quantity/cost units (kg or litres).",
+      "fuel_type = coke; annual_fuel_consumption = 96000.0 fuel units/year; fuel_cost_per_unit = 22.0 currency/fuel unit",
+      "fuel_savings_fraction = 1 - baseline_efficiency_pct / target_efficiency_pct = 1 - 11.4 / 17.0 = 0.32941176470588235",
+      "annual_fuel_savings = annual_fuel_consumption * fuel_savings_fraction = 96000.0 * 0.32941176470588235 = 31623.529411764706 fuel units/year",
+      "annual_cost_savings = annual_fuel_savings * fuel_cost_per_unit = 31623.529411764706 * 22.0 = 695717.6470588235 currency/year",
+      "Negative savings indicate increased fuel use and cost; no improvement is assumed."
+     ]
+    },
+    "finance": {
+     "calculator_name": "finance_metrics",
+     "inputs": {
+      "investment": 1265000.0,
+      "annual_savings": 695717.6470588235,
+      "project_life_years": 8,
+      "discount_rate_pct": 10.0
+     },
+     "outputs": {
+      "npv": 2446602.301637316,
+      "payback_years": 1.818266369047619,
+      "irr": 0.5318339349766172
+     },
+     "trace": [
+      "Assume investment at time zero and constant net annual savings at each year-end; no escalation, salvage, taxes, or separate financing cash flows are modeled.",
+      "investment = 1265000.0 currency; annual_savings = 695717.6470588235 currency/year; project_life_years = 8; discount_rate_pct = 10.0%",
+      "npv = -investment + sum(annual_savings / (1 + discount_rate_pct/100)^t, t=1..project_life_years) = 3711602.301637316 - 1265000.0 = 2446602.301637316 currency",
+      "payback_years = investment / annual_savings = 1265000.0 / 695717.6470588235 = 1.818266369047619 years; simple payback may exceed project life",
+      "irr solves npv(rate) = 0: 0.5318339349766172 as a fraction, not a percentage.",
+      "dscr omitted: no positive annual_debt_service supplied."
+     ]
+    },
+    "input_sources": {
+     "fuel_type": "constant:coke",
+     "annual_fuel_consumption": "derived:{unit:spot_readings[7].value} * 1000",
+     "fuel_cost_per_unit": "unit:spot_readings[11].value",
+     "baseline_efficiency_pct": "unit:spot_readings[6].value",
+     "target_efficiency_pct": "case:dpr-jamnagar-brass-cluster-dpr-on-energy-efficient-gas-fired-pit-furnace-200-20kg"
+    },
+    "missing_inputs": [
+     "Target furnace efficiency 17% borrowed from Jamnagar precedent (gas-fired); confirm for coke-fired replacement",
+     "Investment Rs 12.65 lakh borrowed from Jamnagar 200 kg/hr gas-fired pit furnace precedent; obtain vendor quote",
+     "Coke price Rs 22/kg and 96 t/yr consumption taken from spot readings; confirm against purchase bills (no energy bills provided)",
+     "Project life 10 yr in finance run is standard assumption"
+    ],
+    "confidence": "estimated",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Convert coke-fired brass pit furnace to induction melting",
+    "technology": "induction_furnace",
+    "calculator_name": null,
+    "description": "Replace the 600 kg/batch coke pit furnace (96 t/yr coke, 1021 \u00b0C melt, 11.4% efficiency) with a brass induction melting furnace on the discom supply (Rs 4.5/kWh). Induction melting removes coke combustion and most of the 20 kg/batch unburnt fuel loss. The Batala foundry precedents show medium-frequency induction cutting specific energy by about 13% against main-frequency furnaces, but those are iron/steel melts, not coke-to-induction brass melts, so no saving is quantified here.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-medium-frequency-furnace-in-place-of-main-frequency-furnace-batala-jlndr-ludh-fdry-cluster",
+      "text": "Medium Frequency Furnace in place of Main Frequency Furnace\nCluster: batala-jalandhar-ludhiana-foundry-cluster. Family: induction_furnace (calculator specific_energy_reduction). Energy source: electricity.\nAnnual savings Rs 10.13 lakh, energy saved 202.5 MWh/Year, investment Rs 30.08 lakh, payback 2.97 years.\nInputs: annual production t 2250 tonne; base specific kwh t 690 kWh/tonne; proposed specific kwh t 600 kWh/tonne; operating days 250 days; electricity rate rs per kwh 5 rs/kWh; base case power consumption 1552.5 MW; proposed case power consumption 1350 MW/Year; rated capacity 250 kW",
+      "source_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-medium-frequency-furnace-in-place-of-main-frequency-furnace-batala-jlndr-ludh-fdry-cluster",
+      "source_type": "dpr",
+      "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+      "technology": "induction_furnace",
+      "score": 0.03175,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/Medium_frequency_furnace_in_place_of_main_frequency_furnace_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+      "source_pages": [
+       11,
+       17,
+       19,
+       22,
+       24,
+       25,
+       27,
+       28,
+       29
+      ]
+     },
+     {
+      "chunk_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-replacement-of-oil-fired-rotary-furnace-with-induction-furnace-batala-jlndr-ludh-fdry-cluster",
+      "text": "Replacement of Oil Fired Rotary Furnace with Induction Furnace\nCluster: batala-jalandhar-ludhiana-foundry-cluster. Family: induction_furnace (calculator specific_energy_reduction). Energy source: furnace oil (replaced by electricity).\nAnnual savings Rs 13.68 lakh, energy saved 128750 Tonne/year, investment Rs 27.15 lakh, payback 1.98 years.\nInputs: furnace oil consumption baseline 515 lit /Day; raw material consumption existing 3.43 Tonne / Day; raw material rejection existing 230 Kg/Day; cost per batch existing 14420 `/ Day; output per day 3.2 Tonne / Day; annual production 800 Tonne/ year; annual production cost existing 36.05 `( in lakh)/ year; specific fuel consumption rotary 0.15 Lt per kg molten material",
+      "source_id": "dpr-batala-jalandhar-ludhiana-foundry-cluster-replacement-of-oil-fired-rotary-furnace-with-induction-furnace-batala-jlndr-ludh-fdry-cluster",
+      "source_type": "dpr",
+      "cluster": "batala-jalandhar-ludhiana-foundry-cluster",
+      "technology": "induction_furnace",
+      "score": 0.03279,
+      "calculator_name": "specific_energy_reduction",
+      "source_document": "Batala_Jalandhar_Ludhiana_foundry_cluster/Replacement_of_oil_fired_rotary_furnace_with_induction_furnace_Batala_Jlndr_Ludh_Fdry_Cluster.pdf",
+      "source_pages": [
+       10,
+       17,
+       18,
+       20,
+       23,
+       24,
+       25,
+       26,
+       30
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Measured kWh per tonne of brass melted on the induction furnace (vendor guarantee or trial melt)",
+     "Induction furnace rated kW, capacity and installed cost quote",
+     "Annual brass production in tonnes (600 kg x batches per year)",
+     "Electricity bills to confirm Rs 4.5/kWh and contract demand headroom",
+     "Coke purchase bills to confirm Rs 22/kg and 96 t/yr"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Recover pit furnace flue gas heat (500 \u00b0C) to preheat combustion air or charge",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "The pit furnace exhausts flue gas at 500 \u00b0C to the stack. A recuperator or preheater on the flue duct can return part of that heat to combustion air or to the charge (scrap and returns) before melting. The Bhubaneshwar brass common-facility melting furnace case (waste heat and furnace upgrade) and the Howrah air pre-heater cases show this is a standard, low-cost measure for hot flue gas. Saving depends on flue gas flow and achievable temperature gain, which the unit has not measured.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-mordern-unit-250kg",
+      "text": "Energy Efficient Melting and Reheating Furnace (250 kg Common Facility Modern Unit), Bhubaneshwar Brass Cluster\nCluster: bhubaneshwar-brass-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Energy source: hard_coke_and_charcoal.\nAnnual savings Rs 12.98 lakh, energy saved 22135 Kg/year, investment Rs 21.43 lakh, payback 1.65 years.\nInputs: melting furnace capacity 250 Kg; batches per year 144 Nos.; melting temperature 950 oC; reheating temperature 800 oC; melting furnace efficiency existing 3.91 %; melting furnace efficiency proposed 15 %; reheating furnace efficiency existing 0.99 %; reheating furnace efficiency proposed 15 %",
+      "source_id": "dpr-bhubaneshwar-brass-cluster-dpr-on-common-facility-mordern-unit-250kg",
+      "source_type": "dpr",
+      "cluster": "bhubaneshwar-brass-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.0381,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Bhubaneshwar_brass_cluster/DPR_on_Common_Facility_Mordern_Unit_250kg.pdf",
+      "source_pages": [
+       10,
+       21,
+       32,
+       33,
+       35,
+       36,
+       38,
+       41
+      ]
+     },
+     {
+      "chunk_id": "manual-howrah-galvinising-and-wire-drawing-cluster-01-air-pre-heater-to-recapture-flue-gas-hea",
+      "text": "Air pre-heater to recapture flue gas heat and pre-heat combustion air\nCluster manual: howrah-galvinising-and-wire-drawing-cluster. Family: waste_heat_recovery (calculator waste_heat_recovery). Existing: Flue gas from furnace let out to stack at about 536 deg C. Proposed: Air pre-heater jacket on lower chimney, flue gas outlet at 250 deg C.\nFigures are for one unit: annual savings Rs 90,700, investment Rs 1.50 lakh, payback 1.67 years.\nInputs: units galvanizing 50 units; units wire drawing 51 units; operating hours per day 10 hours/day; working days per year galvanizing 240 days; electricity price galvanizing 4.59 rs/kWh; electricity price wire drawing 4.98 rs/kWh; furnace oil price 29.75 rs/l; coal price 4.7 rs/kg",
+      "source_id": "manual-howrah-galvinising-and-wire-drawing-cluster-01-air-pre-heater-to-recapture-flue-gas-hea",
+      "source_type": "manual",
+      "cluster": "howrah-galvinising-and-wire-drawing-cluster",
+      "technology": "waste_heat_recovery",
+      "score": 0.03585,
+      "calculator_name": "waste_heat_recovery",
+      "source_document": "Howrah_galvanizing_and_wire_drawing_cluster/Howrah_Galvanizing_&_Wire_Drawing.pdf",
+      "source_pages": [
+       54,
+       55,
+       56,
+       68,
+       69,
+       97,
+       109
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas mass or volume flow (m3/hr or kg/hr) at the pit furnace stack",
+     "Flue gas temperature after recovery (target combustion-air or charge temperature)",
+     "Combustion air flow and furnace operating hours (12 h/day, 300 days stated)",
+     "Coke calorific value (6000 kcal/kg stated) and fuel cost Rs 22/kg"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Reduce unburnt coke loss and improve charging practice (20 of 80 kg per batch unburnt)",
+    "technology": "housekeeping_management",
+    "calculator_name": null,
+    "description": "Per batch the pit furnace leaves 20 kg of coke unburnt out of 80 kg charged, about one quarter of the fuel. Standard practice is to control coke size and bed depth, use a sized charge, sweep ash and cinder to recover unburnt fuel, and set batch-time and charge-weight routines. Each kg recovered saves coke at Rs 22/kg. The saving cannot be quantified from the unit data, because the precedent corpus has no matching coke-pit housekeeping case with a stated percentage.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [
+     {
+      "chunk_id": "manual-jodhpur-lime-kiln-cluster-11-improve-operational-housekeeping-practic",
+      "text": "Improve operational/housekeeping practices\nCluster manual: jodhpur-lime-kiln-cluster. Family: housekeeping_management (calculator percentage_saving). Existing: poor housekeeping, no operating procedures. Proposed: monitored kiln charging time, scheduled kiln operation, avoidance of idle running.\nFigures are cluster-wide or unstated: annual savings n/a, investment n/a, payback n/a.\nInputs: number of units 115 units; production capacity 600000 MT/annum; kiln output per day 10 tons; limestone input per day 30 tons; petcoke per kiln per day 2.5 Metric Tonnes; petcoke per t quicklime 0.2 Metric Ton Pet coke/T quicklime; petcoke price per kg 6.5 rs; petcoke calorific value 7400 Kcal/kg",
+      "source_id": "manual-jodhpur-lime-kiln-cluster-11-improve-operational-housekeeping-practic",
+      "source_type": "manual",
+      "cluster": "jodhpur-lime-kiln-cluster",
+      "technology": "housekeeping_management",
+      "score": 0.03279,
+      "calculator_name": "percentage_saving",
+      "source_document": "Jodhpur_limestone_cluster/Jodhpur.pdf",
+      "source_pages": [
+       29
+      ]
+     }
+    ],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Coke size and charge practice used by the operator",
+     "Measured unburnt residue per batch after several batches (weighed)",
+     "Ash or cinder sampling to check unburnt carbon",
+     "Batches per day and charge weight log"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data gaps: the unit gave no energy bills and no equipment list, so the coke baseline (96 t/yr, Rs 22/kg, 6000 kcal/kg) rests on spot readings and must be checked against purchase bills. Spot readings also show 80 kg coke per batch, 600 kg per batch and 300 days x 12 h. The 11.4% pit efficiency is the unit's own figure. The 17% target and Rs 12.65 lakh investment are borrowed from a gas-fired Jamnagar precedent, not a coke-fired one. CO2 could not be computed: the calculator has no coke factor and no emission factor was supplied."
+  ]
+ },
+ "seconds": 190.92513416707516,
+ "cost_usd": 0.025577284999999998
+}

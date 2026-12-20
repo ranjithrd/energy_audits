@@ -1,0 +1,586 @@
+{
+ "dpr": {
+  "dpr_id": "dpr-east-and-west-godavari-refractories-cluster-07-tunnel-kiln-10-tpd",
+  "cluster": "east-and-west-godavari-refractories-cluster",
+  "technology": "kiln_process_change",
+  "calculator_name": "specific_energy_reduction",
+  "baseline_fields": {
+   "dd_kiln_coal_per_batch": 45.0,
+   "dd_kiln_production_per_batch": 35.0,
+   "dd_kiln_design_capacity": 50.0,
+   "dd_kiln_efficiency": 10.2,
+   "typical_unit_coal_yearly": 914.0,
+   "typical_unit_electricity_yearly": 25371.0
+  },
+  "formula": "coal_saving_per_batch = dd_kiln_coal_per_batch - tunnel_coal_per_batch\nmonetary_benefit_per_batch = coal_saving_per_batch * coal_price_rs_per_t / 100000 - electricity_cost_per_batch_lakh\nannual_coal_saving = coal_saving_per_batch * batches_per_year\nannual_savings = coal_saving_per_batch * coal_price_rs_per_t * batches_per_year / 100000 - electricity_cost_per_batch_lakh * batches_per_year",
+  "annual_savings_value": 2757000.0,
+  "annual_savings_unit": "INR_per_year",
+  "investment": 9100000.0,
+  "payback_years": 3.3,
+  "irr": 0.1573,
+  "npv": 2087000.0,
+  "co2_savings_tonnes_per_year": 1162.0,
+  "source_document": "East_and_West_Godavari_refractories_cluster/07_Tunnel_kiln_10_TPD.pdf",
+  "source_page": 11,
+  "measure_title": "Installation of 10 TPD Tunnel Kiln in place of Down Draft (DD) kilns, East & West Godavari Refractories Cluster",
+  "energy_source": "coal",
+  "roi": 0.2013,
+  "dscr": 1.4,
+  "annual_energy_savings_value": 646.0,
+  "annual_energy_savings_unit": "tons/annum",
+  "inputs": [
+   {
+    "name": "dd_kiln_coal_per_batch",
+    "value": 45.0,
+    "unit": "tons/batch",
+    "role": "baseline",
+    "page": 30,
+    "quote": "Coal consumption Tons/batch 45",
+    "value_max": null
+   },
+   {
+    "name": "dd_kiln_production_per_batch",
+    "value": 35.0,
+    "unit": "tons",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Production : 35 tons",
+    "value_max": null
+   },
+   {
+    "name": "dd_kiln_design_capacity",
+    "value": 50.0,
+    "unit": "tons",
+    "role": "baseline",
+    "page": 17,
+    "quote": "Designed capacity :50 Tons",
+    "value_max": null
+   },
+   {
+    "name": "dd_kiln_efficiency",
+    "value": 10.2,
+    "unit": "%",
+    "role": "baseline",
+    "page": 18,
+    "quote": "Dwarka Refractories 914 25371 10.2",
+    "value_max": null
+   },
+   {
+    "name": "dd_kiln_batch_duration_days",
+    "value": 8.0,
+    "unit": "days",
+    "role": "operating",
+    "page": 17,
+    "quote": "Duration of the batch : 8-10 days",
+    "value_max": 10.0
+   },
+   {
+    "name": "dd_kiln_excess_air",
+    "value": 30.0,
+    "unit": "%",
+    "role": "operating",
+    "page": 17,
+    "quote": "Excess air measured : 30%",
+    "value_max": null
+   },
+   {
+    "name": "calorific_value_coal",
+    "value": 4200.0,
+    "unit": "kcal/kg",
+    "role": "operating",
+    "page": 17,
+    "quote": "Calorific value of coal : 4200 kcal/kg",
+    "value_max": null
+   },
+   {
+    "name": "typical_unit_coal_yearly",
+    "value": 914.0,
+    "unit": "tons/yr",
+    "role": "baseline",
+    "page": 15,
+    "quote": "M/s. Dwaraka Refractories 914 25371 110",
+    "value_max": null
+   },
+   {
+    "name": "typical_unit_electricity_yearly",
+    "value": 25371.0,
+    "unit": "kWh/yr",
+    "role": "baseline",
+    "page": 15,
+    "quote": "M/s. Dwaraka Refractories 914 25371 110",
+    "value_max": null
+   },
+   {
+    "name": "tunnel_coal_per_batch",
+    "value": 23.47,
+    "unit": "tons/batch",
+    "role": "proposed",
+    "page": 30,
+    "quote": "Fuel consumption for same production Tons/batch 23.47",
+    "value_max": null
+   },
+   {
+    "name": "tunnel_efficiency",
+    "value": 35.0,
+    "unit": "%",
+    "role": "proposed",
+    "page": 30,
+    "quote": "Efficiency of tunnel kiln %age 35.00%",
+    "value_max": null
+   },
+   {
+    "name": "tunnel_capacity_tpd",
+    "value": 10.0,
+    "unit": "TPD",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Capacity TPD 10",
+    "value_max": null
+   },
+   {
+    "name": "heat_required_per_kg",
+    "value": 1150.0,
+    "unit": "kcal/kg",
+    "role": "proposed",
+    "page": 22,
+    "quote": "Energy Consumption Kcal/kg of product 1150",
+    "value_max": null
+   },
+   {
+    "name": "tunnel_process_time_ambient_to_1200C",
+    "value": 24.0,
+    "unit": "hrs",
+    "role": "operating",
+    "page": 22,
+    "quote": "Process time-Ambient to 1200C Hrs 24",
+    "value_max": null
+   },
+   {
+    "name": "batches_per_year",
+    "value": 30.0,
+    "unit": "batches/year",
+    "role": "operating",
+    "page": 30,
+    "quote": "No. of batches batches/year 30",
+    "value_max": null
+   },
+   {
+    "name": "coal_price_rs_per_t",
+    "value": 4500.0,
+    "unit": "Rs/ton",
+    "role": "price",
+    "page": 30,
+    "quote": "Cost of coal Rs./Ton 4500",
+    "value_max": null
+   },
+   {
+    "name": "electricity_cost_per_batch_lakh",
+    "value": 0.05,
+    "unit": "lakh/batch",
+    "role": "price",
+    "page": 30,
+    "quote": "Electricity cost C` lakh/batch 0.05",
+    "value_max": null
+   },
+   {
+    "name": "Equipment cost",
+    "value": 90.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Equipment cost ` (in Lakh) 90",
+    "value_max": null
+   },
+   {
+    "name": "Other misc. cost",
+    "value": 1.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Other misc. cost ` (in Lakh) 1.0",
+    "value_max": null
+   },
+   {
+    "name": "Total cost",
+    "value": 91.0,
+    "unit": "lakh",
+    "role": "cost",
+    "page": 26,
+    "quote": "Total cost ` (in Lakh) 91",
+    "value_max": null
+   },
+   {
+    "name": "debt_pct",
+    "value": 75.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "The term loan is 75% of the total project cost",
+    "value_max": null
+   },
+   {
+    "name": "equity_pct",
+    "value": 25.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 26,
+    "quote": "The entrepreneur's contribution is 25% of total project cost",
+    "value_max": null
+   },
+   {
+    "name": "interest_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "Interest Rate % 10.00",
+    "value_max": null
+   },
+   {
+    "name": "loan_tenure_years",
+    "value": 7.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 31,
+    "quote": "Loan Tenure Years 7 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "moratorium_months",
+    "value": 6.0,
+    "unit": "months",
+    "role": "financial",
+    "page": 31,
+    "quote": "Moratorium Period Months 6 Assumed",
+    "value_max": null
+   },
+   {
+    "name": "om_cost",
+    "value": 4.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "O& M Costs %( on Plant & Equip) 4.00",
+    "value_max": null
+   },
+   {
+    "name": "om_escalation_pct",
+    "value": 5.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "Annual Escalation % 5.00",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_book_pct",
+    "value": 5.28,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "St. line Depreciation % 5.28",
+    "value_max": null
+   },
+   {
+    "name": "depreciation_it_pct",
+    "value": 80.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "IT Depreciation % 80.00",
+    "value_max": null
+   },
+   {
+    "name": "tax_pct",
+    "value": 33.99,
+    "unit": "%",
+    "role": "financial",
+    "page": 31,
+    "quote": "Income Tax % 33.99",
+    "value_max": null
+   },
+   {
+    "name": "discount_rate_pct",
+    "value": 10.0,
+    "unit": "%",
+    "role": "financial",
+    "page": 27,
+    "quote": "The Net present value of the investment at 10.0% interest rate",
+    "value_max": null
+   },
+   {
+    "name": "analysis_years",
+    "value": 10.0,
+    "unit": "years",
+    "role": "financial",
+    "page": 32,
+    "quote": "Projected Profitability ... Particulars / Years 1 2 3 4 5 6 7 8 9 10",
+    "value_max": null
+   }
+  ],
+  "calculation_steps": [
+   {
+    "output": "coal_saving_per_batch",
+    "expression": "dd_kiln_coal_per_batch - tunnel_coal_per_batch",
+    "stated_result": 21.53,
+    "unit": "tons/batch",
+    "page": 30
+   },
+   {
+    "output": "monetary_benefit_per_batch",
+    "expression": "coal_saving_per_batch * coal_price_rs_per_t / 100000 - electricity_cost_per_batch_lakh",
+    "stated_result": 0.92,
+    "unit": "lakh/batch",
+    "page": 30
+   },
+   {
+    "output": "annual_coal_saving",
+    "expression": "coal_saving_per_batch * batches_per_year",
+    "stated_result": 646.0,
+    "unit": "tons/annum",
+    "page": 30
+   },
+   {
+    "output": "annual_savings",
+    "expression": "coal_saving_per_batch * coal_price_rs_per_t * batches_per_year / 100000 - electricity_cost_per_batch_lakh * batches_per_year",
+    "stated_result": 27.57,
+    "unit": "lakh",
+    "page": 30
+   }
+  ],
+  "flags": [
+   "note: conflict electricity_cost_saving_or_cost: 1.5 not on page 10",
+   "note: conflict coal_reduction_percent: 50.0 not on page 8",
+   "note: conflict coal_reduction_percent: 45.0 not on page 9"
+  ],
+  "human_verified": false,
+  "mapped_calculator": "consumption_change",
+  "calculator_status": "mapped",
+  "calculator_inputs": {
+   "s1_carrier": "coal",
+   "s1_unit": "tons",
+   "s1_annual_before": 1350.0,
+   "s1_annual_after": 704.0999999999999,
+   "s1_price_per_unit": 4500.0,
+   "s2_carrier": "electricity cost added by tunnel kiln",
+   "s2_unit": "Rs",
+   "s2_annual_before": 0.0,
+   "s2_annual_after": 150000.0,
+   "s2_price_per_unit": 1.0
+  },
+  "calculator_inputs_note": null
+ },
+ "mode": "full",
+ "unit": {
+  "unit_name": "Unit from dpr-east-and-west-godavari-refractories-cluster-07-tunnel-kiln-10-tpd",
+  "sector": "east and west godavari refractories",
+  "cluster": "east-and-west-godavari-refractories-cluster",
+  "energy_bills": [],
+  "equipment": [],
+  "operating_hours_per_year": null,
+  "spot_readings": [
+   {
+    "parameter": "dd_kiln_coal_per_batch",
+    "value": 45.0,
+    "unit": "tons/batch",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dd_kiln_production_per_batch",
+    "value": 35.0,
+    "unit": "tons",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dd_kiln_design_capacity",
+    "value": 50.0,
+    "unit": "tons",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dd_kiln_efficiency",
+    "value": 10.2,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dd_kiln_batch_duration_days",
+    "value": 8.0,
+    "unit": "days",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "dd_kiln_excess_air",
+    "value": 30.0,
+    "unit": "%",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "calorific_value_coal",
+    "value": 4200.0,
+    "unit": "kcal/kg",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "typical_unit_coal_yearly",
+    "value": 914.0,
+    "unit": "tons/yr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "typical_unit_electricity_yearly",
+    "value": 25371.0,
+    "unit": "kWh/yr",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "batches_per_year",
+    "value": 30.0,
+    "unit": "batches/year",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "coal_price_rs_per_t",
+    "value": 4500.0,
+    "unit": "Rs/ton",
+    "equipment_name": null,
+    "notes": null
+   },
+   {
+    "parameter": "electricity_cost_per_batch_lakh",
+    "value": 0.05,
+    "unit": "lakh/batch",
+    "equipment_name": null,
+    "notes": null
+   }
+  ],
+  "tariffs": []
+ },
+ "hidden_facts": [],
+ "questions": [],
+ "answers": [],
+ "report": {
+  "unit_name": "Unit from dpr-east-and-west-godavari-refractories-cluster-07-tunnel-kiln-10-tpd",
+  "measures": [
+   {
+    "title": "Reduce kiln excess air (30% to a tuned target)",
+    "technology": "kiln_process_change",
+    "calculator_name": null,
+    "description": "The tunnel kiln runs at 30% excess air against a 914 t/yr coal use at 10.2% efficiency. Trimming excess air with oxygen-trim control and burner tuning cuts stack loss and the coal burned per batch. Quantify it once the target excess air and flue O2 are measured, using boiler_combustion or recovered_heat.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Flue gas O2 and CO2 readings at the kiln stack, at several zones",
+     "Target excess air after tuning (%)",
+     "Stack temperature and flue gas flow",
+     "Annual coal consumption and calorific value measured at the feed (already: 914 t/yr, 4200 kcal/kg)",
+     "Cost of an oxygen-trim or burner-tuning retrofit"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Waste heat recovery from kiln exhaust to preheat combustion air",
+    "technology": "waste_heat_recovery",
+    "calculator_name": null,
+    "description": "A 10.2% kiln efficiency means most heat leaves in the flue and cooling air. Recovering it through a recuperator or air preheater to heat combustion air or the cooling-zone air would cut coal per batch. Quantify it once the flow and temperature gain are measured, using waste_heat_recovery.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Combustion air mass or volumetric flow (kg/hr or m3/hr)",
+     "Flue gas and cooling-zone exhaust temperature and flow",
+     "Achievable air preheat temperature gain (C)",
+     "Coal calorific value (available: 4200 kcal/kg) and heater efficiency",
+     "Capital cost of recuperator or ducting"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Improve kiln throughput utilisation (35 t against 50 t design per batch)",
+    "technology": "process_equipment",
+    "calculator_name": null,
+    "description": "Each batch carries 35 t against a 50 t design capacity, so the fixed fuel and electricity per batch are spread over less output. Loading closer to design, or shortening the batch cycle, lowers specific energy per tonne. Quantify it with specific_energy_reduction once the proposed energy per tonne is known.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Achievable charge per batch with the existing kiln (t)",
+     "Batch duration reduction possible (days)",
+     "Proposed coal energy per tonne of output after loading change (kcal/kg or kg/t)",
+     "Refractory quality or product mix constraints on loading"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   },
+   {
+    "title": "Insulate kiln shell and car/hot-face openings",
+    "technology": "insulation",
+    "calculator_name": null,
+    "description": "Radiation and convection losses from the tunnel kiln shell, car seals and openings add to the low kiln efficiency. Upgrading the insulation or sealing the openings reduces the steady heat loss. Quantify it with insulation_heat_loss once the surface data is measured.",
+    "annual_savings_value": null,
+    "annual_savings_unit": null,
+    "investment": null,
+    "payback_years": null,
+    "irr": null,
+    "co2_savings_tonnes_per_year": null,
+    "cited_cases": [],
+    "calculation": null,
+    "finance": null,
+    "input_sources": {},
+    "missing_inputs": [
+     "Kiln shell surface area by zone (m2)",
+     "Measured shell surface temperature and ambient temperature (C)",
+     "Existing insulation thickness and material, and the proposed thickness (mm)",
+     "Operating hours per year (about 8 days x 30 batches, to be confirmed)",
+     "Coal cost per kWh of fuel input (Rs 4,500/t at 4200 kcal/kg, derivable)"
+    ],
+    "confidence": "indicative",
+    "equipment": null,
+    "precedent_range": null
+   }
+  ],
+  "generated_by": "agent",
+  "notes": [
+   "Data gaps: energy_bills and tariffs are empty and no equipment list is given. Electricity cost is only implied (0.05 lakh per batch over 30 batches, about Rs 5.9/kWh on 25,371 kWh/yr). Coal is 914 t/yr at Rs 4,500/t, about Rs 41 lakh/yr. The kiln is 10.2% thermal efficient at 30% excess air, against a 50 t design capacity and 35 t actual output per batch. No measure below could be quantified because the kiln's target efficiency, the proposed specific energy, the flue gas and air flows, the shell surface data and the investment costs are not in the unit data, and no precedent database is available."
+  ]
+ },
+ "seconds": 15.90023637469858,
+ "cost_usd": 0.00255863
+}
